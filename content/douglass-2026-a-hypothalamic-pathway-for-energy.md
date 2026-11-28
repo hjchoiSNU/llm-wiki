@@ -60,3 +60,15 @@ journal: "bioRxiv 2026.10.06.756421 (posted 2026-10-11), doi:10.64898/2026.10.06
 - 제안 회로: **공복 → ARC^AgRP ↑ → (NPY/Y1R + GABA) POA^Npy1r interneuron 억제 → MnPO^EP3R 탈억제 → BAT 열생성 차단·서맥·EE 감소 = torpor.**
 - 한계: **preprint(미심사)**. ① 세포체 vs 말단 칼슘 신호 불일치(AgRP 하위집단 가설 미검증), ② POA^Npy1r 뉴런의 **억제**(필요성) 실험은 없음 — 활성화로 차단된다는 충분성만 제시, ③ circadian 입력 등 추가 회로 가능성, ④ 성별이 실험마다 다름(TeLC는 암컷, ChR2는 수컷), ⑤ 작은 n(예: 광자극 n=5, NPY-KO n=4).
 - 번역 함의: 저자들은 몸 크기 차이(표면적/질량비, BAT 양)로 사람은 같은 회로라도 **경도 저체온**만 보일 것이라 예측하며, 심한 칼로리 제한 환자의 저체온 보고와 부합한다고 주장(추론 수준).
+
+## 관련 페이지
+- [[concept-npy-agrp-neurons]] — AgRP/NPY 뉴런 hub. 본 논문은 AgRP의 출력 목록에 **에너지 지출 억제·체온 하강(torpor)**을 추가하고, 그 매개가 **NPY+GABA 공동 방출**임을 유전학으로 보임.
+- [[concept-arcuate-nucleus]] — ARC가 섭식뿐 아니라 **열생성·대사 적응의 상류 노드**임을 보강.
+- [[concept-medial-preoptic-area]] — preoptic 체온조절 중추. 본 논문은 MnPO 안의 **EP3R⁺ glutamatergic "torpor 뉴런"**과 그 앞단 Npy1r⁺ 억제성 interneuron 층을 더한다.
+- [[bacharach-2026-a-hypothalamic-circuit-links-hunger]] — 같은 **NPY→Y1R 억제** 모티프가 PVH에서는 음식-dopamine 게이팅으로 쓰임. 두 논문을 합치면 AgRP가 **같은 신호(NPY/Y1R)를 표적 핵에 따라 다른 출력**(보상 증폭 vs 열생성 차단)으로 분기시킨다는 그림.
+- [[concept-paraventricular-nucleus]] — 본 논문이 모델의 근거로 인용하는 **AgRP→PVH^CRH 탈억제** 기전의 무대. 같은 disinhibition 논리를 MnPO에 적용.
+- [[concept-ghrelin]] — 공복 호르몬 ghrelin이 저체온·torpor를 촉진하고 ghrelin 결손 마우스가 torpor 장애를 보인다는 배경(본 논문 서론).
+- [[johansen-2025-brain-control-of-energy]] — 항비만 약물 관점의 에너지 항상성 총론. 본 논문은 그 중 **EE 억제 쪽 회로**의 구체적 배선을 제공(체중감량 중 metabolic adaptation의 후보 기전).
+- [[concept-need-motivation-pleasure-utility]] — NMPU에서 Need(에너지 결핍) 신호가 Motivation(섭식)뿐 아니라 **대사 소비 억제**로도 갈라짐을 보여주는 사례.
+- [[concept-spatial-transcriptomics]] — POA 뉴런 class 분류(`Npy1r`·`Npy2r` vs `Ptger3`)에 Allen 공간전사체 데이터를 재분석해 쓴 부분.
+- [[person-lowell-bradford]] — 공동 저자(Bradford B. Lowell). AgRP 회로 유전학 계보의 연장선.
