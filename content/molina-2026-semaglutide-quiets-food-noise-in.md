@@ -3,7 +3,7 @@ title: "Semaglutide는 glucose의 '갈망(wanting)'만 깎고 '좋아함(liking)
 type: paper
 created: 2026-11-22
 updated: 2026-11-22
-source: 'raw/2026 bioRxiv. (Ranier) Semaglutide quiets "food noise" in mice by impairing the wanting, but not the liking, of glucose.pdf'
+source: 'raw/2026 bioRxiv. (Ranier) Semaglutide quiets  food noise  in mice by impairing the wanting, but not the liking, of glucose.pdf'  # 실제 파일명: Windows가 따옴표를 공백으로 바꿈
 authors: [Omar Molina, Leopoldo Ruiz-Huerta, Alberto Caballero-Ruiz, Ranier Gutierrez]
 year: 2026
 ---
