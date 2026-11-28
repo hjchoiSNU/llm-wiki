@@ -2,7 +2,7 @@
 title: "Kim, Park, Hwang et al. 2024 — GLP-1 increases preingestive satiation via hypothalamic circuits in mice and humans"
 type: paper
 created: 2026-05-25
-updated: 2026-10-03
+updated: 2026-11-29
 source: raw/2024 Science. GLP-1 increases preingestive satiation via hypothalamic circuits in mice and humans..pdf
 authors: [Kyu Sik Kim, Joon Seok Park, Eunsang Hwang, Min Jung Park, Hwa Yun Shin, Young Hee Lee, Kyung Min Kim, Laurent Gautron, Elizabeth Godschall, Bryan Portillo, Kyle Grose, Sang-Ho Jung, So Lin Baek, Young Hyun Yun, Doyeon Lee, Eunseong Kim, Jason Ajwani, Seong Ho Yoo, Ali D. Güler, Kevin W. Williams, Hyung Jin Choi]
 year: 2024
@@ -129,3 +129,4 @@ GLP-1RA가 인간에서 **preingestive satiation** (음식 cue만으로 포만�
 - [[blid-skoldheden-2026-semaglutide-engages-distinct-brainstem]] — ★ 본 논문의 **DMH^GLP-1R→ARC^AgRP GABA 억제와 같은 종착점에 도달하는 '상행 brainstem 입력'**을 보고: 세마글루타이드 반응 **NTS Adcyap1⁺→DMH**(및 →ARC) 광자극이 단식 AgRP Fos를 억제하고 motivated feeding만 비혐오적으로 억제. 즉 AgRP 억제가 **hypothalamus 국소 GLP-1R만의 산물이 아닐 수 있다** → DMH 조작 실험에서 brainstem 입력을 대조/공변량으로 다룰 근거 (bioRxiv preprint 2026, Engström Ruud lab).
 - [[liu-2023-an-iterative-neural-processing]] — 섭식을 preparation(AgRP)·initiation(LH^GABA)·maintenance(DR^GABA)로 분해. 본 논문의 GLP-1R→AgRP 식전 포만이 맞다면 GLP-1RA는 주로 **preparation phase**를 깎는다는 예측의 행동 미세구조 지표(Neuron 2023).
 - [[molina-2026-semaglutide-quiets-food-noise-in]] — GLP-1RA의 **섭취 전(seeking) 국면 선택성**을 행동으로 보인 생쥐 preprint: 단회 semaglutide가 glucose를 쫓아가는 active pursuit만 줄이고 제자리 소비는 보존. 본 논문의 preingestive satiation·DMH GLP-1R seeking 부호화와 같은 국면 선택성의 행동 판본(회로 미검증 연결 가설) (bioRxiv 2026).
+- [[liu-2026-a-learned-oral-signal-drives]] — 섭취 전 포만 자체가 사후 결과에 따라 양방향으로 재보정되는 학습일 수 있음을 갈증에서 제시.

@@ -2,7 +2,7 @@
 title: "Xu et al. 2020 — PVH 세포타입 ensemble의 행동상태 부호화 (CaRMA imaging)"
 type: paper
 created: 2026-06-02
-updated: 2026-10-04
+updated: 2026-11-29
 source: raw/2020 Science (Sternson) Behavioral state coding by molecularly defined paraventricular hypothalamic cell type ensembles (1).pdf
 authors: [Shengjin Xu, Hui Yang, Vilas Menon, Andrew L. Lemire, Lihua Wang, Fredrick E. Henry, Srinivas C. Turaga, Scott M. Sternson]
 year: 2020
@@ -51,3 +51,5 @@ Xu S … Sternson SM (Janelia/HHMI), *Science* 370:eabb2494. hypothalamus 실방
 - [[wang-2021-expansion-assisted-iterative-fish-defines-lateral]] — 같은 lab의 후속 방법론(EASI-FISH). 본 논문의 **cytoDAPI**(DNase 처리 후 세포질 RNA를 DAPI로 염색)를 정합·분할 채널로 이어받았다. 300 µm 두께를 'in vivo 2-photon 영상(Xu 2020)과 결합 가능'한 근거로 든다. 공저자 Xu·Yang·Lemire·Henry가 겹친다 (bioRxiv 2021).
 - [[proposal-habitual-overeating-dls-miniscope]] — 습관적 과식 DLS miniscope 연구 제안. 비교하는 상태가 많아지면 특정 상태 전속 세포가 사라진다는 결과를 'habit 세포' 명명에 대한 주의 근거로 인용.
 - [[bacharach-2026-a-hypothalamic-circuit-links-hunger]] — 본 논문이 보고한 **PVH Y1R(Npy1r) 뉴런의 hedonic eating state enrichment**를, AgRP→PVH Y1R→mesolimbic dopamine 회로의 기능 근거로 인용. Npy1r=행동상태 conductor라는 본 논문 결론과 "PVH가 항상성↔보상을 잇는다"가 수렴 (bioRxiv 2026, Alhadeff lab).
+- [[zhao-2026-multimodal-imaging-of-gene-expression]] — CaRMA류 활성–유전자 정합에 전뇌 형태를 더한 3-modal 플랫폼(IMC).
+- [[yong-2026-a-transcriptomic-axis-aligns-with]] — CaRMA를 선행 연구로 인용한 hippocampus interneuron 활성–MERSCOPE 정합.

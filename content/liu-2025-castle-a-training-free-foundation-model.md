@@ -2,7 +2,7 @@
 title: "CASTLE: a training-free foundation-model pipeline for cross-species behavioral classification (Liu 2025)"
 type: paper
 created: 2026-08-15
-updated: 2026-08-15
+updated: 2026-11-29
 source: "raw/2026 bioRxiv. CASTLE- a training-free foundation-model pipeline for cross-species behavioral classification.pdf"
 authors: [Yu-Shun Liu, Han-Yuan Yeh, Yu-Ting Hu, Bing-Shiuan Wu, Yi-Fang Chen, Jia-Bin Yang, Sureka Jasmin, Ching-Lung Hsu, Suewei Lin, Chun-Hao Chen, Yu-Wei Wu]
 year: 2025
@@ -105,3 +105,4 @@ year: 2025
 - [[ha-2024-hypothalamic-neuronal-activation-non-human]] — NHP 자유행동 섭식을 DeepLabCut으로 정량한 실험. 본 논문이 제시하는 label-free 대안의 적용 후보.
 - [[concept-need-motivation-pleasure-utility]] — NMPU의 consummatory 미세구조(접근·물기·삼킴·해제)를 행동 클래스로 분해할 계측 수단.
 - [[mice-2026-multi-animal-interaction-context-encoder]] — 같은 파운데이션 모델 계열의 다른 극: CASTLE은 **영상·training-free·비지도 발견**, MICE는 **keypoint·self-supervised pretraining·사회 상호작용 명시 모델링**(가변 N). 입력 양식·학습 패러다임 상보.
+- [[cong-2026-labos-the-ai-xr]] — 반대 전략의 대조군: CASTLE은 무학습 조합, LabOS-VLM은 도메인 후학습(SFT→GRPO)이 범용 모델의 부족을 메운다는 증거.

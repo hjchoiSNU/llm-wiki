@@ -2,7 +2,7 @@
 title: Ghrelin
 type: concept
 created: 2026-04-29
-updated: 2026-10-11
+updated: 2026-11-29
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
@@ -105,3 +105,4 @@ updated: 2026-10-11
 - [[yamanaka-2003-hypothalamic-orexin-neurons-regulate]] — ghrelin이 **LH orexin 뉴런을 직접 흥분**시킨 1차 근거(Neuron 2003): 시냅스와 분리한 orexin/EGFP 뉴런 **6/9가 ghrelin 10 nM에 탈분극·발화 184 ± 15.5%**, TTX 절편에서도 용량 의존. 같은 논문에서 leptin은 반대로 orexin을 억제(7/9). orexin은 단식 유발 각성·먹이 탐색의 세포 기질이므로, ghrelin→orexin은 식전 ghrelin surge의 각성·행동 활성화 성분 후보.
 - [[sumithran-2011-long-term-persistence-of-hormonal-adaptations]] — 감량 후 ghrelin 상승이 **1년 뒤에도 기저보다 높게** 남는다는 인간 근거(10→62주 사이 하락하지만 기저 초과 유지, P<0.001).
 - [[horvath-2026-hypothalamus-driven-brain-health-through]] — ghrelin을 '배고픔 cue'가 아니라 **행동 상태의 조절자**로 재서술. AgRP의 지방산 산화·미토콘드리아 fission을 켜는 세포내 연쇄의 출발점이고, VTA 도파민 연결성·hippocampal spine 시냅스를 바꾸며 Parkinson·Alzheimer 모형에서 보호 효과를 보였다. 배고픔 연관 인자로서 **항염증**(Th1·Th17↓, Treg↑) 쪽에 선다.
+- [[douglass-2026-a-hypothalamic-pathway-for-energy]] — ghrelin이 저체온·torpor를 촉진한다는 배경 위에서, 그 하류 회로(ARC^AgRP→MnPO)를 규명.

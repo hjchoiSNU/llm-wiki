@@ -2,7 +2,7 @@
 title: 음식 중독 (Food Addiction)
 type: concept
 created: 2026-06-01
-updated: 2026-10-25
+updated: 2026-11-29
 aliases: [food addiction, 음식중독, YFAS, ultra-processed food addiction]
 ---
 
@@ -48,3 +48,4 @@ aliases: [food addiction, 음식중독, YFAS, ultra-processed food addiction]
 - [[hutelin-2026-metabolic-and-neural-responses-to]] — ⚠️ 영양·ED를 맞추면 UPF의 WTP·liking·wanting이 non-UPF와 같고 UPF>non-UPF value 대비 무유의 → "UPF가 보상을 더 활성"은 가공 자체보다 조성(fat+sugar·ED)에 기댈 가능성 (Nat Metab 2026).
 - [[alsio-2012-feed-forward-mechanisms-addiction-like-behavioral]] — 2012 리뷰: 반복 음식 보상이 보상계(MOR·D1/D2·CB1·ΔFosB)와 항상성계(NPY·oxytocin·중추 leptin/insulin 감수성)를 함께 바꾸는 "feed-forward" 고리; craving은 칼로리 제한이 아닌 쾌락 박탈로 유발되고, 중독 유사 행동은 강제 절제 중 더 뚜렷하다고 정리.
 - [[volkow-2026-glp-1-receptor-agonists-in]] — NIDA 소장의 특집 관점 글. 음식과 약물에 같은 도파민 기전(보상 spike↓·tonic 유지)을 적용하고, '전신 건강' 틀로 넓히자고 제안.
+- [[tellez-2013-flavor-independent-maintenance-extinction-and-reinstatement]] — 맛을 뺀 intragastric 지방 자가투여만으로 중독 유사 지표(extinction 반응 증가, cue 유도 재발, DA 하락·회복)가 성립.

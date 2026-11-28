@@ -2,7 +2,7 @@
 title: Flavor-nutrient conditioning (FNC, 향미-영양 조건화)
 type: concept
 created: 2026-05-01
-updated: 2026-10-25
+updated: 2026-11-29
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
@@ -135,3 +135,5 @@ Fat   → GPR40/120 + CD36 → vagus →
 - [[subramanian-2023-hypothalamic-melanin-concentrating-hormone-neurons]] — **FNC를 증폭하는 중추 노드로서 LH MCH**(Nat Commun 2023, Kanoski lab, rat). 비칼로리 saccharin+Kool-Aid 향미 두 개를 **매 핥기 IG glucose**와 짝지으면서 한쪽만 MCH 화학유전 활성(DCZ)과 짝지었더니, 그 향미(CS+) 선호가 훈련 후 증가했고(P=0.0028) 변화량이 CS−보다 컸다(P=0.0353) — 세션당 1499 핥기 상한으로 glucose 총량은 동일화. 같은 논문에서 MCH 활동은 **섭취 중 식사 초기에 최대이고 총 칼로리를 예측**(R²=0.9299)해 Sclafani의 **appetition**과 연결된다. ⚠️ 저자들도 효과가 구강 쾌락 증폭인지 식후 영양 처리 증폭인지 구분하지 못한다고 명시하고, **MCH-1R 결손 마우스는 glucose 기반 FNC가 정상**(Sclafani 2016)이라는 반대 증거를 병기한다. [[grove-2025-lateralized-pathway-associating-nutrients|Grove 2025]]의 VTA-DA-CCK→left aBLA 필요 경로 상에서 MCH의 위치는 미지.
 - [[hutelin-2026-metabolic-and-neural-responses-to]] — 인간 영양 일치 UPF vs non-UPF 교차 급식에서 식후 carbohydrate oxidation 차이가 food-cue caudate·ventral striatum 반응과 음(−)의 상관(n=29); flavour-nutrient learning 가설의 인간 상관 근거 (Nat Metab 2026).
 - [[concept-parabrachial-cgrp-alarm]] — **경계선**: FNC 회로(VAN→hindbrain→VTA-DA-CCK→left aBLA)에 PBN이 명시되지 않고, PBN 병변도 conditioned flavor preference를 보존한다(Reilly 1993). 영양소의 혐오·포만 출력만 PBN을 지난다.
+- [[liu-2026-a-learned-oral-signal-drives]] — 갈증판 FNC. 물은 소거, 고장성 식염수는 역방향 강화로 양방향 학습 입증.
+- [[tellez-2013-flavor-independent-maintenance-extinction-and-reinstatement]] — flavor를 제거하고 nutrient만 남긴 극단 조건. 조건화 없이도 칼로리가 도구적 행동을 유지시킨다.

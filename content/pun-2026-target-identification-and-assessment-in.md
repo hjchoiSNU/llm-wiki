@@ -2,7 +2,7 @@
 title: "AI 시대의 신약 표적 발굴·평가 (Pun 2026)"
 type: paper
 created: 2026-07-28
-updated: 2026-07-28
+updated: 2026-11-29
 source: "raw/Pun et al. - 2026 - Target identification and assessment in the era of AI.pdf"
 authors: [Frank W. Pun, Feng Ren, Alex Zhavoronkov]
 year: 2026
@@ -35,3 +35,4 @@ AI(표현학습·GNN·생성형·foundation model·LLM·자동화 랩)가 초기
 - [[concept-spatial-transcriptomics]] · [[concept-hypomap]] — 오믹스 입력 데이터(도메인 사례).
 - [[concept-mc4r]] · [[concept-melanocortin-system]] — druggable appetite 타깃 예시.
 - [[muratspahic-2026-de-novo-design-of-miniproteins]] · [[concept-de-novo-protein-design]] — AI 창약의 리간드 설계 축(상보).
+- [[cong-2026-labos-the-ai-xr]] — 그 파이프라인을 단일 에이전트의 자율 재랭킹으로 수행한 축약판 + wet lab 검증.

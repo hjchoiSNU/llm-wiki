@@ -2,7 +2,7 @@
 title: Interoception (인터셉션)
 type: concept
 created: 2026-05-01
-updated: 2026-05-01
+updated: 2026-11-29
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
@@ -126,3 +126,4 @@ Knight ([[knight-liberles-2025-interoception]] 본인 소개):
 - [[nord-2021-disrupted-dorsal-mid-insula]] — 내수용 손상의 transdiagnostic 신경 locus(좌측 dorsal 중간insula) 메타분석.
 - [[kaduk-2026-glucose-levels-are-associated]] — interoceptive accuracy(대사상태 지각)가 혈당–기분 매개·기분 변동 조절.
 - [[horvath-2026-hypothalamus-driven-brain-health-through]] — 내부 상태를 **뇌 상태의 master regulator**로 세우는 리뷰. hypothalamus를 내수용 정보가 분산 신경계로 들어가는 1차 관문으로 본다.
+- [[liu-2026-a-learned-oral-signal-drives]] — 국소 신체 감각(구강의 물)이 전신 need와 학습으로 연결됨을 갈증에서 보임.

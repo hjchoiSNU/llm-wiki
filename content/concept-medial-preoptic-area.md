@@ -2,7 +2,7 @@
 title: Medial preoptic area (MPOA, medial 시각교차전영역)
 type: concept
 created: 2026-08-15
-updated: 2026-10-03
+updated: 2026-11-29
 aliases: [MPOA, MPOA^Gal, MPOA^Esr1, MPOA^Calcr, medial preoptic nucleus, medial 시색전영역, 시각교차전영역]
 ---
 
@@ -66,3 +66,5 @@ aliases: [MPOA, MPOA^Gal, MPOA^Esr1, MPOA^Calcr, medial preoptic nucleus, medial
 - [[concept-maternal-programming-hypothalamus]] — 모체 상태→자손 hypothalamus 프로그래밍 hub; MPOA 재편(모체 자신)과 자손 프로그래밍의 연결은 위키 내 유비 수준.
 - [[jung-2022-a-forebrain-neural-substrate-for]] — 체온 관련 1차 자료: 서론이 POA·DMH 병변은 대부분의 체온조절 **행동**에 불필요했다는 문헌을 요약하고, 행동성 체온조절의 forebrain 기질로 LH^Vgat을 제시 (Neuron 2022)
 - [[tan-2022-lateral-hypothalamus-calcium-calmodulin-dependent-protein]] — ⚠️ MPOA를 **포식(predatory hunting) 동기의 상류 노드**로 세운 1차 데이터(Research 2022, Zhejiang Chen lab). LH에 CT-B를 넣으면 **LH 투사 MPOA 뉴런 340개 중 284개(83.53%)가 CaMKIIα⁺**이고, MPOA^CaMKIIα 자극 시 **LH 내 Fos⁺ 243개 중 88.06%가 CaMKIIα⁺**, MPOA ChrimsonR 자극이 LH CaMKIIα 칼슘을 즉시 올린다. **MPOA^CaMKIIα→LH 자극은 신규 물체 탐색·추격·물기와 크리켓 사냥을 유발하지만 사체·사료를 먹지 않으며**(P=0.7926), ArchT 억제·전기 병소는 **포식만 없애고 정상 사료 섭취는 보존**한다. 이 페이지의 "흥분성 MPOA 활성은 섭식을 억제한다 / MPOA는 섭식 회로와 경쟁한다" 프레임과 **부분 정합·부분 긴장**: 섭식을 유발하지 않는 점은 정합하지만, 결과는 "억제자"보다 **"비섭식 표적 추구의 활성화자"** 에 가깝다(병기).
+- [[douglass-2026-a-hypothalamic-pathway-for-energy]] — MnPO의 EP3R⁺ glutamatergic torpor 뉴런과 그 앞단 Npy1r⁺ 억제성 interneuron 층. POA^Npy1r 활성화는 torpor를 완전 차단.
+- [[liu-2026-a-learned-oral-signal-drives]] — MnPO의 Agtr1a⁺ 갈증 뉴런(새 Agtr1a-T2A-Cre): 활성화 시 음수 유발·음성 정서가.

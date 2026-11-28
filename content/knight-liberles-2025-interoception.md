@@ -2,7 +2,7 @@
 title: "Interoception 2025"
 type: paper
 created: 2026-05-01
-updated: 2026-09-19
+updated: 2026-11-29
 source: "raw/2025 (Knight, Liberles) Interoception.pdf"
 authors: [Knight ZA, Liberles SD]
 year: 2025
@@ -90,3 +90,4 @@ Knight × Liberles editorial — 인터셉션 분야 21개 review의 frontier �
 - [[lee-2025-hijacked-brain-modern-obesity-cue]] — interoception 임상 응용.
 - [[dong-2026-nose-to-brain-axis-spoiled-food]] — 구토/retching 방어의 후각-구동 회로 사례.
 - [[palmiter-2018-parabrachial-nucleus-cgrp-neurons-function]] — vagal→NTS→PBN 위협 내수용 축.
+- [[liu-2026-a-learned-oral-signal-drives]] — 같은 lab의 후속 실험. pre-absorptive 포만 신호가 학습된 예측임을 sham drinking + photometry로 입증.

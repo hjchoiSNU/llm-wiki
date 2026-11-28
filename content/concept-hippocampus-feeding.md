@@ -2,7 +2,7 @@
 title: "Hippocampus & Feeding — orexigenic dlHPC"
 type: concept
 created: 2026-06-01
-updated: 2026-09-19
+updated: 2026-11-29
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
@@ -45,3 +45,4 @@ hippocampus는 외부·내부 자극을 통합하는 고차 노드로 **식이 �
 - [[concept-lateral-septum]] — hippocampus의 최대 subcortical 표적 중 하나. hippocampus-섭식 축이 hypothalamus로 이어지는 관문 후보.
 - [[goode-2026-a-dorsal-hippocampus-prodynorphinergic-dorsolateral]] — ★ **dorsal** hippocampus CA3/2→DLS^Pdyn→LHA 축이 맥락 조건화 섭식을 게이팅(ventral 입력은 미미). [[bhatti-mazo-2026-feature-specific-threat-coding-in|Bhatti Mazo 2026]]의 **ventral** HPC→LS^Crhr2(cue-결과)와 대비돼, **hippocampus dorsal=맥락 / ventral=목표 분업이 LS 안에서 세포군 수준으로 보존**됨을 보인다 (Neuron 2026, Sahay lab). → [[concept-lateral-septum]]
 - [[wang-2015-whole-brain-mapping-of-the-direct]] — **subiculum(S; DS·VS)이 ARC POMC의 주요 forebrain 입력원**(hypothalamus 밖 forebrain 입력 ~15%를 LS·BST와 분담)이며, **dorsal subiculum(DS)은 POMC 전용 17영역**에 포함돼 AgRP에는 투사하지 않는다. 저자는 이 subiculum 입력을 통상 추적이 놓쳤던 것으로 명시. hippocampus-섭식 축이 hypothalamus first-order 뉴런에 **직접** 닿는 가장 오래된 해부 근거이며, AgRP가 아니라 **POMC 쪽으로 선택적**이라는 점이 [[goode-2026-a-dorsal-hippocampus-prodynorphinergic-dorsolateral|hippocampus→LS→LHA]] 경로와 대비된다 (Front Neuroanat 2015).
+- [[yong-2026-a-transcriptomic-axis-aligns-with]] — CA1 interneuron의 보상 위치 선택성·새 맥락 반응이 전사체 축(Pvalb→Lamp5)과 정렬(섭식 아닌 VR 물 보상 과제).

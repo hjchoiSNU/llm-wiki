@@ -2,7 +2,7 @@
 title: "배고픔을 mesolimbic dopamine에 잇는 시상하부 회로: AgRP→PVH Y1R (Bacharach 2026)"
 type: paper
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-11-29
 source: "raw/2026 bioRxiv (Alhadeff) A hypothalamic circuit links hunger to mesolimbic dopamine to drive feeding.pdf"
 authors: [Sam Z. Bacharach, Katherine A. Zappetti, Laryssa O. Coutinho, Amanda Bacherer, Joseph I. Wahba, Heather M. Schneps, Zhong-Wu Liu, Marcelo O. Dietrich, Amber L. Alhadeff]
 year: 2026
@@ -62,3 +62,4 @@ hunger(hypothalamic AgRP 뉴런 활성)는 VTA dopamine 뉴런에 대한 **억�
 - [[davila-2026-agrp-neurons-are-required-for]] — AgRP가 GLP-1RA 체중감소에 필요. AgRP의 또 다른 약물-회로 교차점(본 논문은 AgRP→dopamine 보상축).
 - [[kim-2024-normative-framework-dissociates-need]] — AgRP=Need / dopamine·LH=Motivation 분리. 본 논문은 **Need(AgRP)→음식-Motivation(dopamine)** 변환의 회로 구현 후보.
 - [[rossi-2018-overlapping-brain-circuits-for]] — homeostatic·hedonic 회로의 중첩. 본 논문이 그 중첩의 구체적 배선(AgRP→PVH→mesolimbic DA)을 제시.
+- [[douglass-2026-a-hypothalamic-pathway-for-energy]] — 같은 NPY→Y1R 억제 모티프가 MnPO에서는 열생성 차단(torpor)으로 쓰임. AgRP가 표적 핵에 따라 같은 신호를 다른 출력으로 분기시킨다는 대조쌍.

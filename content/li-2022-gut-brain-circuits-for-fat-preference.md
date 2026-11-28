@@ -2,7 +2,7 @@
 title: "Gut-brain circuits for fat preference"
 type: paper
 created: 2026-07-02
-updated: 2026-10-11
+updated: 2026-11-29
 source: raw/Li2022.pdf
 authors: [Mengtong Li, Hwei-Ee Tan, Zhengyuan Lu, Katherine S. Tsang, Ashley J. Chung, Charles S. Zuker]
 year: 2022
@@ -65,3 +65,4 @@ year: 2022
 - [[bai-2022-enteroendocrine-cell-types-that-drive]] — 상보: 장→뇌 선호/혐오를 EEC 아형으로 해부.
 - [[tellez-2016-separate-circuitries-encode-hedonic-nutritional]] — 당 vs 지방의 gut-brain 후-섭취 보상(동일 계열).
 - [[concept-parabrachial-cgrp-alarm]] — **대조**: 지방 선호의 영양소 identity 분해는 vagal afferent 수준(VIP generalist vs TRPA1 fat-only)에서 일어나고 PBN은 이 경로에 등장하지 않는다.
+- [[tellez-2013-flavor-independent-maintenance-extinction-and-reinstatement]] — 미각 비의존 지방 보상의 행동학적 선행 증거(2013). 본 논문이 그 상류 미주 회로를 규명.

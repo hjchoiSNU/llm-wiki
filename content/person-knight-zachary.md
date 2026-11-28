@@ -2,7 +2,7 @@
 title: Zachary A. Knight
 type: person
 created: 2026-06-17
-updated: 2026-06-17
+updated: 2026-11-29
 aliases: [Zachary Knight, Zach Knight]
 ---
 
@@ -30,3 +30,4 @@ aliases: [Zachary Knight, Zach Knight]
 - [[person-choi-hyung-jin]] — 사용자.
 - [[bai-2022-enteroendocrine-cell-types-that-drive]] — EEC 아형별 food reward/aversion 교차유전학(교신저자).
 - [[overview-appetite-energy-homeostasis]] — 큰 그림.
+- [[liu-2026-a-learned-oral-signal-drives]] — sham drinking으로 갈증 해소가 반사가 아니라 구강 화학감지 기반 학습된 예측임을 입증.

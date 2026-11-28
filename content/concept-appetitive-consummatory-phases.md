@@ -2,7 +2,7 @@
 title: Appetitive vs consummatory phases of eating
 type: concept
 created: 2026-04-30
-updated: 2026-10-11
+updated: 2026-11-29
 aliases: [appetitive phase, consummatory phase, eating phases]
 ---
 
@@ -124,3 +124,5 @@ aliases: [appetitive phase, consummatory phase, eating phases]
 - [[zhu-2025-hedonic-eating-is-controlled-by]] — 소비 국면 전용 조작(lick-contingent)의 모범 설계 — 같은 뉴런도 비수반 조작에서는 효과가 사라진다.
 - [[kang-2011-dopamine-system-and-antipsychotic-drugs]] — appetitive = salience·wanting, consummatory = 쾌감·liking 대응(정신약물학 종설).
 - [[concept-lh-gabaergic-neurons]] — LH^Vgat hub. 이 페이지의 LH^Vgat 행(subset A/B)을 1차 근거·조작 양식·반대 증거와 함께 §2.2에서 다시 다룬다
+- [[machado-2026-motivation-dependent-communication-between-cortex]] — 두 phase 구분이 cortex(MOs)–brainstem(MY-mot) 결합 강도의 전환으로 나타남. 포만 시 appetitive 핥기가 먼저 사라지고 consummatory는 유지.
+- [[liu-2026-a-learned-oral-signal-drives]] — lick-linked 뉴런 억제가 bout 종료 신호라는 인과 증거(closed-loop 자극 시 bout 길이 10→57초).

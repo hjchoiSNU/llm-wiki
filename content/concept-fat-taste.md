@@ -2,7 +2,7 @@
 title: Fat taste / orosensory fat perception (지방맛, "제6의 미각")
 type: concept
 created: 2026-07-02
-updated: 2026-09-19
+updated: 2026-11-29
 aliases: [fat taste, oleogustus, oral fat sensing, orosensory fat, 지방맛]
 ---
 
@@ -80,3 +80,4 @@ LCFA → CD36/GPR120 → taste bud 세포내 Ca²⁺↑(CD36는 Src-PTK 경유) 
 - [[ge-2026-identification-of-or5v1-olfr110]] — 혈중 옥시리핀(12(S)-HEPE)→간 이소성 후각수용체 Or5v1의 4번째 지질감지 계층 (Cell 2026).
 - [[concept-ectopic-olfactory-receptors]] · [[concept-oxylipins]] — 지방 감지의 말초 대사 계층(혈중 12(S)-HEPE → 간 Or5v1/Olfr110) hub.
 - [[concept-gdf15-gfral-axis]] — 지질 감지의 **지연** 층: 신장 유래 GDF15(혈중 1–6 h 상승) → brainstem GFRAL, 4–6 h 섭식억제.
+- [[tellez-2013-flavor-independent-maintenance-extinction-and-reinstatement]] — **대조**: 같은 emulsion을 구강 전달할 때보다 위로 직접 주입할 때 PR break point가 더 높음.

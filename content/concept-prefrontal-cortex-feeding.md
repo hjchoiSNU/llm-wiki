@@ -2,7 +2,7 @@
 title: "Prefrontal cortex in feeding"
 type: concept
 created: 2026-10-28
-updated: 2026-11-03
+updated: 2026-11-29
 aliases: [PFC, mPFC, dmPFC, dlPFC, vmPFC, prefrontal cortex, medial prefrontal cortex, prelimbic, infralimbic, PL, ILA, ACC, top-down control, 하향 통제]
 ---
 
@@ -237,3 +237,4 @@ graph LR
 - [[person-choi-hyung-jin]] — 사용자 lab hub.
 - [[concept-will-volition-motivation]] — '의지' 둘째 뜻(자기통제)의 회로 자리로 PFC brake 축을 참조하는 개념 hub.
 - [[horvath-2026-hypothalamus-driven-brain-health-through]] — hypothalamus → cortex의 두 경로를 제시한다: 발달기 AgRP 교란이 medial prefrontal cortex의 **뉴런 수·진동 활동·sensorimotor gating**을 바꾸고 도파민 조절로 되돌려지며, AgRP가 **순환 lysophospholipid**를 통해 cortical 흥분성을 바꾸는 **비뉴런 경로**도 있다.
+- [[machado-2026-motivation-dependent-communication-between-cortex]] — cortex 하향 제어의 세기가 동기 맥락에 따라 순간순간 달라진다는 근거(운동피질 MOs).

@@ -10,8 +10,8 @@ title: 뇌과학 LLM Wiki
 
 뇌과학 연구 지식 위키. 자료가 추가될 때마다 갱신됩니다.
 
-- 총 페이지: 566 (+ index.md, log.md)
-- 마지막 갱신: 2026-11-23
+- 총 페이지: 579 (+ index.md, log.md)
+- 마지막 갱신: 2026-11-29
 - **다음 건강검진 대기 항목** (사용자 승인 완료, 2026-11-23 감사):
   1. **raphe 약어 통일** — 2개 핵을 4개 약어로 쓰고 있다. **median raphe = `MRN` 또는 `MRR`**, **dorsal raphe = `DR` 또는 `DRN`**. 권고: median은 `MRN`, dorsal은 `DRN`으로 모음(`MRR`은 "region"이라 핵 이름과 어긋나고 `DRN`이 18개 페이지로 다수). ⚠️ `region`과 `nucleus`의 범위 동일성은 위키에 정의가 없으므로 통일 시 그 유보를 지울 것이 아니라 한 곳에 남길 것. 영향 범위 24개 이상 페이지 — 주요 수정 대상: [[concept-lateral-habenula]]·[[luscher-2021-consolidating-the-circuit-model-for]]·[[concept-dopamine-reward-system]](`MRR`), [[liu-2023-an-iterative-neural-processing]]·[[overview-lateral-hypothalamus-synthesis]]·[[concept-lateral-hypothalamus]](`DR`). 배경은 [[ahmadlou-2025-a-subcortical-switchboard-for-perseverative]] ⚠️ 절의 약어 지도와 [[concept-lh-gabaergic-neurons]] §5-7.
 
@@ -96,6 +96,10 @@ title: 뇌과학 LLM Wiki
 - [[concept-computational-ethology]] — **행동 자동 정량화 hub**: 지도 keypoint(DeepLabCut·SLEAP) → 비지도 syllable(MoSeq·B-SOiD) → 파운데이션 모델(PriVi·CASTLE) 세대별 지형; 인식 대 발견·라벨 타당성(신경 디코딩 검증)·시간 위계·폐루프 쟁점 정리. · 🔑 행동 정량화, markerless tracking, pose estimation, behavioral syllable, V-JEPA(video foundation model), Keypoint-MoSeq
 - [[liu-2025-castle-a-training-free-foundation-model]] — **CASTLE**: SAM(분할)+DeAOT(추적)+DINOv2(잠재특징)를 **재학습·라벨 없이** 연결, ROI focused latent를 UMAP→DBSCAN 위계 군집해 행동 클래스 발견. 마우스 F1 0.90·신경 디코딩 DLC와 동등·전문가가 놓친 섭식 하위행동 발견·마우스/초파리/선충 이전 (bioRxiv 2025, Yu-Wei Wu lab). · 🔑 VFM, MoSeq, DeepLabCut, PD
 - [[mice-2026-multi-animal-interaction-context-encoder]] — **MICE**: 생쥐 **keypoint** self-supervised 파운데이션 모델. 개체별 다중 시간척도 Transformer + **Perceiver 사회 인코더**(학습 latent 16슬롯)로 **동물 수 N에 무관한 단일 체크포인트** → 사회 상호작용(공격·구애·mounting) 신호 보존. 6 데이터셋 공동학습, 베이스라인 이상 성능을 583K 파라미터(hBehaveMAE의 1/7)로 (arXiv/NeurIPS 2026, Anqi Wu lab). _(방법 인프라, appetite 회로 아님; 집단 섭식·먹이 경쟁 분석 후보)_ · 🔑 pose foundation model, variable-N, Perceiver, social behavior, hBehaveMAE, MABe, self-supervised
+- [[singh-alvarado-2026-easi-pass-an-accessible-pipeline]] — **EASI-PASS**: 특수 장비 없이 통상 2-photon·confocal만으로 기능 영상 세포와 사후 **EASI-FISH** 유전자 발현을 ~78% 정합하는 공개 파이프라인. 응용으로 spinoparabrachial 입력 PBN 뉴런이 *Calca*·*Tacr1*보다 ***Syt10***으로 정의됨을, 시각피질 interneuron class·subtype별 각성 조절 차이를 규명 (bioRxiv 2026, Andermann). · 🔑 EASI-FISH, Syt10, PBN, 정합(registration), interneuron
+- [[zhao-2026-multimodal-imaging-of-gene-expression]] — **IMC**: in vivo 2-photon Ca²⁺ → 투명화 전뇌 MP-TPM **단일뉴런 형태 재구성** → **2cEASI-FISH**(30 유전자·세포 내 RNA 위치)로 VISp 투사 뉴런 141개의 3-modal 프로필. 형태+전사체 결합이 기능 예측 정확도 **78%**로 최고(형태만 73%·전사체만 68%), Vglut1⁺/Vip⁺ PT 아형 발견 (Cell 2026). · 🔑 IMC, 2cEASI-FISH, MP-TPM, VISp, 3-modal, PT 뉴런
+- [[yong-2026-a-transcriptomic-axis-aligns-with]] — VR 맥락 전환 과제 중 2-photon 기록한 **CA1 interneuron 610개**를 MERSCOPE(500 유전자)로 정합 → 5 subclass·14 type. 속도 조절·새 맥락 활성 변화·보상 선택성이 **연속 전사체 축 tPC2**(Pvalb→Lamp5)와 상관하고, **공간 튜닝은 무상관** — 이산 세포타입이 아니라 연속 축이 생리를 설명 (bioRxiv 2026, Losonczy). · 🔑 MERSCOPE, tPC2, CA1 interneuron, Pvalb, Lamp5, 연속 전사체 축
+- [[von-luehmann-2020-using-the-general-linear]] — fNIRS 단일시행 분석 표준 제안: **short-separation 회귀를 교차검증 안에** 올바르게 넣은 GLM이 HRF 복원 상관 0.73→0.90, 이진 분류 정확도 평균 **+7.4%p**. 개인·채널 특이 HRF 가중치 β를 새 특징으로 (Front Hum Neurosci 2020, Boas lab). · 🔑 GLM with SS, short-separation, HRF, HOMER, rLDA, 전신 생리
 
 ## 🧩 인지 & 행동 (Cognition & Behavior)
 
@@ -198,6 +202,11 @@ _(섭식·동기 행동은 🍽️로)_
 - [[blid-skoldheden-2026-semaglutide-engages-distinct-brainstem]] — ★ 세마글루타이드 반응 **NTS Adcyap1⁺→ARC / →DMH** 분업: 공통으로 단식 재급식·초콜릿 폭식만 **비혐오적**(CTA 없음) 억제·AgRP Fos↓; **→ARC = 섭취 무관 ketone↑·체중↓**, **→DMH = EE↓**; 반응 Adcyap1^NTS 절반이 `Slc32a1`⁺ (bioRxiv **preprint** 2026, Engström Ruud lab). · 🔑 RER, GLP1R, TRAP2, DVC, Adcyap1^AP, GLP-1RA
 - ★ [[zhu-2025-hedonic-eating-is-controlled-by]] — **periLC^VGLUT2→VTA^VGAT⊣VTA^DA⊸NAc DA** 회로가 기호성에 비례해 **소비 bout 길이**를 연장(폐루프 조작에서만 유효, bout 수는 불변); 세마글루타이드가 1일째 누른 VTA DA 소비 반응이 **증량·감량 중 회복**되고 폐루프 광억제로 되돌려짐 → GLP-1R 포만에 맞서는 쾌락 축 (Science 2025, Sternson lab). · 🔑 periLC, GRAB-DA, bout duration, hedonic eating, GLP-1R
 - [[zhao-2026-serotonin-neurons-in-the-dorsal]] — 임신이 5-HT^DRN 뉴런의 **SK3(`Kcnn3`) 전류를 키워 발화를 낮추고** 기호식(HPD·HFD·HSD) 추구를 켬; SK3 조건부 결손은 chow-only 섭취는 그대로 둔 채 기호식 추구만 감소, 과발현은 처녀에서 표현형 모방; **5-HT^DRN→VTA**(글루타메이트성 단일시냅스) 활성화는 임신 개체에서만 craving↓(처녀·NAc·LH 말단은 무효) (Nat Neurosci 2026, Yanlin He lab). · 🔑 SK3/Kcnn3, 5-HT^DRN, DRN→VTA, apamin, TPH2-CreER, BioDAQ
+- [[douglass-2026-a-hypothalamic-pathway-for-energy]] — 공복 ARC^AgRP가 MnPO로 **NPY+GABA 공동 방출** → POA^Npy1r interneuron을 끄고 MnPO^EP3R torpor 뉴런을 탈억제 → 체온·심박·EE·BAT 열생성↓. 이 경로 차단 시 fasting-induced torpor 소실 (bioRxiv 2026, Lowell·Saper). · 🔑 torpor, MnPO, EP3R, Npy1r, BAT, energy expenditure
+- [[tan-2026-single-cell-multi-omics-identify-otp]] — ob/ob leptin 보충 시간대별 snRNA+snATAC(ARC·PVH): leptin은 세포 **정체성이 아니라 상태**만 바꾸고 ARC→PVH로 위계 전파; 공유 STAT3가 집단마다 다른 표적 사용. **OTP**(AgRP)는 leptin의 섭식 억제에 필수, **NOVA1**(PVH SIM1)은 섭식·체중 양방향 조절 (bioRxiv 2026, Friedman). · 🔑 OTP, NOVA1, STAT3, SCENIC+, snATAC-seq, SIM1
+- [[liu-2026-a-learned-oral-signal-drives]] — sham drinking(위루로 흡수 차단)에서도 MnPO^Agtr1a 갈증 뉴런이 **누적 섭취량에 비례해** 억제되고 음수 후 수십 분 지속. 핥기·삼킴이 아닌 **구강 내 물의 화학감지**가 필요하고, 반복 경험으로 소거·고장성 식염수에서는 역방향 학습 → 빠른 갈증 해소는 반사가 아니라 **학습된 예측** (bioRxiv 2026, Knight). · 🔑 thirst satiation, sham drinking, Agtr1a, MnPO, 구강 화학감지, lick bout
+- [[machado-2026-motivation-dependent-communication-between-cortex]] — 방향성 핥기 과제 MOs·MY-mot 동시 Neuropixels: medulla가 **핥기 주기 위상**으로 혀 방향을 부호화(개체·반구 넘어 공유되는 코드)하고, cortex–medulla 결합이 **appetitive에서 강하고 consummatory에서 약해짐**(광유전·CURBD) (bioRxiv 2026, Deisseroth lab). · 🔑 MOs, MY-mot, communication subspace, CURBD, lick phase, Neuropixels
+- ⚠️ [[essner-2026-brainstem-sensing-of-multiple-body]] — **작성 중(결과·한계 절 미완)**. LPBN 수백 뉴런 GRIN 2-광자 다일 이미징: 섭식이 만드는 구강→식도·위→위팽창 신호를 **공간적으로 분리된 집단**이 나눠 받고, insular cortex 입력은 post-ingestive·malaise 집단만 구동 (Neuron 2026, Andermann). · 🔑 LPBN, GRIN lens, InsCtx, malaise, gastric distension, post-ingestive
 
 ### lateral hypothalamus (LH) 문헌 클러스터 (2026-10 일괄 수집)
 
@@ -275,6 +284,7 @@ LH 1차 원전·아틀라스·리뷰 30편. 개념 hub는 [[concept-lateral-hypo
 - [[moulle-2013-fatty-acid-transporter-cd36-mediates]] — hypothalamus VMN CD36가 지방산 감지→식이 억제(acyl-CoA 의존, β-산화 비의존) (PLoS ONE 2013, Magnan·Levin). · 🔑 ILH, TG, LPL, VMH
 - [[li-2022-gut-brain-circuits-for-fat-preference]] — ★ 미각 비의존 gut-brain 지방 선호; CCK-의존 VIP generalist(GPR40/120) + CCK-비의존 TRPA1 fat-only 두 미주 경로; liking(미각)≠wanting(gut-brain) (Nature 2022, Zuker). · 🔑 cNST, GPR120, CD36, CCKAR
 - [[dipatrizio-2011-endocannabinoid-signal-in-the-gut]] — 구강 지방→미주 경유 소장(jejunum) endocannabinoid(2-AG·anandamide) 동원→CB1로 지방 섭취 촉진하는 뇌–장 양성 피드백; 말초 한정 CB1 길항이 항비만 표적 (PNAS 2011, Piomelli). 개념 hub [[concept-endocannabinoid-system]]. · 🔑 OEA, CB2, NAPE-PLD, FAAH
+- [[tellez-2013-flavor-independent-maintenance-extinction-and-reinstatement]] — 구강 우회 **intragastric 지방 자가투여**가 약물 자가투여의 3대 지표(칼로리 밀도에 따른 보상적 반응 조절, extinction·PR 반응 폭증, dorsal striatum DA의 extinction 감소·reinstatement 회복)를 재현. 위 주입이 구강 전달보다 PR break point 높음 — 중독 유사 섭식에 구강 자극은 필수가 아니다 (Biol Psychiatry 2013, de Araujo). · 🔑 self-administration, progressive ratio, extinction, reinstatement, IntraLipid, dry lick, microdialysis
 
 ### 음식 위험·혐오 감지 (Food safety alarm — 다층 경보)
 음식이 몸에 들어오는 순서대로 위험을 감지·거부하는 다층·중복 경보. 종합: [[overview-cea-glp1r-food-safety-alarm]]. 개념 hub: [[concept-cortical-amygdala]]·[[concept-taste-valence-coding]]·[[concept-parabrachial-cgrp-alarm]]·[[concept-area-postrema]]·[[concept-conditioned-taste-aversion]].
@@ -366,6 +376,7 @@ Halpern 그룹의 살아있는 인간 NAc/OFC/insula/hippocampus 침습 전기�
 - ★ [[cunningham-2026-early-life-experiences-the-neural]] — **ELS 후성유전 분야 종합**(NRN 2026, Maze lab). 위 세 편을 하나의 좌표계에 배치: DNA 메틸화(5mC/5hmC·non-CpG)·히스톤 PTM(H3K4me1·H3K79me2·H3K27me1·모노아민화)·ncRNA를 **세포타입·영역·발달단계별**로 정리. 종별 민감기 표(설치류 PND 2–20 / NHP 6개월 / 인간 0–18세), ACE 역학 30–60%, two-hit priming. **차별점 2가지** — ① 글리아가 주역(미세아교세포 가지치기·수초화·성상교세포 Ca²⁺, 화학유전 구제), ② 말초 표지의 한계를 명시(`GRIN2B`는 MDD 진행 여부와 무관). bulk 프로파일링이 세포 구성 변화를 후성유전 변화로 오독하는 함정 경고. 개념 [[concept-glia-stress-plasticity]]·[[concept-peripheral-epigenetic-biomarker]]. · 🔑 MS, LBN, DOT1L, PFC, NR3C1
 - [[concept-glia-stress-plasticity]] — ELS·스트레스의 **비뉴런 기질** hub. · 🔑 microglia, astrocyte, oligodendrocyte, OPC, LBN, PND
 - [[concept-peripheral-epigenetic-biomarker]] — 혈액·타액 메틸화 표지의 유효 범위와 해석 규칙 5가지. · 🔑 DNA methylation biomarker, NR3C1, BDNF methylation, SLC6A4, ELS, CpG
+- [[wu-2022-rapid-learning-of-a]] — **fNIRS**로 신생아 음운 학습 포착: 생후 1–3시간 75명(분석 66명)에 자연/역재생 모음 5시간 노출 → inferior frontal [HbO] **peak latency 단축**(T1), 2시간 수면 후 superior temporal·supramarginal·좌 inferior parietal **진폭 증가**(T2). active control로 '경험 일반'이 아닌 특정 학습임을 분리 (Nat Hum Behav 2022). _(방법론 가치는 🧪에도)_ · 🔑 fNIRS, HbO, peak latency, consolidation, 신생아
 
 ## ⚡ 신경조절 치료 (Neuromodulation Therapy)
 
@@ -444,6 +455,7 @@ cortex 흥분성·진동을 두피 약전류로 조절. 사용자 접점=DLPFC t
 - [[luff-2024-pulse-width-modulated-temporal]] — 사각파 PWM-TI(막 저역통과가 AM으로 변환; classic TI ~동등+약간 강) (Brain Stimul 2024, Grossman). · 🔑 AC, RMS
 - [[vieira-2024-temporal-interference-stimulation-disrupts]] — 영장류: TI는 rate 아닌 spike timing만 바꾸고 desynchronize, tACS보다 ~80% 약함 (Nat Commun 2024). · 🔑 TI-tACS, PLV, AM, MT
 - [[hummel-2024-non-invasive-deep-brain]] — 비침습 심부자극(tTIS) 분야 전망·DBS 보완·closed-loop (Nat Rev Neurol 2024, Comment). · 🔑 STN
+- ★ [[jo-2026-non-invasive-high-precision-and]] — **omTIS**: 다전극(16–32) FEA 최적화 + **비조화 carrier 쌍**(3·5 kHz)으로 TI의 초점·조향·다표적 한계를 해결. 시뮬레이션(−3 dB 부피비 20.79%→1.78%)·saline 팬텀·마우스 in vivo(fiber photometry) 3단계 검증, 두 표적을 2 Hz·3 Hz로 **독립** 조절 (Sci Adv 2026, KAIST·SNU·한양대, 최형진 공저). · 🔑 omTIS, FEA, jGCaMP8f, 3 kHz/5 kHz, steering, multi-target
 
 ## 🍞 식품 불안정 & 사회결정요인 (Food Insecurity & Social Determinants)
 
@@ -500,6 +512,7 @@ cortex 흥분성·진동을 두피 약전류로 조절. 사용자 접점=DLPFC t
 - [[mathis-2026-leveraging-insights-from-neuroscience-to]] — 뇌→AI 방향 Perspective: internal model·**prediction error를 교사 신호로**·memory replay·모듈성에서 **적응형(adaptive) AI** 설계 원리를 끌어옴. 전문 인코더(pose·genomic·neural·VLM)를 LLM이 동적 라우팅하고 예측오차로 견고성을 감시하는 **agentic 아키텍처** 제안(미구현) (Nat Neurosci 2026, M.W. Mathis). · 🔑 SNN, RPE
 - [[mathis-2026-joint-modelling-of-brain-and]] — 짝 논문(AI→뇌·행동 모델링). 결합 모델의 3계열·identifiability·평가 scorecard (NRN 2026). _(방법론은 🧪에도)_ · 🔑 CEBRA
 - [[concept-joint-brain-behaviour-modelling]] — 두 논문을 잇는 개념 hub; NMPU 축 분리 검정 등 섭식 적용 설계 메모 포함. · 🔑 joint modelling, CEBRA, LFADS, contrastive learning, VAE
+- [[cong-2026-labos-the-ai-xr]] — **LabOS**: XR 안경 1인칭 영상을 실험실 특화 VLM(SFT→GRPO 후학습)이 5–10초 단위로 읽어 단계 안내·무균 위반/타이밍 오류 지적·자동 기록. LSV 벤치마크에서 범용 모델 오류 탐지 ~2/5 vs LabOS-VLM 235B >90%; CEACAM6·ITSN1 제안→물리 검증 (preprint 2026, Stanford·Princeton·NVIDIA). · 🔑 LabOS-VLM, LSV, GRPO, XR, CEACAM6, ITSN1
 
 ### AI 신약개발 (AI drug discovery)
 식욕·대사 GPCR 표적 발굴·리간드 설계에 적용되는 AI 창약 축. 개념 hub: [[concept-ai-drug-discovery]]·[[concept-de-novo-protein-design]]·[[concept-gpcr-drug-discovery]].

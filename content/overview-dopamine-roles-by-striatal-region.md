@@ -2,7 +2,7 @@
 title: "Striatal subregion별 도파민의 역할 — vigor·cue value·RPE·ANCCR 지도"
 type: overview
 created: 2026-10-25
-updated: 2026-11-01
+updated: 2026-11-29
 aliases: [dopamine roles by striatal region, striatum 아구역별 도파민, 부위별 도파민 역할, striatal dopamine map, NAc DMS DLS TS dopamine]
 ---
 
@@ -116,3 +116,4 @@ flowchart TB
 - [[touponse-2026-cholinergic-modulation-of-dopamine-release]] — NAc core '가치·노력' 칸의 국소 기전(ChI–α4/α6 nAChR)과 VTA 세포체 칼슘의 이른 포화.
 - [[burke-2026-duration-between-rewards-controls-the]] — NAc core ANCCR 칸 보강: cue DA 학습 시행 수 ∝ 1/IRI, 누락 dip 지연, 점근 cue DA가 IRI에 따라 3배 차이.
 - [[poh-2026-ventromedial-striatal-dopamine-dynamically-integrates]] — VMS(ventral striatum) 칸 보강: phasic dopamine이 **행동 개시 + 공간 근접 ramp**를 순차 통합, controllability·effort·시간 지연엔 둔감하고 **공간** 근접에만 묶임. 개체의 Pavlovian 소비 충동이 근접 ramp를 변조 (bioRxiv/eLife 2026, Willuhn lab).
+- [[tellez-2013-flavor-independent-maintenance-extinction-and-reinstatement]] — dorsal(medial) striatum DA가 IG 지방 자가투여 유지기 ~120%, extinction ~90%, reinstatement에서 회복 (microdialysis).

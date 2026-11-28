@@ -2,7 +2,7 @@
 title: "Leptin-sensitive hypothalamic Lepr+/Glp1r+ neurons limit hyperphagia and weight gain in diet-induced obesity (Belmont-Rausch et al. 2026, EMBO J)"
 type: paper
 created: 2026-10-25
-updated: 2026-10-25
+updated: 2026-11-29
 source: "raw/2026 EMBO J. Leptin-sensitive hypothalamic Lepr-Glp1r neurons limit hyperphagia and weight gain in diet-induced obesity.pdf"
 authors: [Dylan M Belmont-Rausch, Benedicte Schultz Kapel, Abigail J Tomlinson, Chao Ding, Allison M Duensing, Bernd Coester, Cecilie Vad Mathiesen, Leonie Cabot, Jenny M Brown, Charlotte Høy Kruse, Shad Hassan, Elizabeth Heaton, Christoffer Clemmensen, Michael W Schwartz, Henning Fenselau, Martin G Myers Jr, Tune H Pers]
 year: 2026
@@ -136,3 +136,4 @@ lab: "Novo Nordisk Foundation CBMR, University of Copenhagen (공동 교신 Tune
 - [[person-friedman-jeffrey]] — Bnc2(Tan 2024)·Tan 2025 렙틴 저항 모델의 출처 lab. 본 논문은 Tan 2025의 **mTOR 설명과 반대 방향** 데이터를 제시(Fig EV10).
 - [[concept-melanocortin-system]] — Agrp/Pomc 정식 축이 DIO에서 왜 조용한지에 대한 본 논문의 답(LepR 신호를 못 올림).
 - [[overview-appetite-energy-homeostasis]] — 큰 그림(지방량 feedback 축).
+- [[tan-2026-single-cell-multi-omics-identify-otp]] — "GLP-1RA는 leptin 신호가 온전해야 듣는다"는 전제 위에서, leptin이 만드는 허용 상태의 분자 층을 제시.

@@ -2,7 +2,7 @@
 title: "[연구계획서] 비침습 시간간섭자극(tTIS)을 이용한 인간 hypothalamus·nucleus accumbens 섭식·보상 회로 조절"
 type: proposal
 created: 2026-06-02
-updated: 2026-06-02
+updated: 2026-11-29
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
@@ -83,3 +83,4 @@ updated: 2026-06-02
 - [[shivacharan-2022-pilot-study-of-responsive-nucleus]] · [[talakoub-2017-lateral-hypothalamic-activity-indicates]] — 표적 biomarker 원전.
 - [[concept-nucleus-accumbens]] · [[concept-lateral-hypothalamus]] · [[concept-hypothalamic-obesity]] — 표적 회로.
 - [[person-grossman-nir]] · [[person-halpern-casey]] · [[person-choi-hyung-jin]] — 핵심 인물.
+- [[jo-2026-non-invasive-high-precision-and]] — Aim 1 montage 최적화에 바로 쓸 FEA 최적화 틀과 carrier 선택 규칙; NAc·medial hypothalamus 동시 독립 조절 구상의 물리적 근거.

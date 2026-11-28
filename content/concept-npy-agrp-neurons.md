@@ -2,7 +2,7 @@
 title: NPY/AgRP neurons
 type: concept
 created: 2026-04-29
-updated: 2026-10-25
+updated: 2026-11-29
 aliases: [AgRP neurons, NPY neurons, agouti-related peptide neurons]
 ---
 	
@@ -180,3 +180,5 @@ rabies 정량([[krashes-2014-an-excitatory-paraventricular-nucleus-to\|Krashes 2
 - [[belmont-rausch-2026-leptin-sensitive-hypothalamic-lepr-glp1r-neurons]] — AgRP로 가는 Lepr⁺ GABA성 입력의 ~80%가 Lepr/Glp1r이며, 비만의 AgRP 탈감작·ghrelin 저항은 세포 내재적 결함이 아니라 **이 상류 집단의 leptin 의존적 억제** 때문(KO에서 단식·ghrelin 과식 복원) (EMBO J 2026).
 - [[horvath-2026-hypothalamus-driven-brain-health-through]] — Neuron 리뷰(Horvath 책임). AgRP 뉴런을 **대사 유연성의 조율자**로 세운다: 개별 분자(NPY·AgRP) 결손은 미미하나 뉴런 제거는 성체 치사 → 임계 실체는 집단. ghrelin→AMPK→CPT1→지방산 산화·미토콘드리아 fission이 지속 발화를 뒷받침하고, 급성 활성화는 섭취를 통제해도 말초 지질 이용·지방생성을 **부과**한다. · [[person-horvath-tamas]]
 - ★ [[bacharach-2026-a-hypothalamic-circuit-links-hunger]] — AgRP의 **보상 회로 게이팅** 출력: AgRP 활성이 VTA dopamine 억제성 입력(mIPSC 빈도 −53%)을 줄여 NAc dopamine을 **음식에만** 선택 증폭(물체·코카인은↓). 매개는 **AgRP→PVH의 NPY→Y1R 뉴런 억제**(NPY만 재현). AgRP의 음성가치 vs 섭식 양성강화 역설을 "hunger는 불쾌하나 먹기를 더 보상적으로" 로 화해 (bioRxiv 2026, Alhadeff lab).
+- [[douglass-2026-a-hypothalamic-pathway-for-energy]] — AgRP 출력에 **에너지 지출 억제·저체온(torpor)**을 추가. MnPO로의 NPY+GABA 공동 방출이 필요(둘 다 막으면 48h 절식에도 torpor 없음).
+- [[tan-2026-single-cell-multi-omics-identify-otp]] — 성체 AgRP 뉴런의 leptin 반응성을 가능케 하는 전사인자 OTP(성체 결손 시 leptin의 섭식 억제 소실).

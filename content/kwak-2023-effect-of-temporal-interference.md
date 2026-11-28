@@ -2,7 +2,7 @@
 title: "Effect of temporal interference electrical stimulation on phasic dopamine release in the striatum (Kwak 2023)"
 type: paper
 created: 2026-06-01
-updated: 2026-06-01
+updated: 2026-11-29
 source: "raw/2023 Brain Stimulation (한양대) Effect of temporal interference electrical stimulation on phasic dopamine release in the striatum.pdf"
 authors: [Kwak Y, Lim S, Jang DP]
 year: 2023
@@ -33,3 +33,4 @@ rat FSCV로 [[concept-temporal-interference-stimulation|TI]]가 striatum phasic 
 - [[violante-2023-non-invasive-temporal-interference]] — 인간 TI 심부 표적(hippocampus).
 - [[concept-deep-brain-stimulation]] — 침습 심부자극의 비침습 대안.
 - [[onimus-2026-the-gut-brain-vagal-axis-governs]] — striatum/mesolimbic DA 조절(다른 경로).
+- [[jo-2026-non-invasive-high-precision-and]] — omTIS. 같은 한양대 전기공학 축이 참여; 이 틀을 FSCV 도파민 패러다임에 얹으면 표층 혼입 없는 심부 보상 결절 조절을 더 강하게 주장 가능.

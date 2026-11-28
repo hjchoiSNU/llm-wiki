@@ -2,7 +2,7 @@
 title: 시간간섭자극 (Temporal Interference Stimulation, TI / tTIS)
 type: concept
 created: 2026-06-01
-updated: 2026-06-01
+updated: 2026-11-29
 aliases: [TI, tTIS, TIS, temporal interference, 시간간섭자극, temporally interfering stimulation, non-invasive deep brain stimulation]
 ---
 
@@ -40,3 +40,4 @@ aliases: [TI, tTIS, TIS, temporal interference, 시간간섭자극, temporally i
 - [[person-grossman-nir]] — TI 개척자.
 - [[concept-hippocampus-feeding]] — 인간 TI 첫 표적(hippocampus).
 - [[overview-appetite-energy-homeostasis]] — 큰 그림(신경조절 축).
+- [[jo-2026-non-invasive-high-precision-and]] — 이 hub가 지적한 초점·조향·확장성 한계에 대한 공학적 응답(omTIS). 다전극 FEA 최적화 + 비조화 carrier 규칙(f>1 kHz, f₂−f₁>1 kHz, f₂≠n·f₁).

@@ -8,6 +8,48 @@
 한 줄 요약. 변경된 페이지는 [[wikilink]]로.
 ```
 
+## 2026-11-29 — ingest (미참조 raw 17편 전수 점검 → 신규 13편 + 기존 1편 보강, Opus 5.5 병렬 + Opus 5 마무리)
+
+`raw/`(llm-wiki-raw) 전체를 위키의 `source:`/`source_suppl:`/`source_dup:`/`source_alt:` 값과 전수 대조해 **미참조 PDF 18건**을 찾고, 그중 논문 17편을 5개 병렬 세션으로 ingest했다(나머지 1건은 `2026 SNU 서울대 그랜드 퀘스트 .pdf`로 논문이 아니라 제외). `wiki/`·프로젝트 루트에 잘못 놓인 PDF는 **0건**. 총 페이지 **566→579**.
+
+**새 페이지 13**
+
+*섭식 회로·세포 (5)*
+- [[douglass-2026-a-hypothalamic-pathway-for-energy]] (bioRxiv 2026, Lowell·Saper) — 공복 ARC^AgRP가 MnPO로 **NPY+GABA 공동 방출** → POA^Npy1r interneuron을 끄고 MnPO^EP3R torpor 뉴런을 탈억제 → 체온·심박·EE·BAT 열생성↓. 경로 차단 시 fasting-induced torpor 완전 소실. **AgRP 출력에 '에너지 지출 억제' 축을 추가**.
+- [[tan-2026-single-cell-multi-omics-identify-otp]] (bioRxiv 2026, Friedman) — leptin은 세포 **정체성이 아니라 상태**만 바꾸고 ARC→PVH로 위계 전파; 공유 STAT3가 집단마다 다른 표적 사용. **OTP**(AgRP)는 leptin의 섭식 억제에 필수, **NOVA1**(PVH SIM1)은 섭식·체중 양방향 조절.
+- [[liu-2026-a-learned-oral-signal-drives]] (bioRxiv 2026, Knight) — sham drinking에서도 MnPO^Agtr1a가 누적 섭취량에 비례해 억제되고 수십 분 지속. **구강 내 물의 화학감지**가 필요하고 반복 경험으로 소거·고장성 식염수에서는 역방향 학습 → **빠른 갈증 해소 = 학습된 예측**.
+- [[machado-2026-motivation-dependent-communication-between-cortex]] (bioRxiv 2026, Deisseroth lab) — medulla가 핥기 주기 위상으로 혀 방향을 부호화하고, cortex–medulla 결합이 **appetitive에서 강하고 consummatory에서 약해짐**.
+- ⚠️ [[essner-2026-brainstem-sensing-of-multiple-body]] (Neuron 2026, Andermann) — **미완성**(아래 참조). LPBN이 구강→식도·위→위팽창 신호를 공간 분리된 집단으로 나눠 받고, InsCtx 입력은 post-ingestive·malaise 집단만 구동.
+
+*지방·중독 (1)*
+- [[tellez-2013-flavor-independent-maintenance-extinction-and-reinstatement]] (Biol Psychiatry 2013, de Araujo) — 구강 우회 IG 지방 자가투여가 약물 자가투여의 3대 지표를 재현. 위 주입이 구강 전달보다 PR break point 높음 — **중독 유사 섭식에 구강 자극은 필수가 아니다**.
+
+*방법론 (4)*
+- [[singh-alvarado-2026-easi-pass-an-accessible-pipeline]] (bioRxiv 2026, Andermann) — EASI-PASS: 통상 현미경만으로 기능 영상↔EASI-FISH ~78% 정합. spinoparabrachial PBN 뉴런은 *Calca*·*Tacr1*보다 ***Syt10***.
+- [[zhao-2026-multimodal-imaging-of-gene-expression]] (Cell 2026) — IMC: in vivo 활성 + 전뇌 단일뉴런 형태 + 2cEASI-FISH 30유전자 **3-modal**. 형태+전사체 결합이 기능 예측 78%로 최고.
+- [[yong-2026-a-transcriptomic-axis-aligns-with]] (bioRxiv 2026, Losonczy) — CA1 interneuron 610개 MERSCOPE 정합: 속도·맥락·보상 선택성이 **연속 전사체 축 tPC2**(Pvalb→Lamp5)와 상관, **공간 튜닝은 무상관**.
+- [[von-luehmann-2020-using-the-general-linear]] (Front Hum Neurosci 2020, Boas lab) — fNIRS 단일시행 분석 표준: short-separation 회귀를 교차검증 안에 넣으면 HRF 복원 0.73→0.90, 분류 +7.4%p.
+
+*신경조절·AI·발달 (3)*
+- ★ [[jo-2026-non-invasive-high-precision-and]] (Sci Adv 2026, **최형진 공저**) — **omTIS**: 다전극 FEA 최적화 + 비조화 carrier 쌍으로 초점(−3 dB 부피비 20.79%→1.78%)·조향·**2표적 독립 조절**(2 Hz·3 Hz). 시뮬레이션·팬텀·마우스 in vivo 3단계 검증.
+- [[cong-2026-labos-the-ai-xr]] (preprint 2026) — LabOS: XR 안경 1인칭 영상 + 실험실 특화 VLM(SFT→GRPO)으로 단계 안내·오류 지적·자동 기록. ⚠️ PDF에 저널·DOI 표기 없음.
+- [[wu-2022-rapid-learning-of-a]] (Nat Hum Behav 2022) — fNIRS로 신생아(생후 1–3시간) 음운 학습 포착: 5시간 노출 후 latency 단축 → 2시간 수면 후 진폭 증가.
+
+**기존 페이지 보강 1**
+- [[grove-2025-lateralized-pathway-associating-nutrients]] — raw의 `2026 Nature (Knight) The neural basis of flavour–nutrient learning.pdf`가 이 프리프린트의 **Nature 2026 출판본**임을 저자·핵심 수치 대조로 확인(새 페이지 만들지 않음). `source_alt:`·`journal_alt:` 추가, `## Nature 2026 출판본에서 달라진 점` 절 신설. ⚠️ 이 절은 **미완성**(아래 참조).
+
+**교차참조**: 기존 페이지 **79곳**에 역링크를 자동 추가(모든 대상 페이지 존재·`관련 페이지` 절 보유 확인, 중복 0). 주요 수렴점 — ① **활성→전사체 정합 클러스터**가 4편으로 확장(EASI-PASS·IMC·tPC2 + 기존 TRU-FACT·CaRMA). ② **MnPO가 갈증(Agtr1a)과 torpor(EP3R) 양쪽 허브**로 동시에 들어옴(Douglass·Liu 상호 링크). ③ **AgRP가 표적 핵에 따라 같은 NPY→Y1R 모티프를 다른 출력으로 분기**([[bacharach-2026-a-hypothalamic-circuit-links-hunger]]=DA 증폭 vs Douglass=열생성 차단). ④ **위키 최초의 fNIRS 논문 2편** 진입.
+
+**오류 정정 1**: [[molina-2026-semaglutide-quiets-food-noise-in]]의 `source:`가 Windows에서 존재할 수 없는 파일명(따옴표 포함)을 가리켜, 실제 raw 파일명(따옴표가 공백으로 치환됨)으로 교정하고 주석을 남김.
+
+**⚠️ 다음 Opus 5 세션에서 이어 쓸 것 2건** (CLAUDE.md §1 "모델 운용" 3–4항; 둘 다 안전 분류기로 중단)
+1. **[[essner-2026-brainstem-sensing-of-multiple-body]]** — 마지막 저장 절 = `### 방법`. 결과 1–7·한계 절이 비어 있고 `status: in-progress`·`> [!warning] 작성 중` 표시가 있다. 원문은 raw의 Neuron Andermann 파일.
+2. **[[grove-2025-lateralized-pathway-associating-nutrients]]의 `## Nature 2026 출판본에서 달라진 점` 절** — `**새로 들어간 실험**` 항목 1(VTA-DA-LepR→CeA)까지만 저장됨. 남은 비교 항목(unilateral vagotomy, PRV-Introvert 역행추적, PET 10명→**새 fMRI n=38**로 설계 변경, DLS 자극의 선호 감소, aBLA-D1R, CeA 자극, sequential learning model 그림의 산문 흡수)은 **원문 재확인 후** 채울 것. 페이지 본문 전체는 완성본이라 frontmatter에는 `status: in-progress`를 넣지 않았다.
+
+**제안(미작성, 사용자 판단 필요)**: `concept-fnirs`(위키에 fNIRS hub 전무, 신규 3편이 즉시 연결) · `concept-thirst`/`concept-mnpo-median-preoptic` · `concept-torpor-energy-conservation` · `person-andermann-mark`(이번에 2편 진입, 기존 [[livneh-2020-estimation-of-current-and-future]]도 같은 lab) · `person-de-araujo-ivan` · `concept-communication-subspace` · `concept-self-administration-paradigm`.
+
+**메모**: 병렬 세션이 지적한 오탐 1건 — [[heiss-2024-distinct-lateral-hypothalamic-camkiia]]의 "NOVA1"은 실제로는 통계 절의 MATLAB `anova1` 문자열이며 NOVA1 단백질과 무관하므로 Tan 2026과 교차참조하지 않았다. `machado-2026-…` 파일명은 raw 파일명의 "(Deisseroth, Yiming Chen)"이 아니라 실제 제1저자 Machado 기준(명명 규칙). raw PDF 미접촉(읽기 전용). 웹 미사용.
+
 ## 2026-11-23 — other (제출용 5문항 답안 §8 추가 + 발표 덱 pptx 작성, Opus 5)
 
 사용자 요청 두 건. ① [[overview-grand-quest-will-to-live]]에 **§8 제출용 5문항 답안** 신설 — §1–§5가 제안서 초안을 평가·교체 권고하는 작업용 서술이라면, §8은 그 결론만 제출 양식에 바로 쓸 수 있는 산문으로 모은 것이다(§8.1–§8.5 + §8.6 근거 등급 주의). 중복을 피해 논증은 §1–§5, 공백은 §7을 가리키고 결론·한 문장 표현만 적었다. 페이지 368행 → 424행. 깨진 링크 0건, lint 오류·경고 0건.

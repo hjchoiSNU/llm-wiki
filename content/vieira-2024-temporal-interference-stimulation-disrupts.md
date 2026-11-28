@@ -2,7 +2,7 @@
 title: "Vieira et al. 2024 — TI 자극은 영장류 뇌에서 spike timing을 교란한다"
 type: paper
 created: 2026-06-01
-updated: 2026-06-01
+updated: 2026-11-29
 source: raw/2024 Nature Communications. Temporal interference stimulation disrupts spike timing in the primate brain.pdf
 authors: [Pedro G. Vieira, Matthew R. Krause, Christopher C. Pack]
 year: 2024
@@ -48,3 +48,4 @@ TI-tACS는 새 리듬 부과·광역 entrainment에 부적합 — "focality를 �
 - [[hummel-2024-non-invasive-deep-brain]] — 본 논문(Liu/Vieira 2024)을 영장류 근거로 인용하는 임상 전망.
 - [[concept-transcranial-electrical-stimulation]] — TI의 비교 기준(tACS).
 - [[person-grossman-nir]] · [[concept-deep-brain-stimulation]] · [[concept-dopamine-reward-system]].
+- [[jo-2026-non-invasive-high-precision-and]] — omTIS. 보고된 역치 상승(0.9→1.3 mA)은 "TI는 약하다" 우려와 같은 방향 — 초점을 얻는 대가로 효율을 잃는다는 trade-off를 저자들도 명시.

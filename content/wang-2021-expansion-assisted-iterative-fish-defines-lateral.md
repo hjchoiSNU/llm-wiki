@@ -2,7 +2,7 @@
 title: "Expansion-Assisted Iterative-FISH defines lateral hypothalamus spatio-molecular organization (Wang 2021, bioRxiv)"
 type: paper
 created: 2026-10-03
-updated: 2026-10-03
+updated: 2026-11-29
 source: "raw/2021 bioRxiv Expansion-Assisted Iterative-FISH defines lateral hypothalamus spatio-molecular organization.pdf"
 authors: [Yuhan Wang, Mark Eddison, Greg Fleishman, Martin Weigert, Shengjin Xu, Fredrick E. Henry, Tim Wang, Andrew L. Lemire, Uwe Schmidt, Hui Yang, Konrad Rokicki, Cristian Goina, Karel Svoboda, Eugene W. Myers, Stephan Saalfeld, Wyatt Korff, Scott M. Sternson, Paul W. Tillberg]
 year: 2021
@@ -137,3 +137,4 @@ journal: "bioRxiv 2021.03.08.434304 (posted 2021-03-08; preprint, 동료심사 �
 - [[jennings-2015-visualizing-hypothalamic-network-dynamics]] — **기능 쪽에서 본 "LH는 섞여 있다"의 선행 관찰**(Cell 2015, Stuber lab): LH^Vgat 743 뉴런의 cell map에서 음식 구역 흥분(FZe)·억제(FZi), appetitive·consummatory 반응 세포가 **공간적으로 뒤섞여 클러스터로 분리되지 않았다**. 본 논문의 "반경 50 µm 안에 평균 16개 세포타입, 최다 타입도 27%"가 그 기능적 섞임의 분자적 대응이다. ⚠️ 단 본 논문은 그 섞임 **위에** Otp/Meis2 × Vglut2/Vgat의 재현성 있는 층판(diagonal band)이 있다고 보므로, 그쪽의 "해부학적 패턴 없음"은 **단일 FOV·GRIN 시야 한계** 안의 진술로 한정해 병기할 것.
 - [[de-vrind-2019-effects-of-gaba-and]] — 본 지도의 **해상도 교훈이 바로 적용되는 좌표 기반 LH 조작**(Obesity 2019): AP −1.2 양측 주입(끝점 ML 약 1.0 추정)을 격자형 아영역으로 읽어 "anterior LepR 활성 = 섭식↓"을 주장하지만, 본 논문의 비스듬한 분자 층판(9 구역)·패널에 **Lepr 부재**·ZI–LHA 경계의 분자 연속성 때문에 ① LH^LepR의 구역 귀속이 미해결이고 ② 그쪽의 "ZI 확산 기여는 작다"는 판단도 분자적으로는 뒷받침되지 않는다(병기).
 - [[concept-lh-gabaergic-neurons]] — LH^Vgat hub. Slc32a1 55% vs Slc17a6 45%가 §1.1, 분자 층판 9구역과 좌표 격자 비대응이 §4.3
+- [[zhao-2026-multimodal-imaging-of-gene-expression]] — EASI-FISH 개량판 2cEASI-FISH(2색 hairpin 부호화, 라운드당 6 유전자)를 in vivo 영상·전뇌 형태와 결합.

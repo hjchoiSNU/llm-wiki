@@ -2,7 +2,7 @@
 title: "AI drug discovery (AI 신약개발)"
 type: concept
 created: 2026-07-28
-updated: 2026-07-28
+updated: 2026-11-29
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
@@ -25,3 +25,4 @@ updated: 2026-07-28
 - [[concept-gpcr-drug-discovery]] — GPCR 창약과의 접점.
 - [[concept-spatial-transcriptomics]] · [[concept-hypomap]] — 오믹스 입력.
 - [[weber-2025-interoceptive-origin-reinforcement-learning]] — 🤖 AI×Neuroscience.
+- [[cong-2026-labos-the-ai-xr]] — AI 표적 제안에 물리 검증 루프(CEACAM6·ITSN1)를 붙인 사례.

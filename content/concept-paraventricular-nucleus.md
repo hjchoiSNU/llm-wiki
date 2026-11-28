@@ -2,7 +2,7 @@
 title: Paraventricular nucleus (PVN)
 type: concept
 created: 2026-05-25
-updated: 2026-10-28
+updated: 2026-11-29
 aliases: [PVN, PVH, paraventricular hypothalamus]
 ---
 
@@ -71,3 +71,5 @@ hypothalamus 3V 양옆 dorsal. ARC와 DMH의 ventral, magnocellular + parvocellu
 - [[pennington-2026-an-amygdala-to-anterior-hypothalamic]] — 인접 AHN^GAD가 스트레스 민감화의 유도·발현에 필요. AHN→PVN 직접 투사를 통한 스트레스 호르몬 조절은 저자 discussion의 가설(미검증) (Nature 2026).
 - ★ [[bacharach-2026-a-hypothalamic-circuit-links-hunger]] — **PVH가 항상성뿐 아니라 음식의 동기가치(dopamine)를 조절**함을 보임: AgRP→PVH 말단이 6개 투사 중 NAc 음식-dopamine을 가장 강하게 증폭하고, **NPY→Y1R 뉴런 억제**가 매개(PVH Y1R hM4Di 억제가 AgRP 활성 재현). 위 **Npy1R+ Glut(=행동상태 conductor)** 항목·[[xu-2020-behavioral-state-coding-by|Xu 2020]]의 hedonic eating state Y1R enrichment와 직결 (bioRxiv 2026, Alhadeff lab).
 - ★ [[miralpeix-2026-hypothalamic-pomc-neurons-gate]] — **PVN^CRH가 ARC의 길항 짝에게서 반대 부호로 모집된다**: 학습된 위협에서 **Crh⁺ 뉴런의 90%가 c-fos 공발현**(비조건화 30%)이고 그 활성이 ARC **POMC** c-fos와 상관(r²=0.44, p=0.02), 혈중 CORT↑가 공포 반응과 상관 → **섭식 억제** 방향. 바로 위 [[wang-2026-a-hypothalamic-circuit-links|Wang 2026]]의 Arc**AgRP**→PVN^CRH는 **과식** 방향이다. 전달물질은 glutamate가 아니라 **α-MSH**로 제안되고 CRH 뉴런의 **MC4R**이 수용체 후보. ⚠️ POMC→CRH **직접 연결·α-MSH 방출·MC4R 관여·CRH의 인과적 기여는 모두 미검증**(저자 명시) (Adv Sci 2026).
+- [[douglass-2026-a-hypothalamic-pathway-for-energy]] — AgRP→PVH^CRH의 탈억제 기전을 모델 근거로 삼아 같은 논리를 MnPO에 적용.
+- [[tan-2026-single-cell-multi-omics-identify-otp]] — LepR 없는 PVH가 ARC보다 큰 상태 변화를 보이며, PVH SIM1의 NOVA1이 섭식·체중을 양방향 조절.

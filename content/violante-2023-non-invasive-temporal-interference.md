@@ -2,7 +2,7 @@
 title: "Non-invasive temporal interference electrical stimulation of the human hippocampus (Violante 2023)"
 type: paper
 created: 2026-06-01
-updated: 2026-06-01
+updated: 2026-11-29
 source: "raw/2023 Nature Neuroscience. Non-invasive temporal interference electrical stimulation of the human hippocampus.pdf"
 authors: [Violante IR, Grossman N, et al.]
 year: 2023
@@ -37,3 +37,4 @@ year: 2023
 - [[vieira-2024-temporal-interference-stimulation-disrupts]] — TI 효율 한계(영장류) 대비.
 - [[hummel-2024-non-invasive-deep-brain]] — 비침습 심부자극 임상 전망.
 - [[hamani-2008-memory-enhancement-induced-by]] — 다른 modality(hypothalamus DBS)의 기억 증강.
+- [[jo-2026-non-invasive-high-precision-and]] — 인간 hippocampus에서 보인 조향을 전극 재배치 없이·동시 다표적으로 확장하는 경로(omTIS).

@@ -2,7 +2,7 @@
 title: "Feed-forward mechanisms: addiction-like behavioral and molecular adaptations in overeating (Alsiö 2012)"
 type: paper
 created: 2026-10-25
-updated: 2026-10-25
+updated: 2026-11-29
 source: "raw/2012 Feed-forward mechanisms. Addiction-like behavioral and molecular adaptations in overeating.pdf"
 authors: [Johan Alsiö, Pawel K. Olszewski, Allen S. Levine, Helgi B. Schiöth]
 year: 2012
@@ -104,3 +104,4 @@ journal: "Frontiers in Neuroendocrinology 33 (2012) 127–139 (Review; online 20
 - [[concept-orbitofrontal-cortex]] — food craving 영상의 caudal·medial OFC 활성.
 - [[concept-habit]] · [[concept-arcuate-nucleus]] · [[walker-2026-a-hypothalamic-circuit-for]] — "habitual"·"feed-forward" 용어 차이(긴장 4).
 - [[overview-appetite-energy-homeostasis]] — 큰 그림.
+- [[tellez-2013-flavor-independent-maintenance-extinction-and-reinstatement]] — 같은 지표 틀(PR break point, extinction burst)을 구강 자극 없는 조건에서 검증.

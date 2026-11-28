@@ -74,3 +74,4 @@ VGAT-Cre 마우스 dorsal CA1 interneuron(IN)을 VR 맥락 전환 과제 중 2-p
 - [[goode-2026-a-dorsal-hippocampus-prodynorphinergic-dorsolateral]] — dorsal hippocampus → lateral septum → LHA 맥락–섭식 회로. 맥락(familiar vs novel)에 따른 CA1 억제 회로 변화와 같이 읽을 만하다.
 - [[trouche-2019-a-hippocampus-accumbens-tripartite-neuronal]] — dCA1 → NAc의 PV⁺ feedforward 억제가 공간 보상 기억을 행동으로 옮김. 이 논문의 Pvalb subclass 보상 선택성과 연결.
 - [[zong-2022-large-scale-two-photon-calcium]] — CA1 공간 튜닝을 대규모 2-photon으로 기록한 도구(MINI2P).
+- [[singh-alvarado-2026-easi-pass-an-accessible-pipeline]] — 같은 활성→전사체 정합 계열(EASI-FISH 기반, 통상 현미경).

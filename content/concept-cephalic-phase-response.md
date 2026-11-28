@@ -2,7 +2,7 @@
 title: Cephalic-phase response (cephalic insulin)
 type: concept
 created: 2026-07-04
-updated: 2026-09-19
+updated: 2026-11-29
 aliases: [cephalic phase, cephalic insulin, cephalic-phase insulin release, CPIR, anticipatory metabolic response]
 ---
 
@@ -32,3 +32,4 @@ aliases: [cephalic phase, cephalic insulin, cephalic-phase insulin release, CPIR
 - [[concept-incretin-effect]] — 장호르몬 매개 식후 인슐린 증폭(incretin)과 대비되는 신경성 예측 인슐린.
 - [[concept-appetitive-consummatory-phases]] — preingestive(appetitive) 단계의 대사 조율.
 - [[gomez-valades-2026-glycogen-drives-the-sensory]] — CPIR의 **상류 세포 조건**: POMC 뉴런 축삭의 국소 글리코겐(Gys1)을 없애면 음식 감각 cue에 대한 POMC 활성이 선택적으로 사라지고 **CPIR가 감소**한다(혈당·ghrelin 반응은 보존). 고칼로리식·노화가 더해질 때 과체중·당뇨로 진행 (Nat Metab 2026, Claret lab).
+- [[liu-2026-a-learned-oral-signal-drives]] — 구강 단서의 흡수 전 효과가 사후 결과에 따라 소거·강화됨을 보임.

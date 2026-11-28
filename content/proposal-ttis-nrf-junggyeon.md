@@ -2,7 +2,7 @@
 title: "[중견연구 연구계획서] 비침습 tTIS 기반 인간 섭식·보상 회로 폐루프 신경조절"
 type: proposal
 created: 2026-06-02
-updated: 2026-06-02
+updated: 2026-11-29
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
@@ -97,3 +97,4 @@ GLP-1RA 등 약물 시대에도 **약물 무반응·중단 후 rebound·hedonic 
 - [[overview-future-research-directions]] — 상위 로드맵(Tier 3 #7).
 - [[concept-temporal-interference-stimulation]] · [[concept-responsive-neurostimulation]] · [[concept-nucleus-accumbens]] · [[concept-lateral-hypothalamus]] — 핵심 방법·표적 hub.
 - [[person-choi-hyung-jin]] · [[person-halpern-casey]] · [[person-grossman-nir]] — 연구진·협력.
+- [[jo-2026-non-invasive-high-precision-and]] — Aim 1 montage 최적화에 쓸 FEA 최적화 틀과 carrier 선택 규칙(omTIS).

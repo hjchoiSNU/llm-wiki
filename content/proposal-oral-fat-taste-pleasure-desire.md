@@ -2,7 +2,7 @@
 title: "[연구계획서] 입에서 느끼는 지방 맛이 음식 쾌락(liking)과 욕망(wanting)을 구동하는가 — orosensory 대 post-ingestive 신호의 분리"
 type: proposal
 created: 2026-06-08
-updated: 2026-06-08
+updated: 2026-11-29
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
@@ -131,3 +131,4 @@ flowchart LR
 - [[proposal-pomc-endorphin-food-pleasure]] — 자매 과제(중추 β-endorphin Pleasure).
 - [[overview-research-proposals]] — 연구계획서 비교 hub(본 과제 = #8).
 - [[dipatrizio-2011-endocannabinoid-signal-in-the-gut]] — 구강 지방 'wanting'의 gut endocannabinoid 기전 근거.
+- [[tellez-2013-flavor-independent-maintenance-extinction-and-reinstatement]] — 구강 지방 vs post-oral 지방의 강화 효력 분리에 대한 1차 근거(wet vs dry lick PR 비교).

@@ -2,7 +2,7 @@
 title: Leptin
 type: concept
 created: 2026-04-29
-updated: 2026-10-25
+updated: 2026-11-29
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
@@ -100,3 +100,4 @@ updated: 2026-10-25
 - [[sumithran-2011-long-term-persistence-of-hormonal-adaptations]] — 공복 leptin −64.5±3.4%(10주) → −35.5±4.7%(62주), 둘 다 P<0.001. 체지방량 보정 후에도 유의, leptin/지방량 비는 62주에 부분 회복. 감량률과 leptin 감소율 r=0.78.
 - [[belmont-rausch-2026-leptin-sensitive-hypothalamic-lepr-glp1r-neurons]] — '렙틴 저항'의 재정의: 대부분 Lepr 세포형은 hyperleptinemia에도 LepR 신호를 **늘리지 못할 뿐**이고, Lepr/Glp1r 집단 하나만 민감성을 유지해 DIO pSTAT3⁺ 뉴런의 60% 초과를 차지 (EMBO J 2026).
 - [[horvath-2026-hypothalamus-driven-brain-health-through]] — leptin 수용체가 hippocampus·cortex·midbrain에도 있어 시냅스 가소성·인지에 작용한다는 점을 몸–뇌 틀의 근거로 쓴다. 면역 쪽에서는 ghrelin과 반대로 **염증 촉진**(mTOR·Th1/Th17·IFN-γ), POMC 쪽에서는 MFN2 의존 미토콘드리아 fusion과 leptin 반응성이 묶인다.
+- [[tan-2026-single-cell-multi-omics-identify-otp]] — "같은 LepR-STAT3가 왜 AgRP는 끄고 POMC는 켜는가"에 STAT3 표적 분기라는 답. leptin은 정체성이 아니라 상태를 바꾸며 PVH 변화가 ARC보다 크다.

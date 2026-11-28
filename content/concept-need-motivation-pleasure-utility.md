@@ -2,7 +2,7 @@
 title: Need-Motivation-Pleasure-Utility framework
 type: concept
 created: 2026-04-30
-updated: 2026-11-22
+updated: 2026-11-29
 aliases: [NMPU, Need Motivation Pleasure Utility]
 ---
 
@@ -275,3 +275,5 @@ eating 외에 갈증·체온·사회 행동·약물 추구에도 framework 적�
 - [[molina-2026-semaglutide-quiets-food-noise-in]] — GLP-1RA 매핑("Need + Motivation 감소")의 **Motivation 쪽을 lick 단위로 지지**: 단회 semaglutide가 이동 비용을 치르는 active pursuit만 낮추고 Pleasure(passive 소비·palatability)는 보존, 회복기 반동 과식은 chow로 향함 (bioRxiv preprint 2026).
 - [[overview-grand-quest-feeding-as-learning]] — NMPU를 **구성요소 분해에서 학습 알고리즘으로** 한 걸음 더 미는 읽기(위키 해석): Utility의 algorithm reshape를 credit assignment로 정식화하고, 5 maladaptive types를 "학습 파라미터 5세트"로 재해석. 그랜드 퀘스트 답안(2026-11-22).
 - [[concept-lh-gabaergic-neurons]] — LH^Vgat hub. 'LH^Vgat 전체 활성을 Motivation으로 읽을 때 섞여 드는 것'과 배정 규칙·2×2 검정 설계가 §6 연결 가설
+- [[machado-2026-motivation-dependent-communication-between-cortex]] — Motivation(appetitive) 단계와 소비 단계를 다영역 결합 지표(communication subspace)로 분리 측정한 사례.
+- [[douglass-2026-a-hypothalamic-pathway-for-energy]] — Need(에너지 결핍)가 Motivation(섭식)뿐 아니라 대사 소비 억제로도 분기하는 사례.

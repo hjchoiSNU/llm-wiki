@@ -2,7 +2,7 @@
 title: "활성–분자정체 정합 (Activity–Molecular Registration: CaRMA · TRU-FACT)"
 type: concept
 created: 2026-06-02
-updated: 2026-10-03
+updated: 2026-11-29
 aliases: [activity-molecular registration, CaRMA, TRU-FACT, calcium-RNA registration, 활성 분자정체 정합, in vivo imaging spatial transcriptomics alignment]
 ---
 
@@ -70,3 +70,6 @@ aliases: [activity-molecular registration, CaRMA, TRU-FACT, calcium-RNA registra
 - [[wang-2021-expansion-assisted-iterative-fish-defines-lateral]] — CaRMA와 같은 Sternson lab의 **두꺼운 조직 다라운드 FISH(EASI-FISH)**. cytoDAPI 정합, Starfinity 3D 분할, 40일 이상 RNA 안정(93.5%)을 갖췄다. 저자들은 300 µm 두께가 **in vivo 영상 뒤 사후 분자정체 부여**와 결합할 수 있다고 명시한다. LH에 적용하면 기능 ensemble을 46개 분자 클러스터와 9개 하위구역 양쪽에 대조할 수 있다 (bioRxiv 2021).
 - [[jennings-2015-visualizing-hypothalamic-network-dynamics]] — **LH 심부 단일세포 영상의 출발점이자 이 페이지가 메우려는 공백의 원점**(Cell 2015, Stuber lab): 8 mm GRIN microendoscope + GCaMP6m로 LH^Vgat 743 뉴런을 여러 날·과제에 걸쳐 추적(세션 간 5 μm cutoff 등록)해 appetitive·consummatory 반응 세포의 비중첩을 보였다. 그러나 Discussion은 이 Vgat 집단이 **Neurotensin·Galanin 같은 다른 신경펩타이드를 담을 가능성을 배제하지 못한다**고 명시한다 — 기능 subset의 분자 정체가 열린 채 남은 전형적 사례.
 - [[concept-lh-gabaergic-neurons]] — LH^Vgat hub. 기능 ensemble ↔ 분자 클러스터 대응이 비어 있다는 것이 §5 미해결 1
+- [[zhao-2026-multimodal-imaging-of-gene-expression]] — IMC: 같은 뉴런의 in vivo 활성 + 전뇌 단일뉴런 형태 + 30-유전자 2cEASI-FISH(세포 내 RNA 위치 포함)를 잇는 3-modal 구현 (Cell 2026, VISp).
+- [[yong-2026-a-transcriptomic-axis-aligns-with]] — in vivo → ex vivo → MERSCOPE(500-유전자) 3단계 정합으로 CA1 interneuron 610개에 전사체 정체 부여; 생리가 연속 전사체 축(tPC2)과 정렬 (bioRxiv 2026, Losonczy).
+- [[singh-alvarado-2026-easi-pass-an-accessible-pipeline]] — 통상 2-photon·confocal만으로 기능 영상 세포와 사후 EASI-FISH를 정합하는 공개 파이프라인(EASI-PASS, Andermann lab).

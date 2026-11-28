@@ -2,7 +2,7 @@
 title: "PriVi: Towards a General-Purpose Video Model for Primate Behavior in the Wild"
 type: paper
 created: 2026-07-04
-updated: 2026-07-04
+updated: 2026-11-29
 source: raw/2025 PriVi- Towards a General-Purpose Video Model for Primate Behavior in the Wild.pdf
 authors: [Mueller FB, Meier JF, Lueddecke T, Vogg R, et al. (Ecker AS)]
 year: 2025
@@ -44,3 +44,4 @@ year: 2025
 - [[liu-2025-castle-a-training-free-foundation-model]] — 같은 VFM 계열이나 반대 극: PriVi는 **domain 사전학습 + 지도 classifier로 인식**, CASTLE은 **재학습 전무 + 비지도 군집으로 발견**. 라벨 유무·인식 대 발견 축에서 상보적.
 - [[concept-computational-ethology]] — 행동 자동 정량화 도구 계열 hub(세대별 지형·방법론 쟁점).
 - [[mice-2026-multi-animal-interaction-context-encoder]] — 같은 파운데이션 모델 계열의 다른 입력 양식: PriVi는 primate **영상**(V-JEPA), MICE는 생쥐 **keypoint**로 **다개체 사회 구조**(가변 N)에 초점. 둘 다 frozen encoder + 경량 probe로 소량 라벨 대응(PriVi ~220k, MICE 583k).
+- [[cong-2026-labos-the-ai-xr]] — "전문 도메인 영상에는 전용 후학습이 필요하다"는 같은 결론의 인간 실험실판.

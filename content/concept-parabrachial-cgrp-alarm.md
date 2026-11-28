@@ -2,7 +2,7 @@
 title: Parabrachial nucleus CGRP 일반경보 (Parabrachial CGRP general alarm)
 type: concept
 created: 2026-07-05
-updated: 2026-11-07
+updated: 2026-11-29
 aliases: [CGRP neurons, parabrachial CGRP, PBN CGRP, general alarm, Calca PBN]
 ---
 
@@ -73,3 +73,4 @@ parabrachial nucleus(PBN) lateral part의 CGRP(Calca) 발현 글루탐산성 뉴
 - [[concept-gdf15-gfral-axis]] — 지질 유래 GDF15가 GFRAL(NTS·AP)을 거쳐 lPBN-CGRP로 오는 내분비 우회로.
 - [[rossi-2018-overlapping-brain-circuits-for]] — PBN 병변이 CTA는 막고 conditioned flavor preference는 보존(Reilly 1993). PBN 요구/비요구의 경계선.
 - [[concept-flavor-nutrient-conditioning]] — post-oral 영양소 강화 학습의 회로(VAN→hindbrain→VTA-DA-CCK→left aBLA)에 PBN이 명시되지 않음.
+- [[singh-alvarado-2026-easi-pass-an-accessible-pipeline]] — spinoparabrachial 입력을 받는 PBN 뉴런은 *Calca*·*Tacr1*보다 *Syt10*으로 더 잘 정의됨.

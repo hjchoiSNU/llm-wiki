@@ -2,7 +2,7 @@
 title: "Hummel & Wessel 2024 — 비침습 심부뇌자극: 심부 영역의 중재적 표적화 (Comment)"
 type: paper
 created: 2026-06-01
-updated: 2026-06-01
+updated: 2026-11-29
 source: raw/2024 Nature Reviews Neurology. Non-invasive deep brain stimulation interventional targeting of deep brain areas in neurological disorders.pdf
 authors: [Friedhelm C. Hummel, Maximilian J. Wessel]
 year: 2024
@@ -47,3 +47,4 @@ Hummel FC (corresponding, EPFL Neuro-X) & Wessel MJ, *Nat Rev Neurol* 20(8):451�
 - [[concept-responsive-neurostimulation]] — 저자가 명시한 closed-loop 미래.
 - [[person-grossman-nir]] — tTIS 개척자. [[person-halpern-casey]] — 침습 인간 심부조절 쪽 끝(상보).
 - [[concept-dopamine-reward-system]] · [[concept-nucleus-accumbens]] — tTIS striatum 강화학습 조절의 회로 맥락.
+- [[jo-2026-non-invasive-high-precision-and]] — 이 전망이 요구한 개인화·네트워크 수준 조절의 전제 기술(omTIS).

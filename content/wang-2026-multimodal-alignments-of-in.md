@@ -2,7 +2,7 @@
 title: "Wang et al. 2026 — TRU-FACT: in vivo 영상 × 공간생물학 세포 단위 정합 (bioRxiv)"
 type: paper
 created: 2026-06-02
-updated: 2026-06-02
+updated: 2026-11-29
 source: raw/2026 bioRxiv (CaRMA) Multimodal alignments of in vivo imaging and spatial biology datasets at cellular resolution.pdf
 authors: [Lun Wang, Xiqian Jiang, Xiaochen Sun, "…", Mark J. Schnitzer]
 year: 2026
@@ -46,3 +46,6 @@ Wang L, Jiang X, Sun X … **Schnitzer MJ**(Stanford/HHMI), bioRxiv 2026 (doi 10
 - [[littleton-2025-from-identity-to-function-unveiling]] — "identity→function" atlas 시대와 직결.
 - [[mueller-2025-privi-towards-general-purpose-video]] — 또 다른 신경과학 측정 도구 논문(행동 영상 자동 라벨링).
 - [[liu-2025-castle-a-training-free-foundation-model]] · [[concept-computational-ethology]] — 행동 측 측정 인프라. 활성↔분자정체 정합(TRU-FACT)과 활성↔행동 정합이 짝을 이룸.
+- [[zhao-2026-multimodal-imaging-of-gene-expression]] — IMC: 투사를 barcode 대신 전뇌 광학 재구성으로 읽는 3-modal 정합(처리량↓, 형태 세부↑).
+- [[yong-2026-a-transcriptomic-axis-aligns-with]] — 같은 계열(활성↔MERFISH)의 hippocampus 적용; fiducial 기반 반수동 정합.
+- [[singh-alvarado-2026-easi-pass-an-accessible-pipeline]] — 같은 문제(기능 영상 × 공간전사체 세포 단위 정합)의 보급형 해법. TRU-FACT와 달리 특수 장비 없이 통상 현미경으로 ~78% 정합.
