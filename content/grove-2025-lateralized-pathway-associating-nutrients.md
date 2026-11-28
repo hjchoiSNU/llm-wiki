@@ -2,11 +2,13 @@
 title: "A lateralized pathway for associating nutrients with flavors"
 type: paper
 created: 2026-05-01
-updated: 2026-05-01
+updated: 2026-11-29
 source: "raw/2025 bioRxiv (Knight) A lateralized pathway for associating nutrients with flavors.pdf"
+source_alt: "raw/2026 Nature (Knight) The neural basis of flavour–nutrient learning.pdf"
 authors: [Grove JCR, Li Q, Backes H, Kuzmanovic B, Choi J, Ubadiah V, Qiu L, Zhang J, Liu Z, Small DM, Tittgemeyer M, Knight ZA]
 year: 2025
 journal: "bioRxiv 2025.02.09.637334 (preprint)"
+journal_alt: "Nature (2026) — The neural basis of flavour–nutrient learning. doi:10.1038/s41586-026-11229-5 (received 2024-10-29, accepted 2026-09-30)"
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
@@ -78,6 +80,21 @@ VTA-DA neurons → CCK+ subset → **left anterior BLA D1R 뉴런**으로 가는
 - **DMH GLP-1R cognitive satiation** ([[park-2025-glucagon-like-peptide-1-and-hypothalamic]]): cognitive 만복은 ARC AgRP 억제 + aBLA-D1R 학습 두 경로 가능성.
 - **Hijacked brain 5 maladaptive types** ([[lee-2025-hijacked-brain-modern-obesity-cue]]): cue/habit/addiction → NAc, food preference (postingestive 학습) → aBLA. 임상적으로 분리된 표적.
 - **Lateralization**의 임상 함의: bariatric 후 좌측 BLA 변화 가능성, 좌측 SES (Klüver-Bucy)의 식이 변화 분자 설명.
+
+## Nature 2026 출판본에서 달라진 점
+> 출처: Grove JCR, **Hakimi AM**, Li Q, Zhang J, Backes H, Kuzmanovic B, Choi J, Ubadiah V, Qiu L, Liu Z, Small DM, Tittgemeyer M, Knight ZA. "The neural basis of flavour–nutrient learning." *Nature* (2026). doi:10.1038/s41586-026-11229-5. 접수 2024-10-29, 게재 승인 2026-09-30 (PDF의 온라인 출판일은 "xx xx xxxx"로 미기재). 위 본문(Result 1–8)은 bioRxiv 2025-02-10판 기준이다.
+
+**같은 연구임을 확인한 근거**: 제1저자 Grove·교신저자 Knight와 공저자 대부분이 같고, 핵심 수치가 그대로다 — VTA-DA 침묵 시 CS+ 선호 35±5%→81±7% (대조) vs 48±7%→53±7%; IG Ensure 후 mBLA DA 18.2±3.5% (48±11 s 후 시작, 주입 종료 뒤 9±1분 지속); left vs right BLA 18.2±3.5% vs 5.3±1.0% (P=5.3×10⁻⁴); 전체 VTA-DA 중 11%, VTA-DA-CCK 중 61% 활성; aBLA-D1R 58%가 sucrose lick에 활성.
+
+**제목·저자**
+- 제목이 "A lateralized pathway for associating nutrients with flavors" → "The neural basis of flavour–nutrient learning"으로 바뀌었다. lateralization이 제목에서 빠지고 본문 뒷부분 한 절로 옮겨졌다.
+- 공저자 **Anna M. Hakimi**가 추가됐다 (UCSF).
+
+**새로 들어간 실험**
+1. **VTA-DA-LepR → [[concept-central-amygdala-glp1r|CeA]] 경로**: VTA-DA-LepR 뉴런(CeA 투사)도 IG nutrient에 강하고 지속적인 반응을 보이고, CeA에서도 nutrient 유발 DA 방출이 크다. Vgat-cre(CeA)·Vglut2-cre(BLA)로 GRAB-DA를 핵마다 제한해 두 신호가 별개임을 확인. 자연 섭취 시 DA peak는 CeA가 BLA보다 훨씬 빠르다 (3.4±0.7 s vs 21.7±2.3 s, P=4.7×10⁻³). 프리프린트에서 CCK subset만 다뤘던 것과 달리, nutrient에 반응하는 DA 투사가 BLA 하나가 아님을 보였다.
+
+> [!warning] 이 절은 작성 중
+> `Nature 2026 출판본에서 달라진 점` 절은 위 항목 1까지만 저장됐다. 남은 비교 항목(unilateral vagotomy 실험, PRV 역행 추적과 insula/visceral cortex, 인간 영상 설계 변경, DLS 자극 결과, aBLA-D1R의 "영양가 불확실할 때" 해석 등)은 새 세션(Opus 5)에서 원문 PDF를 다시 읽고 채워야 한다.
 
 ## 관련 페이지
 - [[concept-flavor-nutrient-conditioning]] — Sclafani 50년 paradigm. 본 논문이 회로 정체 규명.
