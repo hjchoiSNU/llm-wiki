@@ -2,7 +2,7 @@
 title: "지질 감지와 뇌 호르몬 수용체: gut–kidney–brain 축 (Garrido 2026)"
 type: paper
 created: 2026-07-28
-updated: 2026-09-19
+updated: 2026-11-30
 source: "raw/Garrido et al. - 2026 - Lipid sensing and brain hormone receptors in food intake and glucose regulation.pdf"
 authors: [Ameth N. Garrido, Sulayman Aslan Lyons, Dorsa Moslemian, Jacqueline L. Beaudry, Tony K. T. Lam]
 year: 2026
@@ -25,7 +25,7 @@ year: 2026
 - **PYY**: Y2R(미주구심+ARH) 의존; 지방은 크고 지속적 자극. SCFA가 GPR43 통해 PYY↑.
 - **GIP**: **GIPR는 미주구심에 없음** → 내분비 방식 중추 작용. BAT/WAT 지질 처리·지방산 산화 촉진.
 - **GDF15**: 지질 특이, 수용체 **GFRAL은 NTS/AP 한정**. **신장 유래 GDF15가 지질유도 섭식억제(4–6h)에 필수**(Garrido 2025); 신장 Atf4/Chop(integrated stress response) 상향.
-- **혈당 축**: 상부 소장 지질 → ACSL→PKCδ→CCK1R→PKA + vagal NTS·간 미주원심 → 간 포도당생산↓. **microbiota–FXR–ACSL3 축**이 이 감지를 게이팅.
+- **혈당 축**: 상부 소장 지질 → ACSL(지방산 esterification)→**PKC**→CCK1R→PKA + vagal NTS(NMDAR)·간 미주원심 → 간 포도당생산↓. ⚠️ **정정(2026-11-30, 원문 재확인)**: 이전 판은 "PKCδ"로 적었으나 본 리뷰 본문·Fig 2는 isoform을 특정하지 않고 **PKC**로만 서술한다. **microbiota–FXR–ACSL3 축**이 이 감지를 게이팅.
 - **Bariatric/microbiota**: VSG는 FXR·TGR5(담즙산) 의존; metformin은 GUDCA·*B. fragilis* 통해 microbiota-FXR 조절.
 - **중추 GLP1R**: NTS **GABAergic GLP1R**가 liraglutide 지속 포만 매개; **AP GLP1R 활성 = 조건화 혐오**. NTS **Adcyap1⁺** 뉴런이 semaglutide 하류 필수 → 혐오 없는 포만 표적 가능성.
 - **중추 GIPR**: GIPR/GLP1R co-agonism 시너지는 **GABAergic GIPR 뉴런 의존**. AP GABAergic GIPR이 국소 GFRAL·GLP1R 뉴런 억제→혐오 대비 포만 편향(co-agonist 내약성 개선 가설). **GIPR 작용/길항 역설**(길항도 체중↓, Glp1r 의존).
