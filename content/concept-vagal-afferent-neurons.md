@@ -133,3 +133,4 @@ Single-cell transcriptomics (Kupari 2019, Bai 2019, Zhao 2022)로 ~30+ subpopula
 - [[bai-2022-enteroendocrine-cell-types-that-drive]] — Cck EEC 선호가 미주 구심 의존(vagotomy로 소거).
 - [[garrido-2026-lipid-sensing-and-brain-hormone]] — 지질 유도 장호르몬의 미주 구심 수용체 지도(CCK1R·GLP1R·Y2R); **GIPR는 미주구심에 부재 → GIP는 내분비 경로**로 중추 작용 (Nat Rev Endocrinol 2026).
 - [[volkow-2026-glp-1-receptor-agonists-in]] — 중추–말초 GLP-1 소통 경로의 하나로 인용(ref 13).
+- [[essner-2026-brainstem-sensing-of-multiple-body]] — 미주 경로가 올리는 신호가 **LPBN에서 어느 뉴런에 닿는지**를 세포 단위로 보여 준다. 위 풍선 팽창(0.45 mL, 마취 하)·LiCl·CCK에 반응하는 LPBN 뉴런은 모두 **Late Ensure(연하 후 0.9 s 이후 개시) 집단에 과대표**됐다(위 신장+Ensure 구동군의 53.6%가 Late vs Ensure 전용군 23.2%; LiCl 활성군의 51.9%가 위 신장 구동 vs 비-LiCl군 15.2%). 저자들은 위 신장·CCK·LiCl을 함께 나르는 **공통 미주 경로**를 Late Ensure 뉴런의 구동원으로 제안한다. ⚠️ 단 LiCl군과 CCK군은 **25%만 겹친다** — post-ingestive 안에서도 포만과 malaise는 완전히 같은 뉴런이 아니다 (Neuron 2026).

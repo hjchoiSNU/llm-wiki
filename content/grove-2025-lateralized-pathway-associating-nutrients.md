@@ -92,10 +92,22 @@ VTA-DA neurons → CCK+ subset → **left anterior BLA D1R 뉴런**으로 가는
 
 **새로 들어간 실험**
 1. **VTA-DA-LepR → [[concept-central-amygdala-glp1r|CeA]] 경로**: VTA-DA-LepR 뉴런(CeA 투사)도 IG nutrient에 강하고 지속적인 반응을 보이고, CeA에서도 nutrient 유발 DA 방출이 크다. Vgat-cre(CeA)·Vglut2-cre(BLA)로 GRAB-DA를 핵마다 제한해 두 신호가 별개임을 확인. 자연 섭취 시 DA peak는 CeA가 BLA보다 훨씬 빠르다 (3.4±0.7 s vs 21.7±2.3 s, P=4.7×10⁻³). 프리프린트에서 CCK subset만 다뤘던 것과 달리, nutrient에 반응하는 DA 투사가 BLA 하나가 아님을 보였다.
-
-> [!warning] 이 절은 작성 중
-> `Nature 2026 출판본에서 달라진 점` 절은 위 항목 1까지만 저장됐다. 남은 비교 항목(unilateral vagotomy 실험, PRV 역행 추적과 insula/visceral cortex, 인간 영상 설계 변경, DLS 자극 결과, aBLA-D1R의 "영양가 불확실할 때" 해석 등)은 새 세션(Opus 5)에서 원문 PDF를 다시 읽고 채워야 한다.
-
+2. **광자극 표적이 3개 → 5개로, CFA 검사 추가 (Fig 4)**: 프리프린트는 aBLA·pBLA·NAc 세 곳만 자극했으나 Nature는 **CeA와 DLS**를 더하고, flavour 선호 검사 외에 **CFA(conditioned flavour avoidance) 검사**를 나란히 넣었다.
+   - **DLS 자극은 선호를 오히려 낮춘다**: 지연 자극 후 flavour 선호가 **61.1 ± 6.2% → 36.7 ± 4.6%**(P = 1.1 × 10⁻³)로 떨어졌고, CFA 쪽으로 가는 경향도 있었다(sugar 선호 73.9 ± 6.0% vs 50.0 ± 6.0%, P = 1.3 × 10⁻²). 즉 DLS DA는 "약한 nutrient 신호"가 아니라 **반대 부호**로 작동한다.
+   - **CeA 자극은 학습을 만들지 못한다**: CeA도 nutrient 유발 DA 역학이 aBLA와 비슷한데(항목 1), 지연 자극으로 flavour 선호를 만들지 못했고 대신 NAc처럼 **진행 중인 섭식·음용을 증폭**했다.
+   - → 프리프린트의 이중 분리(aBLA vs NAc)가 **"aBLA만 학습 / NAc·CeA는 강화·활력 / DLS는 역방향"** 이라는 더 강한 분리로 확장됐다. **nutrient DA 반응이 있다고 해서 학습을 매개하지는 않는다**는 점(CeA)이 새 논점이다.
+3. **편측 미주신경 절단 (전부 새 실험)**: 좌우 비대칭이 **말초의 비대칭 입력**에서 오는지 직접 시험했다. 한쪽 미주신경을 제거하면 **양쪽 반구 모두에서** nutrient 반응이 줄었다 → "좌우 각각 따로 올라오는 비대칭 경로" 가설 **기각**. 세부는 자극마다 다르다 — 포도당 반응의 좌우차는 좌·우 어느 쪽을 끊어도 변하지 않았고, **intralipid 반응의 좌우차만 우측 절단에서 소실**됐다(좌측 절단에서는 유지).
+4. **PRV-Introvert 다시냅스 역행추적 + 단일시냅스 rabies 추적 (전부 새 실험)**: Cre 의존 PRV-Introvert를 DAT-Cre 마우스의 **좌 또는 우 BLA**에 주입하고(하루 약 1 시냅스씩 역행) 4일 뒤 전뇌 영상·뉴런 정합으로 좌·우 VTA-DA→BLA 경로의 **입력 지도를 비교**했다(좌 8마리, 우 6마리).
+   - **가장 강하게 농축된 구조는 visceral cortex(VISC)** — 기능적 좌우 비대칭이 알려진 insula의 한 분과다. 그 뒤 상위 구조들도 서로 연결된 고차 처리 영역이 많았다(ED Fig는 상위 15개 제시).
+   - ⚠️ 중요한 음성 결과: **영양소 신호가 뇌로 들어오는 입구인 NTS·ARC에서는 좌우 차이가 없었다** — 항목 3의 미주 절단 결과와 같은 방향을 가리킨다.
+   - 단일시냅스 rabies(좌 aBLA 기점): 표지된 중뇌 DA 세포의 **78 ± 7%가 동측 VTA**, 17 ± 8% 동측 SNc, 5 ± 2% 반대측 VTA, 반대측 SNc는 0 — 투사 자체는 강하게 동측성이다.
+   - → 저자 결론이 **"비대칭은 말초가 아니라 하향(insula–amygdala) 회로가 부과한다"**는 쪽으로 정리됐다. ⚠️ 다만 이는 **해부 농축 + 배제 추론**이고, 하향 입력을 조작해 비대칭을 바꿔 보인 실험은 없다 — 저자들도 "insula–amygdala 네트워크에 대한 추가 연구가 우선"이라고 적는다.
+5. **인간 영상: PET 재분석 → 사전 설계된 새 fMRI로 무게중심 이동 (가장 중요한 변화)**
+   - 프리프린트는 기존 ¹¹C-raclopride PET 데이터 재분석을 **양성 결과로 본문에 제시**했다 — "post-ingestive DA 방출이 **좌측, 특히 anterior BLA에 국한**되며, 이 작은 영역이 마우스·사람 공통의 nutrient DA hotspot"(Fig 2h).
+   - Nature는 같은 데이터를 **"참가자 10명(전원 남성)으로는 좌우 반구 비교에 검정력이 부족하다"**고 판정하고 Extended Data로 내렸다. 실제 ED 수치도 **좌 BLA에서는 유의, 우 BLA에서는 비유의지만 좌–우 차이 자체는 비유의**다(= "좌측에서만 보였다"는 좌우차 증명이 아니다).
+   - 그래서 **새 fMRI를 설계**했다: **n = 38**(여성 19, 평균 29.2 ± 6.4세, 공복 12.0 ± 1.7 h), 300 mL 25% 포도당 vs 물의 within-participant 설계, 섭취 중·후 20분 BOLD. 표본 수를 **사전 검정력 분석으로 결정**했다(power 0.85, α 0.05, 효과크기 0.25, 반복측정 상관 0.5, G*Power). 결과: post-ingestive 활동이 **좌 BLA > 우 BLA**(F(1,703) = 7.83, **P = 0.005**).
+   - 프리프린트의 fMRI는 **n = 30**이었고 검정력 분석 서술이 없다. → **위키·원고에서 인간 쪽 근거를 인용할 때는 PET가 아니라 이 fMRI(n = 38)를 들어야 한다.**
+6. **좌우 비대칭 주장의 정밀화 — "시간척도 한정"**: Nature는 **분 단위 post-ingestive 신호는 좌 BLA가 크고**(18.2 ± 3.5% vs 5.3 ± 1.0%, P = 5.3 × 10⁻⁴), **초 단위 lick 유발 신호는 우 BLA가 크다**고 명시하고, 새 코호트에서 **양 반구 동시 기록**으로 확인했다. 프리프린트의 편측성 Extended Figure에는 초 단위 신호의 좌우 비교가 없다. → "좌측 우세"는 **post-ingestive 시간척도에 한정된 진술**이며, 그대로 일반화하면 안 된다.
 ## 관련 페이지
 - [[concept-flavor-nutrient-conditioning]] — Sclafani 50년 paradigm. 본 논문이 회로 정체 규명.
 - [[concept-basolateral-amygdala]] — 본 논문이 만든 새 hub 페이지.
@@ -116,3 +128,4 @@ VTA-DA neurons → CCK+ subset → **left anterior BLA D1R 뉴런**으로 가는
 - [[thanarajah-2019-food-intake-recruits-orosensory]] — 인체 PET; 지연 post-ingestive DA·BLA 소견이 본 설치류 VTA-DA-CCK→aBLA 회로와 호응 (Cell Metab 2019).
 - [[proposal-oral-fat-taste-pleasure-desire]] — 본 fat post-oral 회로(GPR40/120/CD36→aBLA)를 구강(orosensory) 지방 신호와 분리·대조하는 연구계획서.
 - [[concept-parabrachial-cgrp-alarm]] — **대조**: 영양소 강화 학습 회로(VAN→hindbrain→VTA-DA-CCK→left aBLA D1R)에 PBN이 명시되지 않는다. CTA(PBN 필요)와 갈리는 지점.
+- [[essner-2026-brainstem-sensing-of-multiple-body]] — **편측성이 발견이 되는 쪽과 한계가 되는 쪽의 대비**. 본 논문이 좌우 분리를 핵심 결과로 삼는 데 비해, 같은 섭식 축의 LPBN 기록 연구는 전 실험을 **좌반구에서만** 수행하고 "InsCtx의 좌우 비대칭이 마우스·사람에서 보고돼 있어 우반구 InsCtx→LPBN 입력에서는 결과가 다를 수 있다"를 한계로 적었다(LPBN 자체의 좌우 분업 여부는 불분명) (Neuron 2026, Andermann).

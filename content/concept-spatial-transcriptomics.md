@@ -36,3 +36,4 @@ aliases: [SRT, Visium, Xenium, MERFISH, spatial transcriptomics, snRNA-seq atlas
 - [[zhao-2026-multimodal-imaging-of-gene-expression]] — 두꺼운 절편 팽창 FISH(2cEASI-FISH)로 in vivo 기록 뉴런의 30-유전자 발현·세포 내 RNA 위치 측정.
 - [[yong-2026-a-transcriptomic-axis-aligns-with]] — MERSCOPE를 in vivo 2-photon 기록 뉴런에 정합한 사례(CA1 interneuron 274K 세포 지도).
 - [[singh-alvarado-2026-easi-pass-an-accessible-pipeline]] — EASI-FISH 두꺼운 슬랩을 기능 칼슘 영상과 세포 단위로 정합하는 파이프라인.
+- [[essner-2026-brainstem-sensing-of-multiple-body]] — **좌표 수준 정렬의 한계 사례**. 기존 LPBN MERFISH를 Allen Brain Atlas 좌표로 옮겨 in vivo 기능 지도와 겹쳐 보니 *Calca*/*Pdyn* 구역 경계와 기능 집단이 **1:1로 맞지 않았고**, LiCl 활성 뉴런이 *Pdyn* 구역에 오히려 더 많아 기존 Fos 연구와 반대 방향이 나왔다. 저자들도 "세포 단위 대응은 활성–전사체 **동시 측정**이 필요하다"고 명시 (Neuron 2026).

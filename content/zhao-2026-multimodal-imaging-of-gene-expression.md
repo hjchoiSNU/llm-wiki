@@ -69,3 +69,4 @@ in vivo 2-photon Ca²⁺ 영상 → 투명화한 뇌 전체의 다중평면 2-ph
 - [[concept-spatial-transcriptomics]] — 공간전사체 방법론 hub. 저자들은 고다중 3D 공간전사체 대신 오류 내성을 위해 순차 FISH를 택했다고 설명.
 - [[yong-2026-a-transcriptomic-axis-aligns-with]] — 같은 시기의 활성→공간전사체(MERSCOPE) 정합 연구(hippocampus CA1 interneuron). 같은 질문, 다른 분자 readout.
 - [[singh-alvarado-2026-easi-pass-an-accessible-pipeline]] — 같은 EASI-FISH 계열의 활성–전사체 정합. EASI-PASS는 형태 없이 통상 장비로 보급형 구현.
+- [[essner-2026-brainstem-sensing-of-multiple-body]] — 이 방법이 왜 필요한지를 보여 주는 문제 사례. LPBN 기능 집단을 MERFISH **좌표 정렬**로만 분자 아형과 맞추려 하자 1:1 대응이 깨졌고, 저자들은 세포 단위 해결을 활성–전사체 동시 측정의 몫으로 남겼다 (Neuron 2026, Andermann).

@@ -74,3 +74,4 @@ parabrachial nucleus(PBN) lateral part의 CGRP(Calca) 발현 글루탐산성 뉴
 - [[rossi-2018-overlapping-brain-circuits-for]] — PBN 병변이 CTA는 막고 conditioned flavor preference는 보존(Reilly 1993). PBN 요구/비요구의 경계선.
 - [[concept-flavor-nutrient-conditioning]] — post-oral 영양소 강화 학습의 회로(VAN→hindbrain→VTA-DA-CCK→left aBLA)에 PBN이 명시되지 않음.
 - [[singh-alvarado-2026-easi-pass-an-accessible-pipeline]] — spinoparabrachial 입력을 받는 PBN 뉴런은 *Calca*·*Tacr1*보다 *Syt10*으로 더 잘 정의됨.
+- [[essner-2026-brainstem-sensing-of-multiple-body]] — **CGRP 아형 ≠ 기능 집단.** LPBN 전체를 세포 단위로 넓게 기록하니 구강·post-ingestive·malaise·달리기 집단이 공간적으로 갈리는데, *Calca*/*Pdyn* 구역 경계와 **1:1로 맞지 않았다**(LiCl 활성 뉴런이 *Pdyn* 구역에 오히려 더 많고, *Calca*⁺ BFP 표지 FOV에서 LiCl 활성 뉴런 다수가 *Calca*와 비중첩). 반면 CGRP **집단 photometry**는 Ensure·LiCl·꼬리자극·달리기 전부에 증가 — 벌크 신호가 세포 단위 분업을 지운다. 단, CGRP 뉴런은 InsCtx·LiCl·위 신장 구동 집단의 **부분집합**으로 보인다(InsCtx^LPBN 자극이 5/5 마우스에서 CGRP 활성화) (Neuron 2026, Andermann).
