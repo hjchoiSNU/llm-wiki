@@ -70,3 +70,9 @@ aliases: [DTx, digital therapeutics, 디지털 치료제]
 - [[shadlen-2026-expanding-global-access-to]] — 약값이 싸져도 조달·유통·투여 재원이 필요하고 비만 치료에는 HIV 같은 전달 기반이 없다는 정책 논거. 비약물·병용 개입의 자리를 뒷받침한다.
 - [[von-luehmann-2020-using-the-general-linear]] — 휴대형 fNIRS를 개입 전후 측정에 쓸 때 필수인 전처리 기준(전신 생리 제거 없이는 자율신경 반응을 뇌 반응으로 오독).
 - [[wu-2022-rapid-learning-of-a]] — 비침습 fNIRS로 학습 기반 개입의 전후 변화를 추적한 설계 모범.
+- [[concept-fnirs]] — fNIRS hub: 신호 혼입, 혼입 제거 방법의 발전 순서, 재현성, 섭식 연구 적용.
+- [[kirilina-2012-the-physiological-origin-of]] — prefrontal fNIRS로 개입 효과를 잴 때 자율신경 각성 변화가 HbO '활성'으로 섞일 수 있다.
+- [[yucel-2025-fnirs-reproducibility-varies-with]] — 효과가 작고 선행 근거가 약한 fNIRS 결과일수록 분석 선택에 흔들린다. ROI 사전 정의·다중비교 보정의 근거.
+- [[von-luehmann-2020-improved-physiological-noise-regression]] — 실생활 fNIRS에서 움직임 유발 전신 간섭을 빼는 방법(머리 가속도계 regressor).
+- [[scholkmann-2022-systemic-physiology-augmented-functional]] — 웨어러블 전신 생리 센서와 fNIRS를 결합한 SPA-fNIRS.
+- [[yucel-2021-best-practices-for-fnirs]] — 휴대형·실생활 fNIRS 측정의 보고 기준.

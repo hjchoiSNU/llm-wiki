@@ -67,3 +67,9 @@ GLM의 설계행렬 **G**는 세 묶음으로 구성된다.
 - [[concept-digital-therapeutics]] — 휴대형·실생활 측정이 핵심인 분야. fNIRS의 생태적 타당도와, 그 대가로 치러야 하는 전신 생리 제거 문제가 함께 걸린다.
 - [[concept-joint-brain-behaviour-modelling]] — 신경-행동 결합 모델링에서 **디코딩 정확도만으로 모델을 믿으면 안 된다**는 경고와 같은 논지: 여기서도 높은 분류 정확도가 생리 혼입에서 올 수 있다.
 - [[concept-transcranial-electrical-stimulation]] — 비침습 자극의 효과를 재는 읽기 쪽 짝. 자극 중·후 혈역학 측정에 fNIRS가 쓰일 때 본 논문의 전처리 기준이 적용된다.
+- [[von-luehmann-2020-improved-physiological-noise-regression]] — 같은 그룹의 후속 방법. 이 논문의 GLM with SS를 기준선으로 삼고 보조 신호(SS·혈압·PPG·호흡·가속도계)를 시간 임베딩 CCA로 묶어 nuisance regressor를 개선(단일시행 F-Score 최대 3.25배).
+- [[kirilina-2012-the-physiological-origin-of]] — '과제 동기 전신 성분이 정확도를 부풀린다'는 경고의 생리적 근거. 이마 두피 정맥이 교감신경 반응으로 HbO 아티팩트를 만든다.
+- [[scholkmann-2022-systemic-physiology-augmented-functional]] — SPA-fNIRS. short-separation만으로는 전신 성분(PaCO2·MAP·자율신경)을 다 잡지 못하므로 전신 생리 신호를 함께 재자는 보완 관점.
+- [[yucel-2021-best-practices-for-fnirs]] — 같은 그룹의 fNIRS 보고 지침. 'GLM까지 교차검증 안에' 권고가 이 논문의 처방을 채택.
+- [[yucel-2025-fnirs-reproducibility-varies-with]] — 38개 팀 many-analyst 연구. 결과가 잘 맞은 팀일수록 GLM(92.3% vs 78.3%)과 short-separation 회귀(77.0% vs 69.5%)를 더 많이 썼다.
+- [[concept-fnirs]] — fNIRS hub: 신호 혼입, 혼입 제거 방법의 발전 순서, 재현성, 섭식 연구 적용.

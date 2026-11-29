@@ -41,3 +41,8 @@ aliases: [tES, tDCS, tACS, tRNS, 경두개 전기자극, transcranial electrical
 - [[concept-prefrontal-cortex-feeding]] — **자극 표적 쪽 hub**(신설). 본 페이지의 기전 서술("비만=DLPFC 저활성 → anodal로 executive 억제 복원")이 제어 **실패** 국면에만 맞고 Restraint 표현형은 dlPFC가 이미 과동원이라는 문제, PFC 과활성군에는 **하향** 조절이 맞을 수 있다는 가설, tES가 닿지 않는 심부 drive 회로(rZI·VTA·LH)와 그 예외(mPFC 쪽 입구)를 정리.
 - [[jo-2026-non-invasive-high-precision-and]] — tES의 공간해상도·침투 한계를 겨냥한 TI 분파의 최신 공학적 진전.
 - [[von-luehmann-2020-using-the-general-linear]] — 비침습 자극 효과를 혈역학으로 읽을 때의 fNIRS 전처리 기준.
+- [[concept-fnirs]] — fNIRS hub: 신호 혼입, 혼입 제거 방법의 발전 순서, 재현성, 섭식 연구 적용.
+- [[kirilina-2012-the-physiological-origin-of]] — 이마 fNIRS로 자극 효과를 읽을 때 두피·자율신경 반응을 뇌 반응과 분리해야 하는 이유.
+- [[yucel-2025-fnirs-reproducibility-varies-with]] — 개인 수준 fNIRS 판정은 팀 간 일치도가 낮고 SNR에 좌우된다. 자극 반응자 판정 시 주의.
+- [[scholkmann-2022-systemic-physiology-augmented-functional]] — 자극 효과를 fNIRS로 읽을 때 자율신경·호흡·혈압을 함께 재야 하는 이유(SPA-fNIRS).
+- [[yucel-2021-best-practices-for-fnirs]] — 비침습 뇌자극 중 fNIRS 모니터링의 보고 기준(시간 동기화, 센서 두께, 정합).

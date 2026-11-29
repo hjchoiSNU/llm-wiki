@@ -93,3 +93,4 @@ ingested_by: claude-opus5
 - [[concept-transcranial-electrical-stimulation]] — tDCS/tACS 등 상위 비침습 전기자극 축. omTIS는 그 한계(공간해상도·침투 깊이)를 겨냥한 분파.
 - [[person-choi-hyung-jin]] — 본 wiki 사용자, 공저자.
 - [[concept-deep-brain-stimulation]] — 침습 DBS. omTIS가 벤치마크로 삼는 임상적 정밀도의 기준점.
+- [[concept-fnirs]] — fNIRS hub: 신호 혼입, 혼입 제거 방법의 발전 순서, 재현성, 섭식 연구 적용.

@@ -36,6 +36,17 @@ CLAUDE.md §1 "모델 운용" 3–4항에 따라, 같은 날 Opus 5.5 병렬 ing
 
 **검증**: 두 페이지에서 새로 넣은 `[[wikilink]]`가 전부 실제 파일을 가리킴을 확인(깨진 링크 0건). 새 페이지·카테고리 변경 없음.
 
+## 2026-11-29 — ingest (fNIRS 방법론 5편 + concept-fnirs hub, Opus 5.5 병렬)
+PubMed로 고른 fNIRS 방법론 우선순위 중 PMC 공개본 5편 ingest:
+- [[yucel-2021-best-practices-for-fnirs]] (Neurophotonics 2021) — 보고 지침·체크리스트 37문항.
+- [[yucel-2025-fnirs-reproducibility-varies-with]] (Commun Biol 2025) — FRESH 38팀 many-analyst 재현성.
+- [[kirilina-2012-the-physiological-origin-of]] (NeuroImage 2012) — 과제 유발 아티팩트의 출처 = 두피 정맥.
+- [[von-luehmann-2020-improved-physiological-noise-regression]] (NeuroImage 2020) — GLM with tCCA.
+- [[scholkmann-2022-systemic-physiology-augmented-functional]] (Neurophotonics 2022) — SPA-fNIRS.
+**신규 hub**: [[concept-fnirs]] (기존 제안 실행). **역링크**: 기존 9개 페이지(von-luehmann-2020-using-the-general-linear, wu-2022, concept-digital-therapeutics, concept-transcranial-electrical-stimulation, concept-joint-brain-behaviour-modelling, concept-interoception, concept-cue-reactivity, concept-vagus-nerve-stimulation, jo-2026)에 30줄. index 🧪 방법론에 6줄, 💡 개념에 hub 추가.
+**원문 내 불일치(페이지에 표시)**: Kirilina 피험자 15 vs 14명·활성 채널 위치 / Yücel 2025 "80%+ 일치" vs "최고 81%·58%" / von Lühmann tCCA RMSE −55%(초록) vs 표 계산 약 −35%.
+**미수록**: Tachtsidis 2016, Brigadoi 2014 (PMC PDF 자동 다운로드 불가, 사용자 수동 필요).
+
 ## 2026-11-29 — query (fNIRS 방법론 논문 발굴)
 위키 내 fNIRS 논문은 2편뿐: 방법론 [[von-luehmann-2020-using-the-general-linear]], 응용 [[wu-2022-rapid-learning-of-a]]. 추가 방법론 논문은 위키·raw에 없음 → 사용자 요청으로 PubMed 검색, 후보 24편(방법론 20 + 섭식 응용 4) 제시. 위키 반영 없음(PDF가 raw에 들어오면 ingest). 이어서 우선순위 7편 중 PMC 공개본 5편을 raw에 추가(Yücel 2021·Yücel 2025·Kirilina 2012·von Lühmann 2020 tCCA·Scholkmann 2022, md5 확인). Tachtsidis 2016·Brigadoi 2014는 PMC PDF 자동 다운로드 불가 → 사용자 수동. 아직 ingest 전.
 

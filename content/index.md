@@ -100,6 +100,12 @@ title: 뇌과학 LLM Wiki
 - [[zhao-2026-multimodal-imaging-of-gene-expression]] — **IMC**: in vivo 2-photon Ca²⁺ → 투명화 전뇌 MP-TPM **단일뉴런 형태 재구성** → **2cEASI-FISH**(30 유전자·세포 내 RNA 위치)로 VISp 투사 뉴런 141개의 3-modal 프로필. 형태+전사체 결합이 기능 예측 정확도 **78%**로 최고(형태만 73%·전사체만 68%), Vglut1⁺/Vip⁺ PT 아형 발견 (Cell 2026). · 🔑 IMC, 2cEASI-FISH, MP-TPM, VISp, 3-modal, PT 뉴런
 - [[yong-2026-a-transcriptomic-axis-aligns-with]] — VR 맥락 전환 과제 중 2-photon 기록한 **CA1 interneuron 610개**를 MERSCOPE(500 유전자)로 정합 → 5 subclass·14 type. 속도 조절·새 맥락 활성 변화·보상 선택성이 **연속 전사체 축 tPC2**(Pvalb→Lamp5)와 상관하고, **공간 튜닝은 무상관** — 이산 세포타입이 아니라 연속 축이 생리를 설명 (bioRxiv 2026, Losonczy). · 🔑 MERSCOPE, tPC2, CA1 interneuron, Pvalb, Lamp5, 연속 전사체 축
 - [[von-luehmann-2020-using-the-general-linear]] — fNIRS 단일시행 분석 표준 제안: **short-separation 회귀를 교차검증 안에** 올바르게 넣은 GLM이 HRF 복원 상관 0.73→0.90, 이진 분류 정확도 평균 **+7.4%p**. 개인·채널 특이 HRF 가중치 β를 새 특징으로 (Front Hum Neurosci 2020, Boas lab). · 🔑 GLM with SS, short-separation, HRF, HOMER, rLDA, 전신 생리
+- [[concept-fnirs]] — **fNIRS hub**: 신호 혼입(두피 정맥·전신 생리) → 혼입 제거 발전 순서(short-separation → GLM with SS → GLM with tCCA → SPA-fNIRS) → 재현성(FRESH) → 섭식·DTx 적용 체크. · 🔑 fNIRS, HbO/HbR, short-separation, GLM, SPA-fNIRS, 재현성
+- [[yucel-2021-best-practices-for-fnirs]] — Society for fNIRS 22인 합의 보고 지침: 절별 체크리스트 **37문항**(Table 1)·용어 표. long-separation 단독·생리 미처리 결과 비권장, short-separation <15 mm(성인 8 mm·영아 4–5 mm), HbO·HbR 동시 보고, ML은 GLM까지 교차검증 안에 (Neurophotonics 2021). · 🔑 reporting checklist, short-separation, GLM, 다중비교, 재현성
+- [[yucel-2025-fnirs-reproducibility-varies-with]] — **FRESH many-analyst**: 38팀(102명)이 같은 데이터 2개 분석, 동일 파이프라인 0. 집단 수준 가설 7개 중 5개에서 팀 80%+ 일치, 개인 수준은 낮고 저SNR에서 더 하락. 변동 원인 = 저품질 데이터 처리·반응 모델링(block avg vs GLM)·통계(채널 vs ROI, 다중비교). 자신감↔경력 r = 0.36 (Commun Biol 2025). · 🔑 reproducibility, analytical variability, GLM, ROI, SNR
+- [[kirilina-2012-the-physiological-origin-of]] — 이마 fNIRS 과제 유발 전신 아티팩트의 출처 = **두피 피하 정맥**(교감신경성 혈관 수축 → 정맥 혈액량 변화). time-domain fNIRS·fMRI(별도 세션)·MR angiography·말초생리, 성인 15명. 아티팩트는 HbO에만. 두피–뇌 predictor 상관 r = 0.39 → SS 회귀가 뇌 신호 일부를 지울 위험 (NeuroImage 2012). · 🔑 systemic artefact, scalp vein, sympathetic, HbO vs HbR
+- [[von-luehmann-2020-improved-physiological-noise-regression]] — **GLM with tCCA**: SS·혈압·PPG·호흡·가속도계를 시간 임베딩 후 정규화 CCA로 nuisance regressor 생성. GLM with SS 대비 단일시행 HbO 상관 최대 +45%, F-Score 최대 3.25배, 실제 시각자극 활성 채널 4.2→6.9. SS+가속도계만으로 최적치 4% 이내. 단 FPR 14% vs 4% (NeuroImage 2020). · 🔑 tCCA, temporal embedding, multimodal nuisance regression, accelerometer
+- [[scholkmann-2022-systemic-physiology-augmented-functional]] — **SPA-fNIRS** 관점: 신호는 여러 성분의 합이고 전신 생리(PaCO2·MAP·자율신경)만으로 위양성·위음성 가능 → HR·RR·MAP·PETCO2·SpO2·피부전도 동시 측정으로 혼입 제거 + 뇌–몸 상호작용 연구. 예시에서 PFC HbO 추세–PETCO2 r = 0.711 (Neurophotonics 2022). · 🔑 SPA-fNIRS, PETCO2, cerebral autoregulation, embodied brain, interoception
 
 ## 🧩 인지 & 행동 (Cognition & Behavior)
 
@@ -573,7 +579,7 @@ cortex 흥분성·진동을 두피 약전류로 조절. 사용자 접점=DLPFC t
 - [[concept-food-insecurity]] · [[concept-food-environment-access]] · [[concept-food-addiction]] · 🔑 FI, 식품 불안정, 식품 미보장, LOC, HPA
 
 ### 발달 / atlas / 방법론
-- [[concept-maternal-programming-hypothalamus]] · [[concept-hypomap]] · [[concept-activity-molecular-registration]] · [[concept-monosynaptic-rabies-tracing]] · [[concept-spatial-transcriptomics]] · [[concept-computational-ethology]] · [[concept-joint-brain-behaviour-modelling]] · [[concept-cis-regulatory-element-obesity]] · 🔑 maternal obesity programming, DoHAD hypothalamus, GDM, POMC, dHF, ELS
+- [[concept-maternal-programming-hypothalamus]] · [[concept-fnirs]] · [[concept-hypomap]] · [[concept-activity-molecular-registration]] · [[concept-monosynaptic-rabies-tracing]] · [[concept-spatial-transcriptomics]] · [[concept-computational-ethology]] · [[concept-joint-brain-behaviour-modelling]] · [[concept-cis-regulatory-element-obesity]] · 🔑 maternal obesity programming, DoHAD hypothalamus, GDM, POMC, dHF, ELS
 
 ### 지질 감지 / 수용체 / 신경펩타이드
 - [[concept-neurotensin]] — LH·midbrain Nts 펩타이드(섭식·음수·각성·운동·보상) · 🔑 LH^Nts, LepRb, LHA^Nts, Slc32a1, LHA, LH^LepR

@@ -81,3 +81,9 @@ journal: "Nature Human Behaviour 6, 1169–1179 (2022). DOI: 10.1038/s41562-022-
 - [[concept-one-shot-learning]] — 극소수 노출로 표상이 바뀌는 학습. 본 논문의 5시간 음운 조율은 그 인간 발달 초기 사례.
 - [[concept-maternal-programming-hypothalamus]] — 태내 환경이 출생 후 뇌를 조형한다는 축. 본 논문은 반대로 **태내 학습으로 설명되지 않는 출생 후 가소성**을 분리해 보여준다.
 - [[concept-digital-therapeutics]] — 비침습·휴대형 측정으로 개입 전후를 추적한다는 점에서 설계상 이웃. fNIRS는 움직임 내성이 높아 자연 상황 측정에 적합.
+- [[yucel-2021-best-practices-for-fnirs]] — fNIRS 보고 체크리스트. 발달 연구 항목(적은 시행·움직임·배제 절차 문서화)과 영아 short-separation 최적 거리 4–5 mm.
+- [[yucel-2025-fnirs-reproducibility-varies-with]] — fNIRS 결과는 분석 파이프라인에 따라 달라지고 개인 수준·저SNR에서 팀 간 일치가 떨어진다. 영유아 일반화는 저자가 명시한 한계.
+- [[kirilina-2012-the-physiological-origin-of]] — 과제 유발 두피 정맥 아티팩트는 성인 데이터이며, 영아에서는 따로 확인해야 한다고 저자들이 명시.
+- [[von-luehmann-2020-improved-physiological-noise-regression]] — short-separation에 더해 가속도계 등 보조 신호로 전신·움직임 간섭을 빼는 GLM 확장.
+- [[scholkmann-2022-systemic-physiology-augmented-functional]] — 전신 생리를 함께 재는 SPA-fNIRS 틀.
+- [[concept-fnirs]] — fNIRS hub: 신호 혼입, 혼입 제거 방법의 발전 순서, 재현성, 섭식 연구 적용.

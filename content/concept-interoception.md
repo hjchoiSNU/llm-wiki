@@ -128,3 +128,5 @@ Knight ([[knight-liberles-2025-interoception]] 본인 소개):
 - [[horvath-2026-hypothalamus-driven-brain-health-through]] — 내부 상태를 **뇌 상태의 master regulator**로 세우는 리뷰. hypothalamus를 내수용 정보가 분산 신경계로 들어가는 1차 관문으로 본다.
 - [[liu-2026-a-learned-oral-signal-drives]] — 국소 신체 감각(구강의 물)이 전신 need와 학습으로 연결됨을 갈증에서 보임.
 - [[essner-2026-brainstem-sensing-of-multiple-body]] — **"깨어 있는 동물의 내수용 기록에는 행동 기록이 필수"**라는 방법론적 경고. LPBN에서 꼬리 전기자극에 반응한 뉴런이 자발 **달리기** 반응 뉴런과 강하게 겹쳐, 달리기를 기록하지 않았다면 통증·놀람 부호화로 오독했을 것이라고 저자들이 명시한다(GLM에서 전체 뉴런의 60%가 달리기로 가장 잘 설명, Ensure 억제 뉴런의 67%도 달리기). 동시에 LPBN이 구강→위→위팽창 신호를 **초 단위 개시 시점**으로 나눠 받는 지도를 제시한다 (Neuron 2026, Andermann).
+- [[scholkmann-2022-systemic-physiology-augmented-functional]] — fNIRS와 전신 생리를 동시에 재는 SPA-fNIRS. heartbeat-evoked response, 위–뇌 결합, neurovisceral integration을 근거로 인간 뇌–몸 결합을 비침습으로 재는 방법론.
+- [[concept-fnirs]] — fNIRS hub: 신호 혼입, 혼입 제거 방법의 발전 순서, 재현성, 섭식 연구 적용.
