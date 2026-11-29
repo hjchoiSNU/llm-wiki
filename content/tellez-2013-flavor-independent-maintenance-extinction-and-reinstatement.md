@@ -2,7 +2,7 @@
 title: "Flavor-Independent Maintenance, Extinction and Reinstatement of Fat Self-Administration in Mice"
 type: paper
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-11-30
 source: "raw/2013 Flavor-Independent Maintenance, Extinction, and Reinstatement of Fat Self-Administration in Mice.pdf"
 authors: [Tellez LA, Ferreira JG, Medina S, Land BB, DiLeone RJ, de Araujo IE]
 year: 2013
@@ -31,11 +31,20 @@ journal: "Biological Psychiatry 73(9):851–859 (2013). doi:10.1016/j.biopsych.2
 ### Method
 - 수컷 마우스에 **gastric catheter** 이식. **마른 spout(dry sipper)를 핥으면** 그에 수반해 lipid emulsion(IntraLipid)이 위로 주입되는 operant 과제. 구강에는 아무것도 닿지 않는다("dry lick").
 - 펌프 작동 중의 핥기는 주입을 만들지 않으므로, 학습은 핥기 **수**가 아니라 **타이밍** 조절로 나타난다.
-- Emulsion 농도(칼로리 밀도)를 세션 중 바꿔 **dose–response** 검증. 최고 농도는 30%.
+- Emulsion 농도(칼로리 밀도)를 **매 세션 전에 무작위 순서로 정해** 주입하는 방식으로 **dose–response** 검증. 최고 농도는 30%.
+  > ⚠️ 정정(2026-11-30, 원문 재확인): 이전 서술 "농도를 **세션 중** 바꿔"는 오류. 원문(Fig. 2 legend)은 "Previous to each daily 1 h session, the emulsion was prepared at a caloric density that had been determined from a random sequence(so that the concentration being infused could not be predicted by the animal)" — 즉 **세션 간(between-session) 무작위 배정**이며, 동물이 그 세션의 농도를 예측할 수 없게 한 설계다. 따라서 '6분 내 보상적 조정'은 **세션 시작 후 그 세션의 농도를 경험으로 알아내 맞추는** 속도를 뜻한다.
 - **Progressive ratio(PR)**: dry lick(위 주입) vs wet lick(동일 emulsion을 구강으로 방울 전달)을 food-deprived·food-replete(5일 재급식) 조건에서 비교.
 - **Extinction**: 1회 fixed-ratio 기준 세션 후 6일간, dry lick이 sham 주입만 만들도록 함.
 - **Two-dry-sipper 과제**: 좌우 대칭 두 sipper 중 하나만 주입과 연결. 위치 반전(reversal)도 시행. 변형으로 주입 시 **1초 청각 cue**를 짝지어 cue-induced reinstatement 검증(Cue+/+ 군 vs 훈련에만 cue를 준 Cue+/− 군).
-- **Microdialysis**: 행동 과제 중 **dorsal(medial) striatum** 세포외 도파민을 chromatographic-electrochemical 분석으로 측정. 위 catheter와 probe를 함께 이식, 3시간 세션 2일(1일차 maintenance, 2일차 extinction 1.5h + reinstatement 1.5h). Probe 위치는 조직학으로 확인.
+- **Microdialysis**: 행동 과제 중 **dorsal(medial) striatum** 세포외 도파민을 chromatographic-electrochemical 분석으로 측정. 위 catheter와 probe를 함께 이식, 3시간 세션 2일(1일차 maintenance, 2일차 extinction 1.5h + reinstatement 1.5h). Probe 위치는 조직학으로 확인(Fig. 6, Nissl 염색 — caudate/putamen 내, Acb 위쪽).
+
+#### Method 상세·표본 (2026-11-30 원문 재확인 보충)
+- **표본 수(원문 그림 legend 기준)**: 학습·용량반응 **N=16(수컷)**, extinction은 **박탈군 N=7 / 재급식군 N=7**, 청각 cue 실험 **Cue+/+ N=6, Cue+/− N=6**, microdialysis **N=6**. 계통·연령은 본문에 없음.
+- **훈련 조건**: 세션은 **매일 1시간**, **20시간 식이 박탈** 상태에서 수행. **처음 4세션(two-sipper 과제에서는 처음 3세션)** 동안에는 핥기를 유도하기 위해 **spout 구멍 뒤에 소량의 표준 chow**를 두고(priming), 이후 **냄새 없는 깨끗한 spout로 교체**해 6세션 추가. → 즉 "chow 제거"는 중간 조작이 아니라 **설계상 예정된 priming 종료**이며, 이 교체 시점이 Fig. 1A sigmoid 전이점(4세션)과 겹친다는 점을 해석에 반영해야 한다.
+- **PR에서 비교한 농도**: **7.5% vs 30%** emulsion 두 수준.
+- **재급식(devaluation) 조건**: **5일간 자유 급식**.
+- **Microdialysis 기저선**: 샘플 **1–5**(dry sipper 미제공 구간) 평균. 행동·도파민은 **6분 bin**으로 표기.
+- **Supplement 1 미포함**: 이 PDF는 NIH-PA author manuscript이며 피험동물·수술·칼로리 밀도 계산·장치·프로토콜 상세·통계 방법이 모두 **Supplement 1(본 PDF에 없음, PMC 웹 버전)** 로 넘겨져 있다. 따라서 **정확한 kcal/ml, 주입량·주입 속도, 펌프 작동 시간, probe 좌표, HPLC 조건은 이 원문에서 확인 불가** — 추후 PMC 보충자료로 보강할 항목.
 
 ### Result 1 — 학습은 핥기 수가 아니라 타이밍의 학습
 - 10회 학습 세션에 걸쳐 **자가주입 칼로리량이 점증**, sigmoid(Boltzmann) 적합이 매우 좋고(R²=0.99) **전이점은 4번째 세션**.
@@ -67,6 +76,16 @@ journal: "Biological Psychiatry 73(9):851–859 (2013). doi:10.1016/j.biopsych.2
 - **Reinstatement**: 도파민이 빠르게 회복해 maintenance 수준에 근접.
 - → 약물 자가투여(단, 그쪽은 주로 [[concept-nucleus-accumbens|nucleus accumbens]] 측정)에서 보고된 도파민 동역학을 **dorsal striatum에서 칼로리로 재현**.
 
+### 그림별 통계값 (2026-11-30 원문 재확인 보충)
+페이지에 서술만 있고 통계가 없던 부분을 원문 legend에서 그대로 채운다.
+- **Fig. 1C** 무효 핥기 감소: one-way RM-ANOVA, 세션 효과 **F(9,135)=9.0, P<0.001**. (1A·1B는 sigmoid 적합 R²만 제시되고 유의성 검정 없음 — R²=0.99 vs 0.36의 대비는 **모델 적합도 비교**일 뿐 통계적 검정이 아님에 유의.)
+- **Fig. 2A** 농도↓ → dry lick↑: **F(2,30)=45.9, P<0.0001**. **Fig. 2B** 총 자가주입 칼로리 불변: **F(2,30)=0.25, P=0.77**(= 보상이 완전했음을 음성 결과로 입증). **Fig. 2C** 6분 bin 시간경과: 농도 효과 **F(2,450)=1.3, P=0.26**, 시간 효과 **F(9,450)=53.4, P<0.001**, 농도×시간 **F(18,450)=0.4, P=0.98**.
+- **Fig. 3A** 박탈 상태 PR break point, dry > wet: two-way mixed ANOVA 투여경로 **F(1,16)=4.75, P=0.04**(**경계적 유의**), 농도 의존성 없음 **F(1,16)=1.0, P=0.32**. **Fig. 3B** 재급식: 급식상태 효과 **F(1,16)=18.5, P=0.001**(break point 감소). **Fig. 3C/D** 획득 보상 수로 분석 시: 박탈 경로 효과 **F(1,16)=10.5, P=0.005**, 재급식 급식상태 효과 **F(1,16)=65.0, P<0.001**.
+- **Fig. 3E** extinction: 박탈군 **F(6,36)=10.2, P<0.0001**(day2 vs day1 post-hoc **t(6)=5.6, P<0.01**), 재급식군 **F(6,36)=2.57, P=0.035**(**t(6)=2.9, P<0.05**) → "replete에서 효과가 작다"는 서술의 근거는 이 F·t 값의 차이다.
+- **Fig. 4A** 위치 반전: contingency×session **F(5,30)=4.0, P=0.006**. **Fig. 4D** 두 군 모두 활성 sipper 선호 획득: session **F(9,90)=4.7, P<0.001**, session×group **F(9,90)=0.63, P=0.76**(훈련 중 군간 차이 없음 = 공정한 출발점). **Fig. 4E** cue 재도입: session×group **F(3,30)=3.52, P=0.02**; Cue+/− 군 내 day3(무cue extinction 마지막) vs day4(cue 복귀) **paired t(5)=3.4, P=0.02**. **Fig. 4F** dry lick 패턴은 변화 없음: **F(3,30)=1.3, P=0.26**; 군 내 **t(5)=1.9, P=0.11** → **재발은 '선호의 방향'에서만 나타나고 반응 총량에서는 나타나지 않는다**(중요한 해석 제약).
+- **Fig. 5A** maintenance 도파민: two-way RM-ANOVA 위내 주입 효과 **F(1,5)=15.7, P=0.01**. **Fig. 5B** extinction: **주입 효과 자체는 비유의 F(1,5)=1.6, P=0.26**, 표본 시점 효과 **F(19,95)=9.4, P<0.001**, 주입×시점 **F(19,95)=9.4, P<0.001** → extinction의 도파민 하강은 **주효과가 아니라 시간 상호작용**으로 지지된다. reinstatement: **F(1,5)=49.7, P=0.001**.
+  > ⚠️ 정정(2026-11-30, 원문 재확인): 기존 서술 "extinction에서 ... 꾸준히 감소해 기저선 아래 ~90%까지"는 수치상 맞지만, **그 하강이 ANOVA 주효과로 유의한 것은 아니다**(P=0.26). 원문이 유의하다고 보고한 것은 **상호작용(시간에 따른 패턴 차이)** 이며, ~120%/~109%/~90%는 모두 **본문 서술상의 근사값**(검정 없는 기술통계)이다. N=6, F(1,5) — **자유도 5의 소표본**임을 함께 적어야 한다.
+
 ### Claim
 - Intragastric 지방 자가투여는 psychostimulant 자가투여의 행동·신경화학 특징을 "한계 내에서" 재현한다.
 - 핵심 주장: **고칼로리 음식의 중독 관련 신경행동 지표 발현에 구강 수용체 자극은 필수가 아니다.** 위장관·대사 신호가 그 자체로 충분할 수 있다.
@@ -79,6 +98,14 @@ journal: "Biological Psychiatry 73(9):851–859 (2013). doi:10.1016/j.biopsych.2
 - 위장관 자극이 midbrain 도파민 세포로 연결되는 **생리 경로를 규명하지 않았다**. 도파민 상승 개시가 비교적 빨라 **흡수 전(pre-absorptive) 기전·소화관 호르몬 매개** 가능성을 제기만 함.
 - 구강 지방 감지도 흡수와 무관하게 농도 의존적 도파민 방출을 유도하므로, gut 유래와 구강 유래 도파민의 직접 비교가 남은 과제.
 - 수컷 마우스만 사용.
+- 추가(2026-11-30 보충, 저자 서술): **동물 모델 → 인간 적용**에는 추가 행동 패러다임이 필요하다고 명시("appropriate use of additional behavioral paradigms is required"). 또한 **gut 지방 감지와 당(sugar) 감지 신호의 중첩 정도도 미규명**으로 남김.
+- 저자들의 **자기 제한 표현**: 결론은 "**within limits**(한계 내에서) psychostimulant 자가투여와 현저히 유사하다"이며, '음식 중독'을 단정하지 않는다.
+
+### 저자 주장 vs 데이터 (2026-11-30 추가)
+- **"위내 칼로리가 구강 전달보다 더 보상적"** 은 PR break point 비교(박탈 조건 **P=0.04**)에 근거한 **조건부·경계적** 결론이다. 저자도 "under the conditions of our experiments"로 한정하며, 구강 전달은 **소량 방울(small drops)** 이라 **전달량·칼로리가 위내 주입과 동등하게 맞춰졌다는 보장이 없다** → "구강 < 장"을 일반 명제로 확장하지 말 것.
+- **도파민 ↔ 행동의 방향**: 저자는 약물 문헌을 들어 **도파민 상승이 오히려 낮은 반응률에 대응**한다고 해석하며(세포외 농도가 충분하면 반응을 줄인다), "위내 자가주입의 타이밍을 도파민 변동으로 예측할 수 있는가"는 **검증하지 않은 미래 과제**로 제시한다. 즉 본 논문은 도파민과 반응 타이밍의 인과·예측 관계를 보이지 않았다.
+- **선행 연구와의 연결(저자 인용)**: 같은 lab의 선행 연구에서 **haloperidol 전처치가 위내 지방 자가주입에서 extinction 유사 반응 증가**를 만들었고, 이는 cocaine 자가투여의 haloperidol 효과와 평행하다 — 본 논문의 도파민 해석은 이 선행 약리 결과에 의존한다.
+- **설치류 vs 인간의 불일치를 저자도 인정**: 비만 **인간**에서는 dorsal striatum 도파민 수용체 감소가 보고되지만, 비만 **설치류**에서는 근거 다수가 **mesolimbic(ventral) 결핍**을 지지한다. dorsal 선택의 결정적 근거는 "dorsal 도파민 신호 하향만으로 cafeteria diet 과식이 생긴다"는 단일 선행 결과다. 저자는 **ventral이 덜 중요하다는 뜻이 아니며 두 구조가 협동한다**고 명시하고, nigrostriatal + mesolimbic을 모두 포함하는 회로를 최종 그림으로 제시한다.
 
 ## 사용자 lab과의 직접 연결
 - **NMPU framework** ([[kim-2024-unified-theoretical-framework-underlying-regulation]]): 구강 Pleasure를 0으로 만든 상태에서 Motivation(PR break point)·Utility(칼로리 보상 유지)만으로 중독 유사 행동이 성립 → 네 축의 분리 가능성을 보여주는 드문 실험 설계.

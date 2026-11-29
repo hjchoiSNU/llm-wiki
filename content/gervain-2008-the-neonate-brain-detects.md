@@ -78,3 +78,4 @@ ingested_by: claude-opus5.5
 - [[concept-fnirs]] — fNIRS hub. 본 논문은 short-separation·GLM 이전 세대의 블록 평균 분석이라 두피·전신 생리 혼입 제거가 없다는 점을 염두에 둘 것.
 - [[yucel-2021-best-practices-for-fnirs]] — 보고 체크리스트 관점에서, 이 논문의 장비 설정 변경(레이저 출력)·비보정 채널 검정은 현재 기준으로 보완이 필요한 항목.
 - [[concept-one-shot-learning]] — 짧은 노출로 표상이 바뀌는 학습. 본 논문의 블록 경과에 따른 ABB 반응 증가는 그 발달 초기 사례.
+- [[pena-2003-sounds-and-silence-an-optical]] — 같은 그룹(Peña·Mehler)의 선행 연구. 이 논문의 블록·가변 휴지·0.1 mmol·mm 아티팩트 기준·선형 기저선 골격의 원형이며, FW > BW 좌측 측두 우세(totalHb, n = 12)를 처음 보였다.

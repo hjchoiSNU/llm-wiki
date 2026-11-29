@@ -75,3 +75,4 @@ ingested_by: claude-opus5.5
 - [[vidal-rosas-2023-wearable-high-density-fnirs-and]] — §4.3–4.4가 전망한 SNIRF·BIDS 기반 공유·클라우드 재분석 흐름의 실례.
 - [[scholkmann-2022-systemic-physiology-augmented-functional]] — 이 데이터셋에 없는 전신 생리 동시 기록이 왜 필요한지의 근거.
 - [[concept-cue-reactivity]] — 자연 자극(영화) ISC 설계를 음식 영상 cue 연구로 옮길 때의 참조(위키 해석).
+- [[eggebrecht-2014-mapping-distributed-brain-function-and]] — 같은 WashU HD-DOT 장비 계열의 원 논문. HD-DOT/fMRI 쌍 자료를 XNAT에 먼저 공개.

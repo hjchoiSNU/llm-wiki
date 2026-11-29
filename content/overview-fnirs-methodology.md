@@ -2,7 +2,7 @@
 title: "fNIRS 특집 — 방법론 지도"
 type: overview
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-11-30
 aliases: [fNIRS 특집, fNIRS 방법론 지도, fNIRS methodology map]
 ingested_by: claude-opus5.5
 ---
@@ -34,7 +34,8 @@ fNIRS 신호에는 뇌 말고도 두피 혈류와 전신 생리가 섞인다. �
 - **6성분의 확장과 비선형성**: 혈관운동(vasomotion)과 측두근 활동도 성분에 들어간다. PaCO₂ 상승은 정상 혈역학 반응을 흉내 낸다. O₂Hb와 평균 동맥압의 관계는 강하게 비선형이다. 현대적 이해에서 cerebral autoregulation의 plateau는 좁고 개인차가 크다. 그래서 fNIRS와 함께 심박, 호흡수, 연속 혈압, PETCO₂, SpO₂, 피부전도를 재는 **SPA-fNIRS**를 권한다([[scholkmann-2022-systemic-physiology-augmented-functional]]).
 - **해부학적 출처**: 이마 fNIRS의 과제 유발 아티팩트는 두피 피하 정맥에서 왔고 **HbO에만** 나타났다. 원인은 교감신경성 혈관 수축으로 해석됐다. 표층 민감도는 피질의 10–20배로 추정되고, 이마 혈류에 영향을 주는 요인으로 **미각 자극**이 인용된다(Drummond 1997). 두피 아티팩트는 정맥 위치에 몰려 있어 "두피 신호는 머리 전체에 균질하다"는 가정이 깨질 수 있다([[kirilina-2012-the-physiological-origin-of]]).
 - **깊이와 해상도의 한계**: 침투 깊이 1.5–2 cm, 공간해상도 2–3 cm. HbO는 진폭·SNR이 높지만 생리 간섭에 더 오염되고, HbR은 검정력이 낮지만 전신 변화에 강하다([[pinti-2020-the-present-and-future-use]]).
-- **주파수 영역에서도 생리가 섞인다**: hyperscanning 뇌간 동기화 연구에서 찾은 주파수 대역 대부분이 심박(1–2 Hz), 호흡성 동성부정맥(0.12–0.45 Hz), Mayer wave(약 0.1 Hz) 대역과 겹쳤다([[zhou-2026-addressing-arbitrary-choices-of-frequency]]).
+- **주파수 영역에서도 생리가 섞인다**: hyperscanning 뇌간 동기화 연구에서 찾은 주파수 대역 대부분이 심박(1–2 Hz), 호흡성 동성부정맥(0.12–0.45 Hz), Mayer wave(약 0.1 Hz) 대역과 겹쳤다([[zhou-2026-addressing-arbitrary-choices-of-frequency]]). 다른 리뷰는 기준값을 과제 유발 성분 약 0.025 Hz, Mayer wave 약 0.09 Hz, 호흡 약 0.25 Hz, 심박 약 1.3 Hz로 들고, 블록 반복 빈도가 이 성분과 겹치지 않게 설계하라고 권한다([[hakim-2023-quantification-of-inter-brain-coupling]]).
+- **fMRI 대비 개인 수준 위양성**: 머리 전체 102채널 fNIRS를 같은 날 fMRI와 개인 단위로 겹쳐 보자, fNIRS 활성 voxel 중 fMRI와 겹친 비율(PPV)은 운동 과제 평균 41.5%였다. 저자들은 나머지를 과제 연동 두피 혈류·움직임 같은 비피질 신호로 해석하고 short-separation 채널을 권한다(이 연구에는 없음)([[zinos-2024-spatial-correspondence-of-cortical-activity]]).
 
 ### 2. 장비와 밀도
 - **측정 방식(CW·FD·TD)**: 용어집은 CW·FD·TD-NIRS를 모두 포괄한다([[stute-2025-the-fnirs-glossary-project-a]]). 국제표준 IEC 80601-2-71은 CW 장비 성능 시험을 다룬다([[kawaguchi-2025-phantom-for-standardization-in-functional]]). 위키의 실제 사례는 다음과 같다.
@@ -49,6 +50,7 @@ fNIRS 신호에는 뇌 말고도 두피 혈류와 전신 생리가 섞인다. �
   - **가정용 자가 착용 헤드밴드**: 광원 5·검출기 12, 28 mm 채널 17개와 9 mm short channel 8개, 전전두만 덮는다. HD는 아니다([[rahimpour-jounghani-2025-wearable-fnirs-platform-for]]).
 - **phantom 표준화**: IEC 표준 phantom의 첫 공개 구현은 총 광손실 약 40 dB, 조리개 전환 시 변화 3.54–3.58 dB였다. 장비 6대가 모두 신호 크기 시험(차이 <5%)을 통과했다. 그런데 같은 감쇠 변화에서도 파장 조합과 흡수 스펙트럼 선택에 따라 결과가 크게 달랐고, 한 장비는 ΔHHb와 ΔO₂Hb의 크기 순서가 뒤집혔다. 그래서 장비 간 HbO/HbR 절대값은 직접 비교하지 않는다([[kawaguchi-2025-phantom-for-standardization-in-functional]]). 같은 연구실 안에서도 레이저 출력 변경(0.30–0.35 → 0.75 mW) 하나로 두 실험을 비교할 수 없게 된 사례가 있다([[gervain-2008-the-neonate-brain-detects]]).
 - **머리카락·피부**:
+  - 115명 체계 검증: 머리색·형태·굵기와 피부 색소가 신호·SCI를 낮췄고(p < 0.001), 짙은 피부에서는 850 nm 쪽이 유리했다. 꼼꼼히 착용하면 SCI가 6–21% 올랐다([[yucel-2025-quantifying-the-impact-of-hair]], 2026-11-30 추가).
   - 어두운 피부색·머리색이 불량 채널 증가와 연관됐다. 다만 사후 비교는 p = .082·.084로 경계 수준이었다([[kelly-2026-evaluating-the-reliability-of-functional]]).
   - 머리숱이 많아 모든 채널 SNR이 나쁜 참가자 3명을 제외했다([[brigadoi-2014-motion-artifacts-in-functional]]).
   - 머리카락 상태에 따라 모든 채널을 좋게 만들 수는 없었다([[obrien-2024-ninjanirs-an-open-hardware]]).
@@ -81,10 +83,11 @@ fNIRS 신호에는 뇌 말고도 두피 혈류와 전신 생리가 섞인다. �
 - **FRESH (many-analyst)**: 102명이 참여해 38개 고유 분석을 제출했다(데이터셋별로는 35개). 어떤 두 팀도 같은 파이프라인을 쓰지 않았다. 집단 수준 가설은 7개 중 5개에서 팀 80% 이상이 일치했지만, 개인 수준은 일치도가 낮았다. 변동의 주원인은 저품질 데이터 처리, HRF 모델링(GLM vs block averaging), 통계 공간(채널 vs ROI)과 다중비교 보정이었고, 참여 팀의 52%는 다중비교 보정을 하지 않았다. 저자들은 일치가 곧 정확도는 아니라고 경고한다([[yucel-2025-fnirs-reproducibility-varies-with]]). 결과가 잘 맞은 팀일수록 GLM(92.3% vs 78.3%)과 SS 회귀(77.0% vs 69.5%)를 더 많이 썼다([[von-luehmann-2020-using-the-general-linear]]).
 - **파이프라인 최적화 (Ward)**: 파이프라인 설계를 혼합 이산–연속 공간의 full model selection으로 정식화했다. gradient를 섞은 PSO가 합성 데이터에서 20회 중 19회 수렴했고, 그래프 가지치기로 탐색 공간을 1957 노드에서 686 노드로 줄였다. 비용 함수는 "가설과 추론된 활성의 불일치"이고, 활성은 block 평균 HbO만으로 판정한다(임계 t = 50). 위키 해석으로는 가설을 확인하도록 파이프라인을 고르는 순환 구조다. 독립 localizer나 별도 데이터로 파이프라인을 정해 고정한 뒤에만 써야 한다([[ward-2026-full-model-optimisation-of-the]]).
 - **재검사 신뢰도 (Kelly)**: 젊은 성인 73명 중 26명을 2–4주 간격으로 재검사했다. 조건 간 대비의 재검사 ICC는 0.13, 과제 vs 기저선은 0.18이었다. 반면 집단 ROI 공간 패턴은 r = .87, 기능 연결성은 개인 r ≈ .70–.74, 집단 r = .97로 안정적이었다. 다만 저자들이 인용한 경고처럼 안정적인 전신·두피 생리가 연결성 신뢰도를 부풀릴 수 있다. 블록 9개(약 7–8분) 이후 이득이 줄었다([[kelly-2026-evaluating-the-reliability-of-functional]]).
+- **fMRI 대비 공간 타당도 (Zinos)**: 성인 18명(시각 과제 9명), 머리 전체 102채널 + 개인 MRI Monte Carlo forward model + LORETA로 재구성해 같은 날 3T fMRI와 voxel 단위로 비교했다. 집단 수준 TPR 평균 53%(29–68%)·PPV 51%·DSC 0.37–0.60, 개인 수준 TPR 운동 47.25%·시각 51%, PPV 운동 41.5%, DSC 0.03–0.66이었다. HbO와 HbR 간 fMRI 대응 우열은 없었다. 다만 fNIRS 반응이 강한 사람만 사전 선별했고, 진폭 임계값을 fMRI와의 DSC가 최대가 되도록 골라 수치는 낙관적 상한에 가깝다(위키 해석)([[zinos-2024-spatial-correspondence-of-cortical-activity]]).
 - **dense sampling**: 가정 자가 측정을 10세션 반복하자 개인 연결성 신뢰도가 0.25에서 최대 0.92로 올랐다. 첫 세션 집단 평균에서는 유의 채널이 없었다([[rahimpour-jounghani-2025-wearable-fnirs-platform-for]]).
 - **영아 메타분석 (Gemignani)**: 영아 fNIRS 23개 연구(487명, 4개 lab)에서 연구·lab은 효과크기를 조절하지 않았다. 효과크기는 조건 vs 기저선 0.271(95% CI 0.144–0.398), 조건 간 차이(R vs N) 0.08(비유의)이었다. 원시 농도 대신 개인별 효과크기를 종속변수로 쓰는 방식이다. 다만 분석 대상이 사실상 한 연구 계보와 한 패러다임이다([[gemignani-2023-reproducibility-of-infant-fnirs]]).
 - **보고 지침 (Yücel 2021)**: Society for fNIRS의 best practice 지침이다. 성인에서 long-separation만 쓰고 생리 처리를 하지 않은 결과는 권하지 않는다. HbO·HbR을 모두 보고하고, 다중비교를 보정하고, 효과크기와 신뢰구간을 쓰고, 분류기를 쓸 때는 GLM과 채널 선택까지 교차검증 안에 넣으라고 권한다. 조건 순서와 ISI는 pseudo-randomize한다([[yucel-2021-best-practices-for-fnirs]]).
-- **기타 통계 도구**: AnalyzIR는 시행별 변수를 parametric regressor로, 인구통계를 mixed-effects 공식으로 넣을 수 있다. 채널별 검정력(MDC)과 ROC 기반 파이프라인 비교도 제공한다([[santosa-2018-the-nirs-brain-analyzir]]). hyperscanning에서는 long 채널 IBC에서 short 채널 IBC를 빼 주파수 대역을 정하자는 제안이 있다. 쌍 32개 이상, 채널 배제율 5–7%에서 결과가 안정적이었다([[zhou-2026-addressing-arbitrary-choices-of-frequency]]).
+- **기타 통계 도구**: AnalyzIR는 시행별 변수를 parametric regressor로, 인구통계를 mixed-effects 공식으로 넣을 수 있다. 채널별 검정력(MDC)과 ROC 기반 파이프라인 비교도 제공한다([[santosa-2018-the-nirs-brain-analyzir]]). hyperscanning에서는 long 채널 IBC에서 short 채널 IBC를 빼 주파수 대역을 정하자는 제안이 있다. 쌍 32개 이상, 채널 배제율 5–7%에서 결과가 안정적이었다([[zhou-2026-addressing-arbitrary-choices-of-frequency]]). hyperscanning 215편 리뷰는 IBC 계산법 27종을 정리하고, fNIRS 119편 중 89편(본문 표기 91편)이 WTC를 썼으며 107편의 분석 대역이 평균 0.067–0.381 Hz로 제각각이었다고 보고했다. 육안이나 과제 vs 휴식 검정으로 대역을 고르는 것은 double-dipping이라며 독립 출처·사전 등록을 권하고, 행동(시선·동작)·생리 자료를 cross-brain GLM 같은 다변량 모형에 넣으라고 권한다([[hakim-2023-quantification-of-inter-brain-coupling]]).
 - **BCI 정확도의 해석**: 2004–2014년 fNIRS-BCI의 분류 정확도(약 62–97%)는 대부분 SS·전신 생리 회귀 없이 얻은 값이다([[naseer-2015-fnirs-based-brain-computer-interfaces]]). 높은 분류 정확도가 전신 생리에서 왔을 수 있다([[von-luehmann-2020-using-the-general-linear]], [[concept-joint-brain-behaviour-modelling]]).
 
 ### 6. 표준과 공유
@@ -105,6 +108,7 @@ fNIRS 신호에는 뇌 말고도 두피 혈류와 전신 생리가 섞인다. �
 
 ### 7. 대상 집단과 응용
 - **영아·발달**
+  - 신생아 언어 optical topography의 출발점: 생후 2–5일 수면 신생아 12명 × 24채널(ETG-100)에서 정방향 말이 역방향 말·무음보다 좌반구 측두 totalHb를 더 올렸다(FW > BW F(1,11) = 8.73, P = 0.013). totalHb만, 채널별 비보정 검정이다([[pena-2003-sounds-and-silence-an-optical]]).
   - 생후 1–6일 신생아 22명이 반복 구조(ABB)에 더 큰 oxyHb 반응을 보였다. 고전적인 설계다([[gervain-2008-the-neonate-brain-detects]]).
   - 출생 후 몇 시간 안의 모음 학습: peak latency가 먼저 변하고 진폭은 수면 후에 변했다([[wu-2022-rapid-learning-of-a]]).
   - 태내 외국어 노출이 출생 시 좌측 측두 반응을 바꿨다. 다만 비유의 결과를 유사성으로 해석했다는 문제가 있다([[rene-2025-prenatal-linguistic-exposure-shapes]]).
@@ -119,7 +123,7 @@ fNIRS 신호에는 뇌 말고도 두피 혈류와 전신 생리가 섞인다. �
   - VHD-DOT 자연 자극 디코딩([[fogarty-2025-functional-brain-mapping-using]]).
 - **인공와우**: 인공와우 1개월 뒤의 network switching rate가 낮을수록 12개월 뒤 말소리 이해가 좋았다(CI 29명). 상관의 크기는 보고되지 않았다([[esmaelpoor-2025-dynamic-functional-connectivity-following-cochlear]]).
 - **rTMS 표적화**: 개인 fNIRS 활성 정점에 neuronavigated rTMS를 준 이중맹검 RCT(완료 27명)에서 BNT가 활성군 +4.64점, sham군 +0.69점이었다. 대조군이 같은 표적의 sham이라, "fNIRS 유도 표적이 표준 표적보다 낫다"는 검증하지 않았다([[li-2026-fnirs-guided-neuronavigated-rtms-augments]], [[concept-transcranial-electrical-stimulation]]).
-- **hyperscanning**: 주파수 대역 선택이 임의적이었다는 리뷰와 그 대안([[zhou-2026-addressing-arbitrary-choices-of-frequency]]), 사회신경과학 응용 전망([[pinti-2020-the-present-and-future-use]]), AnalyzIR의 hyperscanning 지원([[santosa-2018-the-nirs-brain-analyzir]]).
+- **hyperscanning**: 대면 대화 고전 — 10쌍, 좌반구 23채널, HbO만, WTC 0.01–0.1 Hz에서 마주 보고 대화할 때만 좌측 IFC 동기화가 휴식보다 증가했다. 단 대화 vs 독백 직접 대비는 유의하지 않았다(p = 0.156)([[jiang-2012-neural-synchronization-during-face-to-face]]). IBC 계산법 27종 리뷰([[hakim-2023-quantification-of-inter-brain-coupling]]), 주파수 대역 선택이 임의적이었다는 리뷰와 그 대안([[zhou-2026-addressing-arbitrary-choices-of-frequency]]), 사회신경과학 응용 전망([[pinti-2020-the-present-and-future-use]]), AnalyzIR의 hyperscanning 지원([[santosa-2018-the-nirs-brain-analyzir]]).
 - **자연 상황·가정·dense sampling**
   - 자연 상황에서 사건 시점을 모를 때 fNIRS 데이터로 onset을 찾는 AIDE 방법이 있다([[pinti-2020-the-present-and-future-use]]).
   - 가정 자가 착용과 클라우드 업로드로 3주에 10세션을 측정했다. 개발자 2명은 Walnot, Inc.에 이해관계가 있다([[rahimpour-jounghani-2025-wearable-fnirs-platform-for]]).
@@ -135,9 +139,13 @@ fNIRS 신호에는 뇌 말고도 두피 혈류와 전신 생리가 섞인다. �
 | FRESH 팀 수 | 38개 팀(102명)([[yucel-2025-fnirs-reproducibility-varies-with]]) | 35개 국제 팀([[middell-2026-cedalion-tutorial-a-python-based]]) | FRESH 페이지는 "38개 고유 분석 제출, 데이터셋별 35개"로 적는다. Cedalion의 35는 데이터셋별 수로 보인다(위키 해석). |
 | 움직임 보정 | 보정을 일상적으로 적용하라: spline·wavelet([[cooper-2012-a-systematic-comparison-of]], [[brigadoi-2014-motion-artifacts-in-functional]]) | 보정·필터 없이 robust 통계로 분석하라([[santosa-2018-the-nirs-brain-analyzir]]); WTC는 필터 없이 분석([[zhou-2026-addressing-arbitrary-choices-of-frequency]]) | 앞쪽은 HRF 복원 정확도를, 뒤쪽은 위양성 통제를 목표로 한 결론이다. Brigadoi의 "항상 보정이 낫다"는 본문 결과에 비해 과장에 가깝다(위키 해석). |
 | HbO만 vs 둘 다 | HbO·HbR 둘 다 보고([[yucel-2021-best-practices-for-fnirs]], [[tachtsidis-2016-false-positives-and-false]]) | HbO만 분석: [[ward-2026-full-model-optimisation-of-the]], [[cooper-2012-a-systematic-comparison-of]], [[guglielmini-2026-dl-qc-fnirs-a-deep-learning]], [[zhou-2026-addressing-arbitrary-choices-of-frequency]], [[yu-2025-neural-processing-of-childrens-theory]] | 과제 유발 두피 아티팩트는 HbO에 몰린다([[kirilina-2012-the-physiological-origin-of]]). 그래서 HbO만 쓴 결과일수록 혼입 위험이 크다(위키 해석). |
-| 침투 깊이 | 1.5–2 cm([[pinti-2020-the-present-and-future-use]]) | "약 3–4 cm"(Kelly 2026 서론, [[kelly-2026-evaluating-the-reliability-of-functional]] 페이지 메모) | 용어집의 "깊이 ≈ SD 거리의 절반"은 시각화 관례다. 확산 근사상 실제 깊이는 그보다 상당히 작다([[stute-2025-the-fnirs-glossary-project-a]], [[tachtsidis-2016-false-positives-and-false]]). |
+| 침투 깊이 | 1.5–2 cm([[pinti-2020-the-present-and-future-use]]); 두피에서 약 1.5 cm([[hakim-2023-quantification-of-inter-brain-coupling]]) | "약 3–4 cm"(Kelly 2026 서론, [[kelly-2026-evaluating-the-reliability-of-functional]] 페이지 메모); 두피 아래 2–3 cm, 3 cm보다 깊은 곳은 못 잰다([[pena-2003-sounds-and-silence-an-optical]], 신생아) | 용어집의 "깊이 ≈ SD 거리의 절반"은 시각화 관례다. 확산 근사상 실제 깊이는 그보다 상당히 작다([[stute-2025-the-fnirs-glossary-project-a]], [[tachtsidis-2016-false-positives-and-false]]). |
 | tCCA의 이득과 대가 | 단일시행 HRF 복원 크게 개선 | 위양성률 14% vs SS 단독 4%([[von-luehmann-2020-improved-physiological-noise-regression]]) | 같은 논문 안의 trade-off다. |
 | hyperscanning 대역의 해석 | long > short이면 뇌 기원이라는 방법 전제 | 찾은 대역을 저자들이 심박·호흡·Mayer wave로 설명([[zhou-2026-addressing-arbitrary-choices-of-frequency]]) | 논문 내부 모순이다. |
+| hyperscanning 대역 선택의 처방 | 독립 출처·사전 등록으로 정하라; 데이터로 고르면 double-dipping([[hakim-2023-quantification-of-inter-brain-coupling]]) | 같은 데이터의 long − short IBC 차이로 FOI를 정하라([[zhou-2026-addressing-arbitrary-choices-of-frequency]]); 0.01–0.1 Hz 고정([[jiang-2012-neural-synchronization-during-face-to-face]]) | Zhou 방법도 데이터 기반 선택이라 Hakim 기준으로는 순환 위험이 남는다. Jiang의 고정 대역은 순환은 아니지만 상한이 Mayer wave 경계에 걸친다(위키 해석). |
+| HbO vs HbR의 fMRI 대응 | 과제 유발 두피 아티팩트는 HbO에 몰린다([[kirilina-2012-the-physiological-origin-of]]) | fMRI 대응에서 HbO·HbR 우열 없음, 집단 왼손 과제는 HbR TPR 0.29로 최저([[zinos-2024-spatial-correspondence-of-cortical-activity]]) | Zinos는 PCA로 두피 성분을 먼저 뺐다. 혼입 위험과 fMRI 대응은 다른 질문이다(위키 해석). |
+| 개인 수준 신뢰성 | 재검사 ICC 0.13, 집단 ROI 공간 패턴 r = .87([[kelly-2026-evaluating-the-reliability-of-functional]]) | fMRI 대비 개인 DSC 0.03–0.66([[zinos-2024-spatial-correspondence-of-cortical-activity]]) | 시간 안정성과 공간 타당도라는 다른 축이다. 결론 방향(개인은 불안정)은 같다. |
+| 신생아 좌반구 우세의 기원 | 출생 시 갖춰진 좌반구 말소리 우세([[pena-2003-sounds-and-silence-an-optical]]) | 태내 언어 노출이 출생 시 좌측 측두 반응을 바꾼다([[rene-2025-prenatal-linguistic-exposure-shapes]]) | Peña의 모국어 FW > BW는 생득 구조와 태내 학습을 구분하지 못한다. |
 | 허브 페이지의 신선도 | [[concept-fnirs]]는 Tachtsidis 2016·Brigadoi 2014를 "미수록"으로 적음 | 두 페이지는 현재 위키에 있다 | 허브 갱신이 필요하다. |
 
 ### 9. 섭식·DTx fNIRS 연구 설계 권고 (위키 종합 — 위키의 해석)
@@ -152,7 +160,9 @@ fNIRS 신호에는 뇌 말고도 두피 혈류와 전신 생리가 섞인다. �
 8. **검정력**: 영아에서 조건 간 대비의 효과크기는 d ≈ 0.04–0.19로 작았다. 아동 음식 cue 연구에서 조건 간 대비를 1차 결과로 잡으면 큰 표본이 필요하다([[gemignani-2023-reproducibility-of-infant-fnirs]]).
 9. **장비·종단 설계**: 장비, 파장, 흡수 스펙트럼, 출력을 고정하고 보고한다([[kawaguchi-2025-phantom-for-standardization-in-functional]], [[gervain-2008-the-neonate-brain-detects]]).
 10. **디코딩**: 음식 vs 비음식 범주 디코딩에는 HD 이상 배열이 유리하다([[markow-2025-ultra-high-density-imaging]], [[fogarty-2025-functional-brain-mapping-using]]). 전처리는 교차검증 fold 안에 둔다([[von-luehmann-2020-using-the-general-linear]]).
-11. **함께 먹는 상황**: 공동 식사나 부모–아이 급식의 뇌간 동기화는 몸의 동기화일 수 있다. short 채널을 반드시 넣고, 찾은 주파수 대역이 심박·호흡 대역과 겹치는지 확인한다([[zhou-2026-addressing-arbitrary-choices-of-frequency]]).
+11. **함께 먹는 상황**: 공동 식사나 부모–아이 급식의 뇌간 동기화는 몸의 동기화일 수 있다. short 채널을 반드시 넣고, 찾은 주파수 대역이 심박·호흡 대역과 겹치는지 확인한다([[zhou-2026-addressing-arbitrary-choices-of-frequency]]). 설계 틀은 마주 봄 vs 등 맞댐 × 대화 vs 독백의 2 × 2와 무작위 재짝짓기 대조를 응용할 수 있다(예: 함께 식사 vs 칸막이 식사 vs 혼자 식사)([[jiang-2012-neural-synchronization-during-face-to-face]]). 대역과 IBC 지표는 사전 등록하고, 한입·씹기·시선 시점을 영상·동작 추적으로 기록해 cross-brain GLM에 행동 regressor로 넣는다([[hakim-2023-quantification-of-inter-brain-coupling]]). 조건 간 직접 대비를 검정한다(휴식 대비 유의/비유의 비교로 갈음하지 않는다).
+15. **개인 지도 해석**: 개인별 음식 cue "활성 지도"는 fMRI 기준 PPV 약 40% 수준일 수 있다. 개인 판정이 목표라면 optode 3D 디지타이징, 개인 MRI 기반 forward model, short channel을 갖춘다([[zinos-2024-spatial-correspondence-of-cortical-activity]]).
+16. **대조 조건 구조**: 저수준 물리 특성은 맞추고 의미 구조만 없앤 대조(역방향 말 ↔ scrambled 음식 사진)와, 무음 블록에도 가짜 자극 표지를 보내 같은 시간창으로 분석하는 무자극 조건을 함께 둔다([[pena-2003-sounds-and-silence-an-optical]]; 섭식 응용은 위키 해석).
 12. **데이터 저장**: NIRS-BIDS/SNIRF로 저장한다. 별도 장비로 잰 생리 신호는 BIDS physio로 둔다. BMI·공복 시간은 `participants.tsv`에 넣을 수 있다(원문은 나이만 예시로 든다 — [[luke-2025-nirs-bids-brain-imaging-data]]).
 13. **측정 범위의 한계**: 시상하부·선조체·섬엽 깊은 부분은 측정할 수 없다. fNIRS의 목표 영역은 전전두([[concept-prefrontal-cortex-feeding]], [[concept-orbitofrontal-cortex]])와 측두 같은 피질이다([[fogarty-2025-functional-brain-mapping-using]]).
 14. **학습 기반 개입**: 같은 개체에서 전후를 재고 active control을 두는 설계로 학습 효과를 분리할 수 있다([[wu-2022-rapid-learning-of-a]]). 태내 노출 → 신생아 반응 설계 틀은 [[rene-2025-prenatal-linguistic-exposure-shapes]]에 있다(맛 학습 응용은 위키 해석 — [[concept-flavor-nutrient-conditioning]], [[concept-maternal-programming-hypothalamus]]).
@@ -174,8 +184,9 @@ fNIRS 신호에는 뇌 말고도 두피 혈류와 전신 생리가 섞인다. �
 - 신호·혼입: [[tachtsidis-2016-false-positives-and-false]], [[kirilina-2012-the-physiological-origin-of]], [[scholkmann-2022-systemic-physiology-augmented-functional]], [[pinti-2020-the-present-and-future-use]].
 - 장비: [[vidal-rosas-2023-wearable-high-density-fnirs-and]], [[obrien-2024-ninjanirs-an-open-hardware]], [[fogarty-2025-functional-brain-mapping-using]], [[markow-2025-ultra-high-density-imaging]], [[collins-jones-2024-whole-head-high-density-diffuse-optical]], [[rahimpour-jounghani-2025-wearable-fnirs-platform-for]], [[kawaguchi-2025-phantom-for-standardization-in-functional]].
 - 품질·움직임: [[gerloff-2024-nireject-toward-automated-bad]], [[guglielmini-2026-dl-qc-fnirs-a-deep-learning]], [[cooper-2012-a-systematic-comparison-of]], [[brigadoi-2014-motion-artifacts-in-functional]].
-- 처리·통계: [[von-luehmann-2020-using-the-general-linear]], [[von-luehmann-2020-improved-physiological-noise-regression]], [[santosa-2018-the-nirs-brain-analyzir]], [[ward-2026-full-model-optimisation-of-the]], [[yucel-2025-fnirs-reproducibility-varies-with]], [[kelly-2026-evaluating-the-reliability-of-functional]], [[zhou-2026-addressing-arbitrary-choices-of-frequency]].
+- 처리·통계: [[von-luehmann-2020-using-the-general-linear]], [[von-luehmann-2020-improved-physiological-noise-regression]], [[santosa-2018-the-nirs-brain-analyzir]], [[ward-2026-full-model-optimisation-of-the]], [[yucel-2025-fnirs-reproducibility-varies-with]], [[kelly-2026-evaluating-the-reliability-of-functional]], [[zhou-2026-addressing-arbitrary-choices-of-frequency]], [[zinos-2024-spatial-correspondence-of-cortical-activity]].
+- hyperscanning: [[jiang-2012-neural-synchronization-during-face-to-face]], [[hakim-2023-quantification-of-inter-brain-coupling]], [[zhou-2026-addressing-arbitrary-choices-of-frequency]].
 - 표준·공유: [[yucel-2021-best-practices-for-fnirs]], [[stute-2025-the-fnirs-glossary-project-a]], [[luke-2025-nirs-bids-brain-imaging-data]], [[middell-2026-cedalion-tutorial-a-python-based]], [[sherafati-2025-a-high-density-diffuse-optical]].
-- 영아·발달: [[gervain-2008-the-neonate-brain-detects]], [[gervain-2023-using-functional-near-infrared-spectroscopy]], [[gemignani-2023-reproducibility-of-infant-fnirs]], [[rene-2025-prenatal-linguistic-exposure-shapes]], [[greenhalgh-2026-cross-paradigm-fnirs-brain-activity]], [[wu-2022-rapid-learning-of-a]], [[yu-2025-neural-processing-of-childrens-theory]].
+- 영아·발달: [[pena-2003-sounds-and-silence-an-optical]], [[gervain-2008-the-neonate-brain-detects]], [[gervain-2023-using-functional-near-infrared-spectroscopy]], [[gemignani-2023-reproducibility-of-infant-fnirs]], [[rene-2025-prenatal-linguistic-exposure-shapes]], [[greenhalgh-2026-cross-paradigm-fnirs-brain-activity]], [[wu-2022-rapid-learning-of-a]], [[yu-2025-neural-processing-of-childrens-theory]].
 - 응용: [[naseer-2015-fnirs-based-brain-computer-interfaces]], [[esmaelpoor-2025-dynamic-functional-connectivity-following-cochlear]], [[li-2026-fnirs-guided-neuronavigated-rtms-augments]], [[jo-2026-non-invasive-high-precision-and]].
 - 섭식·DTx 연결: [[concept-digital-therapeutics]], [[concept-cue-reactivity]], [[concept-interoception]], [[concept-transcranial-electrical-stimulation]], [[concept-vagus-nerve-stimulation]], [[concept-joint-brain-behaviour-modelling]], [[concept-prefrontal-cortex-feeding]], [[concept-orbitofrontal-cortex]], [[concept-food-insecurity]], [[concept-flavor-nutrient-conditioning]], [[concept-maternal-programming-hypothalamus]].

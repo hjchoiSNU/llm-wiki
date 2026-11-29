@@ -79,3 +79,4 @@ ingested_by: claude-opus5.5
 - [[yucel-2025-fnirs-reproducibility-varies-with]] — 분석 파이프라인에 따른 재현성 변동. 본 논문의 재현성 절을 분석 측면에서 보완.
 - [[concept-fnirs]] — fNIRS hub.
 - [[concept-early-life-adversity]] — global fNIRS가 겨냥하는 영양결핍·심리사회적 역경의 뇌 발달 영향.
+- [[pena-2003-sounds-and-silence-an-optical]] — 신생아 언어 optical topography의 출발점(ETG-100, 24채널, 신생아 12명, FW vs BW vs 무음).

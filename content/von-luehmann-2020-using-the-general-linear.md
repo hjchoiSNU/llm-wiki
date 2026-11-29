@@ -78,3 +78,5 @@ GLM의 설계행렬 **G**는 세 묶음으로 구성된다.
 - [[obrien-2024-ninjanirs-an-open-hardware]] — 오픈 하드웨어 착용형 전두피 HD-fNIRS(ninjaNIRS), GLM + Gaussian 기저 + SS 회귀 시연.
 - [[middell-2026-cedalion-tutorial-a-python-based]] — Python fNIRS/DOT 분석 프레임워크 Cedalion(GLM·SS·tCCA·DOT 재구성·ML).
 - [[naseer-2015-fnirs-based-brain-computer-interfaces]] — 2004–2014 fNIRS-BCI 리뷰: band-pass + HbO 평균·기울기 + LDA가 주류였던 관행.
+- [[gagnon-2011-improved-recovery-of-the]] — SS 회귀와 HRF(Gaussian 기저 SD·간격 0.5 s)를 동시에 추정하는 방식의 원형. 두 단계(SS 먼저 빼기) 방식은 HRF를 과소추정.
+- [[yucel-2015-short-separation-regression-improves]] — 같은 lab. 실제 통증·finger tapping 과제에서 SS 회귀 유무가 HbO 부호(비활성 → 활성)와 국소화를 바꾼 근거.

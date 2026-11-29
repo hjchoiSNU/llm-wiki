@@ -77,3 +77,5 @@ ingested_by: claude-opus5.5
 - [[yucel-2021-best-practices-for-fnirs]] — 움직임 탐지 임계값·보정 변수·남은 시행 수 보고를 요구하는 보고 지침.
 - [[von-luehmann-2020-using-the-general-linear]] — 이 논문이 전망한 short-separation 기반 보정을 GLM 안에 넣은 후속 방법(같은 Boas lab).
 - [[gerloff-2024-nireject-toward-automated-bad]] — 보정이 불가능할 만큼 나쁜 채널을 미리 거르는 단계(bad channel 탐지).
+- [[barker-2013-autoregressive-model-based-algorithm]] — 이 논문의 spline 변수를 그대로 가져와 비교. 실제 아동 자료에서 검출(ROC)·type I 기준으로는 spline·wavelet 전처리가 OLS 대비 이득이 없고 AR-IRLS만 유의하게 나았다 ⚠️(지표가 HRF 복원이 아니라 검출).
+- [[gagnon-2011-improved-recovery-of-the]] — 같은 lab의 "resting 자료 + 합성 HRF" 검증 설계를 SS 회귀(Kalman filter 상태공간)에 적용한 선행 논문.

@@ -156,3 +156,4 @@ Sørensen 유사도가 높은 팀 vs 나머지:
 - [[sherafati-2025-a-high-density-diffuse-optical]] — 공개 [[concept-diffuse-optical-tomography|HD-DOT]] 자연 시청 데이터셋(58명). 데이터 품질(pulse SNR)에 따라 ISC 결과가 달라짐.
 - [[rahimpour-jounghani-2025-wearable-fnirs-platform-for]] — 가정 자가 착용 fNIRS + 클라우드 dense sampling: 다세션으로 개인 신뢰도 0.25 → 0.92.
 - [[kelly-2026-evaluating-the-reliability-of-functional]] — fNIRS 재검사 신뢰도: 개인 활성 ICC 0.13–0.18로 낮고 연결성은 안정. 차이 점수 바이오마커 경고.
+- [[wagner-2025-reproducibility-of-fnirs-within]] — 팀 간이 아닌 **개인 내 다세션** 재현성. optode 정합 후 source 공간이 채널보다 재현적이라는 결과가 이 연구의 정합·ROI 권고를 뒷받침.

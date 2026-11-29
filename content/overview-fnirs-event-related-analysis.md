@@ -2,7 +2,7 @@
 title: fNIRS event 이후 반응 분석 방법 — 전처리부터 통계까지
 type: overview
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-11-30
 ingested_by: claude-opus5.5
 ---
 
@@ -61,6 +61,7 @@ ingested_by: claude-opus5.5
 ### 2. 측정 준비
 - **SS 채널**: 성인 약 8 mm, 목표 영역마다, 여러 개 둔다. 거리 기준은 문헌마다 조금 다르다([[overview-fnirs-hrf-analysis]] §4 표). 이마 두피 아티팩트는 정맥 위치에 몰리므로 SS를 정맥 근처에 두는 것을 고려한다([[kirilina-2012-the-physiological-origin-of]]).
 - **정합**: optode 위치를 실험 전에 등록하고 해부 정합 후 ROI로 옮기면 채널 수준 공간 변동이 준다([[yucel-2025-fnirs-reproducibility-varies-with]]). 방법으로는 전자기 추적(FRESH 운동 자료), photogrammetry([[middell-2026-cedalion-tutorial-a-python-based]]), 스마트폰 깊이 카메라([[collins-jones-2024-whole-head-high-density-diffuse-optical]])가 있다.
+- **반복 세션이면 세션마다 정합**: 같은 사람 10–11 세션에서 캡 위치는 세션 중심 대비 회전 1.25–4.15°, 호 길이 2–9 mm 흔들렸다. 시각 과제에서 optode가 1 cm 이동할 때마다 유의 영역 Dice가 HbO 0.22, HbR 0.16 줄었다. 세션별 Polhemus 위치로 source 공간에 옮기면 채널 분석보다 재현성이 높았고(PVA 84–88% vs 78%), **정합만 하면 기본(Colin) head model도 개인 MRI만큼** 재현적이었다(102채널 배치)([[wagner-2025-reproducibility-of-fnirs-within]]).
 - **머리카락·피부**: 신호 품질은 머리카락 색·굵기·밀도에 좌우된다([[yucel-2021-best-practices-for-fnirs]]). 피부색과 머리색이 불량 채널 수를 예측했다(사후 비교 일부는 경계 수준)([[kelly-2026-evaluating-the-reliability-of-functional]]). 상두정부는 두개골이 두꺼워 측정이 어렵다(같은 논문).
 - **현장 피드백**: HD 장비에서 실시간 신호 품질 지도로 머리카락을 정리하는 데 5–20분이 걸렸다. 그래도 모든 채널을 최적으로 만들 수는 없었다. 햇빛·PWM 조명은 주변광 오염을 만든다([[obrien-2024-ninjanirs-an-open-hardware]]).
 - **optode 압박**: 세게 붙이면 두피 혈액을 짜내지만, 불편·통증이 자율신경을 자극해 혼입을 키울 수 있다([[tachtsidis-2016-false-positives-and-false]]).
@@ -108,15 +109,16 @@ ingested_by: claude-opus5.5
 | Kalman filter | AR 모형 기반 | AUC ratio 최고(Brigadoi) | 18명 중 약 5명에서 불안정(Brigadoi), 시뮬레이션에서 R² 비유의(Cooper) |
 | CBSI | 활성 중 HbO·HbR 음의 상관 가정 | 지표 전반 양호(Brigadoi) | **HbR을 HbO에서 만들어 냄** → 복원 HbR은 실제 측정과 무관(Brigadoi) |
 | 시행 배제 | 오염 시행을 평균에서 뺌 | 오염 시행이 적고 시행이 많을 때만 | 62% 사례에서 MSE 증가(Cooper), 약 40% 시행 손실(Brigadoi) |
-| 보정 없이 robust 통계 | AR 백색화 + bisquare 가중(AR-IRLS)으로 이상치 하향 가중 | 위양성 통제([[santosa-2018-the-nirs-brain-analyzir]]) | 아티팩트는 효과크기·검정력을 낮춰 type-II 오류를 늘림(저자 인정) |
+| 보정 없이 robust 통계 | AR 백색화 + bisquare 가중(AR-IRLS)으로 이상치 하향 가중 | 위양성 통제([[santosa-2018-the-nirs-brain-analyzir]]). 원 논문: 합성 spike·shift와 **실제 아동 22명 자료**에서 부분 AUC 최고, 실제 자료에서 OLS보다 유의하게 나은 유일한 방법, 움직임 없을 때 손해 없음([[barker-2013-autoregressive-model-based-algorithm]]) | 아티팩트는 효과크기·검정력을 낮춰 type-II 오류를 늘림(Santosa 저자 인정). shift 아티팩트에서 type I 과대추정 → shift는 전처리 제거 권고(Barker) |
+| 시행 배제 + SS 회귀 | −2–15 s 안에 움직임이 있는 시행 제외 후 SS GLM | 움직임이 심한 참가자를 사전 제외한 성인 과제에서 사용([[yucel-2015-short-separation-regression-improves]]) | 배제 시행 수 미보고. Cooper의 "배제 ≠ 개선" 결과와 긴장 |
 
 - 실제 조합 예: spline + wavelet([[collins-jones-2024-whole-head-high-density-diffuse-optical]]), TDDR + wavelet([[middell-2026-cedalion-tutorial-a-python-based]]). FRESH에서는 88.6%가 보정했고 방법이 매우 다양했지만, **움직임 보정 단계는 팀 간 결과 차이를 유의하게 설명하지 않았다**([[yucel-2025-fnirs-reproducibility-varies-with]]).
 
 **Cooper vs Brigadoi vs Santosa — 왜 다른 결론인가**
 1. **자료의 아티팩트가 다르다.** Cooper 2012는 뇌졸중 환자 resting-state의 짧은 spike(평균 4.2 s)에 합성 HRF를 얹었다. Brigadoi 2014는 실제 발화 과제에서 **자극 직후 1–2 s에 몰리고 HRF와 크기·주파수가 비슷한** 턱 움직임 아티팩트를 다뤘다. 그래서 탐지 기반 spline은 Cooper에서는 최고였지만 Brigadoi에서는 실패했다.
 2. **목표가 다르다.** Cooper·Brigadoi는 HRF 복원 정확도(MSE, CNR, 생리적 모양 지표)를 목표로 했다. Santosa 2018은 위양성(type-I) 통제를 목표로 했다. 위키 페이지들은 이 충돌을 "효과크기(검정력) vs 위양성 통제"의 차이로 정리한다([[santosa-2018-the-nirs-brain-analyzir]]).
-3. **검증 근거의 성격이 다르다.** Brigadoi는 참 HRF를 몰라 생리적 대리 지표를 썼다. 이 지표는 "2–4 s 정점, SD가 작을수록 좋다"는 가정에 기댄다. Santosa의 근거는 AR-IRLS의 가정과 같은 AR 잡음으로 만든 툴박스 자체 시뮬레이션이다(위키 해석).
-4. **실무 결론(위키 해석)**: 둘은 함께 쓸 수 있다. 섭식처럼 시행이 적고 과제 연동 턱 아티팩트가 예상되면 시행 배제보다 wavelet 계열 보정을 쓰고, 이어 AR-IRLS GLM으로 남은 이상치와 시간상관을 다룬다. 보정법은 자료마다 within/between-subject SD와 회수 시행 수로 비교한다([[brigadoi-2014-motion-artifacts-in-functional]]). 가속도계를 regressor로 넣는 것도 보완이 된다([[von-luehmann-2020-improved-physiological-noise-regression]]).
+3. **검증 근거의 성격이 다르다.** Brigadoi는 참 HRF를 몰라 생리적 대리 지표를 썼다. 이 지표는 "2–4 s 정점, SD가 작을수록 좋다"는 가정에 기댄다. Santosa의 근거는 AR-IRLS의 가정과 같은 AR 잡음으로 만든 툴박스 자체 시뮬레이션이다(위키 해석). 원 논문 Barker 2013은 실제 아동 resting 자료(SS 없음, 4 Hz)를 배경 잡음으로도 써서 이 약점을 일부 보완했지만, 반응은 합성이고 과제 연동 움직임은 없었다. 그 자료에서 HOMER2 spline(SDThresh 16)·wavelet(IQR 1.5) + OLS는 HRF 그림은 깨끗해 보여도 ROC·type I 이득이 없었다 — 저자도 변수가 최적이 아니었을 수 있다고 인정한다([[barker-2013-autoregressive-model-based-algorithm]]).
+4. **실무 결론(위키 해석)**: 둘은 함께 쓸 수 있다. 섭식처럼 시행이 적고 과제 연동 턱 아티팩트가 예상되면 시행 배제보다 wavelet 계열 보정을 쓰고, 이어 AR-IRLS GLM으로 남은 이상치와 시간상관을 다룬다. Barker 2013 스스로 shift는 전처리에서 제거하라고 권하므로 "보정 + AR-IRLS" 병용은 원 논문과도 맞는다. 실제 병용 예: TDDR → AR-IRLS([[kelly-2026-evaluating-the-reliability-of-functional]], [[wagner-2025-reproducibility-of-fnirs-within]]). 보정법은 자료마다 within/between-subject SD와 회수 시행 수로 비교한다([[brigadoi-2014-motion-artifacts-in-functional]]). 가속도계를 regressor로 넣는 것도 보완이 된다([[von-luehmann-2020-improved-physiological-noise-regression]]).
 - 보고: 탐지 임계값, 보정 변수, **남은 시행 수**를 보고하고 알고리즘 성능을 검증한다([[yucel-2021-best-practices-for-fnirs]]).
 
 ### 6. 필터와 drift
@@ -134,7 +136,8 @@ ingested_by: claude-opus5.5
 
 ### 8. SS·전신 생리 회귀
 - 세부 방법(SS 선택 방식, tCCA 모수, 전신 생리 regressor와 PRF, 전 채널 회귀의 위험)은 [[overview-fnirs-hrf-analysis]] §4에 있다.
-- **위치**: 위키의 최근 파이프라인은 대개 SS·생리 신호를 **GLM 안의 nuisance regressor**로 넣는다([[von-luehmann-2020-using-the-general-linear]], [[kelly-2026-evaluating-the-reliability-of-functional]], [[middell-2026-cedalion-tutorial-a-python-based]]). Ward 2026과 Esmaelpoor 2025는 SS 회귀를 별도 전처리 단계로 둔다.
+- **위치**: 위키의 최근 파이프라인은 대개 SS·생리 신호를 **GLM 안의 nuisance regressor**로 넣는다([[von-luehmann-2020-using-the-general-linear]], [[kelly-2026-evaluating-the-reliability-of-functional]], [[middell-2026-cedalion-tutorial-a-python-based]]). Ward 2026과 Esmaelpoor 2025는 SS 회귀를 별도 전처리 단계로 둔다. ⚠️ 합성 HRF 비교에서 SS를 먼저 빼는 두 단계 방식(adaptive filter → 평균)은 SS에 섞인 HRF까지 지워 반응을 과소추정했고, GLM 안에서 동시에 추정하는 쪽이 R²·MSE 모두 나았다([[gagnon-2011-improved-recovery-of-the]]). 이 근거는 GLM 안 배치를 지지한다.
+- **과제에 따라 SS 회귀가 결론을 뒤집는다**: 통증 전기자극은 두피 HbO를 낮춰 SS 회귀 없이 감각운동피질 전체가 "비활성"으로 보였다. finger tapping은 두피 HbO를 올렸지만 영향이 작았다([[yucel-2015-short-separation-regression-improves]]). 자율신경을 움직이는 과제일수록 SS의 필요성이 커진다.
 - 교차검증 분석이면 CCA 필터·SS 가중치도 **훈련 fold에서 학습해 테스트 fold에 적용**한다([[von-luehmann-2020-improved-physiological-noise-regression]]).
 - Yücel 2021의 핵심 권고: 성인에서 **long-separation 채널만 쓰고 생리 처리를 하지 않은 결과는 보고하지 않는 것이 좋다**([[yucel-2021-best-practices-for-fnirs]]).
 
@@ -185,6 +188,7 @@ ingested_by: claude-opus5.5
 - FRESH: 집단 수준 가설 7개 중 5개에서 팀의 80% 이상이 같은 결론을 냈다. 개인 수준은 일치도가 낮았고, **SNR이 낮은 피험자에서 더 낮았다**(예: H1 일치율 고SNR 52% vs 저SNR 31%)([[yucel-2025-fnirs-reproducibility-varies-with]]). 같은 데이터에서 "어느 참가자가 활성인가"에 대한 FRESH 전문가 그룹 간 Krippendorff's α는 0.14였다([[ward-2026-full-model-optimisation-of-the]]).
 - Kelly 2026(재검사 2–4주): 개인 활성 ICC는 과제 vs 기저선 **0.18**, 조건 차이 대비 **0.13**이었다. 반면 집단 ROI 패턴은 r = .87로 안정적이었다. 차이 점수는 측정 오차가 누적되므로 조건별 β가 더 신뢰할 만하다([[kelly-2026-evaluating-the-reliability-of-functional]]).
 - 기능 연결성은 개인 수준에서도 매우 안정적이었다(r ≈ .70–.74). 그러나 1차·2차 조건의 연결성 행렬이 r = .997로 같았다. 안정적인 생리·뇌외 신호가 신뢰도를 부풀릴 수 있다는 Sinfield 2025의 경고가 적용될 수 있다([[kelly-2026-evaluating-the-reliability-of-functional]]).
+- **개인 내 다세션 검출 재현성**: 4명 × 10–11 세션의 강한 시각·운동 과제에서 기대 영역 검출은 84.5 ± 15.7%(1명 제외 시 91.3 ± 9.4%)였다. 그러나 세션 쌍 간 유의 영역 Dice는 참가자 평균 0.16–0.43이었고, 한 세션의 비유의가 모든 쌍의 Dice를 20% 깎았다. HbO가 HbR보다 PVA가 높았다(p = 0.028)([[wagner-2025-reproducibility-of-fnirs-within]]). Kelly 2026의 낮은 ICC와 다른 결론처럼 보이지만, 지표(유의 여부의 반복 vs 진폭 순위 안정성)와 과제 강도가 다르다(위키 해석).
 - 과제 유발 전신 변화의 크기는 개인의 심리생리 상태에 크게 좌우되므로 개인 수준 분석도 중요하다. 다중모달 측정으로 **전신 반응이 큰 개인을 찾아 제외**하거나 기저선과 과제 조건의 전신 상태가 비슷한지 검증할 수 있다([[tachtsidis-2016-false-positives-and-false]]).
 
 ### 12. 보고 체크리스트(위키 종합)
@@ -219,6 +223,10 @@ ingested_by: claude-opus5.5
 | [[middell-2026-cedalion-tutorial-a-python-based]] | SCI·PSP mask → OD → TDDR + wavelet / MBLL → 심박 제거 저역 → GLM(SS 평균 nuisance, Gaussian 기저, AR-IRLS) | 튜토리얼 노트북 |
 | [[esmaelpoor-2025-dynamic-functional-connectivity-following-cochlear]] | OD → SCI < 0.5 제외 → TDDR → MBLL → short-channel 회귀 → band-pass 0.035–0.40 Hz | 연결성 분석 |
 | [[yu-2025-neural-processing-of-childrens-theory]] | 5 Hz 리샘플 → OD → MBLL → AR-IRLS 계열 GLM | 움직임 보정·SS·band-pass 단계 미기술 |
+| [[gagnon-2011-improved-recovery-of-the]] | 농도 → 0.01–1.25 Hz 대역통과 → SS(1 cm)·Gaussian 기저 동시 추정(Kalman + RTS smoother) → 0.5 Hz 저역 → drift 없는 GLM | 방법 논문, 합성 HRF |
+| [[barker-2013-autoregressive-model-based-algorithm]] | OD → MBLL → (전처리 없음) → AR(P)-IRLS GLM(FIR 또는 canonical) | 방법 논문, AnalyzIR 기본 순서의 원형 |
+| [[yucel-2015-short-separation-regression-improves]] | 채널 제외(80 dB 미만·140 dB 초과) → OD → MBLL(PPF 6) → 움직임 시행 배제 → GLM(Gaussian 기저 + 상관 최고 SS, OLS) | 실제 과제, HOMER2 |
+| [[wagner-2025-reproducibility-of-fnirs-within]] | OD → TDDR → MBLL → 기저선 PCA(SS 대체) → AR-IRLS GLM(canonical) → 잔차 분산 bad channel 제거 → BH-FDR → MNE source localization | 개인 내 다세션, SS 없음 |
 
 - 공통 골격(위키 해석): OD가 처음이고, MBLL은 중간이며, 생리 회귀와 통계는 끝에 온다. 크게 갈리는 지점은 세 곳이다. (1) 움직임 보정을 할지(Cooper·Brigadoi), 하지 않고 robust 통계로 대신할지(Santosa). (2) 필터를 쓸지, GLM drift regressor로 대신할지. (3) SS 회귀를 GLM 안에 넣을지(von Lühmann·Kelly·Cedalion), 별도 전처리 단계로 둘지(Ward·Esmaelpoor).
 - Ward 2026은 파이프라인을 자동으로 찾을 수 있음을 보였다. 그러나 그 비용 함수는 가설과 맞는 HbO 활성을 보상한다. 그래서 본 가설 자료에 맞춰 최적화하지 말고, **독립 localizer나 별도 자료로 정한 뒤 고정하고 사전등록**한다는 것이 위키 페이지의 해석이다([[ward-2026-full-model-optimisation-of-the]]).
@@ -244,6 +252,7 @@ ingested_by: claude-opus5.5
 - [ ] 이마 혈류에 영향을 주는 요인으로 **미각 자극**, 인지·사회 스트레스, 정서가 인용된다. 과제 유발 교감신경 반응이 두피 정맥 혈액량을 바꾸고, 그 HbO 변화가 과제와 시간 동기돼 있어 필터로 걸러지지 않는다([[kirilina-2012-the-physiological-origin-of]]).
 - [ ] 이마 내측(콧뿌리 부근 정맥 합류부) 채널이 특히 취약했다. SS를 정맥 근처에 두고, HbR을 함께 보고하고, 피부전도·심박·혈압을 함께 기록한다([[kirilina-2012-the-physiological-origin-of]]).
 - [ ] 단순 시각 자극에서도 PFC [O₂Hb]의 장기 추세가 PETCO₂(r = 0.711)·MAP(r = 0.520)와 상관했다. 식사는 호흡을 바꾸므로 **capnograph(PETCO₂)**를 넣는다([[scholkmann-2022-systemic-physiology-augmented-functional]]).
+- [ ] 자율신경 반응의 **방향은 자극 종류·강도에 따라 다르다**(통증 orienting 반응은 두부 혈관 수축·심박 감속, finger tapping은 두피 HbO 증가·심박 증가). SS 회귀 없이 낸 음식 cue "비활성/활성"은 부호부터 의심하고, SS 채널 자체의 과제 반응을 그림으로 보고한다([[yucel-2015-short-separation-regression-improves]]).
 - [ ] 대조 조건을 각성 수준까지 맞춘다(예: 음식 vs 각성을 맞춘 비음식 cue)([[kirilina-2012-the-physiological-origin-of]]). 전신 반응이 큰 개인을 찾아 따로 다루거나 제외 기준을 사전에 정한다([[tachtsidis-2016-false-positives-and-false]]).
 - [ ] 장시간 식사 과제에서는 optode 압박의 통증이 자율신경을 자극할 수 있으니 착용감을 관리한다([[tachtsidis-2016-false-positives-and-false]]). 머리 캡 무게(HD 장비 910 g — [[obrien-2024-ninjanirs-an-open-hardware]])도 고려한다.
 
@@ -255,6 +264,8 @@ ingested_by: claude-opus5.5
 - [ ] SS 채널 포함 복수 지표 QC와 reporting card를 쓴다([[gerloff-2024-nireject-toward-automated-bad]]). DL-QC를 쓰면 과제 HbO 급증이 저품질로 분류되는지 확인한다([[guglielmini-2026-dl-qc-fnirs-a-deep-learning]]).
 - [ ] GLM + SS(가능하면 tCCA·전신 생리) + 유연한 HRF 기저 + AR-IRLS로 분석하고, HbO+HbR을 보고한다([[overview-fnirs-hrf-analysis]]).
 - [ ] 음식 cue 디코딩의 정확도는 자율신경 성분이 부풀릴 수 있다. GLM·채널 선택까지 교차검증 안에 넣는다([[von-luehmann-2020-using-the-general-linear]], [[yucel-2021-best-practices-for-fnirs]]).
+- [ ] 1수준 GLM은 OLS가 아니라 AR-IRLS(또는 prewhitening + robust 회귀)로 푼다. OLS의 명목 p = 0.05는 실제 위양성률 32–43%였다([[barker-2013-autoregressive-model-based-algorithm]]).
+- [ ] DTx·신경조절 **전후 반복 측정**이면 세션마다 optode 위치를 디지타이즈하고 source/ROI 공간에서 비교한다. 1 cm 이동이 시각 HbO Dice를 0.22 낮췄다. 같은 세션에 강한 localizer(체커보드·finger tapping)를 넣어 측정 품질을 확인한다([[wagner-2025-reproducibility-of-fnirs-within]]).
 - [ ] 비만·DTx 반응자 판정처럼 **개인 수준 주장**은 신중히 한다. 차이 점수의 재검사 ICC는 0.13이었고([[kelly-2026-evaluating-the-reliability-of-functional]]), 개인 수준은 팀 간 일치도 낮았다([[yucel-2025-fnirs-reproducibility-varies-with]]).
 - [ ] 비만·당뇨·고혈압 집단은 NVC가 다를 수 있다. NVC 감소 질환 목록에 제2형 당뇨와 고혈압이 있다([[scholkmann-2022-systemic-physiology-augmented-functional]]). 집단 비교에서 반응 차이를 신경 차이로만 해석하지 않는다. 자율신경 조절의 집단 차이도 주의 대상이다([[kirilina-2012-the-physiological-origin-of]]).
 
@@ -277,6 +288,10 @@ ingested_by: claude-opus5.5
 - **FRESH 팀 수**: 38개 팀([[yucel-2025-fnirs-reproducibility-varies-with]]) vs Cedalion 원문의 "35개 국제 팀"([[middell-2026-cedalion-tutorial-a-python-based]]). 데이터셋별 제출 수가 35개였던 것과 관련 있을 수 있다(FRESH 페이지: 데이터셋별 35개). Ward 2026은 FRESH를 "Yücel et al. 2024"로 인용한다.
 - **최적 데이터 양**: Kelly 2026 안에서 "약 7분"과 "약 9 block(약 8분)"이 섞여 있다.
 - **SS 거리 기준**: 성인 8 mm / 8.4 mm / ≤ 1 cm / < 10 mm / < 15 mm, 영아 4–5 mm vs 2.15 mm vs 0.2 cm([[overview-fnirs-hrf-analysis]] §4). ninjaNIRS는 19 mm 채널을 SS로 썼다.
+- **움직임 보정 vs AR-IRLS(원 논문 추가)**: [[barker-2013-autoregressive-model-based-algorithm]]은 "AR-IRLS면 보정 필요 여부를 판단할 필요 없다"고 주장하지만, 같은 논문이 shift에서는 type I 과대추정을 보고하고 shift 전처리 제거를 권한다. 검출(ROC) 지표에서는 spline·wavelet + OLS가 이득이 없었고, HRF 복원 지표([[cooper-2012-a-systematic-comparison-of]], [[brigadoi-2014-motion-artifacts-in-functional]])에서는 보정이 이득이었다.
+- **시행 배제**: [[yucel-2015-short-separation-regression-improves]]는 움직임 시행을 배제했다. Cooper 2012에서는 배제가 보정 안 함보다 낫지 않았다.
+- **HbO 재현성**: [[wagner-2025-reproducibility-of-fnirs-within]]은 HbO가 HbR보다 재현적이라 보고하지만(SS 없음), HbO는 두피·자율신경 혼입을 가장 많이 받는다([[overview-fnirs-hrf-analysis]] §6.3, §9).
+- **SS 회귀 위치**: GLM 안 동시 추정이 두 단계보다 낫다([[gagnon-2011-improved-recovery-of-the]]) vs 별도 전처리 단계([[ward-2026-full-model-optimisation-of-the]], [[esmaelpoor-2025-dynamic-functional-connectivity-following-cochlear]]).
 - **hub 갱신 필요**: [[concept-fnirs]]의 "위키 공백" 절은 Tachtsidis 2016과 Brigadoi 2014가 미수록이라고 적고 있지만, 둘 다 현재 위키에 있다.
 
 ## 관련 페이지
@@ -288,6 +303,9 @@ ingested_by: claude-opus5.5
 - [[von-luehmann-2020-using-the-general-linear]] · [[von-luehmann-2020-improved-physiological-noise-regression]] — GLM + SS, tCCA, 가속도계, 교차검증 안의 전처리.
 - [[kirilina-2012-the-physiological-origin-of]] · [[tachtsidis-2016-false-positives-and-false]] · [[scholkmann-2022-systemic-physiology-augmented-functional]] — 자율신경·두피 혼입과 SPA-fNIRS.
 - [[cooper-2012-a-systematic-comparison-of]] · [[brigadoi-2014-motion-artifacts-in-functional]] · [[santosa-2018-the-nirs-brain-analyzir]] — 움직임 보정 비교와 robust 통계 대안.
+- [[barker-2013-autoregressive-model-based-algorithm]] — AR-IRLS 원 논문, OLS 위양성 32–43%, 움직임 보정 없이 robust 통계 입장의 근거.
+- [[gagnon-2011-improved-recovery-of-the]] · [[yucel-2015-short-separation-regression-improves]] — SS 회귀를 GLM 안에서 동시에 추정해야 하는 이유, 과제마다 다른 자율신경 반응과 HbO 부호 반전.
+- [[wagner-2025-reproducibility-of-fnirs-within]] — 반복 세션의 optode 정합, source vs 채널 재현성, 기본 head model.
 - [[gerloff-2024-nireject-toward-automated-bad]] · [[guglielmini-2026-dl-qc-fnirs-a-deep-learning]] — 채널 QC 자동화와 reporting card.
 - [[kelly-2026-evaluating-the-reliability-of-functional]] — block 수, 채널 vs ROI, 개인·집단 신뢰도, 피부·머리카락.
 - [[yu-2025-neural-processing-of-childrens-theory]] · [[fogarty-2025-functional-brain-mapping-using]] · [[pinti-2020-the-present-and-future-use]] — 연속 자연 자극의 event-level GLM, brain-first 사건 탐지.

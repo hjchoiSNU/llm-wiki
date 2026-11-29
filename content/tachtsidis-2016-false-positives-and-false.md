@@ -89,3 +89,4 @@ fNIRS에서 측정한 혈역학 반응이 신경혈관 결합이 아니라 **과
 - [[stute-2025-the-fnirs-glossary-project-a]] — 같은 저자(Tachtsidis, Scholkmann)가 참여한 용어집. 이 논문의 cross-talk 정의가 용어집 항목에 거의 그대로 들어갔다. 다만 용어집의 Channel 항목은 깊이를 "source–detector 거리의 약 절반"으로 표시해, 이 논문의 "D < 0.5 SDS"와 표현이 다르다.
 - [[kawaguchi-2025-phantom-for-standardization-in-functional]] — 이 논문이 언급한 파장 선택·crosstalk 문제가 장비 간 신호 크기 차이로 나타남을 phantom으로 보여 준 표준화 논문.
 - [[ward-2026-full-model-optimisation-of-the]] — HbO 단독 사용 논쟁의 근거로 이 논문을 인용했다(인용 번호를 030401로 잘못 적음). 가설에 맞춰 파이프라인을 최적화하는 방식은 이 논문이 경고한 위양성 위험과 긴장 관계에 있다.
+- [[jiang-2012-neural-synchronization-during-face-to-face]] — 두 사람이 번갈아 말하는 대화 조건 hyperscanning을 HbO만·short channel 없이 분석. 말하기에 따른 PaCO₂ 변화가 뇌간 coherence로 섞일 수 있는 사례.

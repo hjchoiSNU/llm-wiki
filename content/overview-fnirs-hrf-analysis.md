@@ -2,7 +2,7 @@
 title: fNIRS HRF 분석 — 모델링과 추정
 type: overview
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-11-30
 ingested_by: claude-opus5.5
 ---
 
@@ -53,6 +53,7 @@ fNIRS 분석에는 계산이 두 번 들어간다. **계산 1(HbO)** 은 표본 
 | 출처 | 정점·창 | 맥락 |
 |---|---|---|
 | [[stute-2025-the-fnirs-glossary-project-a]] | 사건 후 **약 6 s(4–8 s)** | 합의 용어 정의 |
+| [[huppert-2006-a-temporal-comparison-of-bold]] | 2 s 운동 과제 **실측** HbO **4.0 ± 1.4 s**, HbR **6.0 ± 1.0 s**(개인 차 0–3.6 s) | BOLD·ASL 동시 측정(2026-11-30 추가) |
 | [[pinti-2020-the-present-and-future-use]] | **약 5 s** 정점, 약 16 s 기저선 복귀(다른 절에서는 "약 6 s") | 리뷰. 한 논문 안에서 값이 엇갈림 |
 | [[cooper-2012-a-systematic-comparison-of]] | 합성 gamma, **peak 7 s**, 길이 20 s | 시뮬레이션 설정 |
 | [[von-luehmann-2020-improved-physiological-noise-regression]] | 합성 gamma, **time-to-peak 6 s**, 길이 16.5 s. F-Score 판정 창은 기저선 −2–0 s vs 정점 **5–10 s** | 시뮬레이션 설정 |
@@ -86,6 +87,7 @@ fNIRS 분석에는 계산이 두 번 들어간다. **계산 1(HbO)** 은 표본 
 - Y = Gβ + E. 설계행렬 G에 HRF regressor, nuisance regressor(SS·생리), drift regressor를 함께 넣고 β̂ = (GᵀG)⁻¹GᵀY로 푼다([[von-luehmann-2020-using-the-general-linear]]).
 - 혼입 요인을 자극 반응과 함께 모델링하므로 HRF가 **덜 편향**된다([[yucel-2021-best-practices-for-fnirs]]). 시계열 전체를 써서 평균보다 검정력이 높다([[pinti-2020-the-present-and-future-use]]).
 - 정량 근거: 합성 ground truth에서 no-GLM(−2 ~ +15 s 단일시행)의 HRF 상관은 0.73 ± 0.25, GLM with SS는 0.90 ± 0.15였다([[von-luehmann-2020-using-the-general-linear]]).
+- 더 이른 근거: 성인 6명 resting 자료 + 합성 HRF에서, SS 회귀와 HRF를 **한 모형에서 동시에** 추정한 방법(static·Kalman)이 "SS를 먼저 빼고 평균하는" 두 단계 adaptive filter보다 R²·MSE 모두 나았다(p < 0.05). 마지막 단계에서 시간 기저 없이 단순 block average를 쓰면 모든 방법의 MSE가 커졌다 → 시간 사전(temporal prior)이 추정 차원을 줄인다([[gagnon-2011-improved-recovery-of-the]]).
 - FRESH: 팀의 약 79%가 GLM, 20%가 block averaging을 썼다. 결과가 잘 맞은 팀은 GLM을 더 많이 썼다(92.3% vs 78.3%)([[yucel-2025-fnirs-reproducibility-varies-with]]).
 - 단서: **시행을 많이 평균하면 방법 간 차이가 줄어든다.** tCCA 논문에서 SS와 tCCA의 차이는 단일시행에서 컸지만, 시행 평균 HRF의 상관 차이는 유의하지 않았다([[von-luehmann-2020-improved-physiological-noise-regression]]). 시행이 적은 섭식 과제일수록 GLM·nuisance 선택이 결과를 더 바꾼다(위키 해석).
 
@@ -93,7 +95,7 @@ fNIRS 분석에는 계산이 두 번 들어간다. **계산 1(HbO)** 은 표본 
 
 | 기저 | 모양 가정 | 위키 사용처 | 비고 |
 |---|---|---|---|
-| **연속 Gaussian 기저**(σ 0.5 s, 간격 0.5 s) | 매끄러움만 가정, 모양은 자료에서 학습 | [[von-luehmann-2020-using-the-general-linear]], [[von-luehmann-2020-improved-physiological-noise-regression]], [[obrien-2024-ninjanirs-an-open-hardware]](−2–16 s), [[middell-2026-cedalion-tutorial-a-python-based]] | [[yucel-2021-best-practices-for-fnirs]]가 GLM 보고 예시로 든 설정. FRESH의 "flexible" 범주 |
+| **연속 Gaussian 기저**(σ 0.5 s, 간격 0.5 s) | 매끄러움만 가정, 모양은 자료에서 학습 | [[gagnon-2011-improved-recovery-of-the]](이 σ·간격이 MSE 최소로 최적화된 출처, 0–8 s 15개), [[yucel-2015-short-separation-regression-improves]](−2–20 s), [[von-luehmann-2020-using-the-general-linear]], [[von-luehmann-2020-improved-physiological-noise-regression]], [[obrien-2024-ninjanirs-an-open-hardware]](−2–16 s), [[middell-2026-cedalion-tutorial-a-python-based]] | [[yucel-2021-best-practices-for-fnirs]]가 GLM 보고 예시로 든 설정. FRESH의 "flexible" 범주 |
 | **FIR deconvolution** | 모양 가정 없음. bin 폭·수 지정, 창은 과제 길이보다 약 12–18 s 길게 | [[santosa-2018-the-nirs-brain-analyzir]] | `ttest('taskA[2:8s]')`처럼 시간창 대비가 가능 |
 | **canonical double-gamma** | 고정 모양. AnalyzIR 기본 peak 4 s, undershoot 16 s, 비율 1/6, 도함수 선택 | [[santosa-2018-the-nirs-brain-analyzir]], [[kelly-2026-evaluating-the-reliability-of-functional]], [[li-2026-fnirs-guided-neuronavigated-rtms-augments]], [[yu-2025-neural-processing-of-childrens-theory]], [[fogarty-2025-functional-brain-mapping-using]] | Kelly는 "10 s가 넘는 block에서 canonical이 ROC 최적"이라는 Santosa 2019를 근거로 들었다 |
 | **gamma**(undershoot 없음) | 고정 모양, peak 6 s | [[santosa-2018-the-nirs-brain-analyzir]], [[middell-2026-cedalion-tutorial-a-python-based]](±도함수) | 합성 HRF로도 쓰임(Cooper, tCCA) |
@@ -119,6 +121,11 @@ fNIRS 분석에는 계산이 두 번 들어간다. **계산 1(HbO)** 은 표본 
 | [[scholkmann-2022-systemic-physiology-augmented-functional]] | ~0.8 cm, 대응 long 채널에서 1.5 cm 이내 | 만삭 영아 0.2 cm |
 | [[stute-2025-the-fnirs-glossary-project-a]] | 보통 1 cm 이하 | — |
 | [[cooper-2012-a-systematic-comparison-of]] | < 10 mm | — |
+| [[gagnon-2011-improved-recovery-of-the]] | 1 cm(실측 배치; 영아는 더 짧게) | — |
+| [[yucel-2015-short-separation-regression-improves]] | 0.8 cm(서론 정의는 "1 cm 미만") | — |
+
+- **동시 추정 vs 두 단계**: SS를 별도 전처리로 먼저 빼면 SS에 섞인 HRF 성분까지 지워 반응을 과소추정한다. SS 회귀와 HRF를 동시에 추정하면 이 함정을 피한다. 가중치를 시변으로 둔 Kalman 추정이 정적 추정보다 나았다(전신 간섭은 비정상). SS–long 상관이 낮을 때(0.1 < R² < 0.2) Kalman은 표준 GLM보다 나빠지지 않았지만 adaptive filter는 나빠졌다. 이득은 SS–long 상관이 높은 HbO(평균 R² 0.47)가 HbR(0.22)보다 컸다([[gagnon-2011-improved-recovery-of-the]]). ⚠️ SS 회귀를 별도 단계로 둔 [[ward-2026-full-model-optimisation-of-the]]·[[esmaelpoor-2025-dynamic-functional-connectivity-following-cochlear]]와 대비된다.
+- **과제마다 두피 반응의 방향이 다르다**: finger tapping은 SS 채널 HbO를 올렸고(비유의), 통증 전기자극은 유의하게 **내렸다**(두부 혈관 수축). 그래서 SS 회귀 없이 통증 반응은 감각운동피질 전 채널 "비활성"으로 보였고, SS 회귀 뒤 국소화된 양의 HRF가 나왔다. 무해 자극은 SS 없이 유의성이 더 높았지만 관심 영역 밖에 퍼져 있었다 — 유의성 ≠ 타당성. HbR은 SS 회귀로 거의 바뀌지 않았다(유해 vs 무해 p = 0.002 vs 0.003)([[yucel-2015-short-separation-regression-improves]]).
 
 - **한계 1 — 뇌 신호도 함께 지울 수 있다**: 과제 유발 두피 predictor와 뇌 predictor가 r = 0.39로 상관했다. 둘 다 과제에 맞물려 있기 때문이다. 그래서 상관 최소화 방식의 superficial signal regression은 뇌 신호 일부를 제거할 수 있다([[kirilina-2012-the-physiological-origin-of]]).
 - **한계 2 — 두피 성분은 균질하지 않다**: 아티팩트는 배출 정맥(특히 콧뿌리 부근 supraorbital·supratrochlear vein 합류부)에 몰렸다. SS 하나가 머리 전체를 대표한다는 가정이 깨질 수 있다([[kirilina-2012-the-physiological-origin-of]]).
@@ -137,7 +144,7 @@ fNIRS 분석에는 계산이 두 번 들어간다. **계산 1(HbO)** 은 표본 
 - 주의점 세 가지([[scholkmann-2022-systemic-physiology-augmented-functional]]). (1) 공변량끼리 상관하면 GLM이 불안정하다. VIF로 진단하고 Ridge·Lasso를 쓴다. (2) 전신 신호를 그대로 넣지 말고 physiological response function(PRF)과 합성곱하는 것이 중요할 수 있다. 그러나 **SPA-fNIRS용 일반 PRF는 아직 발표되지 않았다.** (3) 표준 절차가 아직 없다.
 - Kirilina 2012는 fMRI 두피 정맥 신호에서 모양을 가져온 cosine 함수를 extracranial predictor로 썼다. 저자들은 "피부의 HRF"를 확립하면 다른 과제용 skin predictor가 될 것이라고 제안했다. 그런 피부 HRF는 위키 자료 없음.
 
-**(d) 깊이 정보 없는 대안**: 전 채널 평균(global component) 회귀, ICA·PCA가 있다([[yucel-2021-best-practices-for-fnirs]], [[tachtsidis-2016-false-positives-and-false]]). 두피 혈관 구조가 이질적이라 뇌 활동을 지우거나 전신 성분을 덜 지울 위험이 있다. 위키 안에서는 [[rene-2025-prenatal-linguistic-exposure-shapes]]와 [[rahimpour-jounghani-2025-wearable-fnirs-platform-for]]가 전 채널 기반 회귀를 썼다. PCA는 group 수준에서는 SS 회귀와 비슷했지만 단일 피험자에서는 차이가 더 컸다([[scholkmann-2022-systemic-physiology-augmented-functional]]).
+**(d) 깊이 정보 없는 대안**: 전 채널 평균(global component) 회귀, ICA·PCA가 있다([[yucel-2021-best-practices-for-fnirs]], [[tachtsidis-2016-false-positives-and-false]]). 두피 혈관 구조가 이질적이라 뇌 활동을 지우거나 전신 성분을 덜 지울 위험이 있다. 위키 안에서는 [[rene-2025-prenatal-linguistic-exposure-shapes]]와 [[rahimpour-jounghani-2025-wearable-fnirs-platform-for]]가 전 채널 기반 회귀를 썼다. PCA는 group 수준에서는 SS 회귀와 비슷했지만 단일 피험자에서는 차이가 더 컸다([[scholkmann-2022-systemic-physiology-augmented-functional]]). SS가 없는 102채널 머리 전체 자료에서 **기저선 구간 PCA**로 Mayer wave·심박·호흡 정점이 있거나 두피 전체에 고른 성분(세션당 최대 5개)을 빼고, 과제 주파수 성분은 남긴 예가 있다. 저자들은 HbO 과대추정이 없었다고 보지만, 두피 혈류가 비균질하면 이 방법이 덜 효과적이라고 인정한다([[wagner-2025-reproducibility-of-fnirs-within]]).
 
 **(e) Drift와 필터**
 - GLM drift regressor로 1차 다항식([[von-luehmann-2020-using-the-general-linear]]), 3차 다항식([[von-luehmann-2020-improved-physiological-noise-regression]], [[obrien-2024-ninjanirs-an-open-hardware]], [[yucel-2021-best-practices-for-fnirs]] 예시), 다항식·Fourier cosine([[middell-2026-cedalion-tutorial-a-python-based]])이 쓰였다.
@@ -146,8 +153,11 @@ fNIRS 분석에는 계산이 두 번 들어간다. **계산 1(HbO)** 은 표본 
 **(f) 시간상관 잡음과 강건 통계 — AR-IRLS**
 - fNIRS 잡음은 심박·호흡·혈압 때문에 colored·상관된 잡음이다. 그래서 GLM의 백색·무상관 가정이 깨진다. prefiltering, prewhitening, precoloring 중 하나 이상을 쓰고 방법을 밝힌다([[yucel-2021-best-practices-for-fnirs]]).
 - **AR-IRLS**(Barker 2013)는 robust 회귀 → 잔차 AR 모형 → AR 백색화 필터를 수렴할 때까지 반복한다. AR은 시계열 상관을, Tukey bisquare 가중은 움직임의 heavy-tailed 이상치를 다룬다. AnalyzIR 시뮬레이션에서 **OLS는 p = 0.05로 보고했지만 실제 위양성률이 약 30%**였다. AR-IRLS는 움직임이 있을 때도 ROC AUC를 우연 이상으로 유지했다([[santosa-2018-the-nirs-brain-analyzir]]). 이 시뮬레이션은 AR-IRLS의 가정과 같은 AR 잡음으로 만들어 유리할 수 있다는 단서가 있다(같은 페이지의 위키 해석).
+- **원 논문(Barker 2013)**: 합성 AR(5) 잡음과 **실제 3–5세 아동 22명의 resting 자료**(4 Hz, 전전두 24채널)에 합성 반응을 넣어 ROC로 검증했다. OLS는 명목 p = 0.05에서 실제 위양성률이 FIR 모형 **33–43%**, canonical 모형 **32–38%**였다(초록: 실제 자료 최대 37% → AR-IRLS 5–9%). AR(1) 백색화만으로는 실제 자료에서 block 17%·event 11%로 부족했다. 실제 자료에서 OLS보다 유의하게 나은 것은 AR(P)-IRLS뿐이었고, spline·wavelet 전처리 + OLS는 type I이 OLS와 비슷했다. 움직임 없는 합성에서도 손해가 없었다. 단 합성 spike·shift에서는 type I을 **과대추정**(보수화)했다. AR 차수는 표본화율이 높을수록 커졌다(실제 자료 중앙값 HbO 7, HbR 5)([[barker-2013-autoregressive-model-based-algorithm]]). 그래서 "실제 자료에도 적용됐다"는 근거는 있지만, 반응은 여전히 합성이다.
+- ⚠️ **AR 차수 기준**: 원 논문은 **BIC**, [[santosa-2018-the-nirs-brain-analyzir]] 페이지는 AnalyzIR 구현을 **AIC**로 적는다. 쓰는 구현의 기준을 확인·보고한다.
+- AR-IRLS는 시간상관과 이상치만 다룬다. 과제와 시간이 맞물린 자율신경·두피 성분은 이상치가 아니라 체계적 신호라 IRLS로 지워지지 않는다. SS·전신 생리 regressor와 함께 쓴다(위키 해석, [[barker-2013-autoregressive-model-based-algorithm]]).
 - FRESH: GLM 사용자 중 AR-IRLS 46%, OLS 33%였다. 필터링으로 생긴 상관도 GLM의 시간상관 추정에 반영해야 한다. 무시하면 자유도와 표준오차가 편향된다([[yucel-2025-fnirs-reproducibility-varies-with]]).
-- 위키 응용 연구 중 AR-IRLS를 쓴 예: [[kelly-2026-evaluating-the-reliability-of-functional]], [[yu-2025-neural-processing-of-childrens-theory]], [[middell-2026-cedalion-tutorial-a-python-based]] 노트북.
+- 위키 응용 연구 중 AR-IRLS를 쓴 예: [[kelly-2026-evaluating-the-reliability-of-functional]], [[wagner-2025-reproducibility-of-fnirs-within]], [[yu-2025-neural-processing-of-childrens-theory]], [[middell-2026-cedalion-tutorial-a-python-based]] 노트북.
 
 ### 5. 단일시행 β 특징과 교차검증 누설
 - **2단계 절차**([[von-luehmann-2020-using-the-general-linear]]): (1) 훈련 fold에서만 GLM을 풀어 조건·채널별 개인 HRF를 얻는다. 이때 테스트 구간의 샘플은 설계행렬 행까지 0으로 만들어 뺀다. (2) 그 HRF를 regressor로 삼아 각 단일시행의 가중치 **β 하나**를 특징으로 쓴다.
@@ -185,6 +195,7 @@ fNIRS 분석에는 계산이 두 번 들어간다. **계산 1(HbO)** 은 표본 
 #### 6.2 HbO 단독이 왜 흔한가 — 위키에 나온 이유들
 - **관행**: FRESH에서 신호 선택은 **HbO만 52%, HbO+HbR 40%**였다([[yucel-2025-fnirs-reproducibility-varies-with]]). Ward 2026은 이 다수 관행을 근거로 들었다.
 - **진폭·SNR**: HbO는 진폭과 SNR이 높고, HbR은 검정력이 낮다([[pinti-2020-the-present-and-future-use]]). Kirilina 2012도 HbR의 한계로 작은 진폭을 든다. DL-QC는 HbR보다 대비·SNR이 높다는 이유로 HbO만 입력으로 썼다([[guglielmini-2026-dl-qc-fnirs-a-deep-learning]]).
+- **개인 내 다세션 재현성**: 4명 × 10–11 세션에서 HbO의 PVA가 HbR보다 유의하게 높았다(F(1, 66) = 5.03, p = 0.028). SNR은 비슷했지만 HbO의 유의 범위가 넓어 반복 검출 확률이 높았다. 단 SS 없이 기저선 PCA로 두피 성분을 뺀 자료다([[wagner-2025-reproducibility-of-fnirs-within]]). ⚠️ 재현성이 높다는 것이 뇌 신호라는 뜻은 아니다(§9 불일치).
 - **BCI 특징 권고**: Naseer & Hong 2015는 HbO가 HbR·HbT보다 과제 활성 평가에 robust하고, Plichta 2006에서 HbO의 재검사 신뢰도가 더 높았다는 이유로 **HbO 기반 특징을 권했다**([[naseer-2015-fnirs-based-brain-computer-interfaces]]).
 - **기타 근거**: BOLD와의 상관이 더 강하다([[rahimpour-jounghani-2025-wearable-fnirs-platform-for]]). 연결성·coherence 패턴이 더 robust했다([[esmaelpoor-2025-dynamic-functional-connectivity-following-cochlear]]). HbO·HbR hyperscanning 결과가 서로 높게 상관했다([[zhou-2026-addressing-arbitrary-choices-of-frequency]]). 계산 편의를 위해 HbO만 평가했다([[cooper-2012-a-systematic-comparison-of]]).
 - **위키 응용 연구 중 HbO 중심**: [[kelly-2026-evaluating-the-reliability-of-functional]](HbR은 보충), [[yu-2025-neural-processing-of-childrens-theory]](HbR은 보충), [[li-2026-fnirs-guided-neuronavigated-rtms-augments]](HbO만), [[rene-2025-prenatal-linguistic-exposure-shapes]](HbR은 보충), [[esmaelpoor-2025-dynamic-functional-connectivity-following-cochlear]](HbO만), [[wu-2022-rapid-learning-of-a]](HbO 진폭·지연). 영아 resting-state 연구 일부도 oxy-Hb만 보고한다([[gervain-2023-using-functional-near-infrared-spectroscopy]]).
@@ -192,6 +203,8 @@ fNIRS 분석에는 계산이 두 번 들어간다. **계산 1(HbO)** 은 표본 
 #### 6.3 HbO가 가장 오염된다는 근거
 - **직접 측정**: 이마 fNIRS의 과제 유발 extracranial 성분은 **HbO(attenuation)에서 4채널 모두 유의**했고(채널 2·3에서 0.18–0.19 µM), **HbR은 어느 채널·신호에서도 유의하지 않았다.** 두피 성분을 보정하기 전의 HbO block 평균은 두피 성분이 지배했다. 생리 기전으로는 과제 → 교감신경 활성(피부전도↑) → 피부 동맥 수축 → 정맥 혈액량 감소가 제시됐고, 피부의 대사 요구는 변하지 않으므로 HbR은 거의 안 변한다([[kirilina-2012-the-physiological-origin-of]]).
 - **리뷰의 정리**: [O₂Hb]는 [HHb]보다 전신·두피 과정에 더 강하게 오염된다. 생리적 이유로 교감신경 섬유가 정맥보다 세동맥에 더 많이 분포한다는 점과, 심박 진동이 [O₂Hb]에서 더 뚜렷하다는 점을 든다. 단 **[HHb]가 덜 오염된다고 해서 오염되지 않는다는 뜻은 아니다**([[tachtsidis-2016-false-positives-and-false]]).
+- **실제 과제에서 SS 회귀가 HbO만 바꿨다**: 통증 전기자극에서 SS 회귀 없이 HbO는 전 채널 감소(두부 혈관 수축)였고 회귀 뒤 국소 양의 반응이 됐지만, HbR은 회귀 전후 거의 같았다. 저자들은 HbR 변화가 주로 일어나는 세정맥·모세혈관이 자율신경 지배를 받지 않는다는 설명을 제시했다([[yucel-2015-short-separation-regression-improves]]). 또 resting 자료에서 SS–long 상관은 HbO 평균 R² 0.47, HbR 0.22였다([[gagnon-2011-improved-recovery-of-the]]).
+- **혼입은 위음성도 만든다**: 두피 HbO가 과제 중 **감소**하는 경우(통증 자극, 인지 과제의 이마 정맥 성분) 뇌 HbO 증가를 가린다([[yucel-2015-short-separation-regression-improves]], [[kirilina-2012-the-physiological-origin-of]]). HbO 단독 판정은 위양성뿐 아니라 부호 반전·위음성 위험도 진다(위키 해석).
 - **잡음 회귀 결과**: 저주파 진동·Mayer wave·심장·호흡 진동은 HbO에서 더 두드러진다. 그래서 생리 혼입을 빼는 필터는 HbO를 더 개선했다(실제 시각자극 자료에서 유의 채널 수 개선은 HbO만 유의)([[von-luehmann-2020-improved-physiological-noise-regression]]).
 - **재현성 연구의 경고**: HbO는 반응이 크지만 과제 관련 전신 생리 변화에 더 취약해 false discovery가 늘 수 있다([[yucel-2025-fnirs-reproducibility-varies-with]]). HbR은 전신 변화에 더 강하다([[pinti-2020-the-present-and-future-use]]).
 - **전형 패턴도 흉내 낼 수 있다**: PaCO₂ 상승은 HbO 큰 증가 + HbR 약간 감소를 만든다([[scholkmann-2022-systemic-physiology-augmented-functional]]). 그래서 "HbO↑·HbR↓가 보였다"는 것만으로 혼입이 없다는 근거가 되지 않는다([[tachtsidis-2016-false-positives-and-false]]).
@@ -229,10 +242,10 @@ fNIRS 분석에는 계산이 두 번 들어간다. **계산 1(HbO)** 은 표본 
 | HbO 단독 두 시점 t 검정(Ward 판정기) | 기대 정점 시각을 앎, HbO만으로 활성 판정 | 계단형 이동을 거르는 반응 복귀 검사 | HbR 미사용, t = 50 근거 없음, 자기상관 무시, 느슨한 ROI 규칙, 가설 맞춤 최적화와 결합 | [[ward-2026-full-model-optimisation-of-the]] |
 | GLM + 고정 canonical/gamma | HRF 모양을 앎 | 모양이 맞으면 검정력 최고 | 모양이 다르면 검정력 손실·편향(영아, 미지 과제) | [[yucel-2021-best-practices-for-fnirs]], [[santosa-2018-the-nirs-brain-analyzir]], [[kelly-2026-evaluating-the-reliability-of-functional]] |
 | GLM + 유연한 기저(Gaussian·FIR) | 매끄러움(Gaussian) 또는 가정 없음(FIR) | 모양을 자료에서 추정, 지연·모양 정보 보존 | 모수가 많아 시행 적으면 분산 증가(위키 해석), 시간창 대비를 사전에 정해야 함 | [[von-luehmann-2020-using-the-general-linear]], [[santosa-2018-the-nirs-brain-analyzir]] |
-| GLM + SS regressor | SS가 두피 성분을 대표, 순간 결합 | HRF 복원 0.73 → 0.90, FPR 낮음(4%/5%) | 뇌–두피 상관으로 뇌 신호 일부 제거, 정맥 국재, 나쁜 SS가 오염 | [[von-luehmann-2020-using-the-general-linear]], [[kirilina-2012-the-physiological-origin-of]], [[gerloff-2024-nireject-toward-automated-bad]] |
+| GLM + SS regressor | SS가 두피 성분을 대표, 순간 결합 | HRF 복원 0.73 → 0.90, FPR 낮음(4%/5%), 동시 추정이 두 단계보다 나음, 통증 과제의 부호 반전 교정 | 뇌–두피 상관으로 뇌 신호 일부 제거, 정맥 국재, 나쁜 SS가 오염 | [[gagnon-2011-improved-recovery-of-the]], [[yucel-2015-short-separation-regression-improves]], [[von-luehmann-2020-using-the-general-linear]], [[kirilina-2012-the-physiological-origin-of]], [[gerloff-2024-nireject-toward-automated-bad]] |
 | GLM + tCCA(다중 보조 신호) | 보조 신호가 fNIRS보다 앞섬, 지연 ≤ 수 초 | 저CNR 단일시행 F-Score 최대 3.25배, SS+가속도계로 4% 이내 | FPR 상승(14%/17%), 인공 주기성, 잡음 큰 보조 신호는 백색잡음 유입 | [[von-luehmann-2020-improved-physiological-noise-regression]] |
 | GLM + 전신 생리 regressor(SPA-fNIRS) | 측정한 생리가 혼입을 설명, PRF 적절 | 혼입 제거 + 뇌–몸 상호작용 연구 | 일반 PRF 미발표, 다중공선성, 표준 절차 없음 | [[scholkmann-2022-systemic-physiology-augmented-functional]] |
-| AR-IRLS(robust GLM) | 잡음이 AR 과정, 움직임은 이상치 | 위양성 통제(OLS 명목 5% → 실제 약 30% 문제 해결) | 시뮬레이션 근거가 같은 AR 가정, 효과크기 개선은 아님 | [[santosa-2018-the-nirs-brain-analyzir]], [[yucel-2025-fnirs-reproducibility-varies-with]] |
+| AR-IRLS(robust GLM) | 잡음이 AR 과정, 움직임은 이상치 | 위양성 통제(OLS 명목 5% → 실제 약 30%, 원 논문 32–43% 문제 해결), 실제 아동 자료에서 검증 | 시뮬레이션 근거가 같은 AR 가정, 효과크기 개선은 아님, shift 아티팩트에서 type I 과대추정(보수화), 과제 동기 혼입은 못 지움 | [[barker-2013-autoregressive-model-based-algorithm]], [[santosa-2018-the-nirs-brain-analyzir]], [[yucel-2025-fnirs-reproducibility-varies-with]] |
 | 단일시행 β + 교차검증 | 훈련 fold의 HRF가 테스트에 일반화 | 특징 통합, 특징 선택 편향 감소, +7.4%p | 전체 자료로 GLM 시 누설, 전신 성분이 정확도 부풀림, 비활성 채널 위양성 | [[von-luehmann-2020-using-the-general-linear]], [[yucel-2021-best-practices-for-fnirs]] |
 | 연속 자극 event-level GLM(단어·장면 속성을 HRF와 합성곱) | 사건별 반응이 선형 가산 | 반복 시행 없이 자연 자극, 아동 배제 0명 | regressor 공선성 미보고, SS·생리 회귀 없음 | [[yu-2025-neural-processing-of-childrens-theory]], [[fogarty-2025-functional-brain-mapping-using]] |
 | brain-first 사건 탐지(AIDE) | fNIRS 패턴에서 사건 onset을 찾을 수 있음 | 사건 시점을 모르는 자연 상황 | 위키에 성능 검증 자료 없음 | [[pinti-2020-the-present-and-future-use]] |
@@ -254,7 +267,10 @@ fNIRS 분석에는 계산이 두 번 들어간다. **계산 1(HbO)** 은 표본 
 
 **페이지 간 불일치**
 - HRF 정점: 약 6 s(4–8 s, [[stute-2025-the-fnirs-glossary-project-a]]) vs 약 5 s와 약 6 s가 한 논문 안에 공존([[pinti-2020-the-present-and-future-use]]) vs 2–4 s 정점 가정([[brigadoi-2014-motion-artifacts-in-functional]]) vs canonical 기본 peak 4 s([[santosa-2018-the-nirs-brain-analyzir]]).
-- SS 거리: 성인 8 mm / 8.4 mm / ~0.8 cm / ≤ 1 cm / < 10 mm / < 15 mm, 영아 4–5 mm vs 2.15 mm vs 0.2 cm(§4 표). 원문 페이지들도 영아 값 차이를 지적한다.
+- SS 거리: 성인 8 mm / 8.4 mm / ~0.8 cm / ≤ 1 cm / < 10 mm / < 15 mm, 영아 4–5 mm vs 2.15 mm vs 0.2 cm(§4 표). 원문 페이지들도 영아 값 차이를 지적한다. 초기 SS 방법 논문은 정확히 **1 cm**를 썼다([[gagnon-2011-improved-recovery-of-the]]) — Cooper 2012의 "< 10 mm" 정의에는 경계값이다.
+- ⚠️ **HbO가 더 재현적 vs HbO가 더 오염됨**: 개인 내 10–11 세션에서 HbO의 검출 재현성이 HbR보다 높았다([[wagner-2025-reproducibility-of-fnirs-within]], SS 없음·PCA 대체). 반면 §6.3의 생리 근거는 HbO가 과제 유발 두피·자율신경 혼입을 가장 많이 받는다고 말한다. 안정적으로 반복되는 전신 성분도 재현성을 높일 수 있으므로(Kelly 2026이 인용한 Sinfield 2025), 두 결과는 "재현성 ≠ 타당성"으로 함께 읽어야 한다.
+- ⚠️ **AR-IRLS의 AR 차수 기준**: BIC([[barker-2013-autoregressive-model-based-algorithm]]) vs AIC([[santosa-2018-the-nirs-brain-analyzir]] 페이지의 AnalyzIR 서술).
+- ⚠️ **SS 회귀의 위치**: 동시 추정이 두 단계보다 낫다는 근거([[gagnon-2011-improved-recovery-of-the]]) vs SS 회귀를 별도 전처리로 둔 최적화 결과([[ward-2026-full-model-optimisation-of-the]]).
 - HbO의 재검사 신뢰도가 더 높아 HbO를 쓰라는 BCI 권고([[naseer-2015-fnirs-based-brain-computer-interfaces]])와, 높은 신뢰도가 안정적인 전신·두피 생리에서 올 수 있다는 경고([[kelly-2026-evaluating-the-reliability-of-functional]]가 인용한 Sinfield 2025)는 서로 긴장 관계다. 신뢰도가 높다는 것이 뇌 신호라는 뜻은 아니다.
 - [[concept-fnirs]]의 "위키 공백" 절은 Tachtsidis 2016과 Brigadoi 2014가 미수록이라고 적고 있다. 두 논문은 현재 위키에 있다([[tachtsidis-2016-false-positives-and-false]], [[brigadoi-2014-motion-artifacts-in-functional]]). hub 갱신이 필요하다.
 - 움직임 보정을 일상적으로 하라는 권고([[cooper-2012-a-systematic-comparison-of]], [[brigadoi-2014-motion-artifacts-in-functional]])와 보정 없이 robust 통계를 쓰라는 권고([[santosa-2018-the-nirs-brain-analyzir]])가 충돌한다. 목표(HRF 복원 정확도 vs 위양성 통제)가 다르다. 자세한 비교는 [[overview-fnirs-event-related-analysis]].
@@ -271,6 +287,10 @@ fNIRS 분석에는 계산이 두 번 들어간다. **계산 1(HbO)** 은 표본 
 - [[yucel-2021-best-practices-for-fnirs]] — HRF 기저 선택 원칙, prewhitening, HbO·HbR 동시 보고, ML 누설 규칙.
 - [[yucel-2025-fnirs-reproducibility-varies-with]] — FRESH. block averaging·HRF regressor·HbO 단독 사용의 실태와 영향.
 - [[santosa-2018-the-nirs-brain-analyzir]] — AR-IRLS, 기저함수 목록, Hotelling T².
+- [[barker-2013-autoregressive-model-based-algorithm]] — AR-IRLS 원 논문. OLS 위양성 32–43%, 실제 아동 자료 검증.
+- [[gagnon-2011-improved-recovery-of-the]] — SS 회귀 + HRF 동시 추정(static·Kalman)의 원형, Gaussian 기저 σ·간격 0.5 s의 출처.
+- [[yucel-2015-short-separation-regression-improves]] — 과제마다 다른 자율신경 반응, SS 회귀 없이 통증 반응의 HbO 부호가 뒤집힌 사례.
+- [[wagner-2025-reproducibility-of-fnirs-within]] — 개인 내 다세션 재현성, HbO > HbR 재현성(SS 없음).
 - [[stute-2025-the-fnirs-glossary-project-a]] — HRF·SS 채널 정의.
 - [[pinti-2020-the-present-and-future-use]] — HRF 시간, HbO·HbR의 SNR–혼입 절충, AIDE.
 - [[naseer-2015-fnirs-based-brain-computer-interfaces]] — HbO 특징 권고와 과거 BCI 정확도.

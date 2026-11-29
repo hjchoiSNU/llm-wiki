@@ -94,3 +94,4 @@ ingested_by: claude-opus5.5
 - [[yucel-2021-best-practices-for-fnirs]] — §3.6.9(영상 재구성 보고 항목: head model, 분할, mesh, 정합, 민감도 모형, 정규화)를 거의 모두 충족하는 사례. 집단 통계는 fixed effects라 §3.6.4 기준에서는 약점.
 - [[kirilina-2012-the-physiological-origin-of]] — superficial signal regression(최근접 9.75 mm 측정 평균)이 겨냥하는 두피 혼입의 생리적 기원.
 - [[concept-cue-reactivity]] — 영화 feature regressor + template 디코딩 설계를 음식 영상 cue 반응 지도에 옮길 수 있다(위키 해석).
+- [[eggebrecht-2014-mapping-distributed-brain-function-and]] — 이 논문이 개선 대상으로 삼은 WashU HD-DOT 원 논문(광원 96·검출기 92, 13 mm, RSN FC의 fMRI 공간 상관 r = 0.72–0.84).

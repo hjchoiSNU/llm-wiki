@@ -106,3 +106,7 @@ journal: "NeuroImage 61:70–81 (online 2012-03-09). DOI: 10.1016/j.neuroimage.2
 - [[concept-transcranial-electrical-stimulation]] — 이마에 전극을 두는 비침습 자극의 효과를 fNIRS로 읽을 때, 자극이 유발할 수 있는 피부·자율신경 반응을 뇌 반응과 분리해야 한다는 점에서 같은 문제.
 - [[tachtsidis-2016-false-positives-and-false]] — 위양성·위음성 정의와 대응 4가지. O₂Hb·HHb가 같은 방향이면 전신 혼입 의심.
 - [[ward-2026-full-model-optimisation-of-the]] — 파이프라인 자동 최적화(PSO). ⭐ HbO 단독 block 평균 판정기라 가설 확인 쪽으로 최적화될 위험.
+- [[zinos-2024-spatial-correspondence-of-cortical-activity]] — 머리 전체 fNIRS vs fMRI에서 개인 수준 위양성(PPV 약 41.5%)을 두피 혈류 등 비피질 신호로 해석. 단 PCA로 두피 성분을 뺀 뒤에는 HbO·HbR 간 fMRI 대응 우열이 없었다.
+- [[yucel-2015-short-separation-regression-improves]] — 같은 관찰(SS 회귀가 HbO만 크게 바꾸고 HbR은 거의 불변)을 통증 전기자극·finger tapping에서 재현. 두피 HbO 방향은 과제에 따라 반대(통증 ↓, tapping ↑).
+- [[huppert-2006-a-temporal-comparison-of-bold]] — 같은 NIRS–fMRI 동시 측정 계열의 앞선 연구. 운동 과제에서 HbR–BOLD R = 0.98, HbT–ASL R = 0.91. 두피 혼입 처리는 없었다.
+- [[scholkmann-2014-a-review-on-continuous-wave]] — 이 논문을 '다변량 2형'(외부 신호 회귀) 방법과 과제 유발 교감 혈관 수축의 근거로 인용한 리뷰.

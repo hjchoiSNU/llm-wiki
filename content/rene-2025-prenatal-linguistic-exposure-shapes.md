@@ -97,3 +97,4 @@ ingested_by: claude-opus5.5
 - [[concept-flavor-nutrient-conditioning]] — 태내·초기 노출이 이후 선호를 만든다는 학습 틀의 섭식판. 태내 맛 노출 → 신생아 반응 설계에 이 논문의 노출 프로토콜을 이식 가능.
 - [[von-luehmann-2020-using-the-general-linear]] — 본 논문의 GLM은 전 채널 평균을 잡음 회귀자로 썼다. short-separation 회귀와의 차이를 볼 것.
 - [[concept-fnirs]] — fNIRS hub.
+- [[pena-2003-sounds-and-silence-an-optical]] — 신생아 좌반구 말소리 우세를 "타고난 것"으로 해석한 2003년 고전. 이 논문의 태내 노출 효과는 그 해석이 생득 구조와 태내 학습을 구분하지 못함을 보여 준다(⚠️).

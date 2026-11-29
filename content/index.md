@@ -10,7 +10,7 @@ title: 뇌과학 LLM Wiki
 
 뇌과학 연구 지식 위키. 자료가 추가될 때마다 갱신됩니다.
 
-- 총 페이지: 619 (+ index.md, log.md)
+- 총 페이지: 631 (+ index.md, log.md)
 - 마지막 갱신: 2026-11-29
 - **건강검진 대기 항목**: 없음 (2026-11-29 건강검진에서 처리).
   - ✅ **raphe 약어 통일 완료(2026-11-29)** — dorsal raphe = `DRN`, median raphe = `MRN`으로 20쪽 통일(DR→DRN 85곳, MRR→MRN 12곳). `MRR`(median raphe region)과 `MRN`의 범위 동일성 유보는 [[ahmadlou-2025-a-subcortical-switchboard-for-perseverative]] ⚠️ 약어 지도 한 곳에 남김. ⚠️ [[concept-lh-gabaergic-neurons]](§5-7 등 옛 4표기 메모)는 Opus 5 전용 페이지라 미수정 — Opus 5 세션에서 정리 필요.
@@ -100,7 +100,7 @@ title: 뇌과학 LLM Wiki
 - [[zhao-2026-multimodal-imaging-of-gene-expression]] — **IMC**: in vivo 2-photon Ca²⁺ → 투명화 전뇌 MP-TPM **단일뉴런 형태 재구성** → **2cEASI-FISH**(30 유전자·세포 내 RNA 위치)로 VISp 투사 뉴런 141개의 3-modal 프로필. 형태+전사체 결합이 기능 예측 정확도 **78%**로 최고(형태만 73%·전사체만 68%), Vglut1⁺/Vip⁺ PT 아형 발견 (Cell 2026). · 🔑 IMC, 2cEASI-FISH, MP-TPM, VISp, 3-modal, PT 뉴런
 - [[yong-2026-a-transcriptomic-axis-aligns-with]] — VR 맥락 전환 과제 중 2-photon 기록한 **CA1 interneuron 610개**를 MERSCOPE(500 유전자)로 정합 → 5 subclass·14 type. 속도 조절·새 맥락 활성 변화·보상 선택성이 **연속 전사체 축 tPC2**(Pvalb→Lamp5)와 상관하고, **공간 튜닝은 무상관** — 이산 세포타입이 아니라 연속 축이 생리를 설명 (bioRxiv 2026, Losonczy). · 🔑 MERSCOPE, tPC2, CA1 interneuron, Pvalb, Lamp5, 연속 전사체 축
 
-### 인간 광학 신경영상 — fNIRS / DOT (2026-11-29 특집 · 논문 36편 + hub)
+### 인간 광학 신경영상 — fNIRS / DOT (2026-11-29 특집 + 11-30 추가 · 논문 48편 + hub)
 
 > 특집 읽는 순서: [[overview-fnirs-methodology]] → [[overview-fnirs-hrf-analysis]] → [[overview-fnirs-event-related-analysis]] → [[concept-diffuse-optical-tomography]]. 신생아 음운 학습 [[wu-2022-rapid-learning-of-a]]는 🧩 인지 & 행동에 있다.
 
@@ -122,23 +122,31 @@ title: 뇌과학 LLM Wiki
 - [[santosa-2018-the-nirs-brain-analyzir]] — Huppert lab 오픈소스 MATLAB fNIRS 툴박스: 객체지향 파이프라인, AR-IRLS(AR 사전백색화 + robust 가중) 1단계 GLM, 1단계 공분산 가중 mixed-effects, parametric regressor, 채널별 검정력(MDC), Bayesian 영상 재구성, 연결성·hyperscanning, ROC 파이프라인 비교. 시뮬레이션에서 OLS는 p = 0.05 보고 시 실제 위양성 약 30%. 권고: 움직임 보정·사전 필터 없이 robust 통계 (Algorithms 2018). · 🔑 AnalyzIR, AR-IRLS, GLM, mixed-effects, ROC, toolbox
 - [[ward-2026-full-model-optimisation-of-the]] — fNIRS 파이프라인 선택을 full model selection으로 보고 gradient 보강 PSO로 탐색(그래프 가지치기 1957→686 노드). FRESH 운동 데이터(n = 10) LOO 8/10 수렴, 찾은 순서 OD → TDDR → HP 0.001 Hz → MBLL → LP 0.27 Hz → SSR; 반복 간 Krippendorff α 0.49 vs FRESH 팀 간 0.14. ⚠️ 비용함수가 가설 일치라 순환성 위험 (Neuroinformatics 2026). · 🔑 pipeline optimisation, PSO, reproducibility, FRESH, analytical flexibility
 - [[middell-2026-cedalion-tutorial-a-python-based]] — Python 오픈소스 fNIRS/DOT 프레임워크 Cedalion 튜토리얼: head/forward model, 품질·움직임 보정, GLM(SS·tCCA, AR-IRLS), DOT 재구성, ML, 합성 HRF 증강을 7개 notebook으로 (Neurophotonics 2026). · 🔑 Cedalion, Python, SNIRF, GLM, DOT reconstruction
+- [[huppert-2006-a-temporal-comparison-of-bold]] — NIRS–BOLD/ASL 동시 측정(n = 5+5): BOLD↔HbR R = 0.98, ASL↔HbT R = 0.91; 2 s 과제 정점 HbO 4.0 s·HbR 6.0 s, 개인 차 0–3.6 s
+- [[gagnon-2011-improved-recovery-of-the]] — SS(1 cm) 회귀와 HRF를 Kalman 상태공간으로 **동시 추정**하면 두 단계 adaptive filter보다 R²·MSE가 낫다(성인 6명, 합성 HRF)
+- [[yucel-2015-short-separation-regression-improves]] — 과제마다 자율신경 반응 방향이 다름: 통증 자극은 SS 없이 HbO '비활성'이었다가 SS 0.8 cm 회귀 뒤 국소 활성(n = 11), HbR은 거의 불변
+- [[barker-2013-autoregressive-model-based-algorithm]] — **AR-IRLS 원 논문**: OLS 명목 p = 0.05의 실제 위양성률 32–43% → AR-IRLS 5–9%(아동 22명 실제 자료)
 
 **신호 품질·움직임 보정**
 - [[cooper-2012-a-systematic-comparison-of]] — 실제 움직임 아티팩트가 있는 resting 자료 20개(뇌졸중 환자, 8채널)에 합성 HRF를 더해 사후 보정법 4개를 비교: spline이 MSE 중앙값 −55%, wavelet이 CNR 중앙값 +39%(6.9→10.9)로 최고, Kalman은 MSE −21%. 시행 배제는 보정 안 함보다 낫지 않음(62%에서 MSE 증가, p = 0.18) (Front Neurosci 2012, Boas lab). · 🔑 motion artifact, spline, wavelet, PCA, Kalman, trial rejection, HOMER2
 - [[brigadoi-2014-motion-artifacts-in-functional]] — 실제 발화 과제(18명, 160시행)의 턱 움직임이 만든 HRF 연동 저주파 아티팩트에서 보정법 5개 비교: wavelet이 AUC0–2를 93% 사례에서 줄이고 within-subject SD 100% 감소·시행 전부 회수로 최고. spline은 탐지 실패로 거의 무효, PCA_97은 HRF 자체를 지움, Kalman은 18명 중 약 5명에서 불안정, 시행 배제는 약 40% 시행 손실 (NeuroImage 2014). · 🔑 motion artifact, task-correlated artifact, wavelet, CBSI, jaw movement, trial rejection
 - [[gerloff-2024-nireject-toward-automated-bad]] — 해석 가능한 copula 꼬리확률 기반 bad channel 탐지기(비지도·반지도·hybrid)를 기존 임계값 6개·타분야 11개와 29,924 신호로 비교: 반지도 NiReject precision 1위, hybrid는 신호 14.8–21.3%만 평가해 비지도보다 향상. 2022년 최다 인용 100편 중 68%가 bad channel 처리 미보고, 미처리 시 집단 GLM 16채널 중 4채널 유의성 소실. reporting card 제안 (Neurophotonics 2024). · 🔑 bad channel, signal quality, SCI, CoV, semi-supervised, reporting card
 - [[guglielmini-2026-dl-qc-fnirs-a-deep-learning]] — 개인별 심박 대역으로 필터한 HbO CWT scalogram + 전이학습 CNN으로 segment 단위 품질 분류: 10,660 segment GoogLeNet 교차검증 93.10%·hold-out 91.89%, 저품질 F1 87.84%로 CV > 15%·SCI < 0.75보다 균형. 오픈소스 MATLAB GUI (Neurophotonics 2026, Zurich BORL). · 🔑 signal quality, deep learning, CNN, wavelet scalogram, cardiac band, SCI
+- [[yucel-2025-quantifying-the-impact-of-hair]] — 115명: 머리색·형태·굵기와 피부 색소가 신호·SCI를 낮춤(760 > 850 nm 영향); 꼼꼼한 착용으로 SCI 6–21%↑; 검출기 감도가 낮으면 채널 통과율 최저 50%
 
 **보고·용어·데이터·장비 표준**
 - [[yucel-2021-best-practices-for-fnirs]] — Society for fNIRS 22인 합의 보고 지침: 절별 체크리스트 **37문항**(Table 1)·용어 표. long-separation 단독·생리 미처리 결과 비권장, short-separation <15 mm(성인 8 mm·영아 4–5 mm), HbO·HbR 동시 보고, ML은 GLM까지 교차검증 안에 (Neurophotonics 2021). · 🔑 reporting checklist, short-separation, GLM, 다중비교, 재현성
 - [[stute-2025-the-fnirs-glossary-project-a]] — 76명이 5단계 합의로 322개 용어 정의(분석 71·설계 42·하드웨어 53·수학 12·신경과학 77·물리 67), 용어마다 ≥5인 동의 + 전문가 패널 검토 (Neurophotonics 2025). · 🔑 glossary, terminology, consensus, SfNIRS, short-separation channel, mBLL
 - [[luke-2025-nirs-bids-brain-imaging-data]] — BIDS v1.8.0에 병합된 NIRS 확장: .snirf만 지원·파일당 run 1개, 채널 = 파장 하나(⚠️ Yücel 2021·glossary의 광원–검출기 쌍 정의와 다름), short_channel 태깅, 장비 내장 aux vs 별도 physio, 공개 예제 4개(n = 24/5/17/17) (Sci Data 2025). · 🔑 BIDS, SNIRF, data sharing, FAIR, metadata
 - [[kawaguchi-2025-phantom-for-standardization-in-functional]] — IEC 80601-2-71 표준 phantom 최초 공개 구현(POM 감쇠기, 6/4 mm 조리개 전환): 광손실 약 40 dB(OD2 필터 시 60 dB), 조리개 전환 3.54–3.58 dB. 일본·유럽 상용 장비 6대 모두 신호 크기 시험 통과(<5%), 그러나 파장 조합·흡수 스펙트럼(Wray vs Prahl) 차이로 장비 간 절대값은 다름 (Neurophotonics 2025). · 🔑 phantom, IEC 80601-2-71, standardization, device comparison
+- [[scholkmann-2014-a-review-on-continuous-wave]] — CW-fNIRS 장비·파장·probe·mBLL·신호 성분 6분류(SC1–6) 고전 리뷰; 3 cm 채널 흡수의 약 76%가 두피, 회백질 약 3%
 
 **재현성·신뢰도**
 - [[yucel-2025-fnirs-reproducibility-varies-with]] — **FRESH many-analyst**: 38팀(102명)이 같은 데이터 2개 분석, 동일 파이프라인 0. 집단 수준 가설 7개 중 5개에서 팀 80%+ 일치, 개인 수준은 낮고 저SNR에서 더 하락. 변동 원인 = 저품질 데이터 처리·반응 모델링(block avg vs GLM)·통계(채널 vs ROI, 다중비교). 자신감↔경력 r = 0.36 (Commun Biol 2025). · 🔑 reproducibility, analytical variability, GLM, ROI, SNR
 - [[kelly-2026-evaluating-the-reliability-of-functional]] — 젊은 성인 73명(재검사 26명, 2–4주) 추론 과제: 개인 활성 재검사 ICC 낮음(0.13–0.18), 집단 ROI 패턴 안정(r = .87), 기능 연결성 매우 안정(개인 r ≈ .7, 집단 r = .97); 약 9블록 이후 수확체감, 어두운 피부·머리색 → 불량 채널 증가 (Dev Cogn Neurosci 2026). · 🔑 test-retest, ICC, block count, ROI vs channel
 - [[gemignani-2023-reproducibility-of-infant-fnirs]] — 영아 fNIRS 23개 연구(487명, 0–9개월, 4 lab) 메타분석: lab·연구는 효과크기를 조절하지 않음. 좌측 측두 효과크기 반복 vs 기저선 0.271, 비반복 0.18, 반복 vs 비반복 0.08(ns), fail-safe N=126. ⚠️ 23편 중 11편 미출판·거의 한 lab 계보 (Neurophotonics 2023). · 🔑 재현성, 메타분석, 효과크기, 영아 fNIRS, 규칙 학습
+- [[wagner-2025-reproducibility-of-fnirs-within]] — 4명 × 10–11 세션: 기대 영역 검출 약 85%, Dice 0.16–0.43, 캡 1 cm 이동당 Dice −0.22; HbO가 HbR보다 재현적
+- [[zinos-2024-spatial-correspondence-of-cortical-activity]] — 머리 전체 102채널 fNIRS vs 같은 날 fMRI(18명): 개인 TPR 약 47–52%, PPV 41.5%, DSC 0.03–0.66(⚠️ 임계값을 fMRI 겹침 최대화로 골라 낙관적)
 
 **장비 — 착용형·고밀도 fNIRS / DOT**
 - [[vidal-rosas-2023-wearable-high-density-fnirs-and]] — 착용형·고밀도 fNIRS/DOT perspective: HD 정의(<15–30 mm 최소 3거리, optode 0.5–2 cm⁻²), 성인 전두피 HD에 광원·검출기 약 200개씩 필요, 모낭이 HbO 11–130%·HbR 26–292% 오산 유발. ⚠️ 저자 다수 Gowerlabs/NIRx 이해관계 (Neurophotonics 2023). · 🔑 wearable, HD-DOT, LUMO, Kernel Flow, 머리카락, 표준화
@@ -147,6 +155,7 @@ title: 뇌과학 LLM Wiki
 - [[markow-2025-ultra-high-density-imaging]] — 13→6.5 mm 간격 시뮬레이션 + 실제 UHD-DOT(4,917채널/파장): 해상도 30–50% 개선, 시각 자극 위치 디코딩 오차 19–35% 감소, 6.5 mm 아래는 이득 감소. n = 4 (Sci Rep 2025). · 🔑 UHD-DOT, grid density, noise-resolution tradeoff, decoding
 - [[sherafati-2025-a-high-density-diffuse-optical]] — 성인 58명(18–76세)·106 세션 영화 시청 HD-DOT 공개 데이터셋(OpenNeuro ds004569, BIDS); pulse SNR 상위 집단에서만 ISC가 감각 영역 밖으로 확장 (Sci Data 2025). · 🔑 open dataset, HD-DOT, naturalistic viewing, ISC, pulse SNR
 - [[rahimpour-jounghani-2025-wearable-fnirs-platform-for]] — 자가 착용 무선 전전두 fNIRS(17채널 + 단거리 8채널)·태블릿·클라우드로 8명×10세션 가정·사무실 측정; 연결성 신뢰도 단일세션 0.25 → 다세션 0.92, 첫 세션 집단 평균엔 유의 채널 없음 (npj Digit Med 2025). · 🔑 dense sampling, precision mental health, 가정 측정, test-retest, DTx
+- [[eggebrecht-2014-mapping-distributed-brain-function-and]] — WashU HD-DOT(96×92, 13 mm, >1,200 측정): 언어 위계·RSN FC가 fMRI와 r = 0.72–0.84, DBS 파킨슨 환자 측정
 
 **영아·발달**
 - [[gervain-2008-the-neonate-brain-detects]] — 생후 1–6일 신생아(각 22명, 24채널 fNIRS)가 인접 반복 구조(ABB)를 무작위(ABC)와 구별(측두·좌전두 oxyHb, 문법 F(1,21)=4.818). ABB 반응만 블록을 거듭하며 증가(r² 0.34 vs 0.00002), 비인접 반복(ABA)은 구별 못함 — '지각적 반복 탐지기' 주장 (PNAS 2008). · 🔑 신생아, 언어 습득, 반복 구조, 지각 편향, fNIRS, ManyBabies
@@ -154,6 +163,7 @@ title: 뇌과학 LLM Wiki
 - [[collins-jones-2024-whole-head-high-density-diffuse-optical]] — 5–7개월 영아 16명(24명 중)에 최초 머리 전체 wearable HD-DOT(LUMO 33 tile, 약 480 g, 유효 채널 1,380개): 사회 자극에 우측 pSTS·좌측 TPJ 최대, 사회 조건에서만 내측 전두 반응, 기저선 움직임에 의한 감각운동 '역전 반응' (Imaging Neurosci 2024). · 🔑 HD-DOT, whole-head, 영아, 사회 뇌, pSTS, wearable
 - [[rene-2025-prenatal-linguistic-exposure-shapes]] — 임신 35주부터 태아 39명에게 외국어 동화 평균 25회 노출 → 생후 평균 30시간 신생아(총 60명, 72채널) 반응이 모국어와 구별되지 않음; 비노출 외국어는 모국어와 좌측 측두(P=0.018)·우측 전전두(P=0.045)에서 다름. ⚠️ 동등성 검정 없음·비무작위 배정 (Commun Biol 2025). · 🔑 태내 학습, 신생아, 언어 친숙도, prenatal exposure
 - [[greenhalgh-2026-cross-paradigm-fnirs-brain-activity]] — BRIGHT 1개월 영아(Gambia 181·영국 58, 수면 중 18채널) 세 패러다임: 두 코호트 모두 좌측 측두 습관화·새로움 탐지 없음, 반구 간 연결(r≈0.6) > 반구 내(r≈0.3). 비음성>음성 선택성은 영국에서만. ⚠️ 코호트 차이 통계 검정 없음 (Neurophotonics 2026). · 🔑 global fNIRS, Gambia, 영아, 습관화, 기능적 연결성, BRIGHT
+- [[pena-2003-sounds-and-silence-an-optical]] — 신생아 12명 24채널 OT: 정방향 말 > 역방향 말·무음에서 좌측 측두 totalHb↑ — 신생아 언어 fNIRS의 출발점
 
 **리뷰·응용 (BCI·임상·자연 자극·hyperscanning)**
 - [[naseer-2015-fnirs-based-brain-computer-interfaces]] — 2004–2014 fNIRS-BCI 리뷰: 운동상상·전전두 과제, band-pass 필터, HbO 평균·기울기 특징, LDA(연구의 약 45%)가 주류, 보고 정확도 약 56–97% (Front Hum Neurosci 2015). · 🔑 fNIRS, BCI, LDA, neurofeedback, motor imagery
@@ -162,6 +172,8 @@ title: 뇌과학 LLM Wiki
 - [[yu-2025-neural-processing-of-childrens-theory]] — 아동 51명 앨리스 1장(12.4분) 청취 fNIRS: 단어 단위 GLM(정신상태 − 지각 단어, GPT-2 surprisal)에서 ToM은 양측 TPJ·좌 IFG, 우 TPJ는 ToM에서만(FWE p < .05). SS 회귀 없음 (SCAN 2025). · 🔑 theory of mind, naturalistic paradigm, event-level GLM, TPJ, surprisal
 - [[li-2026-fnirs-guided-neuronavigated-rtms-augments]] — 아급성 뇌졸중 후 실어증 27명 이중맹검 RCT: 개인 이름대기 fNIRS 정점 채널 표적 neuronavigated 10 Hz rTMS(15회) + 언어치료, BNT +4.64 vs sham +0.69(ANCOVA 차 2.68점, 95% CI 0.66–4.70). ⚠️ 두 군 모두 fNIRS 표적 → 표적법 자체 비교 아님 (Front Hum Neurosci 2026). · 🔑 rTMS, fNIRS-guided targeting, neuronavigation, RCT
 - [[zhou-2026-addressing-arbitrary-choices-of-frequency]] — hyperscanning 협력 연구 96편에서 FOI 선택이 임의적임을 보이고, long − short 채널 WTC IBC가 유의한 대역을 FOI로 정의(3 데이터셋): 3–4개 대역(1–2, 약 0.22–0.49, 약 0.07–0.16, < 0.04 Hz), 32쌍 이상 권고. ⚠️ 대역이 심박·RSA·Mayer wave와 겹침 (Sci Rep 2026). · 🔑 hyperscanning, inter-brain coherence, wavelet coherence, short channel
+- [[jiang-2012-neural-synchronization-during-face-to-face]] — 10쌍 대면 대화 hyperscanning: 좌측 IFC wavelet coherence가 마주 보고 대화할 때만 휴식보다↑(⚠️ 대화 vs 독백 직접 대비는 비유의)
+- [[hakim-2023-quantification-of-inter-brain-coupling]] — hyperscanning 215편 PRISMA 리뷰·뇌간 결합 지표 27종: fNIRS+WTC 최다, 대역 선택 double-dipping 경고
 
 ## 🧩 인지 & 행동 (Cognition & Behavior)
 

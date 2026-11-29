@@ -2,7 +2,7 @@
 title: "DOT (diffuse optical tomography, 확산 광단층촬영)"
 type: concept
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-11-30
 aliases: [DOT, HD-DOT, VHD-DOT, UHD-DOT, 확산 광단층촬영]
 ingested_by: claude-opus5.5
 ---
@@ -24,6 +24,8 @@ ingested_by: claude-opus5.5
 - fNIRS 배열은 고정 거리 지형도(topography)와 다거리 중첩 채널의 DOT(단층영상)로 나뉜다. DOT는 fMRI에 가까운 공간해상도의 3차원 영상을 주지만, 고밀도 전두부 배열의 무게와 인체공학 문제는 남아 있다([[pinti-2020-the-present-and-future-use]]).
 - **HD의 기준**: short(<15 mm)부터 long(30 mm)까지 최소 3개 거리, 공간적으로 겹치는 민감도, optode 밀도 0.5–2 cm⁻² 이상([[vidal-rosas-2023-wearable-high-density-fnirs-and]]).
 - **HD-DOT의 계보**: Zeff 2007, Eggebrecht 2014 계열의 HD-DOT는 측정 약 1200–2500개, 간격 약 13 mm, 해상도 약 13–16 mm로 fMRI 수준의 활성과 네트워크를 복원했다([[fogarty-2025-functional-brain-mapping-using]]).
+  - **Eggebrecht 2014 원 논문**: CW, LED 750·850 nm, APD, 광원 96·검출기 92, 최근접 1.3 cm(2–4번째 3.0·3.9·4.7 cm), 파장당 SD 쌍 >1,200개, 10 Hz, 광섬유 188개를 의자 위 "double-halo"에 매단 고정형이다. 피험자 MRI FEM head model로 연질막 아래 약 10 mm까지 민감도를 유지한다고 썼다. 이 논문의 PSF는 13 mm로, fMRI를 13 mm FWHM으로 흐려 비교했다([[eggebrecht-2014-mapping-distributed-brain-function-and]]).
+- **DOT 이전의 단계**(2014년 리뷰의 정리): 같은 거리 배열 + backprojection(해상도 ≈ 채널 중점 간격, 표층에 민감) → 약 5 mm 짧은 채널 추가 → 다거리 중첩 측정 + 3D 재구성. 육각 배열은 직사각 배열보다 동적 범위 요구가 낮다(Boas 2004). 해상도를 가장 크게 좌우하는 것은 측정 밀도이고, 중첩 경로 수에 따른 이득은 점근적으로 줄어든다(Tian 2009)([[scholkmann-2014-a-review-on-continuous-wave]]). 이 점근 이득은 6.5 mm 아래(3.25 mm)에서 이득이 작았다는 시뮬레이션과 같은 방향이다([[markow-2025-ultra-high-density-imaging]]).
 - 10–40 mm의 연속 분포 채널은 두피(비뇌) 혈역학을 깊이로 분리하는 데도 유리하다([[collins-jones-2024-whole-head-high-density-diffuse-optical]]).
 
 ### Forward model과 재구성
@@ -67,6 +69,12 @@ ingested_by: claude-opus5.5
 - 가정용 착용 헤드밴드([[rahimpour-jounghani-2025-wearable-fnirs-platform-for]])는 sparse 배열이라 DOT가 아니다.
 
 ### fMRI 비교와 디코딩
+- **HD-DOT(13 mm) vs 같은 피험자 fMRI**(8명, 비동시 측정, fMRI 13 mm 평활)([[eggebrecht-2014-mapping-distributed-brain-function-and]]):
+  - 언어 위계 4과제(단어 듣기·읽기·말하기 상상·동사 생성)의 HbO 활성이 Broca 영역을 포함해 fMRI와 공간적으로 겹쳤다. 피험자 간 CNR은 대체로 fMRI의 2배 이내였다.
+  - resting-state seed FC 지도의 fMRI 공간 상관: 시각 0.84, 청각 0.77, 운동 0.77, DAN 0.73, FPC 0.83, DMN 0.72. 공통 시야의 seed 13,107개 전체 평균 r = 0.72였다.
+  - 시각 → DAN 네트워크 경계가 fcDOT·fcMRI 모두 약 1 cm 범위에서 바뀌었다.
+  - DBS를 이식한 파킨슨병 환자 3명에서도 단어 듣기 반응과 RSN을 지도화했다(MRI 금기 집단).
+  - 지표가 Fogarty 2025(Dice, 디코딩)와 달라 수치를 직접 비교할 수 없다.
 - **VHD-DOT vs 같은 피험자 fMRI**(8명)([[fogarty-2025-functional-brain-mapping-using]]):
   - Dice(25% 임계): 단어 듣기 0.54, 좌측 시각 0.40, 동사 생성 0.30, 우측 시각 0.23. 동사 생성 활성은 fMRI보다 앞쪽으로 이동했다.
   - 6-way localizer 디코딩: 76.4%(우연 16.7%), fMRI 87.5%.
@@ -82,6 +90,7 @@ ingested_by: claude-opus5.5
 
 ### 공개 데이터와 도구
 - **데이터**:
+  - HD-DOT/fMRI 쌍 자료(언어·시각·resting, 성인 8명)를 XNAT.org에 공개한 것이 HD-DOT 공개 데이터의 시작이다([[eggebrecht-2014-mapping-distributed-brain-function-and]]).
   - HD-DOT 영화 시청: 성인 58명(18–76세), 106 세션, OpenNeuro ds004569. SNIRF·NeuroDOT·NIfTI 형식, BIDS 구조다. 품질 지표는 pulse SNR과 GVTD(움직임 대용)이고, 가속도계·심박·호흡 기록은 없다([[sherafati-2025-a-high-density-diffuse-optical]]).
   - VHD-DOT 데이터와 캡 STL은 OXI에서 공개됐고 MRI는 요청 시 제공된다([[fogarty-2025-functional-brain-mapping-using]]).
   - UHD-DOT 데이터는 요청 시 제공된다([[markow-2025-ultra-high-density-imaging]]).
@@ -92,13 +101,16 @@ ingested_by: claude-opus5.5
   - **Cedalion**(Python): head model, forward model, photogrammetry 정합, 여러 정규화 DOT 재구성, 합성 HRF 증강(ninjaNIRS 2022 resting 데이터 사용)([[middell-2026-cedalion-tutorial-a-python-based]]).
   - **Brain AnalyzIR**: NIRFAST·MMC·MCX 등으로 forward model을 만들고 계층 Bayesian 재구성을 한다([[santosa-2018-the-nirs-brain-analyzir]]).
   - 분석 도구가 3D 재구성용 고채널 장비를 따라가지 못한다는 진단도 있다([[vidal-rosas-2023-wearable-high-density-fnirs-and]]).
+  - 2013년 시점 도구 지도: TOAST(UCL, FEM, 시간분해 자료), NIRFAST(FEM, 형광 재구성 가능), PMI(선형화 확산 방정식, 해부 정보 불가), MCX(GPU Monte Carlo), NAVI(NIRx 상용). forward model 풀이는 FEM, 선형화 해석해, Monte Carlo로 나뉜다([[scholkmann-2014-a-review-on-continuous-wave]]).
 
 ### 한계와 이해상충
-- **깊이**: 피질 표면만 보인다. 시상하부·선조체·섬엽 깊은 부분은 원리상 보이지 않는다([[fogarty-2025-functional-brain-mapping-using]]). 침투 깊이는 1.5–2 cm다([[pinti-2020-the-present-and-future-use]]).
+- **깊이**: 피질 표면만 보인다. 시상하부·선조체·섬엽 깊은 부분은 원리상 보이지 않는다([[fogarty-2025-functional-brain-mapping-using]]). Eggebrecht 2014도 선조체·시상·섬엽·operculum을 볼 수 없다고 명시하고, 대신 모든 알려진 RSN이 표층 피질에 마디를 가진다는 점을 근거로 든다([[eggebrecht-2014-mapping-distributed-brain-function-and]]).
+  - ⚠️ 깊이 수치는 기준면에 따라 다르다: 침투 깊이 1.5–2 cm([[pinti-2020-the-present-and-future-use]]), 성인 0.5–2 cm([[huppert-2006-a-temporal-comparison-of-bold]]), HD-DOT 민감도는 **연질막 아래** 약 10 mm([[eggebrecht-2014-mapping-distributed-brain-function-and]]), 거리 종류를 늘리면 20 mm보다 깊은 조직에 민감해진다는 시뮬레이션(Dehghani 2009, [[scholkmann-2014-a-review-on-continuous-wave]]). 두피 기준과 연질막 기준을 구분해 읽어야 한다(위키 메모).
 - **생리 혼입**: DOT도 두피·전신 생리에서 자유롭지 않다. 공개 HD-DOT 데이터에는 심박·호흡 기록이 없다([[sherafati-2025-a-high-density-diffuse-optical]]). 영아 LUMO 연구는 짧은 채널을 갖추고도 SS 회귀를 하지 않았다([[collins-jones-2024-whole-head-high-density-diffuse-optical]]). ninjaNIRS는 19 mm 채널 평균을 SS regressor로 썼다([[obrien-2024-ninjanirs-an-open-hardware]]).
 - **통계**: VHD-DOT의 집단 통계는 fixed effects였다. [[yucel-2021-best-practices-for-fnirs]] 기준으로는 약점이다([[fogarty-2025-functional-brain-mapping-using]]).
-- **표본**: UHD는 n = 4(전원 여성, 시각피질만)([[markow-2025-ultra-high-density-imaging]]), VHD는 n = 8([[fogarty-2025-functional-brain-mapping-using]]), ninjaNIRS 인간 시연은 n = 3([[obrien-2024-ninjanirs-an-open-hardware]]).
+- **표본**: UHD는 n = 4(전원 여성, 시각피질만)([[markow-2025-ultra-high-density-imaging]]), VHD는 n = 8([[fogarty-2025-functional-brain-mapping-using]]), 13 mm HD-DOT 원 논문은 fMRI 비교 n = 8(모집 18명 중 10명이 한쪽 장비에서 탈락)과 DBS 환자 n = 3([[eggebrecht-2014-mapping-distributed-brain-function-and]]), ninjaNIRS 인간 시연은 n = 3([[obrien-2024-ninjanirs-an-open-hardware]]).
 - **이해상충·후원**:
+  - Eggebrecht 2014: Culver와 Washington University가 관련 기술을 라이선스받은 Cephalogics LLC에 재정 이해관계([[eggebrecht-2014-mapping-distributed-brain-function-and]]).
   - Markow: Culver·Trobaugh가 EsperImage LLC 지분 보유, Meta Sponsored Academic Research Agreement([[markow-2025-ultra-high-density-imaging]]).
   - Fogarty: 저자 중 Meta Reality Labs 소속이 있다([[fogarty-2025-functional-brain-mapping-using]]).
   - Collins-Jones: 프로토타입이 Gowerlabs 기술이고 일부 저자가 Gowerlabs 소속이다([[collins-jones-2024-whole-head-high-density-diffuse-optical]]).
@@ -112,6 +124,8 @@ ingested_by: claude-opus5.5
 - **범주 디코딩**: 음식 vs 비음식 범주 디코딩에는 밀도가 중요하다. 6.5 mm 아래로는 이득이 작다([[markow-2025-ultra-high-density-imaging]]).
 - **실제 식사 장면**: fiber 기반 고해상도 장비는 쓸 수 없다. 착용형(LUMO, ninjaNIRS)이 현실적이지만 무게·유선·설치 시간이 따른다([[obrien-2024-ninjanirs-an-open-hardware]], [[vidal-rosas-2023-wearable-high-density-fnirs-and]]). 씹기 동작과 optode 무게가 상호작용할 가능성도 있다. 이는 위키 해석이며, 고밀도 fiber 배열의 무게가 움직임 오류를 늘린다는 진술만 있다([[pinti-2020-the-present-and-future-use]]).
 - **영유아 섭식**: 전전두·측두·두정을 한 번에 보는 영아 머리 전체 HD-DOT가 현실적 상한선이다. 휴식기 움직임이 대조 조건을 오염시킨다는 경고를 함께 고려해야 한다([[collins-jones-2024-whole-head-high-density-diffuse-optical]], [[concept-prefrontal-cortex-feeding]]).
+- **resting-state 표현형·MRI 금기 집단**: HD-DOT FC가 DMN·FPC·DAN에서 fMRI와 r = 0.72–0.84로 맞았으므로, 공복 vs 포만이나 약물 전후의 피질 FC 비교, 금속 이식물·DBS 환자 측정에 쓸 수 있다. 장비가 약 10 dB로 조용해 냄새·소리 cue 제시에도 유리하다([[eggebrecht-2014-mapping-distributed-brain-function-and]]).
+- **참가자 다양성**: 고밀도 배열일수록 머리카락 결합이 어렵다. 머리색·피부 색소가 신호와 SCI를 낮추고, 검출기 감도(NEP)가 낮으면 머리카락·피부 지표 최상위 집단의 채널 통과율이 50%까지 떨어진다는 sparse 배열 실측이 있다([[yucel-2025-quantifying-the-impact-of-hair]]). DOT 장비 비교 때 NEP를 함께 본다.
 - **회로 연구와의 접점**: 시상하부 회로([[concept-lateral-hypothalamus]], [[concept-arcuate-nucleus]])를 직접 볼 수 없다. DOT는 그 회로의 하류 또는 상류인 피질 평가·억제 반응을 보는 도구로 자리매김해야 한다([[concept-orbitofrontal-cortex]]).
 
 ### 위키 공백
@@ -126,6 +140,10 @@ ingested_by: claude-opus5.5
 - [[overview-fnirs-methodology]] — fNIRS 특집 1편: 방법론 지도.
 - [[overview-fnirs-hrf-analysis]] — 특집 2편: HRF·GLM 세부.
 - [[overview-fnirs-event-related-analysis]] — 특집 3편: event-related 분석.
+- [[eggebrecht-2014-mapping-distributed-brain-function-and]] — WashU HD-DOT(13 mm) 원 논문: 언어 위계·RSN의 fMRI 대응, DBS 환자, XNAT 공개.
+- [[scholkmann-2014-a-review-on-continuous-wave]] — CW 장비·probe 배치 발전사(backprojection → 다거리 → tomography), 2013년 재구성 도구.
+- [[huppert-2006-a-temporal-comparison-of-bold]] — NIRS HbR–BOLD 시간 대응(R = 0.98). DOT의 HbO·HbR 해석의 기초.
+- [[yucel-2025-quantifying-the-impact-of-hair]] — 머리카락·피부와 검출기 감도가 채널 통과율을 바꾼다.
 - [[fogarty-2025-functional-brain-mapping-using]] — 전두피 VHD-DOT(9.75 mm), fMRI 비교·디코딩.
 - [[markow-2025-ultra-high-density-imaging]] — UHD-DOT(6.5 mm), 밀도–해상도 trade-off.
 - [[sherafati-2025-a-high-density-diffuse-optical]] — HD-DOT 공개 영화 데이터셋.

@@ -89,3 +89,6 @@ fNIRS 자료의 **고유한 잡음 구조**(시간상관된 생리 잡음, 움�
 - [[yucel-2025-fnirs-reproducibility-varies-with]] — 채널 vs ROI, 다중비교, GLM 선택이 결과를 바꾼다는 근거. AnalyzIR의 ROI·mixed-effects 설계 선택과 직접 관련.
 - [[cooper-2012-a-systematic-comparison-of]] · [[brigadoi-2014-motion-artifacts-in-functional]] — "움직임 보정을 하라"는 반대 권고(HRF 복원 정확도 관점).
 - [[gerloff-2024-nireject-toward-automated-bad]] — AnalyzIR 기본 probe로 합성 자료를 만들었고 AnalyzIR의 SNR·SCI·peak power·Phoebe 구현을 비교 대상으로 씀.
+- [[zinos-2024-spatial-correspondence-of-cortical-activity]] — AnalyzIR의 AR-IRLS GLM·mixed-effects로 머리 전체 102채널을 분석하고 fMRI와 개인 수준 공간 대응을 비교한 응용 사례.
+- [[barker-2013-autoregressive-model-based-algorithm]] — AR-IRLS 원 논문. OLS 명목 p = 0.05에서 실제 위양성률 32–43%, AR 차수는 **BIC**로 선택(이 페이지의 AIC 서술과 다름 ⚠️).
+- [[wagner-2025-reproducibility-of-fnirs-within]] — AnalyzIR + TDDR + AR-IRLS로 개인 내 10–11 세션 재현성을 본 응용 연구.

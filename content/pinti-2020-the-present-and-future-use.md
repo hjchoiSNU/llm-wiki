@@ -117,3 +117,7 @@ fNIRS의 역사·물리 원리·혈역학 반응·분석법·장단점을 정리
 - [[esmaelpoor-2025-dynamic-functional-connectivity-following-cochlear]] — 이 리뷰가 장점으로 든 "인공와우 같은 이식 장치 착용자에게도 사용 가능"의 실제 응용.
 - [[concept-cue-reactivity]] — 실제 음식 환경에서 cue 반응을 잴 때 이 리뷰의 brain-first(AIDE) 접근과 PFC 생태적 타당도 논지가 걸린다.
 - [[concept-prefrontal-cortex-feeding]] — 이 리뷰가 fNIRS의 주 표적으로 든 PFC를 섭식 맥락에서 다루는 hub.
+- [[hakim-2023-quantification-of-inter-brain-coupling]] — 같은 UCL 그룹(Pinti 공저)의 hyperscanning IBC 계산법 리뷰(215편, 27종). 이 리뷰의 hyperscanning 절을 방법론 쪽으로 확장.
+- [[jiang-2012-neural-synchronization-during-face-to-face]] — 대면 대화 fNIRS hyperscanning(10쌍, 좌측 IFC WTC). pseudo-interaction(무작위 재짝짓기) 대조를 쓴 초기 사례.
+- [[scholkmann-2014-a-review-on-continuous-wave]] — 6년 앞선 CW 장비·방법 리뷰. 3 cm 채널 흡수 에너지의 약 76%가 두피, 회백질은 약 3%라는 수치와 신호 성분 6분류(SC1–SC6).
+- [[huppert-2006-a-temporal-comparison-of-bold]] — ⚠️ HbR이 BOLD와 가장 닮았다(R = 0.98 vs HbO 0.71). 침투 깊이를 0.5–2 cm로 적어 이 리뷰의 1.5–2 cm와 다르다.

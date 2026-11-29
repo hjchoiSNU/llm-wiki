@@ -119,3 +119,7 @@ ingested_by: claude-opus5.5
 - [[yu-2025-neural-processing-of-childrens-theory]] — 같은 배치의 발달 fNIRS. 나이 × 활성 개인차 결과의 신뢰도를 따질 때 이 연구의 ICC 수치가 기준이 된다.
 - [[pinti-2020-the-present-and-future-use]] — "모든 참가자 적격"이라는 낙관적 서술과 달리, 이 연구는 피부·머리색에 따른 신호 손실을 정량했다.
 - [[concept-digital-therapeutics]] — DTx 전후 fNIRS 지표를 개인 반응 바이오마커로 쓰려면 차이 점수의 낮은 재검사 신뢰도(ICC 0.13)를 고려해야 한다.
+- [[zinos-2024-spatial-correspondence-of-cortical-activity]] — 같은 날 fMRI 대비 개인 수준 **공간 타당도**(TPR 약 47–52%, PPV 약 41.5%, DSC 0.03–0.66). 이 연구의 시간 안정성(재검사 ICC)과 다른 축에서 같은 결론(집단은 견고, 개인은 불안정).
+- [[wagner-2025-reproducibility-of-fnirs-within]] — 4명 × 10–11 세션의 개인 내 검출 재현성(PVA 약 85%). 지표(검출 반복 vs 진폭 ICC)와 과제 강도가 달라 이 연구의 낮은 ICC와 직접 충돌하지 않음. 같은 TDDR + AR-IRLS 파이프라인(SS 없음).
+- [[barker-2013-autoregressive-model-based-algorithm]] — 이 연구가 쓴 AR-IRLS의 원 논문.
+- [[yucel-2025-quantifying-the-impact-of-hair]] — 이 연구의 경계 수준(p = .082·.084) 피부·머리색 효과를 115명·melanometer·trichoscopy로 p < 0.001 수준에서 확인. 메타데이터 표준 제안.

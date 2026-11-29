@@ -173,3 +173,5 @@ fNIRS 연구가 늘고 방법이 다양해지면서 보고 방식이 제각각�
 - [[kawaguchi-2025-phantom-for-standardization-in-functional]] — IEC 80601-2-71 표준 phantom 구현. 장비 간 HbO/HbR 절대값은 직접 비교 불가.
 - [[markow-2025-ultra-high-density-imaging]] — UHD-DOT(6.5 mm): 배열 밀도가 해상도·디코딩을 바꾼다는 정량 근거.
 - [[pinti-2020-the-present-and-future-use]] — 인지신경과학용 fNIRS 입문·전망 리뷰: 자연 상황 PFC 측정과 hyperscanning.
+- [[yucel-2025-quantifying-the-impact-of-hair]] — 같은 제1저자의 후속. 참가자 머리카락·피부 메타데이터 표준과 집단별 채널 탈락 편향.
+- [[huppert-2006-a-temporal-comparison-of-bold]] — HbO·HbR을 모두 보고해야 하는 근거: BOLD와 짝이 되는 것은 HbR(R = 0.98).

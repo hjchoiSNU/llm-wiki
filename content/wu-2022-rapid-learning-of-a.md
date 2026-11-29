@@ -90,3 +90,4 @@ journal: "Nature Human Behaviour 6, 1169–1179 (2022). DOI: 10.1038/s41562-022-
 - [[gervain-2008-the-neonate-brain-detects]] — 신생아가 인접 반복 구조(ABB)를 구별한 고전적 영아 언어 fNIRS.
 - [[rene-2025-prenatal-linguistic-exposure-shapes]] — 태내 언어 노출이 출생 시 피질 반응을 바꾼다는 신생아 fNIRS. 태내 감각 경험 설계의 틀.
 - [[yu-2025-neural-processing-of-childrens-theory]] — 연속 이야기 청취 중 단어 단위 event GLM(아동 ToM). 연속 자연 자극 + 사건 GLM 설계 틀.
+- [[pena-2003-sounds-and-silence-an-optical]] — "자궁 밖 몇 시간의 말소리 경험"만으로 좌반구 측두가 정상 말소리에 특이적으로 반응한다는 2003년 연구. 이 논문이 출생 직후 학습을 실험적으로 다룬 계보의 출발점.

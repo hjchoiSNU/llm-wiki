@@ -133,3 +133,5 @@ fNIRS 신호에는 신경혈관 결합(NVC) 외에 전신 생리·혈관·근육
 - [[luke-2025-nirs-bids-brain-imaging-data]] — NIRS-BIDS 데이터 저장·공유 표준(BIDS v1.8.0, SNIRF). 채널 = 파장 하나 정의는 다른 문헌과 다름.
 - [[vidal-rosas-2023-wearable-high-density-fnirs-and]] — 착용형·고밀도 fNIRS/DOT perspective. HD 정의, 머리카락·모낭에 의한 오산.
 - [[zhou-2026-addressing-arbitrary-choices-of-frequency]] — hyperscanning 주파수 대역 선택 문제. 찾은 대역이 심박·RSA·Mayer wave와 겹침.
+- [[hakim-2023-quantification-of-inter-brain-coupling]] — hyperscanning IBC 리뷰. 행동·전신 생리를 함께 기록해 뇌–뇌·몸–몸·뇌–몸 결합을 다변량으로 보라는 결론이 SPA-fNIRS 노선과 같다.
+- [[scholkmann-2014-a-review-on-continuous-wave]] — 같은 제1저자의 2014 CW 리뷰. 신호 성분 6분류(SC1–SC6)와 '다변량 2형' 방법이 SPA-fNIRS의 출발점.

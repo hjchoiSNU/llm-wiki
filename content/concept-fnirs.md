@@ -2,7 +2,7 @@
 title: fNIRS (functional near-infrared spectroscopy, 기능적 근적외선 분광법)
 type: concept
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-11-30
 aliases: [fNIRS, NIRS, functional near-infrared spectroscopy, 근적외선 분광법, 기능적 근적외선 분광법, SPA-fNIRS]
 ---
 
@@ -75,10 +75,22 @@ aliases: [fNIRS, NIRS, functional near-infrared spectroscopy, 근적외선 분�
 - 채널 정의: 파장 하나([[luke-2025-nirs-bids-brain-imaging-data]]) vs 광원–검출기 쌍([[yucel-2021-best-practices-for-fnirs]], [[stute-2025-the-fnirs-glossary-project-a]]).
 - FRESH 참여 팀 수: 38팀([[yucel-2025-fnirs-reproducibility-varies-with]]) vs 35팀(Cedalion 논문 서술, [[middell-2026-cedalion-tutorial-a-python-based]]).
 
+### 2026-11-30 추가 — 12편
+- **기초·검증**: CW-fNIRS 장비·mBLL·신호 성분 고전 리뷰 [[scholkmann-2014-a-review-on-continuous-wave]](3 cm 채널 흡수의 약 76%가 두피, 회백질 약 3%). BOLD에 대응하는 것은 **HbR**(R = 0.98, [[huppert-2006-a-temporal-comparison-of-bold]]). 개인 수준 fMRI 대응은 TPR 약 50%·PPV 41.5%로 낮다([[zinos-2024-spatial-correspondence-of-cortical-activity]]).
+- **혼입 제거 계보**: SS와 HRF 동시 추정 [[gagnon-2011-improved-recovery-of-the]] → 과제별 자율신경 반응 방향과 SS 0.8 cm 회귀 [[yucel-2015-short-separation-regression-improves]] → [[von-luehmann-2020-using-the-general-linear]]. 통계 축은 AR-IRLS 원 논문 [[barker-2013-autoregressive-model-based-algorithm]](OLS 위양성률 32–43% → 5–9%).
+- **품질·재현성**: 머리카락·피부 효과 [[yucel-2025-quantifying-the-impact-of-hair]](115명) · 개인 내 10–11 세션 재현성 [[wagner-2025-reproducibility-of-fnirs-within]](Dice 0.16–0.43).
+- **DOT·발달·사회**: HD-DOT와 fMRI FC r = 0.72–0.84 [[eggebrecht-2014-mapping-distributed-brain-function-and]] · 신생아 광학 토포그래피의 출발점 [[pena-2003-sounds-and-silence-an-optical]] · 대면 대화 hyperscanning [[jiang-2012-neural-synchronization-during-face-to-face]] · hyperscanning 지표 리뷰 [[hakim-2023-quantification-of-inter-brain-coupling]](fNIRS+WTC 최다, 대역 선택 double-dipping 경고).
+- **새로 생긴 충돌**:
+  - 침투 깊이: 0.5–2 cm(Huppert) vs 1.5–2 cm(Pinti) vs 3–4 cm(Kelly) vs 연막 아래 약 10 mm(Eggebrecht). 기준면(두피 vs 연막)이 서로 다를 수 있다.
+  - HbO vs HbR: HbO가 더 재현적이다(Wagner) vs 두피 혼입이 가장 크다(Kirilina·Yücel 2015). 재현성은 타당성과 다르다.
+  - AR 차수 기준: BIC(Barker) vs AIC(Santosa 페이지).
+  - SS 위치: GLM 안에서 동시 추정(Gagnon) vs 전처리 단계(Ward·Esmaelpoor).
+  - 움직임 보정: 불필요(Barker, 검출 지표 기준) vs 일상적으로 필요(Cooper·Brigadoi, HRF 복원 기준).
+
 ### 위키 공백
 - (해소) Tachtsidis & Scholkmann 2016, Brigadoi 2014 — 2026-11-29 수록.
 - 섭식·음식 cue를 fNIRS로 잰 원 연구는 아직 위키에 없다.
-- TMS·hyperscanning 개념 페이지가 없다.
+- TMS·hyperscanning 개념 페이지가 없다(hyperscanning 원 연구·리뷰 2편은 2026-11-30 수록: Jiang 2012·Hakim 2023).
 
 ## 관련 페이지
 - [[von-luehmann-2020-using-the-general-linear]] — GLM with short-separation, 단일시행 분석 기준.
@@ -93,4 +105,5 @@ aliases: [fNIRS, NIRS, functional near-infrared spectroscopy, 근적외선 분�
 - [[concept-interoception]] — SPA-fNIRS가 다루는 뇌–몸 상호작용.
 - [[overview-fnirs-methodology]] · [[overview-fnirs-hrf-analysis]] · [[overview-fnirs-event-related-analysis]] — fNIRS 특집 종합 3편.
 - [[concept-diffuse-optical-tomography]] — 고밀도 DOT hub.
+- 2026-11-30 추가 12편은 `### 2026-11-30 추가` 절에 있다.
 - 2026-11-29 추가 논문 30편은 위 `### 2026-11-29 특집 확장` 절에 주제별로 연결돼 있다.

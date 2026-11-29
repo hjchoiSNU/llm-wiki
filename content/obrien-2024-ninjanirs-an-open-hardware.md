@@ -93,3 +93,4 @@ ingested_by: claude-opus5.5
 - [[yucel-2021-best-practices-for-fnirs]] — §3.3.3(장비 개발 논문 보고 항목: 블록도, crosstalk, 안전 기준, phantom 평가)과 대어 볼 사례. 본 논문은 벤치 성능은 상세하나 phantom 영상 평가는 없다.
 - [[von-luehmann-2020-using-the-general-linear]] — §7 처리(GLM + Gaussian 기저 + SS regressor + 다항식 drift)의 방법론 원형.
 - [[kirilina-2012-the-physiological-origin-of]] — 19 mm "SS" 채널로 두피 혼입을 충분히 뺄 수 있는지 판단할 때의 생리적 배경.
+- [[yucel-2025-quantifying-the-impact-of-hair]] — 같은 BU 그룹이 NinjaCap으로 115명의 머리카락·피부 효과를 정량. 꼼꼼한 착용(최대 20분)이 SCI를 6–21% 올림.

@@ -8,6 +8,30 @@
 한 줄 요약. 변경된 페이지는 [[wikilink]]로.
 ```
 
+## 2026-11-30 — ingest (fNIRS 신규 12편 + 지질 감지 기존 논문 8편 원문 재독, Opus 5.5 병렬 6세션)
+
+웹 미사용. raw는 읽기 전용(scratchpad 복사 후 pdftotext). 총 페이지 619→631.
+
+**A. fNIRS 신규 12편** (raw 미정리분 전량)
+- 기초·검증: [[scholkmann-2014-a-review-on-continuous-wave]] · [[huppert-2006-a-temporal-comparison-of-bold]](BOLD↔HbR R = 0.98, 2 s 과제 실측 정점 HbO 4.0 s·HbR 6.0 s) · [[zinos-2024-spatial-correspondence-of-cortical-activity]](102채널 vs 같은 날 fMRI 18명, 개인 TPR 약 50%·PPV 41.5%·DSC 0.03–0.66)
+- 혼입 제거·통계: [[gagnon-2011-improved-recovery-of-the]](SS·HRF Kalman 동시 추정) · [[yucel-2015-short-separation-regression-improves]](과제별 자율신경 반응 방향 반전, n = 11) · [[barker-2013-autoregressive-model-based-algorithm]](AR-IRLS 원 논문: OLS 실제 위양성률 32–43% → 5–9%)
+- 품질·재현성: [[yucel-2025-quantifying-the-impact-of-hair]](115명, 머리색·형태·굵기·피부 색소 p < 0.001, 착용 품질로 SCI 6–21%↑) · [[wagner-2025-reproducibility-of-fnirs-within]](4명 × 10–11 세션, Dice 0.16–0.43, 캡 1 cm 이동당 −0.22)
+- DOT·발달·사회: [[eggebrecht-2014-mapping-distributed-brain-function-and]](HD-DOT 96×92, fMRI와 r = 0.72–0.84) · [[pena-2003-sounds-and-silence-an-optical]](신생아 12명 OT, 좌측 측두) · [[jiang-2012-neural-synchronization-during-face-to-face]](10쌍 대면 대화, 좌 IFC WTC) · [[hakim-2023-quantification-of-inter-brain-coupling]](215편 PRISMA, 지표 27종)
+- hub·index: [[concept-fnirs]]에 `### 2026-11-30 추가` 절 신설, [[overview-fnirs-methodology]] · [[overview-fnirs-hrf-analysis]] · [[overview-fnirs-event-related-analysis]] · [[concept-diffuse-optical-tomography]] 보강, 역링크 약 30곳. index의 fNIRS 섹션 36편 → 48편.
+- 새 충돌 5건(양쪽 병기): 침투 깊이 0.5–2 vs 1.5–2 vs 3–4 cm vs 연막 아래 10 mm(기준면 불일치 추정) · HbO가 더 재현적(Wagner) vs 두피 혼입 최대(Kirilina·Yücel 2015) · AR 차수 BIC vs AIC · SS를 GLM 안에서(Gagnon) vs 전처리로(Ward) · 움직임 보정 불필요(Barker, 검출 지표) vs 일상적 필요(Cooper·Brigadoi, HRF 복원 지표).
+- 원문 내부 불일치도 페이지에 적었다(Yücel 2025 머리굵기 방향·신뢰구간 중복, Huppert P값, Eggebrecht dynamic range, Hakim 89 vs 91편, Gagnon "five orders").
+
+**B. 지질 감지(fat sensing) 기존 논문 8편 원문 재독** (사용자 요청)
+- 구강·중추 CD36: [[laugerette-2005-cd36-involvement-in-orosensory-detection]] · [[martin-2011-the-lipid-sensor-candidates-cd36]] · [[moulle-2013-fatty-acid-transporter-cd36-mediates]]
+- 장–뇌축: [[li-2022-gut-brain-circuits-for-fat-preference]] · [[dipatrizio-2011-endocannabinoid-signal-in-the-gut]] · [[tellez-2013-flavor-independent-maintenance-extinction-and-reinstatement]]
+- 리뷰·수용체: [[garrido-2026-lipid-sensing-and-brain-hormone]] · [[ge-2026-identification-of-or5v1-olfr110]]
+- 각 페이지에 방법 상세(동물·n·농도·프로토콜)와 그림별 통계값을 채웠다. hub 6곳([[concept-cd36]] · [[concept-fat-taste]] · [[concept-free-fatty-acid-receptors]] · [[concept-flavor-nutrient-conditioning]] · [[concept-oxylipins]] · [[concept-ectopic-olfactory-receptors]])과 [[proposal-oral-fat-taste-pleasure-desire]]도 갱신했다.
+- **⚠️ 정정 약 10건**(모두 "⚠️ 정정(2026-11-30, 원문 재확인)" 표기로 남겼고 조용히 고쳐 쓰지 않았다): 비유의한 값을 유의한 것처럼 쓴 곳 3건(Martin 일주기 P = 0.07 · Moullé 1 h P = 0.06 · Tellez extinction 주효과 P = 0.26) · CD36-null 선호 소실의 조건 한정(Martin Fig 5C는 2% LA에서 헤테로만 유의) · Moullé shRNA 35% 감소는 VMN이 아니라 시상하부 전체 mRNA · Tellez의 농도 변경 시점(세션 중 → 세션 전 무작위 배정) · Garrido의 PKC isoform 미특정 · Garrido 리뷰에는 구강 지방 감지 서술이 없음 · Ge의 BMI 역상관은 인간 코호트 한정이며 마우스 농도가 인간 범위의 10배 이상 · [[concept-flavor-nutrient-conditioning]]의 2DG 서술은 위키가 가진 Tellez 2013이 출처가 아님.
+- 논문 간 불일치 정리: 장 CD36의 필요성(Li 2022 유전 전수 검증 vs Garrido 호르몬 축 근거 — 측정 지표가 다름) · taste bud GPR40 발현(Martin 미검출 vs Cartoni) · 중추 β-산화(Moullé vs Obici 2003) · Li 2022 유전 전수 차단 vs [[grove-2025-lateralized-pathway-associating-nutrients]] 약리 3중 차단.
+- Moullé 논문에서는 microdialysis·GC-MS 어디서도 국소 지방산 증가가 검출되지 않아, "국소 FA 증가"가 측정이 아니라 추론임을 명시했다.
+
+**미처리**: `2026 PLOS BIOLOGY. Two parallel lateral hypothalamic GABAergic projections…` 등 Opus 5 전용 목록 항목은 이 세션에서 손대지 않았다. log 항목 작성 중 안전 검사로 두 번 끊겨 더 짧은 형태로 적었다.
+
 ## 2026-11-29 — other (fNIRS 그림: HbO 계산 vs HRF 계산 SVG 4장 추가, Opus 5.5)
 상호작용 아티팩트(비공개, https://claude.ai/artifact/Dvb4ygy4DSbvx3nao3mxj1)와 같은 코드로 정적 SVG 4장을 만들어 위키 루트에 넣었다(하위 폴더 없음, 위키 첫 이미지 파일): `fig-fnirs-hbo-vs-hrf-1-pipeline.svg` · `-2-mbll.svg` · `-3-hrf-estimation.svg` · `-4-hbo-only.svg`. [[overview-fnirs-hrf-analysis]] `## 핵심 내용` 맨 앞에 "### 0. 그림으로 보기" 절을 새로 두고 `![[...]]`로 삽입, 그림마다 해설·수치·근거 링크를 달았다. 모든 곡선은 위키 식·모수로 만든 설명용 시뮬레이션이며 MBLL 흡수계수는 가상값이라고 페이지에 명시(웹 미사용). **후속(사용자 승인)**: 동기화 스크립트가 `*.md`만 복사해 사이트에 그림이 빠졌으므로 `sync-wiki-to-site.ps1`이 `*.svg`도 양방향 동기화하도록 고쳤다(백업 `sync-wiki-to-site.ps1.bak-20261129`). 19:25 수동 실행으로 SVG 4장 push.
 

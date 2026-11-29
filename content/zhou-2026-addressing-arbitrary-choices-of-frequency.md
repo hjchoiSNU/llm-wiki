@@ -93,3 +93,5 @@ ingested_by: claude-opus5.5
 - [[esmaelpoor-2025-dynamic-functional-connectivity-following-cochlear]] — 같은 배치. 연결성 분석에 0.035–0.40 Hz 대역을 썼는데, 이 논문 기준으로는 RSA·Mayer wave 대역과 겹친다.
 - [[kelly-2026-evaluating-the-reliability-of-functional]] — 같은 배치. 매우 높은 연결성 신뢰도가 안정적인 생리 성분 때문일 수 있다는 같은 문제를 단일 뇌 연결성에서 보여 준다.
 - [[concept-interoception]] — 심박·호흡 동기화를 "잡음"이 아니라 사회적 상호작용의 신체 신호로 볼 수 있다는 저자 해석(RSA 동기화)은 내수용감각 연구와 이어진다(위키 해석).
+- [[hakim-2023-quantification-of-inter-brain-coupling]] — hyperscanning 215편·IBC 지표 27종 리뷰. 대역 선택을 독립 출처·사전 등록으로 하라는 처방은 이 논문의 데이터 기반 FOI 선택(long − short)과 긴장한다(⚠️).
+- [[jiang-2012-neural-synchronization-during-face-to-face]] — 0.01–0.1 Hz를 고정해 WTC를 평균한 대면 대화 hyperscanning 고전. 상한 0.1 Hz가 이 논문이 찾은 Mayer wave 겹침 대역 경계에 걸친다(⚠️).

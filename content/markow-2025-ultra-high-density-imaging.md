@@ -77,3 +77,4 @@ UHD 전체 격자 vs 같은 장비의 **14.5 mm 부분집합(HDss)** 비교.
 - [[middell-2026-cedalion-tutorial-a-python-based]] — 같은 Tikhonov·공간가변 정규화 DOT 재구성을 Python에서 구현.
 - [[yucel-2021-best-practices-for-fnirs]] — §3.3.3(장비 개발 논문: phantom 평가, crosstalk, 동적 범위)과 §3.6.9(영상 재구성 보고)에 잘 맞는 사례. 효과 크기(Cohen's d)·95% CI는 보충자료에만 있다.
 - [[von-luehmann-2020-using-the-general-linear]] — 디코딩(분류) 성능을 쓸 때 전처리까지 훈련/테스트 분리를 지켜야 한다는 기준. 본 논문은 template만 훈련 세트로 만들고 superficial regression·필터는 전체 run에 적용했다(시간 필터라 누설 위험은 작지만 확인할 지점).
+- [[eggebrecht-2014-mapping-distributed-brain-function-and]] — 이 논문이 해상도 한계를 정량한 13 mm HD-DOT 격자의 원 논문.

@@ -2,7 +2,7 @@
 title: Fat taste / orosensory fat perception (지방맛, "제6의 미각")
 type: concept
 created: 2026-07-02
-updated: 2026-11-29
+updated: 2026-11-30
 aliases: [fat taste, oleogustus, oral fat sensing, orosensory fat, 지방맛]
 ---
 
@@ -26,7 +26,18 @@ LCFA → CD36/GPR120 → taste bud 세포내 Ca²⁺↑(CD36는 Src-PTK 경유) 
 
 ## 동역학 — sensory-specific satiety
 - taste bud CD36은 **섭식·식이지방에 의해 후전사적으로 급감**(재급식 1h 내 2–3배↓, 후 회복; [[martin-2011-the-lipid-sensor-candidates-cd36|Martin 2011]]) → 지방 동기가 식사 시작엔 高, 진행하며 減 = **sensory-specific satiety** 유사(저자 추론 "should be sufficient"; 급성 감소→선호 저하의 직접 인과는 미검증이며 근거는 유전적 CD36⁺/⁻의 선호 소실 — [[martin-2011-the-lipid-sensor-candidates-cd36|Martin 2011]]).
-- GPR120은 불변 → 두 센서의 역할 분리.
+- GPR120은 불변 → 두 센서의 역할 분리(일주기·식이지방·CD36 결손 어디에도 반응 없음; CD36-null CVP에서 GPR120 mRNA·면역염색 분포 모두 WT와 같음).
+- 회복 동역학 수치: 재급식 후 CD36 단백질/GAPDH는 **1h ~0.30 → 4h ~0.43 → 6h ~0.82 → 11h ~1.15**로 돌아오고, 섭식량과의 상관은 r=0.699(GPR120 r=0.078). 즉 감쇠는 **수 시간 규모로 가역적**이다([[martin-2011-the-lipid-sensor-candidates-cd36|Martin 2011]] Fig 3).
+  > ⚠️ 정정(2026-11-30, 원문 재확인): 위 "재급식 1h 내 2–3배↓"의 폭은 원문 안에서 엇갈린다(초록 "two-fold", Results·Fig 3A/4A는 약 3배). 또 이 감소의 **일주기적 대응물은 유의하지 않다** — 명기 대비 암기 *CD36* mRNA AUC는 **P=0.07**(GPR120 P=0.16). 그리고 혀에 기름을 직접 발라 재현한 실험(Fig 4C)은 pool 1개 대 1개로 **통계 없이** 제시됐고, 단백질 측정은 taste bud가 아니라 **CVP 전체 homogenate** 수준이다.
+
+## 원전 수치 — 구강 층 (2026-11-30 원문 재확인)
+
+- **CD36 양성 세포는 taste bud의 소수**: 생쥐 CVP 절편당 α-gustducin⁺ 8.0±2.9 vs CD36⁺ 3.0±0.9(n=150; 절편당 ~20세포 → 약 40% vs **16%**). 다만 α-gustducin 양성 **taste bud**의 ~78%(n=72)는 CD36 신호를 가진다 — 즉 "대부분의 미뢰에 있지만, 미뢰 안에서는 소수 세포"([[laugerette-2005-cd36-involvement-in-orosensory-detection|Laugerette 2005]]).
+- **부위 특이성이 곧 인과 대조**: *CD36* mRNA는 circumvallate ×9 > foliate ×3.5 > fungiform ×1이고 **soft palate는 0**(α-gustducin은 ×10으로 존재). 그래서 같은 linoleic acid를 혀에 바르면 담즙 flux가 오르고(561.4±39.7 vs 442.8±73.0 µl/30 min, P<0.05, n=9) **구개에 바르면 오르지 않는다**(512.6±66.0 vs 527.4±73.0, n=5, NS) — 위치 대조가 분자 대조(CD36-null)를 보강한다([[laugerette-2005-cd36-involvement-in-orosensory-detection|Laugerette 2005]]).
+- **지방산 종류별 cephalic phase 차등**: 담즙 flux는 oleic(18:1)·linoleic(18:2)·linolenic(18:3) 모두 상승시키지만, **췌장액 단백질은 다중불포화(18:2·18:3)에서만** 유의하게 오르고 oleic은 무효. 중쇄·포화(caprylic·stearic)는 어느 쪽도 무효. ⚠️ 위키에 "불포화 LCFA가 담즙·췌장 단백질을 모두 올린다"고 적힌 판본이 있었다면 oleic은 예외다(정정 2026-11-30).
+- **구강 지방 검출의 유효 농도대**: mineral oil 용매·5분 lick 측정에서 생쥐 WT의 반응은 **0.5% linoleic acid에서 최대**(~1000 vs ~70 licks, P<0.001), 0.25% 이하는 유의하지 않음. log 농도와 선호도의 상관 r=0.898(P=0.005)([[martin-2011-the-lipid-sensor-candidates-cd36|Martin 2011]]). 인체 역치 연구를 설계할 때 참고할 동물 기준점.
+- **용량 민감성(gene dosage)**: CD36 단백질이 WT의 약 0.4배인 **CD36⁺/⁻도 0.5% linoleic acid 선호를 잃는다**(~48%, P<0.01) → 구강 지방 감지는 CD36 양에 **비선형적으로 민감**하다. ⚠️ 단 2% 농도에서는 ⁺/⁻만 유의하게 낮고 ⁻/⁻는 WT와 유의차 표시가 없다(Martin 2011 Fig 5C) — [[laugerette-2005-cd36-involvement-in-orosensory-detection|Laugerette 2005]]의 "완전 소실"과 **엄밀히 일치하지는 않는 지점**(두 연구는 용매와 측정 시간이 다름: xanthan gum 수용액·48h vs mineral oil·5분).
+- **GPR40 논쟁의 실체**: [[martin-2011-the-lipid-sensor-candidates-cd36|Martin 2011]]은 생쥐 CVP에서 **GPR40 mRNA 자체를 검출하지 못했다**고 명시하고(쥐에서의 Matsumura 보고와 일치), GPR40 결손이 지방 선호를 줄인다는 Cartoni 2010과 어긋난다고 적는다("origin of this discrepancy is unclear"). 위 센서 표의 "미검출 — 논쟁"은 이 서술에 근거한다.
 
 ## 구강(proxy) vs 장(primary) 지방 신호 ★
 
@@ -39,6 +50,8 @@ LCFA → CD36/GPR120 → taste bud 세포내 Ca²⁺↑(CD36는 Src-PTK 경유) 
 
 - 구강과 장은 **같은 지방이라도 다른 수용체 조합** 사용([[li-2022-gut-brain-circuits-for-fat-preference|Li 2022]] CRISPR로 장 CD36 불요 명시 vs 구강 CD36 필수 [[laugerette-2005-cd36-involvement-in-orosensory-detection|Laugerette 2005]]).
 - 인체: 구강 지방 민감도↑ ↔ 에너지·지방 섭취·BMI↓라는 **횡단 상관** 보고(Stewart 2010, *Br J Nutr* 104:145–152). ⚠️ 위키는 이 논문의 원전을 보유하지 않으며, [[martin-2011-the-lipid-sensor-candidates-cd36|Martin 2011]] 고찰이 인용한 것을 옮긴 **2차 인용**이다(원문도 "inverse correlation"·association으로 서술). 상관 방향(둔감이 비만을 부르는지, 비만이 둔감을 만드는지)은 이 근거로 결정되지 않는다. 위키가 원전을 보유한 인체 근거는 [[ge-2026-identification-of-or5v1-olfr110|Ge 2026]](혈중 12(S)-HEPE ↔ BMI 역상관)와 [[garrido-2026-lipid-sensing-and-brain-hormone|Garrido 2026]](*CD36* rs3211938 → 식후 CCK·GIP·[[concept-glp-1|GLP-1]] 둔화)다.
+
+> ⚠️ [[garrido-2026-lipid-sensing-and-brain-hormone|Garrido 2026]] 리뷰는 **구강 지방 감지를 다루지 않는다**(센서 서술은 소장 내강부터). 구강 층 근거는 이 페이지의 원전(Laugerette 2005·Martin 2011)에만 있다. 다만 TG→유리지방산 가수분해가 CCK 분비의 필수 단계라는 인간 근거(췌장외분비부족 7명; oleic acid가 Intralipid보다 CCK를 2배 빨리 올림)는 '구강 lipase가 만든 FA가 신호'라는 가설과 맞닿는다(2026-11-30 원문 재확인).
 
 ## 근거 등급표 — 어느 층이 어디까지 검증됐나
 
