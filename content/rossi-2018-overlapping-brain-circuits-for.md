@@ -2,7 +2,7 @@
 title: "Overlapping brain circuits for homeostatic and hedonic feeding (Rossi & Stuber 2018, Cell Metab)"
 type: paper
 created: 2026-10-03
-updated: 2026-11-22
+updated: 2026-11-29
 source: "raw/2018_Cell Metab_Rossi,Stuber_Overlapping brain circuits for homeostatic and hedonic feeding (rev) (1).pdf"
 authors: [Mark A. Rossi, Garret D. Stuber]
 year: 2018
@@ -10,7 +10,7 @@ journal: "Cell Metabolism 27(1):42–56 (2018-01-09); doi:10.1016/j.cmet.2017.09
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
-> **"항상성(homeostatic) 섭식 회로와 쾌락(hedonic) 섭식 회로는 현재 자료로는 분리할 수 없다"** 는 주장을 정면으로 편 Stuber lab의 Cell Metabolism 리뷰다. 저자들은 섭식 회로를 **ventricular(ARC·PVN) → intermediate(PBN·BNST·CeA·LHA) → monoaminergic(VTA DA·DR 5-HT)** 의 3층으로 놓는다. 아래층으로 갈수록 기능이 **특이적(에너지 항상성)에서 일반적(동기·각성·학습)** 으로 넓어진다. 경험칙도 하나 정리한다. **식욕을 올리는 세포의 활성은 대개 보상적이고, 식욕을 내리는 세포의 활성은 대개 혐오적**이다. 예외는 AgRP(먹이가 없으면 회피, 먹이가 있으면 자기자극)와 PVN^MC4R→PBN(섭식↓인데 선호)이다. [[concept-lateral-hypothalamus|LHA]]는 이 구도에서 **"feeding과 reward를 잇는 결정적 고리"** 로, 섞여 있는 Vgat(섭식↑·보상)와 Vglut2(섭식↓·혐오) 집단이 기능적으로 대립한다(Figure 2B).
+> **"항상성(homeostatic) 섭식 회로와 쾌락(hedonic) 섭식 회로는 현재 자료로는 분리할 수 없다"** 는 주장을 정면으로 편 Stuber lab의 Cell Metabolism 리뷰다. 저자들은 섭식 회로를 **ventricular(ARC·PVN) → intermediate(PBN·BNST·CeA·LHA) → monoaminergic(VTA DA·DRN 5-HT)** 의 3층으로 놓는다. 아래층으로 갈수록 기능이 **특이적(에너지 항상성)에서 일반적(동기·각성·학습)** 으로 넓어진다. 경험칙도 하나 정리한다. **식욕을 올리는 세포의 활성은 대개 보상적이고, 식욕을 내리는 세포의 활성은 대개 혐오적**이다. 예외는 AgRP(먹이가 없으면 회피, 먹이가 있으면 자기자극)와 PVN^MC4R→PBN(섭식↓인데 선호)이다. [[concept-lateral-hypothalamus|LHA]]는 이 구도에서 **"feeding과 reward를 잇는 결정적 고리"** 로, 섞여 있는 Vgat(섭식↑·보상)와 Vglut2(섭식↓·혐오) 집단이 기능적으로 대립한다(Figure 2B).
 > 실천 권고도 분명하다. 세포를 조작할 때 **섭식과 보상(RTPP·자기자극) 표현형을 둘 다 재라**는 것이다. 두 표의 appetitive 열은 **Table 1 38행 중 29행, Table 2 30행 중 20행이 '?'(미측정)** 였다.
 > 사용자 연구와 닿는 지점: (1) [[kim-2024-unified-theoretical-framework-underlying-regulation|NMPU]]가 homeostatic/hedonic 이분법 대신 Need·Motivation·Pleasure·Utility 축을 세운 이유를 회로 쪽에서 미리 논증한 선행 리뷰로 읽을 수 있다. (2) AgRP의 맥락 의존 valence는 [[kim-2024-normative-framework-dissociates-need|Kim 2024]]의 **AgRP = Need / LH^LepR = Motivation** 분해로 해석할 수 있다. 먹을 대상이 없을 때의 Need 신호는 혐오적이고, 대상이 있을 때만 보상으로 바뀐다(연결 가설). (3) **LHA^Vglut2 유전적 ablation → 섭식·체중↑** 을 **Stamatakis 2016**에 귀속해 인용한다. 위키의 [[rossi-2019-obesity-remodels-activity-and|Rossi 2019]] 페이지가 지적한 출처 혼동을 정리하는 근거다. (4) 같은 교신저자의 [[stuber-2025-the-neurobiology-of-overeating|Stuber 2025]]는 다시 "homeostatic + hedonic 두 시스템 + crosstalk"로 나눈다(⚠️ 병기).
 
@@ -38,7 +38,7 @@ ARC·PVN의 항상성 뉴런은 PBN·extended amygdala·LHA 같은 중간 노드
 |---|---|---|---|
 | **Ventricular** | ARC, PVN (third ventricle 인접) | 인슐린·leptin·ghrelin 수용체가 **가장 조밀**(Hill 1986; Scott 2009; Zigman 2006); intermediate로 투사 | **특이적** — 조작 시 에너지 항상성에 뚜렷한 효과 |
 | **Intermediate** | PBN, BNST, CeA, LHA (비망라) | ventricular의 하류; ventricular로 synaptic feedback; 서로 강하게 상호연결 | **일반적** — 보상·혐오 + 섭식·체중 + 스트레스·불안 |
-| **Monoaminergic** | VTA DA, DR 5-HT | intermediate 입력을 받음; ventricular→monoaminergic **직접 연결은 성체에서 드물거나 없음**(점선) | **가장 일반적** — 각성·운동·동기·적응 기능 전반 |
+| **Monoaminergic** | VTA DA, DRN 5-HT | intermediate 입력을 받음; ventricular→monoaminergic **직접 연결은 성체에서 드물거나 없음**(점선) | **가장 일반적** — 각성·운동·동기·적응 기능 전반 |
 
 - 단서(원문): 이 배치는 **개념적 단순화**이며 다른 연결이 없다는 뜻이 아니다. 순환 호르몬은 뇌 전역에 작용할 수 있다. ventricular 뉴런도 주로 hypothalamus 내부에서 synaptic 입력을 받는다(Wang 2015). 그 입력이 feedback인지 독립 구동원인지는 불명이다. 다룬 세포타입은 섭식·보상 관련 부분집합뿐이다.
 
@@ -100,7 +100,7 @@ ARC·PVN의 항상성 뉴런은 PBN·extended amygdala·LHA 같은 중간 노드
 
 ### Monoaminergic — 세로토닌
 - 5-HT 가용성↑ → 섭식↓, 5-HT↓ → 반대. 5-HT2C·5-HT1B KO는 과식·비만이다(Tecott 1995; Bouwknecht 2001). 그러나 전신 5-HT2C 작용제는 마우스의 일일 섭취·체중을 바꾸지 않는다(Zhou 2007).
-- DR 5-HT 뉴런은 섭취 **및 사회적 상호작용** 중 활동이 증가한다(Li 2016). 섭취 후 Fos 유도 뉴런은 적다. DR **Pet-1**(glutamate+5-HT) 활성은 보상적이다(Liu 2014). 5-HT 활성은 인내심(Miyazaki 2014)·불안·통증 감작도 바꾼다.
+- DRN 5-HT 뉴런은 섭취 **및 사회적 상호작용** 중 활동이 증가한다(Li 2016). 섭취 후 Fos 유도 뉴런은 적다. DRN **Pet-1**(glutamate+5-HT) 활성은 보상적이다(Liu 2014). 5-HT 활성은 인내심(Miyazaki 2014)·불안·통증 감작도 바꾼다.
 - 저자 해석: 5-HT는 기본적 각성·주의를 매개할 수 있으며, 섭식 효과는 **많은 결과 중 하나**다.
 
 ### Table 1·2 — 섭식 조작의 보상 표현형은 대부분 미측정

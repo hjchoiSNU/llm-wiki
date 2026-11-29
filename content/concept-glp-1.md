@@ -2,7 +2,7 @@
 title: Glucagon-like peptide-1 (GLP-1)
 type: concept
 created: 2026-04-29
-updated: 2026-10-11
+updated: 2026-11-29
 aliases: [GLP-1, glucagon-like peptide-1, GLP1]
 ---
 
@@ -177,6 +177,7 @@ DMH-LepR-GLP-1R 공발현 cluster는 **GLP-1/leptin dual agonist** 표적.
 - **GLP-1 + NMDA antagonist** (Petersen 2024 Nature) — preclinical.
 - **AP 회피 약물** — nausea 줄이는 satiety-only.
 - **저leptin 비만 phenotype 선별** + GLP-1/leptin dual.
+- **임상 성적표 ([[nauck-2026-glp-1-receptor-agonists-and-next-generation|Nauck 2026 Lancet]], 검색 2025-10-13까지)**: 감량은 계열을 따라 커진다 — orforglipron 36 mg 72주 11.2%, survodutide 46주 최대 12.1%, mazdutide 6 mg 48주 14.0%, MariTide 52주 최대 16.2%, CagriSema 68주 위약 차 17.3%, amycretin 피하 36주 위약 차 23.2%, retatrutide 12 mg 48주 24.2%(위약 차 22.1%). 그러나 **GI 부담이 계열 공통 병목**이다(MariTide 오심 ≤87%·구토 ≤92%, amycretin 피하 중단 ≤35%) → 위 "AP 회피 약물" 노선의 임상적 근거. 저자들은 **GIPR 작용과 길항이 같은 방향으로 체중을 줄이는 역설**을 "표적 경로가 다르다"로 설명한다(GIPR 작용제는 **CNS GABAergic 뉴런**에 작용해 섭취↓, 반면 GABA 뉴런 GIPR 결손은 GLP-1RA 감량 반응성을 높인다). 약을 끊으면 체중은 "빠진 속도와 대략 같은 속도로" 재증가. ⚠️ 서술형 리뷰이고 본문(기저 대비)과 표(위약 차감)의 기준이 섞여 있어 수치는 기준을 밝혀 인용할 것.
 
 ## Microbiota 매개 (Barros 2026 ★)
 - Semaglutide → acetate-producer (Bacteroides acidifaciens, Blautia coccoides) ↑ → ARC acetate → POMC GPR43 → 식이 ↓.
@@ -191,12 +192,15 @@ DMH-LepR-GLP-1R 공발현 cluster는 **GLP-1/leptin dual agonist** 표적.
 
 ## Webster 2024 RAMPANT
 - AgRP synaptic input 14 type 중 **Trh+/Glp1r+/Lepr+ caudal ARC inhibitory subset**이 liraglutide satiety·체중 감소 매개.
+- **비만에서 이 집단만 렙틴 민감성을 유지한다** ([[belmont-rausch-2026-leptin-sensitive-hypothalamic-lepr-glp1r-neurons|Belmont-Rausch 2026 EMBO J]]): DIO 마우스에서 pSTAT3⁺ Lepr 뉴런의 **60% 초과**가 이 Lepr/Glp1r 집단이고(21.1 ± 1.1% vs chow 0.33 ± 0.2%), Agrp·Pomc는 소폭 증가에 그친다. 이 집단이 **Agrp로 가는 Lepr⁺ GABA성 입력의 ~80%**(그림 범례 ~78%)를 차지하며, 이 집단에서만 `Lepr`를 지우면 HFD 전환 초기 과식이 7일째에도 정상화되지 않고(genotype × time P = 5.7 × 10⁻⁹) 비만에서 사라졌던 ghrelin 과식 반응이 되살아난다(P = 1.7 × 10⁻⁴). → 위 "DMH-LepR-GLP-1R 공발현 cluster = GLP-1/leptin dual agonist 표적"에 **"비만에서 마지막까지 남는 렙틴 센서"**라는 근거가 붙는다.
+  - ⚠️ **좌표 refinement**: 위 Webster 기반 서술은 이 집단을 **caudal ARC**로 적지만, Belmont-Rausch는 같은 세포를 **ventral DMH–caudal ARC에 걸친 하나의 GABA성 집단**으로 다루고 양쪽 모두 AgRP에 직접 입력한다고 보고한다(역행 rabies 표지 중 Glp1r⁺ ARC 약 36%·DMH 약 48%). [[heyward-2025-single-nucleus-transcriptional-and-chromatin|Heyward 2025]]의 "ARC=Trh·Tbx19형 / DMH=Ebf1형" 아형 구분과는 층위가 달라 아직 통합되지 않았다 — 두 서술을 병기할 것.
 
 ## NMPU framework 매핑
 [[concept-need-motivation-pleasure-utility]]:
 - DMH GLP-1R cognitive satiation = **Need 자체의 feed-forward 갱신** (sensory cue → predicted deficiency 해결 anticipation).
 - Hindbrain NTS = Utility (post-ingestive nutrient sensing).
 - AP = aversive Utility.
+- **Motivation만 깎고 Pleasure는 남긴다** ([[molina-2026-semaglutide-quiets-food-noise-in|Molina 2026]], 생쥐 행동): 단회 semaglutide(123 µg/kg s.c.)는 맛을 쫓아 반대편 sipper로 **건너가는 active hit 확률을 0.92 → 0.60**으로 떨어뜨리는 반면, 제자리에서 받는 **passive hit는 0.94–1.00으로 천장 유지**였고 lick 리듬·bout 길이(palatability 지표)는 보존됐다. CTA 과제에서도 bout 길이가 짧아지는 것은 LiCl뿐이어서 semaglutide 쪽은 **혐오(aversion)가 아닌 회피(avoidance)**로 읽힌다. 환자가 말하는 "food noise 감소"의 행동 상관물로 제시된다. ⚠️ 급성 단회·마른 chow-fed 생쥐·preprint이며, 작용 부위는 다루지 않는다. [[zhu-2025-hedonic-eating-is-controlled-by|Zhu 2025]](semaglutide 1일째 bout 길이·VTA^DA 소비 반응 동시 감소)와는 소비 microstructure 보존 여부가 엇갈려 병기 필요.
 
 ## 관련 페이지
 

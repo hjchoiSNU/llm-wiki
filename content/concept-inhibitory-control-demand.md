@@ -2,7 +2,7 @@
 title: "Inhibitory Control Demand — craving에 비례하는 PFC 제어부하 (trouble resisting)"
 type: concept
 created: 2026-07-31
-updated: 2026-11-03
+updated: 2026-11-29
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
@@ -35,6 +35,7 @@ Craving을 유발하는 환경(VR food cue 등)에서 craving이 상승하면, �
 - **VR cue/​body-image exposure**를 반복 노출 둔감화 + 제어 훈련 도구로 사용([[lee-2025-hijacked-brain-modern-obesity-cue]] Restrained type → cognitive restructuring + VR body image).
 - **dlPFC 표적 자극**: tDCS·rTMS(dlPFC)가 food craving·intake를 낮춤 — 제어 부하가 큰 개인의 top-down 자원을 보강한다는 해석([[lee-2025-hijacked-brain-modern-obesity-cue]] Electroceutical 표).
 - **개인화**: craving-제어 곡선이 표현형 subtyping(방사형 차트)의 Restraint 축을 정량화 → 표적 개입 배정.
+- **약리 레버 후보**: [[volkow-2026-glp-1-receptor-agonists-in|Volkow & Wargo 2026]]은 GLP-1RA가 보상 도파민만이 아니라 **자기조절에 필요한 prefrontal 실행 회로**에도 작용한다고 적고(ref 6), 제안 기전은 보상 관련 도파민 spike는 줄이고 운동·동기·실행기능에 필요한 **tonic 도파민은 유지**한다는 것이다. 즉 제어 부하를 낮추는 쪽(craving↓)과 제어 역량을 올리는 쪽 모두가 후보다. ⚠️ 저자들 스스로 인간 근거를 "예비적"이라 하고, 갈망 감소 근거는 EHR 후향 분석·소규모 시험 수준이다.
 
 ## 관련 페이지
 - [[lee-2025-hijacked-brain-modern-obesity-cue]] — Restraint/Cue/Emotional 표현형의 dlPFC·ACC 이중활성 vs hypoactive 근거(1차 근거, 사용자 lab).
@@ -51,3 +52,4 @@ Craving을 유발하는 환경(VR food cue 등)에서 craving이 상승하면, �
 - [[concept-prefrontal-cortex-feeding]] — **상위 hub**(신설). 본 개념의 brake 축이 PFC의 한쪽 면일 뿐이고 같은 cortex가 mPFC→rZI·→VTA로 섭식을 **구동**하기도 함을 정리; "비만=dlPFC 저활성" 기전 서술이 제어 실패 국면에만 맞는 이유와, 제어 역량 곡선이 자극보다 먼저여야 하는 이유를 tES 자료와 함께 묶었다.
 - [[concept-will-volition-motivation]] — '의지'의 둘째 뜻(충동을 참는 자기통제)이 동기와 다른 축임을 정리한 개념 hub; 본 개념이 그 회로 구현.
 - [[horvath-2026-hypothalamus-driven-brain-health-through]] — 실행기능을 cortical 연산만의 산물이 아니라 **cortical 연산 × 내부 상태 신호**의 창발 속성으로 본다. leptin·ghrelin이 충동성·인지 유연성·노력 기반 선택에 영향을 준다는 자료를 근거로 든다.
+- [[volkow-2026-glp-1-receptor-agonists-in]] — GLP-1RA가 prefrontal 실행 회로에도 작용한다는 NIDA 관점(Science 2026). 제어 역량을 약리로 건드릴 수 있다는 가설의 출처.

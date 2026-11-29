@@ -2,7 +2,7 @@
 title: "LH neurotensin 뉴런의 다차원 섭취행동 조율 (Sumarli 2026)"
 type: paper
 created: 2026-07-28
-updated: 2026-10-03
+updated: 2026-11-29
 source: "raw/2026 bioRxiv. Multidimensional control of ingestive behavior by lateral hypothalamic neurotensin neurons.pdf"
 source_alias: "raw/2026 bioRxiv. Multidimensional control of ingestive behavior by lateral hypothalamic neurotensin neurons 1.pdf"
 authors: [Dustin Sumarli, Mary C. Loveless, Grace O. Davis, Kyle W. Schroeder, Garret D. Stuber, Gregory J. Morton, Marta E. Soden]
@@ -39,7 +39,7 @@ LH neurotensin(Nts) 뉴런은 licking 운동량·물 섭취를 부호화하며, 
 - 고형식 operant: sucrose pellet head-entry에 활성, **Day1 초기 trial에서 신호 큼(novelty 성분, 학습되며 감소)**. **Omission trial 무반응 → reward prediction error가 아님**.
 - Operant 손상: pellet 획득↓, 일부는 lever press 0회·FED3에서 48 h <10 pellet(**novel food source engagement 실패**). 단 sucrose preference(anhedonia)·chow 섭취·학습된 FR 정상.
 - **Volitional vs reflexive movement 분리**: 신규 arena 첫 bite 지연·exploratory hyperlocomotion 소실·running wheel↓·nestlet shredding↓(자발적 운동 결손). LH-Nts 활성은 movement velocity와 양의 상관(r≈0.166). 그러나 **footshock 반사적 flight/freezing·conditioned freezing은 보존** → 자발적 운동 특이적.
-- **광범위 투사**: 갈증(OVLT·MEPO·SO·PVH·PBN·NTS), 각성(LC·LDTg·VLPO·SI), reward(VTA·PAG·DR·BST), **facial/jaw motor control(MEV·SUT, 삼차운동핵 둘러쌈)**, 대사(ARH·DMH·VMH), 체온(MEPO·VMPO·DMH) → 다중 회로 조율 가설.
+- **광범위 투사**: 갈증(OVLT·MEPO·SO·PVH·PBN·NTS), 각성(LC·LDTg·VLPO·SI), reward(VTA·PAG·DRN·BST), **facial/jaw motor control(MEV·SUT, 삼차운동핵 둘러쌈)**, 대사(ARH·DMH·VMH), 체온(MEPO·VMPO·DMH) → 다중 회로 조율 가설.
 - **세포 이질성 미해결**: leptin-반응 vs dehydration-반응 하위집단(Brown 2019), Tac1 vs Crh 전사체 아형(Mickelsen 2019); 투사특이 분업은 미결.
 
 ## 관련 페이지

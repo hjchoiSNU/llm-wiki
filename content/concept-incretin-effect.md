@@ -2,7 +2,7 @@
 title: Incretin effect
 type: concept
 created: 2026-04-29
-updated: 2026-10-03
+updated: 2026-11-29
 aliases: [incretin, incretin effect, 인크레틴 효과]
 ---
 
@@ -47,6 +47,8 @@ Nauck 1986: 같은 혈당 곡선을 만드는 **경구 glucose vs 정맥 glucose
 → **결과**: T2DM에서 incretin effect 감소. **GLP-1 약물은 효과적, GIP 단독 약물은 무효**.
 
 > ⚠️ 위 "GIP 단독 무효"는 **T2DM의 β-cell·혈당 축에 한정**된 진술이다. **체중 축은 다르다** — 장기지속형 acyl-GIP 단독이 고지방식 **마우스**에서 체중·식이를 줄이며, 그 효과는 Vgat⁺ GABA 뉴런의 GIPR에 의존한다([[liskiewicz-2023-glucose-dependent-insulinotropic-polypeptide-regulates|Liskiewicz 2023]]). 또한 GIPR을 **작용**시키든 **길항**하든 GLP-1R 작용과 결합하면 둘 다 감량이 커지는 **agonism vs antagonism 역설**이 미해결로 남아 있다([[veniant-2024-a-gipr-antagonist-conjugated-to|AMG 133]] vs [[scheen-2023-dual-gip-glp-1-receptor|tirzepatide]]). 상세는 [[concept-gip]].
+>
+> ⚠️ 2026-11-29 refinement: [[nauck-2026-glp-1-receptor-agonists-and-next-generation|Nauck 2026 Lancet]]은 이 역설을 "미해결"로 남기지 않고 **표적 경로가 다르기 때문**이라고 설명한다 — GIP–GLP-1 co-agonist의 추가 감량은 **GLP-1R와 무관**하며 **CNS GABAergic 뉴런의 GIPR 신호**가 매개한다는 것이다([[liskiewicz-2023-glucose-dependent-insulinotropic-polypeptide-regulates|Liskiewicz 2023]] 인용). 단 같은 리뷰도 tirzepatide 기전에서 GIPR 작용이 차지하는 몫은 **"열린 질문"**으로 부록에 넘기므로, 위 문장의 '미해결'은 기전 설명 후보가 생긴 상태로 읽는다.
 
 → 이 비대칭이 GLP-1RA (semaglutide·liraglutide)가 T2DM 1차 표적이 된 이유.
 
@@ -93,6 +95,7 @@ GLP-1·GIP 둘 다 **혈당이 낮으면 인슐린 분비 자극 안 함** → �
 - [[namkoong-2017-central-administration-of-glp-1]] — GLP-1·GIP 중추 병용 시너지(subeffective 용량 단독 무효, 병용 식욕↓)를 처음 입증한 사용자 lab paper (BBRC 2017).
 - [[lee-2017-glp-1-based-combination-therapy]] — GLP-1+GIP co-agonist(twincretin)·triagonist 등 incretin 병용 전략을 종합한 사용자 lab editorial (JOMES 2017).
 - [[kim-2025-mechanisms-of-glucagon-like-peptide]] — 뇌 GLP-1R 리뷰; tirzepatide 등 incretin 다중작용제의 중추 기전과 약물 발전사 정리 (APEM 2025, 사용자 lab).
+- [[nauck-2026-glp-1-receptor-agonists-and-next-generation]] — 인크레틴 약물의 임상 성적표와 연표(1964–67 인크레틴 효과 기술 → 1987 GLP-1 규명 → dual·triple·GIPR 길항), GIPR 역설의 경로 설명.
 - [[overview-next-gen-incretin-obesity-drugs-2026]] — 2026 차세대 인크레틴 기반 약물(dual·경구 소분자·amylin 복합) 임상 hub.
 - [[rosenstock-2026-cagrilintide-semaglutide-cagrisema-as]] — amylin+GLP-1 복합 CagriSema(REIMAGINE 3) phase 3a.
 - [[overview-appetite-energy-homeostasis]] — 큰 그림.

@@ -2,7 +2,7 @@
 title: "Consumption vigor (소비 강도)"
 type: concept
 created: 2026-07-28
-updated: 2026-11-01
+updated: 2026-11-29
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
@@ -17,6 +17,8 @@ updated: 2026-11-01
 - **측정**: head-fixed consumption-vigor test에서 reward window 내 lick 수가 palatability·학습 상태에 비례([[yang-2026-a-sync-state-in-the|Yang 2026]]).
 - **학습 의존성**: 영양소(post-ingestive Utility) 학습 후 특정 flavor에 대한 vigor가 선택적으로 증가 — 선호도(2병 선택)와 해리될 수 있음. 도파민 "[[yang-2026-a-sync-state-in-the|sync state]]"가 이 학습을 매개.
 - **NMPU 매핑**: vigor는 Motivation(wanting)의 행동 출력; [[concept-liking-wanting|liking]](hedonic 평정)과 구분. LH-Nts의 licking 운동량 부호화([[sumarli-2026-multidimensional-control-of-ingestive-behavior]])와도 접점.
+
+- **유지 성분(bout 길이)은 "핥기 연동 억제"가 끝낸다** ([[liu-2026-a-learned-oral-signal-drives|Liu & Namkung 2026]], 갈증): MnPO^Agtr1a 갈증 뉴런 광자극은 포만 쥐에서 핥기를 217±49 → 1187±196로 늘리는데 주로 **bout 길이**(10.1→25.6초)를 늘리고 bout 수는 아니다. 억제는 순간 핥기율보다 **누적 섭취량**으로 훨씬 잘 설명되며(unique ΔR²: sham drinking 0.33±0.11 vs 0.016±0.007), **핥기마다 연동되는 closed-loop 자극**으로 그 억제를 상쇄하면 핥기가 214±49 → 2391±462로 폭증(bout 길이 10.1→57.1초)하면서 레이저 펄스는 open-loop의 절반 이하만 쓴다. → vigor의 **유지 성분은 "구동"의 크기가 아니라 bout 중 축적되는 억제가 언제 임계에 닿는지**로 결정될 수 있다. ⚠️ 갈증·물 과제이고(같은 자극이 섭식은 바꾸지 않음), 위 [[gordon-2026-lateral-hypothalamic-control-of-the|Gordon 2026]]의 개시/유지 분해와 같은 동물·같은 과제에서 비교된 자료는 아니다.
 
 - **소비 중 DA 지속 = 학습률·관여?**: [[gong-2026-reward-magnitude-determines-reinforcement-learning|Gong 2026]] — ≥50 µl 보상은 핥기 bout를 늘리고 NAc DA를 수 초 plateau로 연장한다. 이를 VTA DA 1 s 자극으로 모사하면 학습률이 오르고 상태형 이탈이 사라지며, 다음 시행 개시 잠복기가 줄었다. 점근 활력(vigor)은 군 간 차이가 없었다 → 소비 국면 DA를 vigor(개시·유지)뿐 아니라 **학습 효율**과도 회귀해야 한다([[concept-dopamine-learning-rate]]).
 
@@ -38,3 +40,4 @@ updated: 2026-11-01
 - [[gong-2026-reward-magnitude-determines-reinforcement-learning]] — 큰 보상의 긴 핥기 bout와 함께 오는 DA plateau를 학습률·관여 신호로 해석. 1 s 연장 자극이 학습·관여를 올리고 다음 시행 개시 잠복기를 줄였다.
 - [[coddington-2023-mesolimbic-dopamine-adapts-the-rate]] — 보상 수거 잠복기(반응 성분)와 예기 핥기(준비 성분)를 **정책 학습의 출력**으로 모델링(ACTR의 핥기 plant). 소비 개시 지표를 학습 대상으로 보는 틀.
 - [[concept-lh-gabaergic-neurons]] — LH^Vgat hub. 갉기·spillage·bout 구조가 이 집단에서 반복되는 측정 함정으로 §2.1·§2.6에 정리
+- [[liu-2026-a-learned-oral-signal-drives]] — lick-linked 뉴런 억제가 bout 종료를 만든다는 인과 근거(sham drinking + closed-loop 광유전, bioRxiv 2026). vigor 유지 성분의 종료 기전 후보.

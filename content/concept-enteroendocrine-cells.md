@@ -2,7 +2,7 @@
 title: Enteroendocrine cells
 type: concept
 created: 2026-04-29
-updated: 2026-09-07
+updated: 2026-11-29
 aliases: [EEC, enteroendocrine, gut endocrine cells]
 ---
 
@@ -137,4 +137,6 @@ Lamina propria의 [[concept-vagal-afferent-neurons|vagal afferent]] terminal (~5
 - [[overview-appetite-energy-homeostasis]] — 큰 그림.
 - [[dipatrizio-2011-endocannabinoid-signal-in-the-gut]] — endocannabinoid 반응이 enterocyte OEA와 독립.
 - [[bai-2022-enteroendocrine-cell-types-that-drive]] — EEC 아형 in vivo 선택 조작(교차유전학)·아형별 food reward/aversion.
+- [[thorens-2024-building-the-glucagon-like-peptide-1-receptor]] — L세포가 분비한 GLP-1이 작용하는 **수용체 쪽 역사**(1993 GLP-1R 클로닝과 그 이후 약리·구조·유전학). 이 페이지의 분비 세포 축과 짝이 되는 수용체 축.
+- [[volkow-2026-glp-1-receptor-agonists-in]] — 장 영양소 감지가 동기·스트레스 반응성에 닿는 경로를 중독 치료 틀로 확장(NIDA Perspective). GLP-1의 장 기원과 뇌 효과를 잇는 "전신 건강" 서술.
 - [[concept-monosynaptic-rabies-tracing]] — neuropod 역행 수송 입증에 쓰인 단시냅스 광견병 추적의 원리·대조군(야생형 무표지)·해석 함정 방법론 hub. 본 페이지가 남긴 '비특이 바이러스 발현 통제 필수' 경고의 상위 맥락.

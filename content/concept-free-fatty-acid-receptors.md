@@ -2,7 +2,7 @@
 title: Free fatty acid receptors (GPR40/FFAR1, GPR120/FFAR4)
 type: concept
 created: 2026-07-02
-updated: 2026-09-19
+updated: 2026-11-29
 aliases: [FFAR1, FFAR4, GPR40, GPR120, free fatty acid receptor, 유리지방산 수용체]
 ---
 
@@ -74,4 +74,5 @@ Long-chain fatty acid(LCFA, MUFA·PUFA 포함)에 반응하는 **G protein-coupl
 - [[proposal-oral-fat-taste-pleasure-desire]] — 구강 vs 장 지방 수용체 분리 연구.
 - [[overview-appetite-energy-homeostasis]] — 큰 그림.
 - [[garrido-2026-lipid-sensing-and-brain-hormone]] — GPR40/GPR120의 **basolateral** 국재·GPR119(apical+basolateral) 추가, 지질 감지 → CCK(~5–10분)·GLP-1·PYY·GIP(~15분)·GDF15(1–6 h) 시간차 분비 종합 (Nat Rev Endocrinol 2026).
+- [[tellez-2013-flavor-independent-maintenance-extinction-and-reinstatement]] — **이 수용체들이 올라앉는 행동 축의 1차 근거**: 구강을 완전히 우회한 intragastric 지방 자가투여만으로 중독 유사 지표가 성립하고, PR break point가 **위 주입 > 같은 emulsion의 구강 전달**이었다. 즉 장 지질 감지의 강화 효력이 구강 쪽보다 크다는 행동 증거. ⚠️ 이 논문은 수용체를 조작하지 않았고 "위장관 자극이 midbrain 도파민으로 가는 생리 경로는 미규명"으로 남겼다 — GPR40/GPR120은 그 상류 후보일 뿐이다(Biol Psychiatry 2013, de Araujo lab).
 - [[ge-2026-identification-of-or5v1-olfr110]] — 지방산 자체가 아니라 **산화 대사물(옥시리핀 12(S)-HEPE)**을 읽는 별도 수용체 계층(간 이소성 후각수용체 Or5v1/Olfr110) (Cell 2026).

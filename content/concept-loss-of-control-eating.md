@@ -2,7 +2,7 @@
 title: 통제 상실 섭식 / 폭식장애 (Loss-of-Control Eating, BED)
 type: concept
 created: 2026-06-01
-updated: 2026-10-11
+updated: 2026-11-29
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
@@ -26,10 +26,12 @@ updated: 2026-10-11
 ### 회로 biomarker
 - **NAc 저주파 ramp-up**: LOC 한입 ~1–2초 전 [[concept-nucleus-accumbens|NAc]] delta–theta(≤7–8 Hz) 전력↑ → [[concept-responsive-neurostimulation|responsive DBS]]의 trigger. 마우스 고지방 binge delta biomarker([[wu-2018-closing-the-loop-on]])의 인간 대응물.
 - **충동·습관 회로 이상**: [[barbosa-2022-aberrant-impulse-control-circuitry|Barbosa 2022]](Mol Psychiatry) — [[concept-prefrontal-cortex-feeding|vmPFC]]→NAc shell 충동조절 회로가 비만에서 약화(연결성↓·우울 무관), 개인맞춤 폐루프 NAc-shell DBS로 LOC↓. Wang 2023(Sci Transl Med, "human habit neural circuitry … in eating disorders") 등이 같은 그룹에서 reward·habit 축 이상을 보고.
+- **스트레스성 폭식의 시간 구조와 상류 cortex 입력**: [[supiot-2026-a-prefrontal-cortex-lateral-hypothalamus|Supiot 2026]](Nat Commun, 수컷 마우스)에서 사회 패배를 겪은 군은 **첫 20분에 지방 bout의 75% 이상**을 몰아서 수행했다(binge phase 0–20분, t(24)=3.49, p=0.002). mPFC→[[concept-lateral-hypothalamus|LHA]] 경로의 **5 Hz** 자극은 이 binge phase에는 효과가 없고 **post-binge(20–120분)에서만** 지방 섭취를 늘려, "관심이 꺼질 시점에 계속 먹게 하는" 쪽으로 작동했다. 이 경로를 억제하면 스트레스성 과잉 섭취만 사라지고 평상시 섭식·불안·운동량은 그대로였다. → LOC의 인간 종결점을 총 섭취량이 아니라 **식사 후반의 bout 재개·한입 간격**으로 잡을 근거이며, Halpern NAc biomarker의 **상류 cortex 축** 후보다.
 - **폐루프 DBS 근거**: 마우스에서 NAc D1-MSN ramp가 hedonic feeding을 추진하고 [[concept-responsive-neurostimulation|responsive DBS]]가 상시 자극보다 지속·저용량 효과([[wu-2022-local-accumbens-in-vivo]]). 비용효과 임계값도 모델링됨([[mahajan-2022-can-responsive-deep-brain]]).
 
 ### 약물 시대와의 교차
 - incretin 치료(GLP-1RA, [[concept-glp-1|GLP-1]]/GIP dual=**tirzepatide**)가 food preoccupation을 줄이지만 **내성(tolerance)**이 보고됨. [[choi-2025-brain-activity-associated-with-breakthrough]]는 tirzepatide 최대 용량에도 NAc delta-theta biomarker가 재등장하며 **severe food preoccupation**이 돌파(breakthrough)하는 단일 사례를 포착 — 약물 반응의 회로 readout 가능성. (논문의 종결점은 월 7회로 증가한 severe food preoccupation episode이며, LOC eating episode의 돌파는 보고되지 않았다 — food preoccupation은 위 '개념 스펙트럼'에서 LOC의 상류 상태로 구분한 별개 구성개념.)
+- **GLP-1RA의 양면**: [[volkow-2026-glp-1-receptor-agonists-in|Volkow & Wargo 2026]](Science Perspective)는 GLP-1RA가 **그 자체로 보상 반응을 일으키지 않아** 직접적 오용 위험은 거의 없다고 보면서도, **감량 자체가 강화물이 되어** 섭식장애가 있거나 위험이 있는 집단에서는 오남용이 생길 수 있고 식욕 억제가 이 집단·영양결핍 위험군에 해로울 수 있다고 경고한다. 제안된 기전은 보상 관련 도파민 spike는 누르고 tonic 도파민은 유지한다는 것으로, **강박적 과식**과 약물 강박 사용을 같은 축에서 다룬다. → LOC 환자에 GLP-1RA를 쓸 때 체중이 아닌 LOC episode 빈도를 별도 종결점으로 둘 근거.
 
 ## 관련 페이지
 - [[concept-nucleus-accumbens]] — LOC 직전 biomarker 발생지.

@@ -2,7 +2,7 @@
 title: Hypothalamic inflammation (microinflammation)
 type: concept
 created: 2026-05-25
-updated: 2026-10-25
+updated: 2026-11-29
 aliases: [hypothalamic microinflammation, neuroinflammation hypothalamic, hypothalamic gliosis]
 ---
 
@@ -67,4 +67,5 @@ aliases: [hypothalamic microinflammation, neuroinflammation hypothalamic, hypoth
 - [[cunningham-2026-early-life-experiences-the-neural]] — 위 근거의 1차 출처(NRN 2026). LBN이 PVN에서 CRH 뉴런 주위 미세아교세포의 시냅스 포식을 감소시킨다는 hypothalamus 사례 포함.
 - [[concept-maternal-programming-hypothalamus]] — neuroinflammation을 6 매개 기전의 첫째로 두는 모체 프로그래밍 hub.
 - [[belmont-rausch-2026-leptin-sensitive-hypothalamic-lepr-glp1r-neurons]] — ⚠️ **인과 방향 반대 증거**: DIO LeprGlp1rKO는 더 먹고 더 무거운데도 ARC IBA1⁺ microglia가 적고(P<0.01), Lepr 뉴런 전사체에서 염증·ER stress 신호 근거가 없었다 → microgliosis가 식이가 아니라 **leptin 작용의 결과**라는 주장 (EMBO J 2026).
+- [[volkow-2026-glp-1-receptor-agonists-in]] — **염증을 "결과"가 아니라 보상·동기의 입력으로 두는 축**: 염증·대사 질환이 심리적 고통과 물질 오용 취약성을 높이고 물질 사용이 다시 염증 신호를 키우는 양방향 고리를 제시하며, 그래서 항염증제가 물질사용장애 치료 후보로 연구된다고 적는다. GLP-1을 에너지 균형뿐 아니라 **염증·스트레스 적응까지 조율하는 전령**으로 읽어 위 "Semaglutide → TLR4/MyD88/NF-κB 차단" 항목과 같은 방향. ⚠️ **Perspective로 1차 데이터가 없고**, 인용된 임상 근거 대부분이 위키 미보유 (Science 2026, NIDA).
 - [[horvath-2026-hypothalamus-driven-brain-health-through]] — microinflammation을 **대사 경직의 표현**으로 읽는다. 또 melanocortin 회로가 염증에 반응만 하는 것이 아니라 **능동적으로 면역을 조절**한다고 본다(AgRP SIRT1 결손 → Treg 조절 손상·EAE 감수성↑, AgRP→bone marrow·thymus 교감 조절, AgRP→PVH→vagus 항염증 경로). hypothalamic 염증 차단이 생쥐 health span을 늘린 '회춘' 계열도 정리.

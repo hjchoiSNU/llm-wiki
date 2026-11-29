@@ -2,7 +2,7 @@
 title: "쾌락 가치 저하 (Hedonic devaluation)"
 type: concept
 created: 2026-08-20
-updated: 2026-10-11
+updated: 2026-11-29
 aliases: [hedonic devaluation, 쾌락 가치 저하, 기호성 저하, reward devaluation in obesity]
 ---
 
@@ -28,6 +28,8 @@ aliases: [hedonic devaluation, 쾌락 가치 저하, 기호성 저하, reward de
 ### 관찰 근거 (이 위키 안)
 - **동물**: 만성 HFD 마우스는 홈케이지에서 고지방 사료를 압도적으로 더 먹고 체중이 늘지만, **노력이 필요 없는 급성 섭취 검사에서 jelly·chocolate 등 고칼로리 음식 섭취가 거의 0으로 떨어진다** ([[gazit-shimoni-2025-changes-in-neurotensin-signalling-drive]]). sucrose preference 저하, hedonic 음식 operant 자가투여 감소, 음식 보상 CPP 저하도 함께 보고됨.
 - **표준 사료의 상대적 가치 하락**: HFD는 ARC^AgRP/NPY와 mesolimbic 회로를 동시에 재편해 **표준 사료의 보상 가치를 낮추고 energy-dense 음식 선호를 높인다** ([[onimus-2026-dopamine-ensembles-regulating-appetite]]).
+  - ⚠️ **접근 일정에 따라 부호가 갈린다**: [[zhao-2026-serotonin-neurons-in-the-dorsal|Zhao 2026]]은 Discussion에서 "만성 HFD → chow devaluation"(Mazzone 2020)과 달리 **간헐 HFD 접근은 chow 섭취를 오히려 늘린다**고 대비하고, 자신들의 자료에서도 간헐 기호식 접근만으로 24시간 chow 섭취·체중증가가 늘고 임신 상태와 **가산적**으로 작용했다고 보고한다. 저자 해석은 간헐 접근이 보상계 탈감작을 막아 동기적 현저성을 유지시킨다는 것. → 위 "표준 사료 가치 하락"은 **만성·지속 접근 조건**에 한정해 읽을 것.
+- **지속 접근에서의 보상 역치 상승은 식이 복귀 후에도 남는다** ([[alsio-2012-feed-forward-mechanisms-addiction-like-behavioral|Alsiö 2012]] 리뷰가 정리한 1차 자료): cafeteria HFHS 자유 접근은 **ICSS 역치를 올리고 그 상태가 chow로 되돌린 2주 후에도 유지**됐다(Johnson & Kenny 2010 인용). cafeteria 15주는 striatum 도파민과 Acb·dorsal striatum 전기유발 방출을 낮췄고(Geiger 2009), 같은 리뷰의 저자 lab 자료에서는 간헐 HFHS 5주에 Acb D1·D2가 모두 감소했다. 더 중요한 것은 이 적응의 상당수가 **과도한 체중 증가 없이도 나타난다**는 점 — ad lib HFHS 5주 뒤 ICV insulin·leptin의 PR sucrose 동기 억제 효과가 사라졌는데 **체중 차이는 없었다**(Figlewicz 2006 인용). 즉 쾌락 가치 저하는 비만의 결과가 아니라 **반복된 기호식 보상 노출 자체**로도 생길 수 있다. ⚠️ 서술형 리뷰이며 대부분 mRNA·결합·c-Fos 수준의 상관이고, 같은 "보상 민감도"가 지속 접근(약물 반응↓)과 간헐 접근 후 절제(교차 감작↑)에서 반대로 움직인다는 점을 리뷰 스스로 한계로 적는다.
 - **인간**: 비만·만성 HFD 섭취는 팔라터블 음식의 보상 효과에 대한 민감도를 낮추며, striatum·prefrontal 보상 영역 반응이 blunted ([[gazit-shimoni-2025-changes-in-neurotensin-signalling-drive]]가 정리한 선행 인간 영상 근거). 인체 PET에서 섭취 유발 도파민 방출과 wanting의 관계는 [[thanarajah-2019-food-intake-recruits-orosensory]] 참조.
 - **LH 쪽 대응 현상**: LH^VGLUT2는 섭식 brake이지만 비만에서 보상 반응이 blunted ([[liu-2026-granular-motivational-interaction-and]]).
   - ⚠️ **병기 — 원전 [[rossi-2019-obesity-remodels-activity-and|Rossi 2019]]의 해석은 방향이 다르다**: LHA^Vglut2의 sucrose 반응은 **포만(prefed)일수록 크다**(먹이 동기↓ → brake↑). 따라서 HFD에서 이 반응이 둔화되면 **brake가 풀려 섭식↑**가 된다. 가치가 떨어진 상태라면 brake 반응은 오히려 **커져야** 하므로, 이 현상은 쾌락가치 저하의 LH판이라기보다 **brake 신호가 포만·가치 상태에서 탈동조화**된 것으로 읽는 편이 원문에 가깝다. 같은 "blunted reward response"가 NAc→VTA NTS 경로(섭식↓)와 LHA^Vglut2(섭식↑)에서 **반대 부호**를 갖는다.

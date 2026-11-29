@@ -2,7 +2,7 @@
 title: "보상 예측 오류와 도파민 신호의 해석: RPE vs 현저성 vs 인과 학습"
 type: concept
 created: 2026-10-11
-updated: 2026-11-01
+updated: 2026-11-29
 aliases: [보상 예측 오류, 보상 예측 오차, utility prediction error, 효용 예측 오류, two-component dopamine response, 도파민 두 성분 반응, perceived saliency, 지각된 현저성]
 ---
 
@@ -60,6 +60,7 @@ aliases: [보상 예측 오류, 보상 예측 오차, utility prediction error, 
 - **들인 노력의 국소 증폭**: [[touponse-2026-cholinergic-modulation-of-dopamine-release|Touponse 2026]] — 같은 보상(또는 같은 축삭 광자극)도 더 많이 일해 얻으면 NAc core 보상 도파민이 커진다. NAc ChI의 ACh가 도파민 축삭 α4/α6 nAChR를 거쳐 만든 추가분이고, ACh는 보상 크기(설탕 농도)에는 반응하지 않는다. 노력이 비용으로 빠지는 것이 아니라 **보상 신호에 더해지는** 방향이다.
 - **시간척도**: Schultz 2016 Box 1 — 초 이하 = 두 성분 PE, 초–분 = 행동 활성화·스트레스·주의·보상·처벌·운동(**RPE와 무관할 수 있음**), tonic = 운동·인지·주의·동기(PD·ADHD·조현병 결함). Salamone의 "다른 시간척도로 양립" 해석과 정합.
 - **cue 도파민 = 주관적 가치**: [[pascoli-2026-conditioned-accumbal-dopamine-transients|Pascoli 2026]] — cue 유발 NAc 도파민이 객관적 보상 크기가 아니라 주관적 가치를 반영.
+- **ramp에 붙는 새 제약 — 공간 근접만, 시간 근접은 아니다**: [[poh-2026-ventromedial-striatal-dopamine-dynamically-integrates|Poh 2026]](rat n=21, VMS FSCV)은 보상 장소 접근 중의 ramp가 **보상 전달 지연(0 vs 2 s)·controllability·선행 행동 요구와 무관**하고, 행동 **개시(Go)** 신호는 노력·controllability에 둔감함을 보고한다. 즉 §4의 "ramp = 일의 가치/할인된 V"([[hamid-2016-mesolimbic-dopamine-signals-value-work|Hamid 2016]]) 해석과 [[gershman-2024-explaining-dopamine-prediction-errors-beyond|Gershman 2024]]의 가치기울기 설명은 **거리 축에만** 묶인다. 저자들은 자신들의 결과로 RPE인지 공간 근접 부호화인지는 설계상 가를 수 없다고 명시한다(preprint).
 
 ### 5. 판별표 — 어느 조건에서 해석이 갈리나 (위키 원전에 서술된 예측만; 빈칸 = 서술 없음)
 | 조건 | 관습적 TDRL RPE (Jeong 2022 정리) | Schultz 2016 두 성분 | 지각된 현저성 (Kutlu via dispatch) | ANCCR (Jeong 2022) | 유인 현저성 (Berridge) |

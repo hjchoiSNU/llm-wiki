@@ -2,7 +2,7 @@
 title: 식품환경 & 접근성 (Food Environment & Access)
 type: concept
 created: 2026-06-01
-updated: 2026-09-02
+updated: 2026-11-29
 aliases: [food environment, food access, food desert, food swamp, 식품환경, 식품 접근성]
 ---
 
@@ -30,6 +30,7 @@ aliases: [food environment, food access, food desert, food swamp, 식품환경, 
 
 ### 함의
 - food swamp(초가공식품 포화)은 [[concept-food-addiction|food addiction]]·[[concept-food-insecurity|FI]]의 환경적 증폭기.
+- **환경 노출의 생리 기전 후보**: 건강체중 성인 교차시험에서 중량·열량·3대영양소·GI·섬유·나트륨을 ≤1.6% 편차로 맞춘 ~300 kcal 식사라도 NOVA 가공도만 다르면 식후 대사가 갈렸다 — 혈당 AUC는 같고 insulin·대사율 AUC는 UPF에서 더 크며 carbohydrate oxidation 상승은 둔화됐다([[hutelin-2026-metabolic-and-neural-responses-to|Hutelin 2026]]). 즉 "값싼 초가공식품 포화"의 영향이 칼로리·영양소 기록만으로는 포착되지 않을 수 있다. ⚠️ 단 주관적 가치(WTP·liking·wanting)에는 차이가 없었고(사전 1차 결과는 음성), 단회 급식·건강체중 성인 한정이므로 환경 노출 → 과식으로 바로 잇지는 못한다.
 - 정책: 지역 맞춤(농촌=배달·이동장터, 도시=식품/현금지원).
 
 ## 관련 페이지
@@ -39,3 +40,4 @@ aliases: [food environment, food access, food desert, food swamp, 식품환경, 
 - [[overview-appetite-energy-homeostasis]] — 큰 그림.
 - [[goode-2026-a-dorsal-hippocampus-prodynorphinergic-dorsolateral]] — "환경이 섭취량을 정한다"의 회로 근거: dorsal hippocampus→DLS^Pdyn→LHA를 끊으면 **맥락 조건화 섭식만** 소실되고 총 섭취량은 보존 (Neuron 2026). → [[concept-lateral-septum]]
 - [[shadlen-2026-expanding-global-access-to]] — 결론이 치료와 함께 식단·신체활동·생활환경·사회경제 요인을 다루는 다층적 공중보건 접근을 요구한다.
+- [[hutelin-2026-metabolic-and-neural-responses-to]] — 영양을 맞춘 UPF/non-UPF 교차시험(Nat Metab 2026). 가공도 자체가 식후 대사·food-cue 뇌반응을 바꾸는 기전 근거.

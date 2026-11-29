@@ -2,7 +2,7 @@
 title: Lateral hypothalamus (LH)
 type: concept
 created: 2026-04-30
-updated: 2026-11-23
+updated: 2026-11-29
 aliases: [LH, lateral hypothalamus, lateral hypothalamic area, LHA]
 ---
 
@@ -93,7 +93,7 @@ hypothalamus lateral 영역. 사용자 lab 기준 4 subdivisions ([[cheon-2025-l
 - **Phase-isolated 과제에서만 LH^LepR 광유전 효과가 드러난다**: seeking 전용(숨긴 먹이)에서 digging·food zone↑, consummatory 전용(소형 챔버)에서 섭취↑, 두 phase가 동시 가능한 대형 챔버에서는 활성·억제 모두 무효. NpHR 억제는 consummatory-isolated 조건에서만 섭취↓(필요성) ([[lee-2023-lateral-hypothalamic-leptin-receptor|Lee 2023]]).
 - ⚠️ **단일세포 수준에서 cue를 변별하는 것은 LH^LepR뿐**이고 LH^Vgat 모집단의 cue 세포는 CS+/CS−를 구분하지 못한다(CS+ centroid 비 **LepR 2.00 vs Vgat 1.26**, 선택성 p=0.0034) ([[siemian-2021-lateral-hypothalamic-lepr-neurons|Siemian 2021]]). → appetitive 축 = **비변별 salience 다수 + 변별적 예측 소수**.
 - **consumption ensemble은 '섭취 모드' 공통 표상**: 먹이·물 공통(F-Exc 143 / W-Exc 126 / 둘 다 90, r=0.62)·고형식 일반화(r=0.54)이고 진폭이 금식·영양 농도·exendin-4에 따라 value-scaled된다 ([[lee-2026-distinct-lateral-hypothalamic-gabaergic-ensembles|Lee 2026]]).
-- **LH^GABA = 섭식 조각의 '개시' 신호, 유지는 DR^GABA** — 접촉 지속과의 반응 지속 상관이 LH^GABA R=0.387(긴 접촉에선 종료 전 소실) vs DR^GABA R=0.908. 실시간 폐쇄회로 억제는 접촉 잠복기↑·물기 비율↓↓이고 15분 연속 억제 시 섭취가 완전히 차단된다 ([[liu-2023-an-iterative-neural-processing|Liu 2023]]·[[liu-2026-granular-motivational-interaction-and|Liu 2026]]).
+- **LH^GABA = 섭식 조각의 '개시' 신호, 유지는 DRN^GABA** — 접촉 지속과의 반응 지속 상관이 LH^GABA R=0.387(긴 접촉에선 종료 전 소실) vs DRN^GABA R=0.908. 실시간 폐쇄회로 억제는 접촉 잠복기↑·물기 비율↓↓이고 15분 연속 억제 시 섭취가 완전히 차단된다 ([[liu-2023-an-iterative-neural-processing|Liu 2023]]·[[liu-2026-granular-motivational-interaction-and|Liu 2026]]).
 - **LH^GABA는 비식용 물체에도 먹이와 같은 접근·접촉 반응**을 보여 '표적 탐침 충동'을 부호화한다(플라스틱 물체 접촉 지속 상관 R=0.556 > 먹이 R=0.387) ([[liu-2023-an-iterative-neural-processing|Liu 2023]]).
 - **가치·valence의 연속축**: 섭취 중 LH^GABA의 sustained 활동은 섭취물 가치에 비례하고 LH^Glut는 혐오 용액에서 반비례해, 두 집단의 **비율(LHA^Ratio)** 이 하나의 축으로 가치를 표현한다. 섭취 중 LH^GABA 광억제 → 물 섭취↓, LH^Glut 광억제 → NaCl 섭취↑ ([[gordon-2026-lateral-hypothalamic-control-of-the|Gordon 2026]]).
 - **striatum DA는 섭취의 '개시(bout 수)'만 강화하고 '지속(bout 길이)'은 강화하지 않는다** → 지속은 비striatum 회로 담당 ([[gordon-2026-lateral-hypothalamic-control-of-the|Gordon 2026]]; [[concept-liking-wanting]]·[[concept-consumption-vigor]]).
@@ -378,7 +378,7 @@ cue onset 500 ms 전 ~ offset 500 ms 후만 광억제하고 **보상 전달 구�
 **Phase·동역학·기능 ensemble**
 - [[jennings-2015-visualizing-hypothalamic-network-dynamics]] — LH^Vgat 743 뉴런 miniscope. **appetitive(168) vs consummatory(75) 세포가 거의 비중첩** = 위키 phase 분업 서술의 1차 출처. ⚠️ hM3Dq는 소비만 올리고 ablation은 모든 지표를 떨어뜨린다(조작 양식이 결론을 만든다) (Cell 2015).
 - [[jennings-2013-the-inhibitory-circuit-architecture]] — BNST GABA 입력이 **LH^Vglut2를 선택 표적**해 brake를 떼는 방식으로 섭식을 켠다. 섭식 개시 latency의 주파수 의존 단축 = 'engine 켜기'와 구별되는 두 번째 경로 (Science 2013).
-- [[liu-2023-an-iterative-neural-processing]] — LH^GABA = 섭식 조각의 **개시** 신호(유지는 DR^GABA), 비식용 물체에도 같은 접근·접촉 반응(표적 탐침 충동), 섭식 중 AgRP의 **bout 단위 진동** (Neuron 2023).
+- [[liu-2023-an-iterative-neural-processing]] — LH^GABA = 섭식 조각의 **개시** 신호(유지는 DRN^GABA), 비식용 물체에도 같은 접근·접촉 반응(표적 탐침 충동), 섭식 중 AgRP의 **bout 단위 진동** (Neuron 2023).
 - [[sumarli-2026-multidimensional-control-of-ingestive-behavior]] — (기존 링크) LH^Nts의 inverse value coding·총 섭취 불변 — 위 Leinninger 2011과 15년 간격의 같은 방향.
 - [[yamanaka-2003-hypothalamic-orexin-neurons-regulate]] — orexin 뉴런의 포도당·leptin 억제 / ghrelin 흥분과 ataxin-3 ablation의 단식성 각성 소실 — orexin anticipation 패턴의 생리 기반 (Neuron 2003).
 - [[harris-2005-a-role-for-lateral]] — LH orexin Fos가 morphine·cocaine·food CPP 선호와 R=0.72–0.90 비례(PFA·DMH는 무상관), LH·VTA 내 orexin이 소거된 CPP 복원. **'LH=보상 / PFA·DMH=각성' 구획의 원전** (Nature 2005).
@@ -409,4 +409,4 @@ cue onset 500 ms 전 ~ offset 500 ms 후만 광억제하고 **보상 전달 구�
 - [[kim-2024-glp-1-increases-preingestive-satiation]] — 사용자 lab의 식전 포만(DMH GLP-1R)과 LH^Vgat Ex-4 반응 감쇠의 병렬 작용점.
 - [[concept-prefrontal-cortex-feeding]] — **PFC 쪽 hub**(신설). 이 페이지의 상류 목록이 PFC를 "식이 억제"로 분류하는 근거([[figge-schlensok-2025-a-lateral-hypothalamic-neuronal|PFC→LH^LepR 억제]], 고불안 개체 한정)와 ⚠️ 상충하는 두 서술([[sharpe-2024-the-cognitive-lateral-hypothalamus|PL·NAc가 LH에 "언제 먹을지" 지시]], Kita & Oomura 1981의 부호 미정)을 한곳에 병기했다. 역방향 **LH^GABA→IL/PL mPFC 분지는 기능 자료가 없다**는 공백도 거기 기록.
 - ★ [[supiot-2026-a-prefrontal-cortex-lateral-hypothalamus]] — **mPFC→LHA 전용 1차 원전**(Nat Commun 2026). 네 LHA 세포타입 연결 지도 + 스트레스 전시냅스 가소성(LHA^VGLUT2 한정) + 투사별 부호 분기(VTA 강화 / peri-PVN 약화) + LHA^VGLUT2의 하류 필요조건. [[linders-2022-stress-driven-potentiation-of-lateral|Linders 2022]]의 상류 짝.
-- ★ [[ahmadlou-2025-a-subcortical-switchboard-for-perseverative|Ahmadlou 2025]] — **LH 출력축 LHA^VGAT→median raphe nucleus(MRN)의 1차 원전**(투사 자체는 [[liu-2026-granular-motivational-interaction-and|Liu 2026]]에 2차 인용으로 이미 있었다; ⚠️ `LH^LepR→MRN`은 위키에 0건이고 LepR/Nts의 raphe 투사는 **DR**로 기록돼 있다 — [[bonnavion-2016-hubs-and-spokes-of]]). 이 투사는 강한 **양성 valence**를 실어 MRN^VGAT를 억제하고 **고집(perseverance)** 을 만든다(활성 → MNOI 고집 상태 급증·reversal T-maze에서 이전 보상 팔 고집·TMT 혐오를 압도, **각성↑**(ED Fig 12e–i); 침묵 → 지속 상호작용 불가, **각성은 불변**(p.10) → 저자들이 "탐색을 구동하는 것이 아니라 지속적 관여를 막는다"로 읽는 근거가 이 활성/침묵 각성 대비다). LH→VTA·LH→LHb·LH→PAG에 이어 **"지금 하는 것을 계속할지"를 정하는 네 번째 축**.
+- ★ [[ahmadlou-2025-a-subcortical-switchboard-for-perseverative|Ahmadlou 2025]] — **LH 출력축 LHA^VGAT→median raphe nucleus(MRN)의 1차 원전**(투사 자체는 [[liu-2026-granular-motivational-interaction-and|Liu 2026]]에 2차 인용으로 이미 있었다; ⚠️ `LH^LepR→MRN`은 위키에 0건이고 LepR/Nts의 raphe 투사는 **DRN**으로 기록돼 있다 — [[bonnavion-2016-hubs-and-spokes-of]]). 이 투사는 강한 **양성 valence**를 실어 MRN^VGAT를 억제하고 **고집(perseverance)** 을 만든다(활성 → MNOI 고집 상태 급증·reversal T-maze에서 이전 보상 팔 고집·TMT 혐오를 압도, **각성↑**(ED Fig 12e–i); 침묵 → 지속 상호작용 불가, **각성은 불변**(p.10) → 저자들이 "탐색을 구동하는 것이 아니라 지속적 관여를 막는다"로 읽는 근거가 이 활성/침묵 각성 대비다). LH→VTA·LH→LHb·LH→PAG에 이어 **"지금 하는 것을 계속할지"를 정하는 네 번째 축**.

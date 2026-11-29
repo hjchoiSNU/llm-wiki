@@ -2,7 +2,7 @@
 title: NAc Neuropeptide Y (nucleus accumbens NPY)
 type: concept
 created: 2026-07-05
-updated: 2026-07-05
+updated: 2026-11-29
 aliases: [NAc NPY, accumbens NPY, Y1R accumbens, Y5R accumbens, nucleus accumbens neuropeptide Y]
 ---
 
@@ -35,3 +35,4 @@ NAc는 뇌에서 NPY 발현이 가장 높은 영역 중 하나로, aspiny 내재
 - [[concept-dopamine-reward-system]] — NPY의 mesolimbic 도파민 방출 제어.
 - [[concept-medium-spiny-neuron]] — Y1/Y5 발현 D1/D2 MSN 표적.
 - [[concept-food-addiction]] — 섭식·물질중독 공통 NAc-NPY 기전.
+- [[bacharach-2026-a-hypothalamic-circuit-links-hunger]] — 같은 NPY→Y1R 억제 모티프가 **NAc가 아닌 PVH**에서 쓰여 NAc 도파민의 음식 선택적 증폭을 게이팅한다(AgRP 활성 시 VTA DA 뉴런 mIPSC 53%↓; PVH 국소 NPY만 효과). NAc NPY 자체를 다룬 연구는 아니지만 "NPY가 mesolimbic 도파민을 조절한다"는 이 페이지의 축을 상류 좌표에서 뒷받침 (bioRxiv 2026).

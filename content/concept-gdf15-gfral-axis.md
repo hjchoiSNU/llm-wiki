@@ -2,7 +2,7 @@
 title: "GDF15–GFRAL 축"
 type: concept
 created: 2026-07-28
-updated: 2026-09-19
+updated: 2026-11-29
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
@@ -43,4 +43,5 @@ GDF15(growth differentiation factor 15)는 세포 스트레스(integrated stress
 - [[zhang-2022-brainstem-circuit-for-nausea]] — GIP-GIPR 오심 off-switch(대비).
 - [[concept-gip]] · [[concept-glp-1]] · [[overview-next-gen-incretin-obesity-drugs-2026]] — 약물 표적 맥락.
 - [[concept-microbiota-gut-brain-axis]] — metformin·담즙산 축.
+- [[bluher-2026-obesity-management-medications-the]] — 비만약 파이프라인에서 **FGF21·GDF15 표적은 아직 "초기 단계 개념"** 칸에 놓인다(승인·후기 임상은 인크레틴·amylin·activin II형 수용체 계열) — 이 축의 임상 성숙도 좌표 (Science 리뷰 2026).
 - [[florsheim-2023-immune-sensing-of-food-allergens]] — **면역(IgE·비만세포) 유래 GDF15**가 항원 특이적 음식 회피에 필요(항-GDF15 중화 시 회피 감소, recombinant GDF15가 비만세포 고갈 마우스를 rescue). 다만 같은 논문에서 NTS·PBN·CeA는 FOS↑인 반면 **AP는 무변** → GFRAL 발현부위(AP/NTS) 중 어디가 매개인지는 **미해결 쟁점**.

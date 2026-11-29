@@ -2,7 +2,7 @@
 title: CD36 (fatty acid translocase, FAT)
 type: concept
 created: 2026-07-02
-updated: 2026-09-19
+updated: 2026-11-29
 aliases: [CD36, FAT, fatty acid translocase, SR-B2]
 ---
 
@@ -65,4 +65,5 @@ LCFA → CD36 결합 → **Src-PTK 인산화** → 세포내 Ca²⁺ 급증 → 
 - [[concept-enteroendocrine-cells]] — 장 지방 감지 세포.
 - [[proposal-oral-fat-taste-pleasure-desire]] — 구강 지방 수용체 정체(본 개념이 근거).
 - [[overview-appetite-energy-homeostasis]] — 큰 그림.
+- [[tellez-2013-flavor-independent-maintenance-extinction-and-reinstatement]] — ⚠️ **구강 층의 비중을 낮춰 읽게 하는 행동 근거**: 구강에 아무것도 닿지 않는 intragastric 지방 자가투여만으로 중독 유사 지표(용량 보상, extinction 반응 ≥300% 증가, dorsal striatum 도파민의 extinction 감소·reinstatement 회복)가 재현되고, PR break point는 **위 주입 > 같은 emulsion의 구강 전달**이었다. 위 takeaway의 "구강 지방맛 = 쾌락 초안"은 유지되지만, **고칼로리 섭취의 중독 관련 지표 발현에 구강 수용체 자극은 필수가 아니다**(저자 주장) → 맛만 흉내 낸 지방 대체재가 과식을 억제하지 못할 수 있다. ⚠️ CD36을 조작하지 않은 논문이므로 수용체 수준 주장은 아니다(Biol Psychiatry 2013, de Araujo lab).
 - [[garrido-2026-lipid-sensing-and-brain-hormone]] — 장세포·EEC CD36의 **apical 국재**·CCK 세포 공발현·PPARγ 조절, CD36 결손 시 위내 올리브유 부하의 CCK 분비 교란, *CD36* rs3211938(G/T) 보유 집단의 발현 50%↓ 및 고지방식 후 흡수 전 GIP·CCK·GLP-1 반응 둔화; CD36을 지질 감지의 **상류 매개자**로 정리 (Nat Rev Endocrinol 2026).

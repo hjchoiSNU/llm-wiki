@@ -2,7 +2,7 @@
 title: POMC neurons
 type: concept
 created: 2026-04-29
-updated: 2026-10-28
+updated: 2026-11-29
 aliases: [pro-opiomelanocortin neurons, POMC]
 ---
 
@@ -43,6 +43,7 @@ POMC 전구체가 단백질가수분해로 다음으로 처리:
 - **Drd2+** subset (Gaziano 2022) = "classical" acute satiety + EE.
 - **CB1R-POMC** = cannabinoid hyperphagia via β-endorphin (Koch 2015).
 - **GABAergic vs Glutamatergic POMC** = mTORC1 억제에 반대 반응; GABA POMC가 fasting에 활성 (Saucisse 2021).
+- ★ **같은 LepR–STAT3가 POMC와 AgRP에서 다른 표적을 쓴다** ([[tan-2026-single-cell-multi-omics-identify-otp|Tan & Tan 2026]], Friedman lab): ob/ob 마우스에 leptin을 3·27·75시간 투여하며 ARC·PVH를 snRNA-seq(24,198 핵) + snATAC-seq(33,899 핵)로 동시에 읽으면, **STAT3 motif 접근성·regulon 활성은 세 LepR 집단(AGRP·POMC·BNC2) 모두에서 오르지만 추론된 표적은 갈린다** — **POMC/LepR → `Ryr3`·`Lin28b`**, AGRP/LepR → `Otp`·`Acvr1c`, BNC2/LepR → `Prex2`·`Kctd8`. GO 범주도 갈린다. 즉 "하나의 호르몬이 같은 수용체로 POMC는 켜고 AgRP는 끈다"는 역설에 **STAT3 표적 분기**라는 분자 답이 붙는다. POMC/LepR의 상태 전이 주도 유전자는 `Pomc`·`Calb1`·`Cacna2d1`·`Htr2c`·`Irs4`·`Alcam`. 또 **모든 조건에서 cluster 구조가 동일**해, leptin은 성숙 POMC 뉴런의 **정체성이 아니라 상태(state)만** 바꾼다(위 [[concept-ghost-pomc-neurons|Ghost POMC]]의 정체성 가변성과는 층위가 다른 주장). ⚠️ preprint(미심사)이고 모델이 **선천 leptin 결핍(ob/ob)+단기 보충**이어서 식이유발비만·leptin 저항 상태로의 일반화는 저자들도 미검증으로 남긴다.
 
 ### 인간 vs 마우스 (Tadross 2025)
 - **인간 POMC = LepR + GLP1R 공발현** ★ (마우스는 분리). → GLP-1·dual agonist 임상 효과 분자 기반.

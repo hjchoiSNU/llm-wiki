@@ -2,7 +2,7 @@
 title: "Nucleus accumbens (NAc)"
 type: concept
 created: 2026-06-01
-updated: 2026-11-01
+updated: 2026-11-29
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
@@ -31,6 +31,9 @@ hypothalamus(homeostatic) 표적이 비일관·역설적이었던 데 비해, **
 
 ### 보상 회로에서의 위치
 - mesolimbic DA의 주 표적. RPE·value-of-work·effort 논쟁의 무대([[salamone-2012-mysterious-motivational-functions-mesolimbic]], [[hamid-2016-mesolimbic-dopamine-signals-value-work]], [[mohebi-2019-dissociable-dopamine-dynamics-learning-motivation]]).
+- **느린 상태 변수 — tonic DA**: NAc core의 tonic DA(1분 이동중앙값)는 progressive ratio breakpoint·poke rate를 **양방향으로 인과 결정**하고(VTA DAN Gq/Gi DREADD), **D2R-SPN PKA는 직접**·**D1R-SPN PKA는 phasic 증가 크기를 바꿔 간접** 조절한다(DA 요동이 PKA에 ~4.5초 선행: D1R 4.2 s / D2R 4.8 s). 보상 시 phasic 반응 크기는 이후 poke 수를 예측하지 못했다 ([[lodder-2026-tonic-dopamine-regulates-cell-type-specific-pka|Lodder 2026]], preprint) → "NAc 도파민"을 phasic만으로 읽던 서술에 분 단위 상태축이 추가된다.
+- **개시 + 공간 근접**: VMS(=ventral striatum/NAc) phasic DA는 행동 **개시(Go)**에서 상승하고(No-go에선 지연, controllability·노력에는 둔감) 보상 장소까지 **공간적 근접**을 따라 ramp하되 **보상 지연(0 vs 2 s)에는 무관**하다. 또 같은 근접 변화에서도 No-go 중 소비성 Pavlovian 행동(wall biting)을 보인 시행은 접근 구간 DA가 **~2배**로, 접근 속도(vigor)로는 설명되지 않는다 ([[poh-2026-ventromedial-striatal-dopamine-dynamically-integrates|Poh 2026]], eLife reviewed preprint).
+- **hunger가 NAc DA를 음식에만 게이팅**: AgRP 뉴런 활성은 평균 NAc DA 방출을 올리지 않으면서 **음식 유발 DA만 증폭**하고 물체·코카인 반응은 오히려 줄인다. NAc 국소 flupentixol(D1/D2 길항)은 AgRP 유발 섭식을 용량의존적으로 줄이며, 음식 제시 **첫 5분**의 VTA DA 광억제만 이후 섭취를 감소시킨다(10–15분은 무효) ([[bacharach-2026-a-hypothalamic-circuit-links-hunger|Bacharach 2026]], preprint).
 - 약물 회로에서 GLP-1RA의 hedonic feeding 억제 종착점(NTS→CeA→VTA→**NAc DA↓**)으로도 등장([[godschall-2026-a-brain-reward-circuit-inhibited]], [[concept-central-amygdala-glp1r]]).
 
 ## 관련 페이지

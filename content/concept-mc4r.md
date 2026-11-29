@@ -2,7 +2,7 @@
 title: Melanocortin-4 receptor (MC4R)
 type: concept
 created: 2026-05-25
-updated: 2026-10-11
+updated: 2026-11-29
 aliases: [MC4R, melanocortin 4 receptor]
 ---
 
@@ -28,10 +28,13 @@ aliases: [MC4R, melanocortin 4 receptor]
 - α-MSH 활성 → 식이 ↓ + EE ↑ (BAT·WAT browning·SNS).
 - AgRP 차단 → 식이 ↑.
 - cAMP ↑ → downstream signaling.
+- **에너지 상태 밖의 모집 — 학습된 위협** ([[miralpeix-2026-hypothalamic-pomc-neurons-gate|Miralpeix 2026]]): 굶긴 쥐가 공포 조건화된 톤을 만나 먹기를 끊는 전환에서 ARC POMC가 모집되고, 하류 PVN **Crh⁺ 뉴런의 90%가 c-fos 공발현**(비조건화 30%)이며 조건화군 PVN의 **α-MSH 면역반응이 증가**한다. CRH 뉴런이 MC4R을 발현한다는 선행 근거와 합쳐 α-MSH→MC4R→CRH→HPA축이 제안됐다. ⚠️ 단 POMC→CRH 직접 연결·α-MSH 방출·**MC4R 관여 자체는 이 논문에서 미검증**이며(정적 면역반응 측정까지), 저자들도 회로 수준 실험이 필요하다고 명시 → 확정된 사슬로 인용하지 말 것.
+- ⚠️ **PVH에서 MC4R이 관여하지 않는 출력도 있다** ([[bacharach-2026-a-hypothalamic-circuit-links-hunger|Bacharach 2026]]): hunger가 음식-유발 NAc dopamine을 선택적으로 증폭하는 경로에서, PVH 국소 주입은 **NPY만** 효과가 있었고 **MC4R 길항제 SHU9119는 무효**(GABA_B 작용제 baclofen도 무효)였다. 즉 AgRP→PVH의 보상 게이팅은 멜라노코르틴 축이 아니라 **NPY→Y1R 뉴런 억제**로 매개되며, PVH Y1R 뉴런은 MC4R·GLP-1R 집단과 부분적으로만 겹친다. 위 "AgRP 차단 → 식이 ↑"를 MC4R 경유로만 읽지 말 것(preprint, 미심사).
 
 ## 임상
 - **인간 단일유전자 비만 ~5%** (Farooqi 2003 NEJM).
-- **Setmelanotide**: MC4R agonist, POMC·LEPR·PCSK1 결핍·BBS 환자 임상 승인. EE 6.4% ↑ (Chen 2015).
+- **Setmelanotide**: MC4R agonist, POMC·LEPR·PCSK1 결핍·BBS 환자 임상 승인. EE 6.4% ↑ (Chen 2015). [[bluher-2026-obesity-management-medications-the|Blüher 2026 Science]]는 적응증을 **POMC·PCSK1·LEPR 양대립 기능소실 + Bardet-Biedl 증후군 + 후천성 [[concept-hypothalamic-obesity|hypothalamus 비만]]**으로 정리하며, metreleptin과 함께 단일유전자·증후군 비만이 표적 치료로 이어진 드문 사례로 꼽는다(지방조직 기능장애를 직접 겨누는 승인약은 아직 없음).
+  - ⚠️ 같은 리뷰는 **중추 표적 약물 일반의 신경정신 위험**(우울·불안·자살사고, rimonabant 철수 사례)을 경고한다. [[miralpeix-2026-hypothalamic-pomc-neurons-gate|Miralpeix 2026]]에서 ARC POMC 억제가 **섭식 지연과 freezing을 함께** 낮춘 것처럼 식욕 억제와 방어·HPA 반응이 분리되지 않을 수 있어, 불안·외상 병력 환자에서 멜라노코르틴 작용제를 읽을 때 함께 볼 근거다.
 - MC4R-deficient 환자는 basal EE 정상 — 단, agonist 작동 시 효과 (회로 보존).
   - ⚠️ 병기: [[bonnefond-2026-the-genetics-of-obesity|Bonnefond 2026]]은 **이형접합 MC4R 결손에서 setmelanotide 감량이 ~3 kg로 미미**(in vitro에선 돌연변이 수용체를 α-MSH보다 잘 활성화했음에도)하다고 정리 — 임상 감량 효과는 상류(POMC·PCSK1·LEPR·BBS) 결손에 한정적. 침투도도 연령·세대(아동 79%/성인 60%/>52세 40%)·PRS(하위 사분위 2.2배 vs 상위 9.7배)에 의존.
 - **Hypertension 매개**: PVN MC4R이 SNS 활성 → BP ↑. 모체 비만 자손 hypertension 핵심 매개 (Samuelsson 2016).

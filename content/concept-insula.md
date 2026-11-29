@@ -2,7 +2,7 @@
 title: "Insula / Insulo-opercular cortex"
 type: concept
 created: 2026-06-01
-updated: 2026-06-01
+updated: 2026-11-29
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
@@ -39,6 +39,9 @@ lateral sulcus 깊숙이 자리한 cortex. **미각 1차/고차 cortex, 내수�
 - [[wang-2018-coding-of-valence-and-identity]] — 일차 gustatory cortex가 identity 부호화(amygdala는 valence).
 - [[jin-2021-top-down-control-of-sweet]] — gustatory cortex(GCbt)→brainstem top-down 쓴맛 조절.
 - [[schiff-2018-an-insula-central-amygdala-circuit]] — IC→CeL 단일시냅스 흥분성 투사.
+- [[cai-2014-central-amygdala-pkc-delta-neurons]] — 역행추적에서 insula가 식욕억제성 CeA PKC-δ⁺ 뉴런의 입력원 중 하나로 확인됨(IC→CeA 축의 수용 쪽).
+- [[douglass-2017-central-amygdala-circuits-modulate-food]] — 같은 IC→CeA 축의 반대 극: 섭식을 촉진하는 CeA^Htr2a 뉴런도 IC(insula) 입력을 받는다.
+- [[machado-2026-motivation-dependent-communication-between-cortex]] — 저자 논의에서 NTS→insula를 내장·심혈관 신호의 forebrain 경유지로 들며, 동기 상태가 구강운동 제어를 바꾸는 후속 가설로 제시(기록은 MOs·medulla).
 - [[concept-taste-valence-coding]] — 미각 identity/valence 부호화 hub.
 - [[livneh-2020-estimation-of-current-and-future]] — insula가 현재·미래 생리상태를 이중 부호화(insular gating 원전).
 - [[gehrlach-2019-aversive-state-processing-in-the]] — posterior insula의 혐오상태 처리·CeA/BNST 하향제어.

@@ -2,7 +2,7 @@
 title: AgRP 시냅스 가소성 (AgRP synaptic plasticity)
 type: concept
 created: 2026-09-11
-updated: 2026-09-19
+updated: 2026-11-29
 aliases: [AgRP synaptic plasticity, AgRP 시냅스 가소성, fasting-induced synaptic plasticity, hunger synapse, 배고픔 시냅스]
 ---
 
@@ -153,3 +153,4 @@ Grzelka 본문: "genetic deletion of CaMKII downregulates AgRP gene expression a
 - [[concept-glia-stress-plasticity]] — 시냅스를 **제거하는** 쪽 기전(미세아교세포 가지치기). 본 페이지의 미결 질문 중 하나.
 - [[davila-2026-agrp-neurons-are-required-for]] — **약물에 의한 AgRP 시냅스 재편**: 세마글루타이드 2일차엔 sIPSC·sEPSC 모두 증가, **15일차엔 sIPSC 빈도만 감소**해 순흥분 쪽으로 이동하며 미토콘드리아 밀도·PVH 말단 면적도 증가 (PNAS 2026).
 - [[horvath-2026-hypothalamus-driven-brain-health-through]] — 이 페이지의 주제를 **대사 유연성 틀 안에 배치**한 Neuron 리뷰. 단식이 orexigenic 입력의 흥분성 구동을 늘리고 재급식이 되돌린다는 leptin·ghrelin 라인의 출처이며, hypothalamus 밖(VTA·hippocampus·LH orexin)으로도 확장한다. **astrocyte PGE2–EP2 양성 피드포워드**(AgRP GABA → astrocyte → PGE2 → AgRP 흥분성↑)를 과식 증폭 기전으로 제시. · [[person-horvath-tamas]]
+- [[alsio-2012-feed-forward-mechanisms-addiction-like-behavioral]] — 같은 "자기증폭" 논리를 **hedonic 축**에서 전개한 리뷰. HFHS 식이가 orexigenic 구동을 키우고 음성 되먹임을 차단한다고 보며(마우스 HF 2일 NPY·AgRP↓ → 1주 기저 복귀 → 2주 POMC↑에도 과식 지속), 체중 재증가를 "hedonic 재발"과 "homeostatic 방어"로 나눠 측정할 근거를 준다. ⚠️ 이 리뷰의 "feed-forward"는 본 페이지·[[concept-arcuate-nucleus]]의 예측 신호와 뜻이 다른 자기증폭 가소성을 가리킨다.

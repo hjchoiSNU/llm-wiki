@@ -2,13 +2,13 @@
 title: "Lateral habenula (LHb) — 혐오·음성강화의 상류 허브"
 type: concept
 created: 2026-09-02
-updated: 2026-11-23
+updated: 2026-11-29
 aliases: [lateral habenula, LHb, habenula, RMTg, rostromedial tegmentum, MRR, median raphe region]
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
 > LHb는 이 위키에서 **8개 페이지가 각기 다른 이유로 스쳐 지나가면서도 hub가 없던 구조**다 — negative RPE의 비-도파민 후보([[mohebi-2019-dissociable-dopamine-dynamics-learning-motivation|Mohebi 2019]]·[[blanco-pozo-2024-dopamine-independent-effect-rewards-choices|Blanco-Pozo 2024]]), LH→LHb 공격성/서열 회로([[concept-lateral-hypothalamus]]), 인간 섭식 fMRI의 활성 부위([[thanarajah-2019-food-intake-recruits-orosensory|Thanarajah 2019]]), 중독·비만 DBS 표적 후보([[yuen-2022-deep-brain-stimulation-for]]·[[dupre-2015-deep-brain-stimulation-for]]).
-> [[luscher-2021-consolidating-the-circuit-model-for|Lüscher & Janak 2021]]과 [[vendruscolo-2026-neurobiology-of-negative-reinforcement|Vendruscolo & Koob 2026]]이 이 조각들을 하나의 축으로 정렬한다: **MRR → LHb → RMTg → VTA DA 억제**. 사용자에게 중요한 점은 이 축이 **금단기 무쾌감·dysphoria의 회로 좌표**이자, 코카인 금단 시 **LHb→RMTg 시냅스의 GluA1 삽입이 우울 유사 행동을 인과 매개**한다는 드문 시냅스-행동 인과 사례라는 것이다. [[concept-emotional-eating|정서적 섭식]]·금단성 과식을 "도파민이 왜 꺼지는가"의 상류에서 설명할 때 필요한 노드.
+> [[luscher-2021-consolidating-the-circuit-model-for|Lüscher & Janak 2021]]과 [[vendruscolo-2026-neurobiology-of-negative-reinforcement|Vendruscolo & Koob 2026]]이 이 조각들을 하나의 축으로 정렬한다: **MRN → LHb → RMTg → VTA DA 억제**. 사용자에게 중요한 점은 이 축이 **금단기 무쾌감·dysphoria의 회로 좌표**이자, 코카인 금단 시 **LHb→RMTg 시냅스의 GluA1 삽입이 우울 유사 행동을 인과 매개**한다는 드문 시냅스-행동 인과 사례라는 것이다. [[concept-emotional-eating|정서적 섭식]]·금단성 과식을 "도파민이 왜 꺼지는가"의 상류에서 설명할 때 필요한 노드.
 
 # Lateral habenula (LHb) — 혐오·음성강화의 상류 허브
 
@@ -18,12 +18,12 @@ thalamus dorsomedial의 소핵(epithalamus). **혐오·보상 누락·처벌 신
 ## 회로 — 혐오의 3단 릴레이
 
 ```
-MRR (median raphe region, vGluT2⁺) → LHb → RMTg (VTA tail, GABA) → VTA DA 억제
+MRN (median raphe, vGluT2⁺) → LHb → RMTg (VTA tail, GABA) → VTA DA 억제
 ```
 
 - **LHb**: 흥분성(글루탐산) 핵. **VTA 꼬리의 GABA 뉴런 = RMTg**로 투사.
 - **RMTg**: VTA에 인접한 GABA 뉴런 핵으로 도파민 뉴런을 억제. LHb 신호를 도파민 억제로 번역하는 변환 단계.
-- **MRR**: 마우스 median raphe의 **vGluT2(vesicular glutamate transporter 2) 발현 흥분성 뉴런**이 LHb 등 하류 혐오 중추의 활동을 조율하는 상류 허브(Szőnyi 2019).
+- **MRN**(원문 표기 MRR = median raphe region): 마우스 median raphe의 **vGluT2(vesicular glutamate transporter 2) 발현 흥분성 뉴런**이 LHb 등 하류 혐오 중추의 활동을 조율하는 상류 허브(Szőnyi 2019).
 - **medial habenula(MHb)** 은 별개: **μOR 밀도가 매우 높아** naloxone 유발 금단 증상에 관여하며(Boulos 2020), 부챗줄핵(interpeduncular nucleus)이나 LHb로의 투사를 통해 dysphoria에 기여할 가능성.
 
 ## 중독 — 금단기 무쾌감의 시냅스 인과 ★
@@ -43,7 +43,7 @@ MRR (median raphe region, vGluT2⁺) → LHb → RMTg (VTA tail, GABA) → VTA D
 
 ## 열린 질문
 - LHb 축이 **섭식**의 음성강화(금단성 과식·정서적 섭식)에서도 같은 GluA1 문법을 쓰는가 — 위키 내 직접 증거 없음.
-- MRR→LHb→RMTg 축과 extended amygdala(CeA/BNST) 축([[concept-negative-reinforcement-hyperkatifeia]])이 어디서 만나는가.
+- MRN→LHb→RMTg 축과 extended amygdala(CeA/BNST) 축([[concept-negative-reinforcement-hyperkatifeia]])이 어디서 만나는가.
 
 ## 관련 페이지
 - [[luscher-2021-consolidating-the-circuit-model-for]] — 음성강화 회로도에서 LHb→RMTg→VTA 축을 명시(1차 소스).
@@ -66,4 +66,4 @@ MRR (median raphe region, vGluT2⁺) → LHb → RMTg (VTA tail, GABA) → VTA D
 - [[schultz-2016-dopamine-reward-prediction-error-signalling]] — habenula 자극은 중간 reticular nucleus를 거쳐 도파민을 억제(흥분 아님)하며, 음의 PE는 도파민 depression으로 부호화된다는 RPE 진영의 입장.
 - [[concept-reward-prediction-error]] — 음의 RPE 부호화 논쟁(도파민 depression vs 비도파민 LHb)의 상위 hub.
 - [[volkow-2026-glp-1-receptor-agonists-in]] — habenula의 GLP-1R 신호가 니코틴 회피를 촉진한다는 Tuesta 2017(ref 7)을 인용. GLP-1RA–흡연 감소 연관의 후보 기전.
-- ★ [[ahmadlou-2025-a-subcortical-switchboard-for-perseverative|Ahmadlou 2025]] — **LHb의 두 번째 출력축: LHb→MRN(median raphe nucleus)**. 만성 활성이 sucrose preference를 떨어뜨리고(anhedonia) MNOI에서 포기 상태를 81%까지 늘린다. 기전은 **LHb→MRN^VGAT 일부→MRN^SERT 억제**이며, Neuropixels로 **VTA를 거치지 않음**을 통제했다 → 본 페이지의 LHb→RMTg→VTA 축과 **병렬**인 raphe 세로토닌 억제 출력. ⚠️ **본 페이지의 `MRR`(median raphe region)과 이 `MRN`(median raphe nucleus)은 둘 다 median raphe다** — 즉 서로 다른 구조가 아니라 **median raphe와 LHb가 양방향으로 연결**돼 있다는 뜻인데(⚠️ `region`과 `nucleus`의 범위가 정확히 같은지는 위키에 정의가 없다; 양방향 결론은 그와 무관하게 성립), 본 페이지는 MRR vGluT2⁺→LHb(Szőnyi 2019) **한 방향만** 적고 있다. 표기를 통일하고 양방향으로 병기할 것.
+- ★ [[ahmadlou-2025-a-subcortical-switchboard-for-perseverative|Ahmadlou 2025]] — **LHb의 두 번째 출력축: LHb→MRN(median raphe nucleus)**. 만성 활성이 sucrose preference를 떨어뜨리고(anhedonia) MNOI에서 포기 상태를 81%까지 늘린다. 기전은 **LHb→MRN^VGAT 일부→MRN^SERT 억제**이며, Neuropixels로 **VTA를 거치지 않음**을 통제했다 → 본 페이지의 LHb→RMTg→VTA 축과 **병렬**인 raphe 세로토닌 억제 출력. ⚠️ 본 페이지의 상류 축(median raphe vGluT2⁺→LHb, Szőnyi 2019)과 이 LHb→MRN은 **같은 median raphe와의 양방향 연결**이라는 뜻인데, 본 페이지는 **한 방향만** 적고 있다 → 양방향으로 병기할 것. (표기는 2026-11-29에 `MRN`으로 통일했다. 원문 표기 차이와 범위 미확인 유보는 [[ahmadlou-2025-a-subcortical-switchboard-for-perseverative]]의 ⚠️ 절 raphe 약어 지도에 한 곳으로 모아 두었다.)

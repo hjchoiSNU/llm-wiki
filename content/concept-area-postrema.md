@@ -2,7 +2,7 @@
 title: "Area postrema (AP)"
 type: concept
 created: 2026-07-05
-updated: 2026-10-03
+updated: 2026-11-29
 aliases: [area postrema, AP, circumventricular organ, GFRAL neurons]
 ---
 
@@ -42,3 +42,6 @@ aliases: [area postrema, AP, circumventricular organ, GFRAL neurons]
 - [[west-2025-are-glucagon-like-peptide-1-glp-1-receptor]] — semaglutide가 "광범위한 BBB 투과 없이" CVO·인접부로 CNS에 engage한다는 서술의 출처 리뷰(Gabery 2020 경유; Neurol Ther 2025, 14편). ⚠️ 같은 리뷰의 **초록**은 "전임상에서 liraglutide·semaglutide·exenatide가 BBB를 통과"라고 요약하지만, **본문** 데이터(Salameh 2020)는 liraglutide·semaglutide의 뇌 유입이 측정되지 않는다고 적는다 — 초록 문장만 떼어 AP 경로와 대립시키지 말 것. 종점도 다르다(분자 검출 vs 효과의 필요성): [[gao-2026-semaglutide-drives-weight-loss-through|Gao 2026]]의 'AP Gs 보존만으로 체중감량 전량 회복'과 **같은 문장에서 비교하지 말 것**. 실제로 남는 긴장은 표적 부위다 — 리뷰는 semaglutide의 표적을 ARC POMC/CART·NPY/AgRP로 적고 Gao는 AP로 지목한다(병기).
 - [[blid-skoldheden-2026-semaglutide-engages-distinct-brainstem]] — AP GLP1R 하류의 **NTS Adcyap1⁺ 집단**(AP 내 Adcyap1⁺는 소수)이 ARC·DMH로 올려 보내는 상행 축을 기능적으로 해부. AP를 '감지', Adcyap1^NTS를 '중계'로 배치하는 모델 (bioRxiv preprint 2026).
 - [[essner-2026-brainstem-sensing-of-multiple-body]] — AP→LPBN 투사의 **공간적 흔적**. LPBN에서 섭식에는 반응하지 않으면서 LiCl에만 강하게 반응하는 뉴런들이 영상 시야의 **전방**에 몰렸는데, 저자들은 이를 전방 LPBN에 LiCl 감수성 **AP 축삭 밀도가 높다**는 해부와 맞춰 "AP 경유 malaise 전용 집단" 가설로 읽는다(미주 경유 위 신장 신호와 구분되는 두 번째 입구) (Neuron 2026, Andermann).
+- [[borchers-2026-obesity-pharmacotherapies-and-cognition]] — 비만 약물의 체중 감소가 주로 AP와 연결된 hindbrain 회로의 수용체를 거쳐 팔방핵·hypothalamus·limbic으로 퍼질 수 있다는 리뷰(동기·인지 영향의 개연적 경로, 직접 실험 아님).
+- [[molina-2026-semaglutide-quiets-food-noise-in]] — 선행 문헌 정렬 단락에서 AP GLP-1R → NTS 경로의 PR breakpoint 감소(Jones 2026 preprint)를 2차 인용. 본 논문 자체는 AP를 조작하지 않았다.
+- [[zhu-2025-hedonic-eating-is-controlled-by]] — 세마글루타이드 1차 작용부위(AP) 논의는 관련 페이지에서 [[gao-2026-semaglutide-drives-weight-loss-through]]로 연결만 한다. 본 논문의 직접 대상은 VTA DA다.

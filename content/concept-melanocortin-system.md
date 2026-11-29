@@ -42,6 +42,8 @@ aliases: [melanocortin pathway, POMC-MC4R system]
 - POMC subset (LepR·InsR·GLP1R·Drd2·5HT2C·CB1R·**Ghost POMC**) — [[jouque-2025-beyond-satiety-unraveling-the|Jouque 2025]].
 - AgRP subset (ARC·**Hindbrain**·Pituitary·Adrenal) — [[faour-2025-emerging-role-of-agrp|Faour 2025]].
 - MC4R subset = PVN·DMN·LHA·NTS·DMV·IML·spinal V2a 각자 다른 기능.
+- **두 갈래의 분자적 분기점(leptin-STAT3)**: 같은 LepR–STAT3를 쓰면서도 STAT3 표적이 집단마다 갈린다 — AGRP/LepR → `Otp`·`Acvr1c`, POMC/LepR → `Ryr3`·`Lin28b`, BNC2/LepR → `Prex2`·`Kctd8` (ob/ob + leptin 시간대별 snRNA-seq 24,198핵·snATAC-seq 33,899핵). 성체 ARC에서 `Otp`를 CRISPR로 지우면 leptin의 AgRP 발화 억제와 급성 섭식 억제가 사라지고 10주간 지방량 중심 체중 증가 ([[tan-2026-single-cell-multi-omics-identify-otp|Tan 2026]], preprint).
+- **DIO에서는 정식 ARC 두 갈래가 조용하다**: 15주 HFD에서 pSTAT3⁺ Lepr 뉴런의 **60% 이상**을 ventral DMH–caudal ARC의 Lepr/Glp1r 집단이 차지하고(해당 집단 21.1±1.1% vs chow 0.33±0.2%), Agrp·Pomc는 소폭 증가에 그친다. 즉 비만의 '렙틴 저항'은 신호 소실이 아니라 **대부분 세포형이 LepR 신호를 더 올리지 못하는 천장 + 한 집단의 동원**이다 ([[belmont-rausch-2026-leptin-sensitive-hypothalamic-lepr-glp1r-neurons|Belmont-Rausch 2026]], EMBO J).
 
 ## De Solis 2024 model
 - 식이 = AgRP **활성 + POMC 억제 동시** + PVN^Npy1R → NTS^Th+.

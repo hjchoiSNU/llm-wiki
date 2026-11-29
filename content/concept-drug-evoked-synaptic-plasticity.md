@@ -2,7 +2,7 @@
 title: 약물 유발 시냅스 가소성 (Drug-evoked synaptic plasticity)
 type: concept
 created: 2026-09-02
-updated: 2026-10-03
+updated: 2026-11-29
 aliases: [drug-evoked synaptic plasticity, CP-AMPAR, calcium-permeable AMPAR, metaplasticity, depotentiation, mGluR-LTD, dorsalization, spiraling connectivity, 약물 유발 가소성]
 ---
 
@@ -50,6 +50,7 @@ VTA (수 시간)  →  NAc (수일)  →  DST (더 많은 cortexstriatum 루프 
 
 ## 위키 안의 이웃 — 다른 문법의 가소성
 - **[[piette-2026-striatal-endocannabinoids-drive-one-shot|eCB-LTP]]**: DLS SPN의 cortexstriatum 입력에서 **presynaptic CB1R + D2R 의존 LTP**가 단일 시행 학습을 각인. DMS에서는 유도 불가 → **부위별 가소성 규칙의 분업**. 여기서는 도파민이 보상 신호가 아니라 **가소성 규칙 자체를 gating**한다. → [[concept-one-shot-learning]]
+- **전시냅스 문법 + 투사 표적별 부호 분기**: [[supiot-2026-a-prefrontal-cortex-lateral-hypothalamus|Supiot 2026]]의 스트레스 과식 회로에서 변화는 후시냅스 AMPAR가 아니라 **방출확률(PPR)** 에 있고, 그 부호가 하류 표적에 따라 갈린다 — 섭식을 끄는 **peri-PVN 투사 LHA^VGLUT2로 가는 mPFC 시냅스는 약화**(PPR↑), 과식을 매개하는 **VTA 투사로 가는 시냅스는 강화**(PPR↓), LHb 투사는 불변. 전체 mPFC→LHA^VGLUT2 EPSC는 감소하지만(U=342, p=0.0152) 네트워크 순효과는 과식 쪽이다 → 이 페이지의 "강화된 시냅스를 되돌린다" 설계에서 **극성과 투사 분기를 먼저 특정해야** 한다는 뜻(저자들은 mPFC–LHA에서 저주파 depotentiation을 시도하지 않았다).
 - **[[concept-epigenetic-priming|후성유전 priming]]**: 시냅스 강도 대신 **크로마틴**에 잠재 취약성을 저장하는 병렬 기전(H3K4me1/SETD7). Lüscher & Janak은 강박 개체차의 유력 후보로 **compulsion 회로 뉴런의 후성유전 리모델링**을 지목한다 — 즉 두 층은 연결돼 있을 가능성이 높다.
 
 ## 관련 페이지

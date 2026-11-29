@@ -2,7 +2,7 @@
 title: "Faour et al. 2025 — Emerging role of AgRP neurons as integrators of metabolic, sensory and environmental cues"
 type: paper
 created: 2026-05-25
-updated: 2026-09-19
+updated: 2026-11-29
 source: raw/2026 Emerging role of AgRP neurons as integrators of metabolic, sensory and environmental cues in the control of energy homeostasis.pdf
 authors: [Maya Faour, Nour Mesto, Claire Martin, Serge Luquet]
 year: 2025
@@ -33,7 +33,7 @@ ARC AgRP 뉴런이 **hormone + sensory + 환경 + circadian** 4개 modality를 �
 - AgRP→PBN 차단 (Wu 2009 Cell) — starvation 매개는 melanocortin과 분리.
 
 ### 3. Projection diversity
-- 직접 efferent: PVN (30% 최고), aBNST, LH, mPOA, MeA, CeA, PBN, PVT, LS, PAG, DR.
+- 직접 efferent: PVN (30% 최고), aBNST, LH, mPOA, MeA, CeA, PBN, PVT, LS, PAG, DRN.
 - **fiber(축삭말단) 자극만으로 섭식을 유도하는 투사** — 본 리뷰 §3은 "AgRP→LH·aBNST·PVT·mPOA·MeA 투사가 섭식 유도에 충분"이라고 적으면서 **문헌 4편을 함께 인용**한다. 따라서 이 목록을 [[betley-2013-parallel-redundant-circuit-organization-for|Betley 2013]] 한 편에 귀속하면 안 된다.
   - Betley 2013이 실제로 광자극한 투사는 **aBNST·PVH·PVT·CEA·PAG·LHA 6곳**(PBN은 Atasoy 2012 선행 결과 인용): **aBNST·PVH·LHA는 섭식 충분**, **PVT는 유발하되 크기가 작음**, **CEA·PAG·PBN은 유발 불가**. **mPOA·MeA는 Betley가 시험한 표적이 아니다**(다른 인용 문헌의 결과).
   - ⚠️ **PVH를 목록에서 빼면 안 된다** — 같은 리뷰도 바로 앞에서 "PVN이 AgRP 신경지배가 가장 조밀(~30%)하며 AgRP→PVN 활성이 멜라노코르틴 차단을 통해 강력히 섭식을 자극한다"고 따로 적는다. Betley의 정량에서도 PVH가 최대 표적(ARC AgRP 뉴런의 **29.9 ± 7.4%**, aBNST 18.3 ± 3.3%)이다 ([[concept-npy-agrp-neurons]], [[concept-paraventricular-nucleus]]).

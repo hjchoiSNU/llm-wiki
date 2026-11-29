@@ -2,7 +2,7 @@
 title: "Striatum 도파민 지형 (Striatal dopamine gradient)"
 type: concept
 created: 2026-10-03
-updated: 2026-11-01
+updated: 2026-11-29
 aliases: [striatal dopamine gradient, dopamine landscape, DA wave, striatum 도파민 구배, anterior-posterior dopamine]
 ---
 
@@ -53,6 +53,7 @@ ventral→dorsal로 도파민 의존 정보가 상행한다는 Haber 계열 모�
 - **"NAc 도파민"이라는 말**: [[mingote-2019-dopamine-glutamate-neuron-projections-to|medial shell]]과 lateral shell·core는 입력도 효과도 다르다. [[gordon-2026-lateral-hypothalamic-control-of-the|Gordon 2026]]의 WR:Suc 조건에서는 **NAcCR·NAcShM이 다른 아구역과 반대 부호**로 scaling했다.
 - **"물 보상의 도파민 표적"**: DS([[grove-2022-dopamine-subsystems-track-internal|Grove 2022]]·[[weber-2025-interoceptive-origin-reinforcement-learning|Weber 2025]]) vs 전방·ventral([[gordon-2026-lateral-hypothalamic-control-of-the|Gordon 2026]]) — 측정 시간창(post-absorptive 분 단위 vs 소비 3초)이 다르다.
 - **"도파민이 섭식을 유지한다"**: 소비 중 도파민은 bout **개시**를 강화하고 bout **길이**는 늘리지 않는다(오히려 DMS·DLS 말단 자극은 bout당 lick을 줄였다) — [[concept-consumption-vigor|vigor]] 지표를 성분별로 쪼개야 하는 이유.
+- **"dorsal = 영양/칼로리"의 가장 오래된 1차 자료와 그 반례**: [[tellez-2013-flavor-independent-maintenance-extinction-and-reinstatement|Tellez 2013]]은 구강을 우회한 intragastric 지방 자가투여 중 **medial dorsal striatum** 세포외 도파민이 기저선의 **~120%**로 지속 상승하고, extinction에서 **~90%**(기저선 아래)로 내려갔다가 cue reinstatement에서 회복됨을 microdialysis로 보였다. 결정적으로 extinction 중에도 **격렬한 dry licking은 유지**됐으므로 이 상승은 핥기 운동이 아니라 **위에 들어온 칼로리**에 귀속된다 — 위 기능 지도의 "DMS·DLS = 영양 신호" 칸과 §2의 "licking과 가치를 분리하라"는 요구를 함께 지지한다. ⚠️ 단 [[grove-2025-lateralized-pathway-associating-nutrients|Grove 2025]](Knight lab)는 GRAB-DA로 IG 영양소가 striatum이 아니라 **left anterior BLA**에서 도파민을 올리고 **DLS 상승은 1.0±0.3%에 불과**하다고 보고한다. 측정 기법(분 단위 microdialysis vs 광센서), 맥락(자가투여 vs 수동 주입), 좌표(medial DS vs DLS)가 달라 단순 모순은 아니며, **두 자료를 병기**해야 한다.
 - **상속 vs 국소 변환**: 같은 질문을 시냅스 입력 층에서 물은 [[zhang-2026-inherited-input-and-local-transformations|Zhang 2026]]은 **cue 위치·licking은 상속, 경로 대립 가치·ramping은 국소 변환**이라고 답했다. 도파민 층의 Gordon 2026과 **방법·논지가 쌍을 이룬다**.
 
 - **"전방·ventral DA = 가치"의 학습 단계 조건**: 위 기능 지도의 가치·이력 근거는 대부분 훈련된 동물이나 용액 가치 차이에서 나왔다. [[grima-2026-a-global-dopaminergic-learning-rate|Grima 2026]]의 무경험 6선택지 foraging에서는 NAcC 보상 DA가 선택지 질(최대 80배)을 반영하지 않고 전역 학습률처럼 감쇠했고, DMS DA는 학습률·RPE 어느 쪽과도 맞지 않았다. 저자는 선택지 가치 부호화가 장기 훈련 뒤에 나타난다고 본다 → 지형 해석에 **학습 단계**를 축으로 추가한다([[concept-dopamine-learning-rate]]).
@@ -90,4 +91,5 @@ ventral→dorsal로 도파민 의존 정보가 상행한다는 Haber 계열 모�
 - [[concept-habit]] — dorsal(DMS·DLS) = 습관·칼로리, ventral = 맛·가치라는 지형을 습관적 과식 기전으로 연결한 hub.
 - [[chen-2021-neuromodulation-a-model-for-dopamine]] — core 집중 측정의 한계와 "더 넓은 striatum 해상도" 요구(2021 시점의 같은 문제의식).
 - [[overview-dopamine-roles-by-striatal-region]] — 이 지형을 역할별로 읽은 종합: VTA·NAc core·NAc shell·DMS·DLS·TS가 싣는 변수(RPE·ANCCR·cue value·V·vigor 개시/유지·영양·위협)와 근거 강도 표 (2026-10-25 질의 보관).
+- [[tellez-2013-flavor-independent-maintenance-extinction-and-reinstatement]] — 맛을 뺀 칼로리가 dorsal striatum 도파민을 올린다는 1차 자료(⚠️ Grove 2025와 병기, §4).
 - [[grima-2026-a-global-dopaminergic-learning-rate]] — 학습 초기 6선택지 foraging에서 NAcC DA는 선택지 질을 반영하지 않고 전역 학습률을 따르고, DMS DA는 공간에 넓게 분포한다. "가치" 지도에 학습 단계 축을 붙여야 하는 근거(§4).

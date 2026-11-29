@@ -2,7 +2,7 @@
 title: "습관 (Habit) — 목표지향↔습관 통제와 습관적 과식의 뇌 기전"
 type: concept
 created: 2026-10-04
-updated: 2026-11-03
+updated: 2026-11-29
 aliases: [habit, habitual control, 습관, 습관적 섭식, 습관적 과식, habitual overeating, habitual-context eating, goal-directed vs habit, 목표지향 vs 습관, stimulus-response, S-R 학습, outcome devaluation, contingency degradation, dorsalization]
 ---
 
@@ -234,6 +234,7 @@ flowchart LR
 - **회로** ([[gazit-shimoni-2025-changes-in-neurotensin-signalling-drive|Gazit Shimoni 2025]]): 만성 HFD → **NAcLat→VTA 뉴런의 Nts 발현·방출 감소** → VTA 도파민 흥분 실패 → hedonic feeding 소실; NTS 과발현으로 hedonic feeding·체중·활동성·불안 동시 정상화. 그런데 **같은 경로 자극의 place preference는 유지**된다 → cue 유발 접근(유인-감작 축)과 자유 소비(쾌락 축)가 분리된다 `[섭식 직접]`.
 - **"좋아지지 않는데 왜 계속 먹나"의 첫 번째 설명이 습관**이다 — 쾌락 가치가 떨어져도 행동 통제가 습관 쪽으로 넘어가 있으면 섭취가 유지된다([[concept-hedonic-devaluation]]의 4가지 설명 중 1번). 다만 이 연결은 **위키 해석 수준**이며, 같은 동물에서 hedonic devaluation과 devaluation 둔감(습관)을 함께 잰 연구는 위키에 없다.
 - 보조 해석: [[weber-2025-interoceptive-origin-reinforcement-learning|Weber 2025]]의 강화학습 진단은 Habit형을 **"proxy(구강 맛) 보상 과대"** 로 매핑한다. 반면 [[tellez-2016-separate-circuitries-encode-hedonic-nutritional|Tellez 2016]]은 dorsal(습관) 회로가 **칼로리** 가치를 담는다고 본다 — Habit형이 맛 주도인지 칼로리 주도인지는 위키 안에서도 **열린 긴장**이다.
+  - ⚠️ **칼로리 쪽에 무게를 더하는 1차 자료**([[tellez-2013-flavor-independent-maintenance-extinction-and-reinstatement|Tellez 2013]]): 구강에 아무것도 닿지 않는 **intragastric 지방 자가투여**만으로 중독 유사 지표가 성립했다 — 칼로리 밀도를 낮추면 핥기가 늘어 총 섭취 칼로리가 일정하게 유지되고(용량 보상, 세션 시작 6분 내 달성), extinction 1일차 반응이 **최소 300% 증가**하며, progressive ratio break point는 같은 emulsion의 **구강 전달보다 위 주입에서 더 높았다**. dorsal striatum 도파민이 extinction에서 감소하고 reinstatement에서 회복됐다. 즉 "맛 주도"는 습관적 과식의 필요조건이 아니다. 저자들도 dorsal striatum을 고른 근거로 습관·도구적 행동의 dorsal 의존을 든다. 단 과제는 자유 섭식이 아닌 도구적 자가투여이고 devaluation 둔감으로 습관을 검증하지는 않았다(§1-2).
 
 ---
 

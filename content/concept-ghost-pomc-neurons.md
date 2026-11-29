@@ -2,7 +2,7 @@
 title: Ghost POMC neurons
 type: concept
 created: 2026-05-25
-updated: 2026-08-19
+updated: 2026-11-29
 aliases: [Ghost POMC, atypical POMC, ghost neurons]
 ---
 
@@ -30,6 +30,7 @@ aliases: [Ghost POMC, atypical POMC, ghost neurons]
 - POMC = 단일 정체성이 아닌 **state-dependent identity switching** 가능.
 - 비만 obesogenic 환경이 회로 hardware는 보존하되 functional software를 변경.
 - 일반 비만에서 leptin·MC4R agonist 효과 감퇴의 분자 메커니즘 후보.
+- **"POMC = 포만 뉴런"이라는 기본 가정 자체가 흔들린다**: [[horvath-2026-hypothalamus-driven-brain-health-through|Horvath 2026]](Neuron 리뷰, 공저 [[person-cota-daniela|Cota]])는 POMC 뉴런이 melanocortin 외에 **내인성 opioid를 분비해 섭취를 촉진하고 보상·기호성을 조절**하며 음식 cue에 빠르게 반응해 예기적 대사 반응을 협응한다고 정리한다. 즉 정체성 변이(Ghost)와 별개로 **정상 POMC도 상태 의존적으로 기능 부호가 갈린다** → Ghost 표현형을 "POMC 기능 상실"로 단순화하지 않을 근거. 같은 리뷰는 metabolically unhealthy obesity에서 **CSF pregnenolone 농도가 인지 점수와 양의 상관**이라는 인체 접점도 제시한다.
 
 ## 미해명 (Quarta 제안)
 - Ghost neuron specific marker 동정 필요.
@@ -51,4 +52,6 @@ aliases: [Ghost POMC, atypical POMC, ghost neurons]
 - [[barros-2026-from-diet-to-hypothalamic-dysfunction]] — rebound 메커니즘.
 - [[person-quarta-carmelo]] — 발견자.
 - [[heyward-2025-single-nucleus-transcriptional-and-chromatin]] — POMC 이질성의 크로마틴 층: **Pomc/Glipr1(저 LepR) vs Pomc/Prdm12(고 LepR)** 두 아형과 아형별 cis-조절요소 (bioRxiv 2025).
+- [[horvath-2026-hypothalamus-driven-brain-health-through]] — POMC의 비포만 기능(내인성 opioid·보상·예기 반응)과 대사 유연성 틀.
+- [[miralpeix-2026-hypothalamic-pomc-neurons-gate]] — ARC POMC가 위협–섭식 저울을 쥔다(α-MSH→PVN CRH). 정체성 변이가 아니라 **맥락별 모집**을 다루는 대비 사례.
 - [[person-cota-daniela]] — 같은 Bordeaux Neurocentre Magendie에서 [[person-quarta-carmelo]]와 POMC 정체성·이질성을 공동 연구.

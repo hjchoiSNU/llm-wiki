@@ -2,7 +2,7 @@
 title: "중독의 회로 모델 통합 — 양성강화 × 음성강화 → dorsalization → compulsion (Lüscher & Janak 2021)"
 type: paper
 created: 2026-09-02
-updated: 2026-10-11
+updated: 2026-11-29
 source: raw/2021 Annu. Rev. Neurosci. Consolidating the Circuit Model for Addiction.pdf
 authors: [Lüscher C, Janak PH]
 year: 2021
@@ -35,7 +35,7 @@ doi: 10.1146/annurev-neuro-092920-123905
 ### 2. 음성강화 축 (Figure 3) — Koob 프레임의 회로 좌표 ★
 - **opponent process**: 약물 중단 시 aversive 상태가 반복 노출로 누적·감작 → 그 회피가 사용을 구동. 오피오이드 금단은 **μOR** 의존(μOR KO 마우스는 naloxone 금단 무발현).
 - **회로 노드**:
-  - **MRR(median raphe region) → [[concept-lateral-habenula|LHb]] → RMTg → VTA DA 억제** 축이 aversion의 허브. 코카인 금단 시 **LHb→RMTg 시냅스에 GluA1 삽입**(AMPAR 강화)이 강제수영검사 부동시간↑을 매개하며, GluA1 막 삽입의 선택적 차단이 우울 유사 행동을 차단 — **인과 연결 확립**(Meye 2015).
+  - **MRN(원문 표기 MRR = median raphe region) → [[concept-lateral-habenula|LHb]] → RMTg → VTA DA 억제** 축이 aversion의 허브. 코카인 금단 시 **LHb→RMTg 시냅스에 GluA1 삽입**(AMPAR 강화)이 강제수영검사 부동시간↑을 매개하며, GluA1 막 삽입의 선택적 차단이 우울 유사 행동을 차단 — **인과 연결 확립**(Meye 2015).
   - **BLA→NAc**: 보상·혐오 신호를 모두 전달하되 혐오는 **CCK⁺ BLA 뉴런**이 담당하며 **D2R-MSN**으로 투사(Shen 2019). Ppp1r1b⁺=보상, Rspo2⁺=혐오(Kim 2016)로 분자 표지가 나뉨. → [[concept-basolateral-amygdala]]
   - **PVT(periventricular thalamus)→D2R-MSN**: 오피오이드 금단 증상과 **인과** 관계 확립(Zhu 2016).
   - **CeA CRF**: CRFR1 약리적 차단이 오피오이드 금단의 혐오성(withdrawal-induced CPA)과 의존성 hyperalgesia를 차단. → [[concept-central-amygdala-glp1r]]
@@ -106,7 +106,7 @@ doi: 10.1146/annurev-neuro-092920-123905
 - [[person-luscher-christian]] — 제1저자; 이 회로 모델의 정립자.
 - [[concept-compulsion]] — 본 리뷰가 정의하는 강박(처벌 저항)·양봉분포 개념 hub.
 - [[concept-drug-evoked-synaptic-plasticity]] — CP-AMPAR·metaplasticity·depotentiation 기전 hub.
-- [[concept-lateral-habenula]] — 음성강화 축의 허브(MRR→LHb→RMTg→VTA).
+- [[concept-lateral-habenula]] — 음성강화 축의 허브(MRN→LHb→RMTg→VTA).
 - [[pascoli-2026-conditioned-accumbal-dopamine-transients]] — 같은 lab이 5년 뒤 이 모델의 "개체 취약성 조기 표지"를 dLight로 구현.
 - [[stuber-2025-the-neurobiology-of-overeating]] — 같은 저자(Lüscher 공저)가 이 모델을 **과식**에 적용.
 - [[concept-negative-reinforcement-hyperkatifeia]] · [[vendruscolo-2026-neurobiology-of-negative-reinforcement]] — 음성강화 축의 이론 원류(Koob). 본 리뷰가 이를 회로 모델에 흡수.

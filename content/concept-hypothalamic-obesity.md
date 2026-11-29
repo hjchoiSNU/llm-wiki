@@ -2,7 +2,7 @@
 title: "Hypothalamic obesity (HO)"
 type: concept
 created: 2026-06-01
-updated: 2026-10-03
+updated: 2026-11-29
 aliases: [hypothalamic obesity, HO, hypothalamus 비만, acquired hypothalamic obesity]
 ---
 
@@ -20,6 +20,7 @@ hypothalamus의 에너지항상성 핵(ARC·VMH·PVN·LHA 등)이 손상돼 발�
 - 안장위(suprasellar) 종양과 그 절제·방사선이 hypothalamus를 직접 손상 → 절제 후 폭발적 체중 증가.
 - 표준 치료(식이·운동·약물·bariatric)에 저항. NAc DBS 단일 사례에서 의미있는 감량([[harat-2016-nucleus-accumbens-stimulation-in]]: 14개월 BMI 52.9→48.3, −13.4 kg).
 - 식후 NAc·insula·OFC의 음식 cue 활성 이상이 보고됨 — reward 축 잔존을 시사.
+- ⚠️ **약물 저항이 전면적이지는 않다**: [[bluher-2026-obesity-management-medications-the|Blüher 2026]](Science 리뷰)은 **setmelanotide**(MC4R 작용제)를 POMC·PCSK1·LEPR 양대립 기능소실·Bardet-Biedl과 함께 **후천성 hypothalamus 비만**의 표적 치료로 분류한다. 위의 "표준 치료(약물 포함)에 저항" 서술과 나란히 읽어야 하며(이 hub의 근거는 DBS·행동 코호트, Blüher의 근거는 표적 약물 적응증), 두 서술을 합쳐 "HO에는 약이 없다"로 쓰지 말 것. ⚠️ 유전성 HO인 PWS에서는 setmelanotide 2상(n=40)이 실망적이었다([[bonnefond-2026-the-genetics-of-obesity|Bonnefond 2026]]) — 후천성/유전성 구분이 필요하다.
 - **사용자 lab 인간 코호트**([[lee-2023-obesity-mechanism-after-hypothalamic]], n=29): 두개인두종 HD 환자는 음식 cue에 **좌 미상핵(reward) 활성↓**·후두/하전두↑, **음식 부주의·포만 저하·억제섭식↑**, 수술 후 체중 +7.2%. mindless eating이 HO의 핵심 행동 기전 — psycho-behavioral 치료 표적.
 
 ### Prader-Willi syndrome (PWS) — 유전성 HO

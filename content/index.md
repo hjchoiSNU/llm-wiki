@@ -12,8 +12,8 @@ title: 뇌과학 LLM Wiki
 
 - 총 페이지: 619 (+ index.md, log.md)
 - 마지막 갱신: 2026-11-29
-- **다음 건강검진 대기 항목** (사용자 승인 완료, 2026-11-23 감사):
-  1. **raphe 약어 통일** — 2개 핵을 4개 약어로 쓰고 있다. **median raphe = `MRN` 또는 `MRR`**, **dorsal raphe = `DR` 또는 `DRN`**. 권고: median은 `MRN`, dorsal은 `DRN`으로 모음(`MRR`은 "region"이라 핵 이름과 어긋나고 `DRN`이 18개 페이지로 다수). ⚠️ `region`과 `nucleus`의 범위 동일성은 위키에 정의가 없으므로 통일 시 그 유보를 지울 것이 아니라 한 곳에 남길 것. 영향 범위 24개 이상 페이지 — 주요 수정 대상: [[concept-lateral-habenula]]·[[luscher-2021-consolidating-the-circuit-model-for]]·[[concept-dopamine-reward-system]](`MRR`), [[liu-2023-an-iterative-neural-processing]]·[[overview-lateral-hypothalamus-synthesis]]·[[concept-lateral-hypothalamus]](`DR`). 배경은 [[ahmadlou-2025-a-subcortical-switchboard-for-perseverative]] ⚠️ 절의 약어 지도와 [[concept-lh-gabaergic-neurons]] §5-7.
+- **건강검진 대기 항목**: 없음 (2026-11-29 건강검진에서 처리).
+  - ✅ **raphe 약어 통일 완료(2026-11-29)** — dorsal raphe = `DRN`, median raphe = `MRN`으로 20쪽 통일(DR→DRN 85곳, MRR→MRN 12곳). `MRR`(median raphe region)과 `MRN`의 범위 동일성 유보는 [[ahmadlou-2025-a-subcortical-switchboard-for-perseverative]] ⚠️ 약어 지도 한 곳에 남김. ⚠️ [[concept-lh-gabaergic-neurons]](§5-7 등 옛 4표기 메모)는 Opus 5 전용 페이지라 미수정 — Opus 5 세션에서 정리 필요.
 
 > 카테고리는 자료가 쌓이며 진화합니다. 한 카테고리가 30개를 넘으면 분할 검토.
 >
@@ -210,7 +210,7 @@ _(섭식·동기 행동은 🍽️로)_
 - [[johansen-2025-brain-control-of-energy]] — 비만 원인론→회로(hypothalamus·brainstem·보상)→neuroplasticity→뇌 표적 항비만 약물 field-spanning 종합 (Cell 2025, 사용자 lab 3편 인용). · 🔑 GLP-1R, BNC2, PSD-95, PICK1, CNTF, DVC
 - [[bonnefond-2026-the-genetics-of-obesity]] — 비만 유전학 monogenic(>85형, 절반 이상 leptin–melanocortin)·oligogenic(엑솜 burden)·polygenic(GWAS >1,000 loci, PRS) 연속체 + 정밀의학(setmelanotide 상류 결손 80%/53% vs 이형접합 MC4R ~3 kg, PWS diazoxide choline, CTS 유전점수→liraglutide 반응) (Nat Metab 2026, Froguel·Bonnefond). · 🔑 PCSK1, LEPR, FTO, NCOA1, POMC, MSH
 - [[stuber-2025-the-neurobiology-of-overeating]] — 과식의 addiction-circuit·시냅스 가소성 모델; homeostatic+hedonic+crosstalk; food addiction 신중론 (Neuron 2025, Lüscher·Stuber; 사용자 Kim 2024 인용). · 🔑 LHA, D1R-MSN, MC4R, LH^LepR, D2R, BNST
-- [[liu-2026-granular-motivational-interaction-and]] — 섭식을 "granular motivational states"(seeking→approaching→investigation→sustained eating→satiation→aversion)로 분해; 5 phase별 전용 회로 매핑 + BBQSM/AI 자연주의 패러다임; NMPU의 자매 framework (Neuron 2026, Liu·Wang; 사용자 Lee 2023 인용). · 🔑 LH^GABA, DR^GABA, LH^VGLUT2, PBN, ARC^AgRP, LH^Vgat
+- [[liu-2026-granular-motivational-interaction-and]] — 섭식을 "granular motivational states"(seeking→approaching→investigation→sustained eating→satiation→aversion)로 분해; 5 phase별 전용 회로 매핑 + BBQSM/AI 자연주의 패러다임; NMPU의 자매 framework (Neuron 2026, Liu·Wang; 사용자 Lee 2023 인용). · 🔑 LH^GABA, DRN^GABA, LH^VGLUT2, PBN, ARC^AgRP, LH^Vgat
 - [[lee-2019-food-craving-seeking-and]] — 식이를 craving→seeking→consumption phase로 분해, phase×종별 측정법 종합; AgRP=appetitive-only 재정의; lab phase framework 원전 (JOMES 2019, 사용자 lab). · 🔑 NHP, NoGo
 - [[woods-2016-regulation-of-the-motivation]] — 섭식 동기를 "학습 의존 조건적 과정"으로 재정의; homeostatic↔non-homeostatic 광범위 crosstalk·distal→proximal cue 신뢰도 구배·cephalic 예측 (book chapter 2016, Woods & Begg). · 🔑 CCK, GLP-1, ARC
 - [[woods-1991-the-eating-paradox-how]] — **먹기=약물처럼 항상성을 교란하는 위협**; 동물은 약물 내성처럼 cephalic 예측반응(식전 인슐린)으로 tolerate; satiety·소식·식후 억제=학습된 방어, 오작동=reactive hypoglycemia (Psych Review 1991, Woods). Woods 2016·NMPU의 이론 원전.
@@ -277,7 +277,7 @@ LH 1차 원전·아틀라스·리뷰 30편. 개념 hub는 [[concept-lateral-hypo
 **종합·리뷰**
 - [[stuber-2016-lateral-hypothalamic-circuits-for]] — LH 전기자극 시대(포만 없는 자기자극·drive–reward paradox·하행 MFB 기질)를 광유전 세포타입으로 재해석: LH^Vgat(섭식·보상↑) vs LH^Vglut2(섭식↓·혐오) 양방향 출력 → VTA DA; vBNST^GABA→LH^Glut, NAc D1R→LH^GABA bout 종료 고리; "ARC=항상성, LHA=hedonic" 이분 (Nat Neurosci 2016 Review, Stuber & Wise). · 🔑 BSR, MCH, LHb, LHA^GABA, NIDA, LHA^Glut
 - [[bonnavion-2016-hubs-and-spokes-of]] — LHA를 hub-and-spokes로 본 세포타입·회로 리뷰: 세 펩타이드 집단(Hcrt/MCH/LepRb-Nts-Gal-MC4R) + 섭식·수면·스트레스 광유전 배치; LHA^LepR→Hcrt 억제의 leptin 의존 HPA 조절 (J Physiol 2016, de Lecea·Jackson). · 🔑 LHA^GABA, REM, LC, LH^LepR, NREM, GAD67
-- [[rossi-2018-overlapping-brain-circuits-for]] — homeostatic·hedonic 섭식 회로는 **현재 자료로 분리 불가**: ventricular(ARC/PVN)→intermediate(PBN·BNST·CeA·LHA)→monoaminergic(VTA·DR) 3층 overlap; "식욕↑ 세포 활성=보상, 식욕↓ 세포 활성=혐오" 경험칙(예외 AgRP·PVN^MC4R→PBN); Table 1·2 appetitive 열 다수 '?'→섭식+보상 동시 측정 권고 (Cell Metab 2018, Stuber lab). · 🔑 HT, Vglut2(LHA glutamatergic), Htr2a, MCH, OXTR-Vglut2, LHb
+- [[rossi-2018-overlapping-brain-circuits-for]] — homeostatic·hedonic 섭식 회로는 **현재 자료로 분리 불가**: ventricular(ARC/PVN)→intermediate(PBN·BNST·CeA·LHA)→monoaminergic(VTA·DRN) 3층 overlap; "식욕↑ 세포 활성=보상, 식욕↓ 세포 활성=혐오" 경험칙(예외 AgRP·PVN^MC4R→PBN); Table 1·2 appetitive 열 다수 '?'→섭식+보상 동시 측정 권고 (Cell Metab 2018, Stuber lab). · 🔑 HT, Vglut2(LHA glutamatergic), Htr2a, MCH, OXTR-Vglut2, LHb
 - [[sharpe-2024-the-cognitive-lateral-hypothalamus]] — "cognitive LH" Opinion: LH^GABA는 보상 근접 cue 학습에 필수이고, 중립·원위 cue 학습(sensory preconditioning·second-order)은 능동 억제한다 → LH = 학습 편향 dial(과활성 = 중독, 저활성 = 조현병 예측). Box 1은 extinction test로 학습과 수행을 분리한다 (Trends Cogn Sci 2024, Sharpe lab). · 🔑 LepR(leptin receptor), SOC(Second-order conditioning), SPC, LH^LepR, PL(prelimbic cortex), Aston-Jones
 
 **세포 유형·분자 아틀라스**
@@ -292,7 +292,7 @@ LH 1차 원전·아틀라스·리뷰 30편. 개념 hub는 [[concept-lateral-hypo
 **시간 동역학 — appetitive vs consummatory·섭식 sequence**
 - [[jennings-2015-visualizing-hypothalamic-network-dynamics]] — LH^Vgat의 appetitive/consummatory 분업을 세운 foundational paper: 광유전·화학유전·ablation + microendoscope 단일세포 칼슘영상(743 뉴런)으로 nose-poke(appetitive)·lick(consummatory) 반응 세포가 비중첩임을 직접 관찰; bulk 활성은 소비만 편향(break point 불변) (Cell 2015, Stuber lab). · 🔑 PR3, FZ(food zone), MCH, F1, FZi, FZe
 - [[siemian-2021-lateral-hypothalamic-lepr-neurons]] — LH^LepR(LH^Vgat의 ~20%)는 ablation·opto·chemo 어느 조작에도 **섭취·체중을 바꾸지 않고** Pavlovian cue 변별 학습·RTPP·sucrose CPP만 바꾼다; 단일세포에서 **LepR만 CS+/CS− 변별**(centroid 2.00 vs Vgat 1.26), **LepR→VTA 억제는 학습 강화**, cocaine CPP는 무효 (Cell Rep 2021, NIDA Aponte lab). ⚠️ 사용자 lab [[lee-2023-lateral-hypothalamic-leptin-receptor|Lee 2023]]의 섭취 ↑와 부호 불일치(병기). · 🔑 LH^GABA, alLH, LepRb, taCasp3, pmLH, LHA
-- [[liu-2023-an-iterative-neural-processing]] — 섭식은 C-W-n(E-W)-C로 **조각난 과정**이다. 매 조각마다 ARC^AgRP(준비: 배고플 때 비섭식 탐색 억제) → LH^GABA(개시: 탐침 충동, 비식용 물체에도 반응, 긴 접촉 전에 소실) → DR^GABA(유지: 접촉 지속과 R=0.908)가 순차·반복 동원된다 (Neuron 2023, SIAT Liping Wang lab). · 🔑 PB, GAD2, LH^Vgat, TICC, GtACR2, LepR
+- [[liu-2023-an-iterative-neural-processing]] — 섭식은 C-W-n(E-W)-C로 **조각난 과정**이다. 매 조각마다 ARC^AgRP(준비: 배고플 때 비섭식 탐색 억제) → LH^GABA(개시: 탐침 충동, 비식용 물체에도 반응, 긴 접촉 전에 소실) → DRN^GABA(유지: 접촉 지속과 R=0.908)가 순차·반복 동원된다 (Neuron 2023, SIAT Liping Wang lab). · 🔑 PB, GAD2, LH^Vgat, TICC, GtACR2, LepR
 - [[de-vrind-2019-effects-of-gaba-and]] — LH^Vgat vs 부분집합 LH^LepR hM3Dq 비교: 둘 다 **체온(눈 온도)↑·3일 반복 체중↓**. Vgat는 운동↓·갉기(chow↑는 spillage, 실제 섭취 불변)·lard/palatable 선호↓, LepR는 바닥 chow 섭취↓(cage top에선 무변)·운동↑ → negative balance 특이 (Obesity 2019, Utrecht Adan lab). · 🔑 ZI(zona incerta), PAG, LepRb, LHA, LH^GABA, F3
 
 **학습·인지 (cognitive LH)**
@@ -602,7 +602,7 @@ cortex 흥분성·진동을 두피 약전류로 조절. 사용자 접점=DLPFC t
 - [[concept-striatal-cholinergic-interneuron]] — striatum·NAc **국소** ChI(1–3%)가 전시냅스 nAChR로 도파민 방출을 쥐고 SPN을 이연접 억제하는 **게이팅 스위치**. burst(AMPA/SK3)–pause(D2/GIRK). [[concept-basal-forebrain-cholinergic|basal forebrain 투사 콜린성]]과 **구분**. 고노력 보상에서 생체 작동([[touponse-2026-cholinergic-modulation-of-dopamine-release|Touponse 2026]]) · 🔑 DA-GLU, D2R, CHAT, FSI, D1
 - [[concept-cortical-amygdala]] · [[concept-parabrachial-cgrp-alarm]] · [[concept-area-postrema]] · [[concept-npy-nucleus-accumbens]] · 🔑 plCoA, olfactory amygdala, CoA, olfactory aversion, MeA, OB
 - [[concept-lateral-septum]] · [[concept-zona-incerta]] · 🔑 lateral septum, septum, septal area, LS Crhr2, LS^Nts, DLS^Pdyn
-- [[concept-lateral-habenula]] — 혐오·보상누락의 상류 허브(**MRR→LHb→RMTg→VTA DA 억제**). 금단기 무쾌감의 시냅스 좌표(LHb→RMTg GluA1 삽입)이자 negative RPE의 비-도파민 후보. **두 번째 출력축 LHb→MRN(median raphe)** = 포기·anhedonia, VTA 비의존([[ahmadlou-2025-a-subcortical-switchboard-for-perseverative|Ahmadlou 2025]]) · 🔑 lateral habenula, habenula, rostromedial tegmentum, median raphe region, vGluT2, DBS
+- [[concept-lateral-habenula]] — 혐오·보상누락의 상류 허브(**MRN→LHb→RMTg→VTA DA 억제**). 금단기 무쾌감의 시냅스 좌표(LHb→RMTg GluA1 삽입)이자 negative RPE의 비-도파민 후보. **두 번째 출력축 LHb→MRN(median raphe)** = 포기·anhedonia, VTA 비의존([[ahmadlou-2025-a-subcortical-switchboard-for-perseverative|Ahmadlou 2025]]) · 🔑 lateral habenula, habenula, rostromedial tegmentum, median raphe region, vGluT2, DBS
 
 ### 메커니즘 · 분자
 - [[concept-mc4r]] · [[concept-melanocortin-system]] · [[concept-incretin-effect]] · [[concept-gip]] · 🔑 melanocortin 4 receptor, MC3R, MSH, PVN, SNS, PRS

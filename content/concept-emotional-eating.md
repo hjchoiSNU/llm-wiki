@@ -2,7 +2,7 @@
 title: Emotional eating (정서적 섭식) / 스트레스-섭식
 type: concept
 created: 2026-07-05
-updated: 2026-10-25
+updated: 2026-11-29
 aliases: [emotional eating, stress eating, comfort eating, 정서적 섭식, 스트레스 섭식]
 ---
 
@@ -19,6 +19,9 @@ aliases: [emotional eating, stress eating, comfort eating, 정서적 섭식, 스
 - **내분비·회로**([[meye-2014-feelings-about-food-the]]): **corticosterone/glucocorticoid**(VTA 도파민 뉴런 GR)·**CRF**(HPA·BNST·CeA→VTA 발화↑; CeA CRF가 팔라터블 과식)·**ghrelin**(만성 스트레스 고지방 보상, GHSR 의존)·**orexin**이 VTA→NAc 도파민을 편향 → 정서적 과식.
 - **음성강화 프레임**: 정서적 섭식은 부정 정서(hyperkatifeia)를 제거하려는 **negative reinforcement**로 볼 수 있음([[concept-bed-nucleus-stria-terminalis|extended amygdala]] CRF/[[concept-dynorphin-kappa-opioid|dynorphin]]). → [[concept-negative-reinforcement-hyperkatifeia]].
 - **스트레스-비만**: 만성 스트레스·cortisol이 보상 민감화·복부지방을 통해 비만으로([[tomiyama-2019-stress-and-obesity]]).
+- **cortex 쪽 회로 — "조건부 경로"**([[supiot-2026-a-prefrontal-cortex-lateral-hypothalamus|Supiot 2026]]): **mPFC→LHA**는 평상시 섭식에는 불필요하지만 **스트레스성 기호식 과식에는 필수적**이다. hM4Di로 이 경로를 억제하면 비스트레스군 섭식은 그대로인 채 **스트레스군의 과잉분만 완전히 상쇄**(Treatment × Virus F(1,50)=4.69, p=0.035; hM4Di-control vs hM4Di-Stress p>0.99)되고 chow·운동량·불안은 불변. 사회 패배는 **LHA^VGLUT2로 가는 mPFC 시냅스에서만** 전시냅스 가소성을 일으키며(EPSC↓ U=342 p=0.0152, PPR↑), 그 변화가 **투사 표적별로 부호가 갈린다** — 섭식을 끄는 peri-PVN 투사로 가는 시냅스는 약화, 과식을 매개하는 **VTA 투사로 가는 시냅스는 강화**. 즉 "정서적 과식 = mPFC 저활성"이 아니라 **mPFC 특정 분기의 가소적 재편**으로 읽힌다. ⚠️ **수컷만**이고 광자극은 **5 Hz에서만** 효과(1·10 Hz 무효, 선행 20 Hz·연속 화학유전은 chow 섭취를 오히려 감소).
+  - 하류 짝 [[linders-2022-stress-driven-potentiation-of-lateral|Linders 2022]](같은 lab)와 합치면 **mPFC → LHA^VGLUT2 → VTA^DA** 세 시냅스가 모두 사회 패배로 강화되며, Linders의 **1 Hz LFS 역전**이 가능했다는 점이 개입 표적 가설을 준다.
+- ⚠️ **시간척도에 따라 부호가 뒤집힌다**: 이 페이지의 "스트레스 → 기호식 과식" 프레임은 **스트레스 사후 회복기**(사회 패배 후 수 시간–수일, [[linders-2022-stress-driven-potentiation-of-lateral|Linders 2022]]·[[supiot-2026-a-prefrontal-cortex-lateral-hypothalamus|Supiot 2026]])의 자료다. 반면 [[miralpeix-2026-hypothalamic-pomc-neurons-gate|Miralpeix 2026]]은 **급성 위협 당시**(수 초–수 분)에는 섭취가 **끊긴다**고 보고한다 — 24시간 굶긴 쥐가 먹기 시작한 순간 공포 조건화된 톤을 들려주면 섭식 지연이 늘고(차이는 톤 첫 2분에 집중) ARC POMC가 모집되며, 하류 PVN **Crh⁺ 뉴런의 90%가 c-fos 공발현**(비조건화 30%)하고 혈중 corticosterone이 오른다. ARC POMC를 hM4Di로 억제하면 **섭식 지연과 freezing이 함께** 줄어든다(n=5/군). 세 논문 모두 "스트레스"라는 한 단어를 쓰지만 측정 창이 다르므로, 이 페이지의 서술은 **위협기 억제 / 회복기 촉진**으로 분리해 적을 것(어느 논문도 이 대비를 명시하지 않았다).
 - **발달**: 초기 역경이 leptin 반응성 LH-brainstem 경로를 재편해 폭식 습관을 촉진.
 - **임상**: emotional eater는 GLP-1RA의 food-cue 억제 반응이 덜함(약물 반응 이질성).
 

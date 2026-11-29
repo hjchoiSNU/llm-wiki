@@ -2,7 +2,7 @@
 title: "‘좋아함(liking)’과 ‘갈망(wanting)’ — 보상의 이중 해리"
 type: concept
 created: 2026-06-20
-updated: 2026-11-03
+updated: 2026-11-29
 aliases: [liking, wanting, liking wanting, 좋아함 갈망, hedonic impact, incentive salience, 유인 현저성, 쾌락적 충격]
 ---
 
@@ -40,6 +40,7 @@ aliases: [liking, wanting, liking wanting, 좋아함 갈망, hedonic impact, inc
 ## 회로·세포 수준 substrate
 - **central amygdala(CeA)**: ‘갈망’을 한 표적에 ‘승자독식’으로 집중; ‘좋아함’ 불변; ‘아픈 것을 원하기’ ([[warlow-2021-incentive-motivation-wanting-roles|Warlow & Berridge 2021]]).
 - **[[concept-nucleus-accumbens|NAc]] D1/D2 세포**: D1=‘좋아함’+‘갈망’ 모두 양으로 유도; D2=‘갈망’ 부호화·‘좋아함’ 음으로 유도 ([[guillaumin-2023-disentangling-the-role-of-nac|Guillaumin et al. 2023]]).
+- **‘갈망’의 개체차가 접근 도파민을 증폭한다**: rat Go/No-go 과제에서 같은 공간 근접 변화에도 **No-go 중 소비성 Pavlovian 행동(wall biting)을 보인 시행**은 이후 보상 접근 구간 ventromedial striatum 도파민이 비-Biting 대비 **약 2배**로 크고 빨랐으며, 이 증폭은 접근 속도(vigor)로 설명되지 않고 action-cue 구간에는 없었다 ([[poh-2026-ventromedial-striatal-dopamine-dynamically-integrates|Poh 2026]], preprint) → sign-/goal-tracker류 Pavlovian drive 개체차([[robinson-2025-incentive-sensitization-30-years|Robinson & Berridge 2025]])의 도파민 상관.
 - **쾌락 주기(pleasure cycle)**: appetitive(wanting, 도파민) → consummatory(liking, 오피오이드) → satiety ([[kringelbach-2015-the-pleasure-of-food|Kringelbach 2015]], [[concept-appetitive-consummatory-phases]]).
 
 ## 인간 약리학 검증
@@ -50,6 +51,7 @@ aliases: [liking, wanting, liking wanting, 좋아함 갈망, hedonic impact, inc
 - 음식 ‘좋아함’(palatability) vs 음식 ‘갈망’(식욕·갈구)이 따로 움직임.
 - [[concept-incentive-sensitization|유인-감작]]: ‘갈망’이 ‘좋아함’ 없이 자람 → 음식 cue 과반응형 과식·[[concept-food-addiction|음식 중독]].
 - 약물 매핑: 부프로피온-날트렉손=Pleasure(NAc 오피오이드); GLP-1RA=Need·Motivation 감소 ([[lee-2025-hijacked-brain-modern-obesity-cue]]).
+- **구강 ‘좋아함’을 0으로 만들어도 ‘갈망’은 성립한다**: 마른 spout를 핥아 위로 지방을 직접 주입하는 intragastric 자가투여에서 마우스는 칼로리 밀도를 낮추면 핥기를 늘려 총 칼로리를 유지하고, extinction 1일차에 반응이 **최소 300% 증가**하며 청각·공간 단서만으로 **cue 유도 reinstatement**가 일어났다. dorsal striatum 도파민은 maintenance **~120%** → extinction **~90%** → reinstatement 회복을 보였고, PR break point는 **위 주입 > 구강 전달**이었다 ([[tellez-2013-flavor-independent-maintenance-extinction-and-reinstatement|Tellez 2013]]) → 맛만 흉내 낸 **저칼로리 대체재가 과식을 억제하지 못할 수 있다**는 임상 함의.
 
 ## 관련 페이지
 - [[concept-hedonic-hotspot]] — ‘좋아함’ 증폭의 해부·신경화학.

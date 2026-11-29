@@ -2,7 +2,7 @@
 title: "그랜드 퀘스트 — 삶의 의지는 '얼마나 남았나'가 아니라 '언제 그만두나'다"
 type: overview
 created: 2026-11-22
-updated: 2026-11-23
+updated: 2026-11-29
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
@@ -337,7 +337,7 @@ updated: 2026-11-23
 | '이상' 축의 동물 측정법 | 위키 전체에 없음 — §3의 '몰입 bonus' 우회가 유일한 후보 |
 
 ### ✅ 해결됨 (2026-11-23) — Ahmadlou 2025 Nature
-*A subcortical switchboard for perseverative, exploratory and **disengaged** states.* 1순위 ingest 권고였고 **2026-11-23에 들어왔다** → [[ahmadlou-2025-a-subcortical-switchboard-for-perseverative]]. "포기에 전용 신경 구조가 있다"는 주장이 **가설에서 동정된 회로로** 바뀌었다(§2 통념 ② 표와 §3에 반영). 함께 생긴 새 과제는 **2026-11-23 위키 확인으로 한 번 좁혀졌다**. 처음 적은 질문은 "`LH^LepR→MRN` 투사가 존재하는가"였으나, 위키에 그 투사는 **0건**이고 주변 자료는 오히려 부정적이다 — LepR/Nts 집단의 raphe 투사는 **dorsal raphe(DR)** 로 기록돼 있고([[bonnavion-2016-hubs-and-spokes-of]]: "Nts–LepRb 세포는 DR·VTA로 강하게 투사"), 위키가 MRN 투사로 적은 LH 집단은 **MCH(LepR 미발현, 4편 음성)** 뿐이다([[overview-lateral-hypothalamus-synthesis]]·[[chen-2025-the-integrated-function-of-the]]). 반면 형식적으로 가장 닮은 선례는 MRN이 아니라 DR이다 — [[liu-2023-an-iterative-neural-processing|Liu 2023]]의 **LH = 조각 개시 / DR^GABA = 접촉 유지**(R=0.908)가 Ahmadlou의 "LH^VGAT→MRN^VGAT 억제 → 고집"과 같은 문법이다. → 수정된 질문: **"LH^LepR의 raphe 투사는 DR인가 MRN인가 둘 다인가, 그리고 두 핵이 같은 '지속' 문법을 쓰는가"**. 한 줄로 일반화하면 — **DR과 MRN을 구분해 역추적한 LH 자료가 위키에 0건**이고, 분자 쪽 입구(LepR)와 기능 태깅 쪽 입구(Cal-Light ensemble)가 **같은 빈칸에서 만난다**([[concept-lh-gabaergic-neurons]] §5-7에 같은 결론이 정리돼 있다; ⚠️ 위키가 dorsal raphe를 `DR`·`DRN`, median raphe를 `MRN`·`MRR`로 섞어 써 이 혼동이 쉬워진다)([[concept-lh-gabaergic-neurons]]·[[lee-2023-lateral-hypothalamic-leptin-receptor]]).
+*A subcortical switchboard for perseverative, exploratory and **disengaged** states.* 1순위 ingest 권고였고 **2026-11-23에 들어왔다** → [[ahmadlou-2025-a-subcortical-switchboard-for-perseverative]]. "포기에 전용 신경 구조가 있다"는 주장이 **가설에서 동정된 회로로** 바뀌었다(§2 통념 ② 표와 §3에 반영). 함께 생긴 새 과제는 **2026-11-23 위키 확인으로 한 번 좁혀졌다**. 처음 적은 질문은 "`LH^LepR→MRN` 투사가 존재하는가"였으나, 위키에 그 투사는 **0건**이고 주변 자료는 오히려 부정적이다 — LepR/Nts 집단의 raphe 투사는 **dorsal raphe(DRN)** 로 기록돼 있고([[bonnavion-2016-hubs-and-spokes-of]]: "Nts–LepRb 세포는 DRN·VTA로 강하게 투사"), 위키가 MRN 투사로 적은 LH 집단은 **MCH(LepR 미발현, 4편 음성)** 뿐이다([[overview-lateral-hypothalamus-synthesis]]·[[chen-2025-the-integrated-function-of-the]]). 반면 형식적으로 가장 닮은 선례는 MRN이 아니라 DRN이다 — [[liu-2023-an-iterative-neural-processing|Liu 2023]]의 **LH = 조각 개시 / DRN^GABA = 접촉 유지**(R=0.908)가 Ahmadlou의 "LH^VGAT→MRN^VGAT 억제 → 고집"과 같은 문법이다. → 수정된 질문: **"LH^LepR의 raphe 투사는 DRN인가 MRN인가 둘 다인가, 그리고 두 핵이 같은 '지속' 문법을 쓰는가"**. 한 줄로 일반화하면 — **DRN과 MRN을 구분해 역추적한 LH 자료가 위키에 0건**이고, 분자 쪽 입구(LepR)와 기능 태깅 쪽 입구(Cal-Light ensemble)가 **같은 빈칸에서 만난다**([[concept-lh-gabaergic-neurons]] §5-7에 같은 결론이 정리돼 있다; ⚠️ 2026-11-29에 표기를 `DRN`·`MRN`으로 통일했다 — 그 전에는 dorsal을 `DR`·`DRN`, median을 `MRN`·`MRR`로 섞어 써 이 혼동이 쉬웠다; 원문 표기와 범위 유보는 [[ahmadlou-2025-a-subcortical-switchboard-for-perseverative]]의 약어 지도 참조)([[concept-lh-gabaergic-neurons]]·[[lee-2023-lateral-hypothalamic-leptin-receptor]]).
 
 ### 남은 ingest 권고 (2순위)
 Chu & Schulz 2022(투자 없는 몰입) · Holton 2024 Nat Hum Behav(frustration > temptation 비대칭) · Aenugu & O'Doherty 2025(momentum) · Costello 2023·Jeong 2022(파킨슨 apathy·자살률, 신정환 교수팀 인용).

@@ -2,7 +2,7 @@
 title: "쾌락 핫스폿 (hedonic hotspot)"
 type: concept
 created: 2026-06-20
-updated: 2026-06-20
+updated: 2026-11-29
 aliases: [hedonic hotspot, 쾌락 핫스폿, hedonic coldspot, 쾌락 콜드스폿, hedonic hotspots]
 ---
 
@@ -27,6 +27,8 @@ aliases: [hedonic hotspot, 쾌락 핫스폿, hedonic coldspot, 쾌락 콜드스�
 - **뮤-오피오이드**가 핵심 증폭자. 엔도카나비노이드(아난다미드)·벤조디아제핀(GABA-A)에 의한 ‘좋아함’ 증강은 **내인성 오피오이드 동원을 요구**(날록손이 차단).
 - **회로 만장일치**: 한 핫스폿 활성화 → 다른 핫스폿 Fos↑ 동원; 한 곳 오피오이드 차단 → 다른 곳 DAMGO 증강 붕괴 ([[nguyen-2021-positive-affect-nature-and-brain|Nguyen et al. 2021]]).
 - 따라서 ‘좋아함’ 증폭은 fragile — 견고한 ‘[[concept-incentive-sensitization|갈망]]’ 회로와 대조.
+- **과식 모델에서의 오피오이드 근거**([[alsio-2012-feed-forward-mechanisms-addiction-like-behavioral|Alsiö 2012]] 리뷰가 인용한 1차 연구): 말초 morphine이나 NAc 껍질부 특정 부위의 morphine/DAMGO는 sucrose **positive taste reactivity**를 늘리는데 인접 부위에서는 섭취만 늘어, 위 표의 핫스폿/콜드스폿 구분과 일치한다. KOR 작용제는 AcbSh 도파민 방출을 줄이면서 섭취에는 영향이 없었다. 기호 음식 노출이 이 축 자체를 바꾼다 — 30일 간헐 설탕 접근 후 AcbSh·cingulate·hippocampus·locus coeruleus **뮤-오피오이드 수용체 결합↑**, 고지방고당 1주 후 ARC prodynorphin mRNA·PVN dynorphin A1-17↑이며, AcbSh 또는 core에 **MOR 길항제를 반복 주입하면 장기 과식이 차단**됐다.
+- **인간 쪽 대응**: [[murray-2014-hormonal-and-neural-mechanisms|Murray 2014]]는 naltrexone이 달고 기름진 음식의 **pleasantness와 섭취를 함께 줄인다**는 것을 ‘좋아함’ 축의 인간 근거로 들고, NAc·mPFC 뮤 작용제의 섭취 증가를 동물 근거로 묶는다. 또 intra-VTA insulin이 **뮤-오피오이드 신호를 억제**해 보상 역치를 올리고 intra-VTA ghrelin은 NAc 뮤-오피오이드·도파민을 함께 올린다고 정리해, 말초 대사 호르몬이 오피오이드 ‘좋아함’ 축에 걸리는 지점을 더한다.
 
 ## ventral pallidum 후반부 — ‘좋아함’에 필수
 - 다른 핫스폿은 ‘좋아함’을 **증폭**할 뿐이나, **posterior VP 손상**(신경독성 병변·약물)은 정상 ‘좋아함’을 **소실**시키고 설탕에까지 과도한 ‘disgust’를 유발 → 정상 ‘좋아함’에 **필수적인 유일한 부위** (Smith & Berridge 2005; Ho & Berridge 2014).
@@ -53,3 +55,6 @@ aliases: [hedonic hotspot, 쾌락 핫스폿, hedonic coldspot, 쾌락 콜드스�
 - [[wang-2026-ventral-pallidal-gabaergic-neurons]] — VP^GABA 뉴런이 hedonic 섭식·비만을 인과 통제(핫스폿 전통의 세포-회로 버전) (bioRxiv 2026, Kravitz).
 - [[proposal-pomc-endorphin-food-pleasure]] — POMC β-endorphin 기원 ‘좋아함’을 정박하는 연구계획서.
 - [[ravichandran-2026-spatiomolecular-mapping-reveals-anatomical]] — OPRM1+ D1 island가 hedonic hotspot의 인간 해부학적 상관.
+- [[alsio-2012-feed-forward-mechanisms-addiction-like-behavioral]] — 과식 모델의 오피오이드·엔도카나비노이드 적응(taste reactivity, MOR 결합↑, MOR 길항제의 과식 차단).
+- [[murray-2014-hormonal-and-neural-mechanisms]] — leptin·ghrelin·insulin이 뮤-오피오이드 ‘좋아함’ 축과 만나는 지점, naltrexone의 pleasantness 감소.
+- [[piette-2026-striatal-endocannabinoids-drive-one-shot]] — 같은 엔도카나비노이드가 **DLS에서는 one-shot 학습 규칙(eCB-LTP)**으로 쓰인다(같은 분자, 다른 기능).

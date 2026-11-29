@@ -2,7 +2,7 @@
 title: "Hubs and spokes of the lateral hypothalamus: cell types, circuits and behaviour (Bonnavion, Mickelsen et al. 2016, J Physiol)"
 type: paper
 created: 2026-10-03
-updated: 2026-11-23
+updated: 2026-11-29
 source: "raw/2016 The_Journal_of_Physiology. Hubs and spokes of the lateral hypothalamus cell types, circuits and behaviour.pdf"
 authors: [Patricia Bonnavion, Laura E. Mickelsen, Akie Fujita, Luis de Lecea, Alexander C. Jackson]
 year: 2016
@@ -56,7 +56,7 @@ LHA 뉴런을 신경화학 표현형으로 세 갈래(Hcrt/Ox, MCH, LepRb/Nts/Ga
   - LHA LepRb의 **약 60%가 Nts⁺**, 반대로 LHA Nts의 **약 30%가 LepRb⁺**(Leinninger 2011).
   - **Nts–LepRb 집단의 95%가 Gal 공존**. 반면 LHA LepRb 중 Gal⁺는 **약 20–44%**(Laque 2013).
 - **GABA 표현형**: Gad67-EGFP에서 leptin 유발 pSTAT3가 EGFP⁺ 세포에 나타난다(Leinninger 2009). Vgat-Cre에서도 pSTAT3-IR이 putative GABA 뉴런에 있다(Vong 2011; ARC·DMH와 유사). **반례**: GABA_A 차단제 존재 하에서 LHA Nts→VTA 광자극은 **glutamate를 방출**한다(Kempadoo 2013) → Nts 집단의 신경화학 다양성.
-- **MC4R 하위집단**: Hcrt·MCH·nesfatin-1과 별개. MC4R⁺의 **약 75%가 Nts 공존**(LHA 고유 Nts–MC4R 집단). leptin 주사 후 MC4R 세포의 **약 80%가 pSTAT3⁺**. LHA LepRb의 **약 1/3만 MC4R 공발현**(Cui 2012). Nts–LepRb 세포는 **DR·VTA로 강하게 투사**하지만 MC4R–pSTAT3 세포는 **둘 다로 투사하지 않는다** → 별개 하위집단. MC4R 뉴런은 GAD67 공존(Liu 2003).
+- **MC4R 하위집단**: Hcrt·MCH·nesfatin-1과 별개. MC4R⁺의 **약 75%가 Nts 공존**(LHA 고유 Nts–MC4R 집단). leptin 주사 후 MC4R 세포의 **약 80%가 pSTAT3⁺**. LHA LepRb의 **약 1/3만 MC4R 공발현**(Cui 2012). Nts–LepRb 세포는 **DRN(dorsal raphe)·VTA로 강하게 투사**하지만 MC4R–pSTAT3 세포는 **둘 다로 투사하지 않는다** → 별개 하위집단. MC4R 뉴런은 GAD67 공존(Liu 2003).
 - **LepRb → Hcrt 국소 회로**:
   - Lepr-Cre trans-synaptic 추적: 국소 LHA LepRb가 **Hcrt/Ox 뉴런의 약 30%**와 직접 시냅스 접촉(Louis 2010).
   - LepRb 광자극 ex vivo: 동정된 Hcrt 뉴런의 **약 27.5%에서 GABA_A 매개 시냅스 입력**(Bonnavion 2015). → leptin·LepRb 활성 시 관찰되는 Hcrt 활동 억제의 기전.
@@ -68,7 +68,7 @@ LHA 뉴런을 신경화학 표현형으로 세 갈래(Hcrt/Ox, MCH, LepRb/Nts/Ga
 
 ### Figure 2 — 장거리 연결성 (hub으로서의 LHA)
 - 고전 병변/자극 결과를 먼저 요약: LHA **병변 → lateral hypothalamic syndrome**(hypophagia·adipsia·hypoactivity·체중감소 + somnolence·sensory neglect). LHA **전기자극 → 폭식·체중증가·자기자극(ICSS)**, "food motivation의 pacemaker"(Bernardis & Bellinger 1993).
-- **입력(afferents)**: mPFC, lateral septum(LS), NAc, BNST, BLA, lateral이고삐(LHb) / midbrain·brainstem에서 periaqueductal gray·VTA·DR·LC·lateral parabrachial nucleus(LPB).
+- **입력(afferents)**: mPFC, lateral septum(LS), NAc, BNST, BLA, lateral이고삐(LHb) / midbrain·brainstem에서 periaqueductal gray·VTA·DRN·LC·lateral parabrachial nucleus(LPB).
 - **출력(efferents)**: forebrain(인지·정서)로 상행 + 각성·섭식·자율·신경내분비 핵으로 하행 + 강한 hypothalamus 내 투사. 많은 표적이 LHA로 되먹임.
 
 ### Figure 3A — 섭식과 보상
@@ -89,7 +89,7 @@ LHA 뉴런을 신경화학 표현형으로 세 갈래(Hcrt/Ox, MCH, LepRb/Nts/Ga
 
 ### Figure 3C — 스트레스·불안 (저자들의 Bonnavion 2015)
 - Hcrt계는 스트레스·불안·공황의 핵심 조절자. 신규/예측불가 자극·구속 스트레스에 Hcrt 발화↑(Mileykovskiy 2005; González 2016). 사람 공황/불안과 Hcrt 전달 상승 연관(Johnson 2010). Hcrt-1 수용체 결손 → 공포 freezing 손상·lateralamygdala 활성↓, **LC_NA의 Hcrt-1R 복원이 cue 공포 정상화**(Soya 2013). LC 내 Hcrt 광활성이 amygdala 의존적으로 위협 기억 형성 강화(Sears 2013).
-- **저자들의 인과 데이터(Bonnavion 2015)**: Hcrt 뉴런 in vivo 광자극 → **hypercorticosteronaemia(HPA↑)** + 심혈관 반응·수면 분절·freezing성 탐색 교란. PVN·PVT·LC·DR 경유로 추정.
+- **저자들의 인과 데이터(Bonnavion 2015)**: Hcrt 뉴런 in vivo 광자극 → **hypercorticosteronaemia(HPA↑)** + 심혈관 반응·수면 분절·freezing성 탐색 교란. PVN·PVT·LC·DRN 경유로 추정.
   - **영양 상태 의존**: 식이 박탈이 Hcrt 의존 HPA 활성화를 증폭. **LHA 국소 leptin 주입이 Hcrt 활동을 둔화시키고, LHA^LepR 광활성도 같은 효과에 더해 corticosterone 방출과 스트레스 유발 Hcrt 활성화를 억제.**
   - **ob/ob 구제**: 내인성 hypercorticosteronaemia를 보이는 비만 leptin-결핍 마우스에서 **LHA^LepR 광활성이 corticosterone을 급성 정상화 — 섭식량·체중은 불변**(Bonnavion 2015).
   - LHA^LepR는 **PVN으로 직접 투사하지 않는다** → PVN 억제는 간접적(Hcrt 억제 경유 추정). **LHA^Pdx1/GABA→PVN 직접 투사**(Wu 2015)는 별개 집단일 가능성.
@@ -138,4 +138,4 @@ LHA 뉴런을 신경화학 표현형으로 세 갈래(Hcrt/Ox, MCH, LepRb/Nts/Ga
 - [[de-vrind-2019-effects-of-gaba-and]] — 본 리뷰의 "세 번째 집단"(LepRb/Nts/Gal/MC4R)을 **통째로 hM3Dq로 켠** 인과 사례(Obesity 2019, Adan lab): 바닥 chow 섭취↓·운동↑·체온↑·3일 반복 체중↓. ⚠️ 본 리뷰가 그리는 "leptin이 켜는 LepRb → Hcrt 억제 → 각성·HPA 진정" 그림과 달리 그쪽 LepR 활성은 **운동과 체온을 올렸다** — Hcrt 억제만으로는 설명되지 않으므로 LepR 하위집단(Nts·Gal 공발현 축)과 각성 상태 변수를 분리해 읽어야 한다. ob/ob LepR 활성이 corticosterone만 정상화하고 섭식·체중은 바꾸지 않았다는 Bonnavion 2015과도 종말점이 갈린다(병기).
 - [[siemian-2021-lateral-hypothalamic-lepr-neurons]] — 이 리뷰가 세운 "세 번째 집단 = LepRb/Nts/Gal/MC4R 혼합"과 "LepRb 60% Nts⁺" 수치의 기능 검증 사례(Cell Rep 2021). Siemian은 그 LepR 집단이 분자적으로 이질적이어도 기능 축은 **appetitive(섭취 비구동·cue 학습/접근)로 수렴**함을 인과 조작으로 보인다. ⚠️ 본 리뷰의 "leptin이 켜는 포만·항스트레스 LepRb" 틀과, Siemian의 "appetitive 학습 LepR→VTA" 틀은 같은 marker의 다른 하위집단일 수 있다(병기).
 - [[heiss-2024-distinct-lateral-hypothalamic-camkiia]] — ⚠️ 이 리뷰의 **"Hcrt = LH 각성 허브"** 배치에 대한 평행 경로 보고(PNAS 2024, Kilduff lab). AAV-CaMKIIα 표지 LH 뉴런은 **wake-active**(131세포, NREM 대비 Wake Z-score **6.45 ± 0.35배**)이고, 이들을 켜면 **dual OXR 길항 almorexant 하에서도 7시간 각성**이 나온다. Hcrt 세포는 **9.3%만**, TMN histaminergic은 **6%만** 전달되었다. 또 이 리뷰가 세운 세 펩타이드 집단 틀과 달리, **CaMKIIα 라벨은 세포타입이 아니라 ~80% glut / ~20–33% GABA 혼합 농축 마커**다. Venner 2016의 "wake-promoting LH GABA"와는 **정면 불일치**(Gad2 64.6% 절제가 수면 구조를 전혀 바꾸지 않음).
-- [[ahmadlou-2025-a-subcortical-switchboard-for-perseverative|Ahmadlou 2025]] — 본 리뷰의 "**Nts–LepRb 세포는 DR·VTA로 강하게 투사**"(Cui 2012 경유)가 2026-11-23 질의에서 결정적 자료가 됐다: Ahmadlou는 **LHA^VGAT→median raphe(MRN)** 가 고집을 만든다고 보이는데, 위키가 기록한 **LepR 집단의 raphe 표적은 DR**이고 MRN 투사 LH 집단은 MCH(LepR 미발현)뿐이다 → "LH^LepR→MRN"은 위키 근거 0건이며, 질문은 **"LepR의 raphe 투사가 DR인가 MRN인가"** 로 좁혀야 한다.
+- [[ahmadlou-2025-a-subcortical-switchboard-for-perseverative|Ahmadlou 2025]] — 본 리뷰의 "**Nts–LepRb 세포는 DRN·VTA로 강하게 투사**"(Cui 2012 경유)가 2026-11-23 질의에서 결정적 자료가 됐다: Ahmadlou는 **LHA^VGAT→median raphe(MRN)** 가 고집을 만든다고 보이는데, 위키가 기록한 **LepR 집단의 raphe 표적은 DRN**이고 MRN 투사 LH 집단은 MCH(LepR 미발현)뿐이다 → "LH^LepR→MRN"은 위키 근거 0건이며, 질문은 **"LepR의 raphe 투사가 DRN인가 MRN인가"** 로 좁혀야 한다.

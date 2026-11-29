@@ -2,7 +2,7 @@
 title: Epigenetic priming (후성유전적 priming)
 type: concept
 created: 2026-08-15
-updated: 2026-09-19
+updated: 2026-11-29
 aliases: [epigenetic priming, chromatin priming, H3K4me1, SETD7, primed enhancer, latent gene expression, 잠재 취약성]
 ---
 
@@ -20,6 +20,7 @@ aliases: [epigenetic priming, chromatin priming, H3K4me1, SETD7, primed enhancer
 - 크로마틴은 발달·환경 신호에 동적으로 반응하는 **분자 기억의 기질**로 작동하며, 반복 자극에 대한 적응적 발현 반응을 촉진한다.
 - 핵심은 **두 단계(two-hit) 구조**: ① 발달기 경험이 크로마틴 상태를 바꿔 놓는다(priming) → ② 기저 상태에서는 아무 표현형이 없다 → ③ 두 번째 자극(스트레스·고지방식 등)이 왔을 때 **반응의 크기·방향이 달라진다**.
 - 따라서 **"잠재적 gene expression 변화"**(baseline 차이 없음, 2차 자극 후에만 드러남)라는 관찰과 직접 맞물린다.
+- ⚠️ **two-hit 구조의 저장 단위가 반드시 크로마틴은 아니다**: [[pennington-2026-an-amygdala-to-anterior-hypothalamic|Pennington 2026]](Nature)은 **성체** 강한 스트레스가 10일 뒤 약한 스트레스에 대한 반응을 키우는 민감화를 다루면서, 저장 단위가 뉴런당 이득이 아니라 **반응 앙상블의 크기**(anterior hypothalamic nucleus GAD 뉴런 중 Stressor2 반응 세포 **24.2%→36.1%**)라고 보고했다. amygdala(주로 BLA)→AHN 말단을 억제하면 민감화된 freezing이 줄어 **회로 수준 인과**도 확보했다. 즉 같은 two-hit 논리에 **크로마틴 priming([[kim-2026-early-life-stress-alters-h3k4me1|Kim 2026]], 발달기 특이) vs 앙상블 확장(성체 가능)** 두 저장 매체가 병존한다 — 발달 창과 성체 창을 구분해 쓸 것.
 
 > ⚠️ '기저 차이 없음'의 근거 범위: [[kim-2026-early-life-stress-alters-h3k4me1]]에서 기저 정상이 직접 확인된 것은 **비스트레스 상태의 도파민 뉴런 흥분성**(input-output·AP threshold·입력저항 불변)이며, RNA-seq 설계에 Setd7-OE+Ctrl·Gfp+Ctrl 군이 있었음에도 기저 전사체의 OE vs Gfp 비교는 본문에 보고되지 않았다. 같은 논문에서 ELS 자체는 성체 VTA 기저에서 Setd7↑·Kmt2a↓를 남기고, 저자들도 서론에서 ELS 후 **'outright' 기저 유전자 발현 차이와 2차 스트레스로 드러나는 잠재적 변화가 병존**한다고 쓴다. [[cunningham-2026-early-life-experiences-the-neural]]는 LBN+MS 단독의 광범위한 중limbic system 전사 교란(수컷 VTA·암컷 NAc에서 최대)을 정리한다. 'priming'은 **하류 반응성의 잠재화**를 뜻하지 '기저 전사 무변화'를 뜻하지 않는다.
 
@@ -69,4 +70,5 @@ aliases: [epigenetic priming, chromatin priming, H3K4me1, SETD7, primed enhancer
 - [[luscher-2021-consolidating-the-circuit-model-for]] · [[concept-compulsion]] — **중독 취약성 개체차의 정면 사례**: 유전적으로 동질한 C57BL/6J에서도 인간과 유사한 비율만 강박이 되고, 유전 동일 마우스의 개체차는 시간에 따라 **증가**한다(Freund 2013). 저자들은 잔여 유전 분리·확률적 유전자 발현과 함께 **환경 미세차이에 의한 후성유전 drift**를 후보로 들며, compulsion 회로(OFC→DST) 뉴런의 후성유전 리모델링을 유력 기질로 지목.
 - [[cunningham-2026-early-life-experiences-the-neural]] — ★ 본 개념의 **분야 종합**(NRN 2026, Maze lab). two-hit 구조(ELS 단독보다 ELS+성체 스트레스에서 표현형이 훨씬 큼)를 여러 모델에서 확인하고, 실행 단위를 H3K4me1 외에 **H3K79me2·DOT1L/KDM2B**(NAc Drd2⁺ MSN 특이)·**H3K27me1 축적**으로 확장. Dot1l 넉다운·약리 억제가 ELS 취약성을 되돌린다는 인과 사례 포함.
 - [[concept-peripheral-epigenetic-biomarker]] — priming을 **말초에서 읽으려는 시도**의 한계선. `GRIN2B` 사례(ELS는 있으나 MDD로 진행하지 않은 군에서도 같은 변화)가 "노출의 표지 ≠ 질환의 표지"를 보여준다.
+- [[pennington-2026-an-amygdala-to-anterior-hypothalamic]] — 성체 two-hit 민감화의 **앙상블 크기** 저장 모델(amygdala→AHN), 크로마틴 priming의 대안 매체.
 - [[concept-glia-stress-plasticity]] — 크로마틴 저장과 나란히 가는 **세포 수준 저장**(가지치기·수초). bulk 프로파일링에서 둘이 섞이는 함정 포함.

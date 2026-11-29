@@ -2,7 +2,7 @@
 title: GLP-1RA 반응 이질성 (Response variability & precision anti-obesity)
 type: concept
 created: 2026-08-19
-updated: 2026-10-25
+updated: 2026-11-29
 aliases: [GLP-1RA 반응 이질성, response variability, 정밀 항비만, pharmacogenomics, precision obesity medicine, responder stratification]
 ---
 
@@ -17,6 +17,8 @@ GLP-1 수용체 작용제의 체중 감량 효능과 부작용은 개인차가 �
 ## 변동의 규모
 - 실사용 코호트(n=27,885, 자가보고)에서 평균 BMI 감소 10.2%, 그러나 **4.9%는 25% 이상 감량**, **32.2%는 5% 미만 감량 또는 오히려 증가** ([[su-2026-genetic-predictors-of-glp1-receptor|Su 2026]]).
 - 즉 "평균 효과"로는 임상 의사결정을 못 한다. 층화가 필요한 이유.
+- **집단 평균 자체도 맥락 의존적이다**: [[bluher-2026-obesity-management-medications-the|Blüher 2026 Science 리뷰]]는 평균 감량을 비만 15–23%, **비만+T2D에서는 최대 용량에서도 10–15%**로 적는다(위 1층 표의 "T2D면 2.87 %p 덜"보다 큰 격차). 같은 리뷰가 인용한 19개 약물·262개 시험·99,791명 네트워크 메타분석에서는 **감량이 클수록 GI 증상·피로·제지방 손실과 중단율이 함께 높아졌다**(Nong 2026 BMJ) → 효능과 내약성이 같은 축에 묶여 있다는 2층의 co-localization 관찰과 **임상 수준에서 방향이 일치**한다.
+- 저자의 처방적 결론은 이 hub와 같다: **비반응자에게는 비인크레틴 기전**(예: CB1R 역작용제 monlunabant)이 필요하고, 새 약을 특정 비만 표현형에 배정하기에는 아직 근거가 부족해 "상당한 추측"이 든다.
 
 ## 1층 — 비유전 임상 요인 (분산의 ~21%)
 | 요인 | 방향 | 비고 |
@@ -96,4 +98,5 @@ GLP-1 수용체 작용제의 체중 감량 효능과 부작용은 개인차가 �
 - [[concept-peripheral-epigenetic-biomarker]] — 예측 바이오마커의 **기여도를 정직하게 보고하는 기준**을 공유하는 인접 개념. 본 페이지가 유전 예측의 상한(전체 R² 약 25%)을 명시한 것처럼, 말초 후성유전 표지도 같은 수준의 보고를 요구해야 한다.
 - [[aronne-2025-tirzepatide-as-compared-with-semaglutide]] — **두 약 모두에서 여성이 약 6%p 더 감량**(남성 비율 35%가 전체 감량을 선행 시험보다 낮춘 요인으로 저자 설명); 중단 유발 이상반응도 비대칭(gastrointestinal tract=semaglutide, 주사부위=tirzepatide) (NEJM 2025, SURMOUNT-5)
 - [[bonnefond-2026-the-genetics-of-obesity]] — 유전 층 추가: CTS 유전점수(Cifuentes 2025; ML AUC 0.82, 저 CTS→liraglutide 반응↑·고 CTS→phentermine–topiramate 반응↑), 고 PRS는 생활습관 중재 첫해 감량↑·재증가↑ (Nat Metab 2026).
+- [[bluher-2026-obesity-management-medications-the]] — 반응 이질성을 미충족 과제로 명시하고 비반응자용 비인크레틴 기전을 요구한 Science 리뷰(집단별 평균 감량, 효능–부작용 교환).
 - [[nauck-2026-glp-1-receptor-agonists-and-next-generation]] — 감량의 개인차가 크고, 일부는 tirzepatide 최고 용량에서도 체중이 늘었다(SURMOUNT-1 인용).

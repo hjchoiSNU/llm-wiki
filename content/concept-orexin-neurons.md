@@ -2,7 +2,7 @@
 title: Orexin (Hypocretin) 뉴런
 type: concept
 created: 2026-07-04
-updated: 2026-10-03
+updated: 2026-11-29
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
@@ -21,6 +21,7 @@ hypothalamus(주로 lateral/perifornical hypothalamus)에 국한 분포하는 �
   - Energy homeostasis·섭식 — 공복(fasting)이 orexin 뉴런을 활성; LH 국소 orexin은 흥분성.
   - 보상·동기 — reward-seeking/taking 행동 촉진, effort 기반 동기와 reward prediction 부호화.
 - **회로**: NAc GABA 투사→LH 국소 GABA interneuron 억제→glutamatergic 뉴런 탈억제(disinhibition)로 섭식 조절. VTA는 mesolimbic dopamine의 핵심 노드로 orexin-VTA 축이 cue 유발 동기에 관여.
+- **cortex 입력**: mPFC는 LHA^OREX에도 **단시냅스 흥분성** 입력을 주며(4-AP+TTX, 12 cells/2 mice; VGAT·VGLUT2·MCH 집단과 연결성 차이 없음 χ²=3.166, p=0.367), TRAP2로 태깅한 **mPFC^SOCIAL-STRESS 앙상블은 LHA^OREX에 선택적으로 더 연결**된다(novel-mouse 앙상블 대비 Z=8.37, **p=0.004**). 단 2일 사회 패배가 만든 전시냅스 가소성은 **LHA^VGLUT2 시냅스에만** 나타나고 **mPFC→LHA^OREX는 변하지 않았다**(U=582, p=0.4663) → 스트레스 과식의 필수 하류는 orexin 세포가 아니라 넓은 glutamatergic LHA ([[supiot-2026-a-prefrontal-cortex-lateral-hypothalamus|Supiot 2026]], 수컷만).
 - **병태**: orexin 계 교란은 narcolepsy, addiction, ADHD 등 신경정신 병리와 연관.
 
 ## 관련 페이지

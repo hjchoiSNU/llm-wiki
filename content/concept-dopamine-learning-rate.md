@@ -2,7 +2,7 @@
 title: "도파민 = 적응적 학습률 가설 (Adaptive learning rate hypothesis)"
 type: concept
 created: 2026-11-01
-updated: 2026-11-01
+updated: 2026-11-29
 aliases: [learning rate hypothesis, adaptive learning rate, dynamic learning rate, global learning rate, 학습률 가설, 적응적 학습률, 동적 학습률, 전역 학습률, step size, AQUA, ACTR, learning efficiency, 학습 효율]
 ---
 
@@ -59,6 +59,7 @@ aliases: [learning rate hypothesis, adaptive learning rate, dynamic learning rat
 - 관찰되는 학습 효율 = **(I) 몰입 중 학습률 + (II) 세션 간 보존(capture) + (III) 관여 유지(engagement)**. 개체차의 최대 원천은 (III)이었고, 학습률의 개체차는 예상보다 작았다.
 - (I)은 짧은 DA 증강(150 ms)으로도 오른다. (III)은 **지속 DA(≥0.5–1 s)** 가 있어야 오른다. (II)는 DA 자극으로 재현되지 않았다. 저자는 (II)에 ACh·NE 같은 "도파민 밖 RL"이나 항상성 충족 중의 느린 DA 역학(수분 상태 신호)이 관여할 수 있다고 추측한다.
 - → "학습이 빨라졌다"는 결과를 볼 때 이 셋 중 무엇이 바뀌었는지 분리해야 한다. 특히 세션 후반 수행 저하는 학습 실패가 아니라 **상태형 이탈**일 수 있다.
+- ⚠️ **느린 도파민이 학습률이 아닌 것을 할 수도 있다** ([[lodder-2026-tonic-dopamine-regulates-cell-type-specific-pka|Lodder & Kamath 2026]], Sabatini lab): NAc core의 **분 단위 tonic DA**를 lifetime 광도측정으로 절대값 측정하고 VTA DAN의 Gq/Gi DREADD로 양방향 교란하면, tonic DA는 **progressive ratio breakpoint와 poke rate를 인과적으로 양방향 결정**한다. 결정적 대조: breakpoint 직전 구간의 **tonic DA 변화량이 그 구간 poke 수와 양의 상관**인 반면 **보상 시 phasic DA 반응 크기는 이후 poke 수를 예측하지 못했다**. 기전은 세포타입 비대칭 — tonic DA는 **D2R-SPN의 PKA를 직접·선형으로** 바꾸고 D1R-SPN은 **phasic 증가의 크기를 바꿔 간접으로** 조절하며, DA 요동이 PKA 요동에 **약 4.5초 선행**(D1R 4.2 s, D2R 4.8 s)한다. 즉 Gong의 (III) 관여에 대응하는 느린 DA 성분이 **α(학습률)가 아니라 PKA·동기**를 쥐고 있을 가능성 — 위 §8의 "긴·큰 자극의 해석" 문제에 직접 걸린다(연장 자극이 학습률을 올린 것인지 tonic 수준을 올려 동기를 바꾼 것인지). ⚠️ preprint(미심사), 벌크 광도측정, 그리고 tonic 증가가 먹이 보상 phasic 반응을 소폭 줄였으므로 교란이 완전히 분리되지는 않았다(저자 명시).
 
 ### 6. 위키 안의 다른 "학습률" 서술 지도 (같은 말, 다른 대상)
 | 페이지 | 무엇의 학습률인가 | 이 hub와의 관계 |

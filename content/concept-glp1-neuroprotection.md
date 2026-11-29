@@ -2,7 +2,7 @@
 title: GLP-1 신경보호·신경퇴행 repurposing
 type: concept
 created: 2026-07-09
-updated: 2026-10-03
+updated: 2026-11-29
 aliases: [GLP-1 neuroprotection, GLP-1RA 신경보호, incretin repurposing, GLP-1 알츠하이머, GLP-1 파킨슨]
 ---
 
@@ -46,6 +46,9 @@ aliases: [GLP-1 neuroprotection, GLP-1RA 신경보호, incretin repurposing, GLP
 
 > **RCT 음성 ↔ 관찰 양성 충돌**: 아래 실사용 역학은 치매·AD 위험 감소(HR 0.6–0.7)를 반복 관측하나, 전향적 **EVOKE/EVOKE+·ELAD RCT는 증상성 AD에서 임상 이득 없음**. → 관찰연구의 HR은 **잔여 교란·healthy-user bias**로 부풀려졌을 가능성이 크며, 인과 해석 금지. 단 두 갈래가 완전 모순은 아님: RCT는 **이미 증상이 있는 초기 AD**(늦은 표적)를, 코호트는 **무증상 대규모·장기 예방**을 봄 → "예방 창(window)" 가설은 아직 미검증으로 열려 있음.
 
+> **메타분석 수준의 정리**([[nauck-2026-glp-1-receptor-agonists-and-next-generation|Nauck 2026]], Lancet 리뷰·문헌검색 2025-10-13): GLP-1RA는 **전체 치매 발생을 유의하게 줄였으나 AD·혈관성 치매를 따로 보면 유의차가 없었고**, 전향 시험 EVOKE에서는 진행 차이가 없었다. 즉 '치매 전체 ↓ / 질환별·전향적 ↔ 미확립'이라는 위 구도와 일치한다.
+> ⚠️ **SGLT-2i는 방향이 갈린다**: 같은 메타분석에서 **SGLT2i는 치매 감소가 유의하지 않았다**([[nauck-2026-glp-1-receptor-agonists-and-next-generation|Nauck 2026]]) — 아래 실사용 역학 표의 **SGLT-2i AD ↓(HR ≤0.67)** ([[zhang-2025-real-world-observations-of-glp1|Zhang 2025]])와 충돌한다. 설계 층위(메타분석 vs 단일 EHR 코호트)·결과 정의(전체 치매 vs AD)가 다르므로 한쪽을 폐기하지 말고 병기한다. 따라서 "신경보호는 GLP-1 특이적이 아니라 대사-신경 축 공통"이라는 확장 해석은 **더 약한 근거** 위에 있다.
+
 ### 실사용 역학(real-world / EHR 코호트)
 | 비교 | 결과 | HR | 출처 |
 |---|---|---|---|
@@ -70,6 +73,7 @@ aliases: [GLP-1 neuroprotection, GLP-1RA 신경보호, incretin repurposing, GLP
 > [!warning] BBB 가설은 여러 후보 중 하나 — 위키 안의 반대 근거
 > - **말초 GLP-1RA도 CNS에 신호가 닿는다**: [[concept-glp-1]]에 정리된 [[concept-tanycytes|tanycyte]] GLP-1R 매개 hypothalamus 수송(Imbernon 2022), 그리고 [[sabbagh-2026-repurposing-glucagon-like-peptide-1|Sabbagh 2026]]의 관찰 — "큰 분자(maridebart cafraglutide·albiglutide)도 제한적 침투에도 CNS FOS를 강하게 유발 → 접근 가능한 CNS GLP-1R가 미정의 세포간 경로로 신호를 중계". 같은 리뷰는 liraglutide·semaglutide·exenatide의 BBB 통과 자체는 전임상에서 보고됐다고 적는다. → '뇌에 전혀 못 간다'는 서술은 과장.
 > - **배제되지 않은 대안**: 경구 sema의 **순환농도 부족**, **이미 진행된 병기**(예방 창 통과), **용량-반응 미확립**, 바이오마커-임상 연결 불확실, 최적 시점·기간 미상 — 모두 [[sabbagh-2026-repurposing-glucagon-like-peptide-1]]이 뇌 침투 제한과 **병렬로** 나열한다.
+> - ⚠️ **뇌 투과형이 성공했다는 임상 근거는 아직 없다**: 파킨슨병에서 단기작용 exenatide·lixisenatide 세 시험은 운동기능 저하 둔화를 보였으나, **주 1회 exenatide와 뇌 투과형 pegylated exenatide(NLY01) 시험에서는 재현되지 않았다**([[nauck-2026-glp-1-receptor-agonists-and-next-generation|Nauck 2026]]). 위 '뇌 도달 부족 가설'(마우스 OHP2 기반, [[du-2026-oral-glp1-receptor-agonist-promotes|Du 2026]])은 이 임상 음성과 나란히 읽어야 하며, 투과성 개선만으로 효능이 따라오지 않는다는 반대 사례다.
 > - **근거의 종(種)·투여경로 불일치**: [[du-2026-oral-glp1-receptor-agonist-promotes|Du 2026]]은 마우스에서 **경구(i.g.) OHP2 vs 피하(s.c.) 세마글루타이드**를 비교한 전임상이며, 저자 스스로 "더 높은 뇌 전달 효율이 AD 치료효과 향상으로 이어지는지는 추가 검증이 필요하다"고 명시한다. [[cummings-2026-efficacy-and-safety-of-oral|EVOKE/EVOKE+]](**경구** sema 14 mg) 실패의 직접 설명으로 쓸 수 없다.
 
 ## 방법론적 함정(해석 주의)
@@ -107,3 +111,6 @@ aliases: [GLP-1 neuroprotection, GLP-1RA 신경보호, incretin repurposing, GLP
 - [[gonzalez-rellan-2026-weight-loss-independent-actions-of]] — 체중 비의존 GLP-1R 작용의 총론; 신경 GLP-1R–면역 축을 신경보호 가설의 기전 후보로 제시 (Cell Metab 2026).
 - [[borchers-2026-obesity-pharmacotherapies-and-cognition]] — 특집 리뷰. 직접 CNS 작용 vs 간접 대사 개선을 Fig. 3으로 가른다. ⚠️ REWIND 인지 결과를 이 페이지와 **다르게**(사전 지정 결과는 차이 없음, 사후 분석 14%↓) 서술한다.
 - [[hicks-2026-glp-1-therapies-and-cancer]] — 암에서 같은 구조의 관찰–RCT 해석 문제(비교약 선택·당뇨 집단 근거의 일반화).
+- [[nauck-2026-glp-1-receptor-agonists-and-next-generation]] — 인크레틴 임상 성적표 전체(Lancet 2026). 치매·PD·SUD 신규 적응증 절이 이 hub의 요약과 교차(위 ⚠️ 두 건의 출처).
+- [[volkow-2026-glp-1-receptor-agonists-in]] — GLP-1RA의 **다른 신경·정신 적응증**(중독). "보상 도파민 spike↓·tonic 유지" 기전 가설과 전신(whole-person) 틀 (Science Perspective 2026).
+- [[nusinovich-2026-going-beyond-glp-1]] — 같은 Science 특집 서문. 신경퇴행·중독을 GLP-1RA의 "예상 밖 효과"로 꼽으며 모르는 것이 많다고 명시.

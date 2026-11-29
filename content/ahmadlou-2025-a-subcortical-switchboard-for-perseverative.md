@@ -2,7 +2,7 @@
 title: "고집·탐색·포기 상태의 subcortical switchboard — median raphe nucleus (Ahmadlou 2025)"
 type: paper
 created: 2026-11-23
-updated: 2026-11-23
+updated: 2026-11-29
 source: "raw/2025 Nature. A subcortical switchboard for perseverative, exploratory and disengaged states.pdf"
 authors: [Mehran Ahmadlou, Maryam Yasamin Shirazi, Pan Zhang, Isaac L. M. Rogers, Julia Dziubek, Margaret Young, Sonja B. Hofer]
 year: 2025
@@ -128,14 +128,14 @@ LHb (음성 valence) ──흥분──> MRN^VGAT 일부 ──억제──> MRN
 
 ### ③ LH의 새 출력축 — "계속할지"를 정하는 LH
 위키의 LH 출력 지도는 LH→VTA(보상)·LH→LHb(공격성·서열)·LH→PAG(사냥 vs 도피) 중심이고, 본 논문은 **LH^Vgat가 "무엇을 할지"가 아니라 "지금 하는 것을 계속할지"를 정한다**는 축을 더한다.
-⚠️ **2026-11-23 수정**: 이 투사가 "위키에 없던 것"은 아니다. [[liu-2026-granular-motivational-interaction-and|Liu & Wang 2026]](Neuron 리뷰)의 Initiation 절이 **LH^GABA→MRN^GABA 억제 = deep interaction**을 이미 2차 인용으로 담고 있고, MRN^GABA(deep·grabbing/biting) vs MRN^VGluT2(shallow)의 대비까지 적어 두었다. 본 논문은 그 **1차 원전**이고, 세포타입 표의 LH 출력 행에 Vgat→MRN이 없었을 뿐이다. [[overview-lateral-hypothalamus-synthesis]]의 세포타입 표에는 **MCH→MRN**이, 투사 표에는 **LH→DR^GABA**가 이미 있다.
+⚠️ **2026-11-23 수정**: 이 투사가 "위키에 없던 것"은 아니다. [[liu-2026-granular-motivational-interaction-and|Liu & Wang 2026]](Neuron 리뷰)의 Initiation 절이 **LH^GABA→MRN^GABA 억제 = deep interaction**을 이미 2차 인용으로 담고 있고, MRN^GABA(deep·grabbing/biting) vs MRN^VGluT2(shallow)의 대비까지 적어 두었다. 본 논문은 그 **1차 원전**이고, 세포타입 표의 LH 출력 행에 Vgat→MRN이 없었을 뿐이다. [[overview-lateral-hypothalamus-synthesis]]의 세포타입 표에는 **MCH→MRN**이, 투사 표에는 **LH→DRN^GABA**가 이미 있다.
 - [[korotkova-2026-balancing-acts-lateral-hypothalamic|Korotkova 2026]]의 arbitration framework(hunger × anxiety × loneliness)와 층이 다르다: arbitration은 **어느 동기가 이기는가**, MRN 축은 **이긴 동기를 얼마나 오래 붙드는가**. 두 층을 합치면 LH는 선택과 지속을 모두 쥔다(연결 가설).
 - [[concept-lh-gabaergic-neurons|LH^Vgat hub]]가 정리한 "섭식 engine이 아니다 — valence 무관 salience·체온·학습까지 섞인다"는 논지에 **'고집' 축**이 하나 더 붙는다. 그 hub의 투사 기반 표적화 경고와도 맞물린다(같은 Vgat⁺에서 섭식 집단과 고집 집단이 갈리는지 미검증).
 - ⚠️ 본 논문의 LHA^VGAT는 **분자 정체가 아니라 전달물질(Vgat)로만 정의**된다. 사용자 lab의 [[lee-2023-lateral-hypothalamic-leptin-receptor|LH^LepR]]과의 관계는 미검증이다. **2026-11-23 위키 확인 결과 `LH^LepR→MRN`은 0건이고, 주변 자료는 오히려 부정적 방향이다**:
-  - **LepR 집단의 raphe 투사는 dorsal raphe(DR)로 기록돼 있다** — [[bonnavion-2016-hubs-and-spokes-of|Bonnavion 2016]]: "**Nts–LepRb 세포는 DR·VTA로 강하게 투사**하지만 MC4R–pSTAT3 세포는 둘 다로 투사하지 않는다"(Cui 2012 경유). LepRb의 60%가 Nts⁺이므로 적지 않은 분획이다.
+  - **LepR 집단의 raphe 투사는 dorsal raphe(DRN)로 기록돼 있다** — [[bonnavion-2016-hubs-and-spokes-of|Bonnavion 2016]]: "**Nts–LepRb 세포는 DRN·VTA로 강하게 투사**하지만 MC4R–pSTAT3 세포는 둘 다로 투사하지 않는다"(Cui 2012 경유). LepRb의 60%가 Nts⁺이므로 적지 않은 분획이다.
   - **위키가 MRN 투사로 기록한 LH 집단은 MCH뿐이고, MCH는 LepR 미발현(4편 음성)** — [[overview-lateral-hypothalamus-synthesis]] 세포타입 표 MCH 행(표적: NAc shell·striatum·LS·MS·TMN·**MRN**) · [[chen-2025-the-integrated-function-of-the|Chen 2025]]("MCH→MRN로 BAT 교감억제"). 즉 위키 안에서 "MRN 투사 LH 집단"과 "LepR 집단"이 **서로 배타적으로** 적혀 있다.
-  - **형식적으로 가장 닮은 선례는 MRN이 아니라 DR이다** — [[liu-2023-an-iterative-neural-processing|Liu 2023]]: LH 30초 활성 → DR^GABA가 수 초 탈억제 후 **강한 억제**, 기능 분담은 **LH = 조각 개시, DR^GABA = 접촉 유지**(R=0.908). 본 논문의 "LH^VGAT→MRN^VGAT 억제 → 지속(고집)"과 **같은 문법**이다.
-  - → 질문을 **"LH^LepR→MRN이 있는가"**에서 **"LH^LepR의 raphe 투사는 DR인가 MRN인가 둘 다인가, 그리고 두 핵이 같은 지속 문법을 쓰는가"**로 좁히는 쪽이 근거에 맞다(제안 수정).
+  - **형식적으로 가장 닮은 선례는 MRN이 아니라 DRN이다** — [[liu-2023-an-iterative-neural-processing|Liu 2023]]: LH 30초 활성 → DRN^GABA가 수 초 탈억제 후 **강한 억제**, 기능 분담은 **LH = 조각 개시, DRN^GABA = 접촉 유지**(R=0.908). 본 논문의 "LH^VGAT→MRN^VGAT 억제 → 지속(고집)"과 **같은 문법**이다.
+  - → 질문을 **"LH^LepR→MRN이 있는가"**에서 **"LH^LepR의 raphe 투사는 DRN인가 MRN인가 둘 다인가, 그리고 두 핵이 같은 지속 문법을 쓰는가"**로 좁히는 쪽이 근거에 맞다(제안 수정).
 
 ### ④ 강박의 조작적 정의를 회로로 재현했다
 [[concept-compulsion]]은 강박 섭식을 "**처벌에도 지속되는 추구**"로 조작화한다. 본 논문의 TMT 결과는 그것을 회로 조작으로 만든다 — MRN^VGAT 억제(또는 LHA^VGAT→MRN 활성)가 **포식자 냄새 물체에 깊은 상호작용까지** 유발하며, 이는 정상 개체에서 결코 나타나지 않는다.
@@ -157,9 +157,9 @@ LHb (음성 valence) ──흥분──> MRN^VGAT 일부 ──억제──> MRN
 [[concept-lateral-habenula]]는 LHb의 anhedonia 기여를 **LHb→RMTg 시냅스의 GluA1 삽입**(Meye 2015, 코카인 금단)으로 정리한다. 본 논문은 **LHb→MRN 만성 활성이 sucrose preference를 떨어뜨린다**는 두 번째 경로를 더하고, **Neuropixels로 VTA를 거치지 않음을 보였다.** → "보상계를 끄는 상류 스위치"라는 LHb 서술이 **VTA 도파민 억제 외에 raphe 세로토닌 억제라는 병렬 출력**을 갖게 된다. [[concept-negative-reinforcement-hyperkatifeia]]의 within-system 적응 프레임에도 노드가 하나 늘어난다.
 
 ## ⚠️ 위키 내 긴장·연결
-- ⚠️ **위키의 raphe 약어가 2핵 4표기다(2026-11-23 감사)** — **dorsal raphe = `DR`**([[liu-2023-an-iterative-neural-processing]]·[[overview-lateral-hypothalamus-synthesis]] 투사 표) **또는 `DRN`**(18개 페이지), **median raphe = `MRN`**(본 페이지·[[liu-2026-granular-motivational-interaction-and]]·MCH 행) **또는 `MRR`**([[concept-lateral-habenula]]·[[luscher-2021-consolidating-the-circuit-model-for]]·[[concept-dopamine-reward-system]]). 같은 핵을 두 이름으로 쓰고 두 핵을 비슷한 이름으로 써서, "LH^GABA→raphe"가 **어느 핵인지 모르게 뭉뚱그려 읽힌다**. 가장 중요한 귀결: **`MRR`와 `MRN`은 둘 다 median raphe를 가리킨다** — 따라서 아래 항목은 "서로 다른 두 구조의 연결"이 아니라 **median raphe와 LHb가 양방향으로 연결돼 있다**는 뜻이다. ⚠️ 단 **`region`과 `nucleus`가 정확히 같은 범위인지는 위키에서 확인되지 않는다**(두 용어의 범위를 정의한 문장이 위키에 없고, [[concept-lateral-habenula]]는 Szőnyi 2019를 "마우스 median raphe의 vGluT2⁺ 뉴런"으로만 소개한다). 양방향이라는 결론은 이 유보와 무관하게 성립한다(어느 범위로 잡아도 median raphe다).
-  - **감사 확인(2026-11-23)**: 위키의 `MRR` 줄은 대부분 LHb와 동반하며 전부 MRR→LHb 혐오 축(Szőnyi 2019 계열)이고, **`MRR` 표기 아래 숨은 LH 출력 주장은 0건**이다 → "LH→raphe 주장 3건 / 핵 2개"(DR: [[liu-2023-an-iterative-neural-processing]] / DRN: [[lee-2026-distinct-lateral-hypothalamic-gabaergic-ensembles]] / MRN: 본 논문) 계산이 그대로 유효하고, **DR과 MRN을 구분해 역추적(retrograde)한 LH 자료는 위키에 0건**이다(개념 hub 쪽 정리는 [[concept-lh-gabaergic-neurons]] §5-7).
-- **[[concept-lateral-habenula]]의 방향 서술 보완 필요**: 그 페이지는 **MRR(median raphe region) vGluT2⁺ → LHb**(Szőnyi 2019)를 "상류 허브"로 적는다. 본 논문은 **LHb → MRN**을 보인다. 둘은 모순이 아니라 **상호 연결(reciprocal)** 이지만, 페이지에 한 방향만 적혀 있어 오독 위험이 있다 — 양방향으로 병기해야 한다.
+- ⚠️ **raphe 약어 지도 (2026-11-23 감사 → 2026-11-29 통일)** — 위키는 이제 **dorsal raphe = `DRN`**, **median raphe = `MRN`** 으로 통일해 적는다(그 전에는 dorsal을 `DR`/`DRN`, median을 `MRN`/`MRR`로 섞어 써서 "LH^GABA→raphe"가 **어느 핵인지 모르게 뭉뚱그려 읽혔다**). **`DRN`과 `MRN`은 서로 다른 핵**이므로 인용할 때 반드시 구분한다. ⚠️ 다만 **원문 표기는 다르다**: 일부 출처 논문은 median raphe를 **`MRR`(median raphe region)** 으로 쓴다([[concept-lateral-habenula]]의 Szőnyi 2019 줄, [[luscher-2021-consolidating-the-circuit-model-for|Lüscher & Janak 2021]]). **`region`(MRR)과 `nucleus`(MRN)가 정확히 같은 범위인지는 위키에서 확인되지 않는다** — 두 용어의 범위를 정의한 문장이 위키에 없고, Szőnyi 2019도 "마우스 median raphe의 vGluT2⁺ 뉴런"으로만 소개된다. 둘 다 median raphe를 가리킨다는 것까지만 적고 범위 동일성은 미확인으로 남긴다. 아래 항목의 **median raphe와 LHb가 양방향으로 연결돼 있다**는 결론은 이 유보와 무관하게 성립한다(어느 범위로 잡아도 median raphe다).
+  - **감사 확인(2026-11-23)**: 통일 전 `MRR`로 적혀 있던 줄은 대부분 LHb와 동반하며 전부 **median raphe→LHb 혐오 축**(Szőnyi 2019 계열)이고, **그 표기 아래 숨은 LH 출력 주장은 0건**이다 → "LH→raphe 주장 3건 / 핵 2개"(**DRN**: [[liu-2023-an-iterative-neural-processing]]·[[lee-2026-distinct-lateral-hypothalamic-gabaergic-ensembles]] / **MRN**: 본 논문) 계산이 그대로 유효하고, **DRN과 MRN을 구분해 역추적(retrograde)한 LH 자료는 위키에 0건**이다(개념 hub 쪽 정리는 [[concept-lh-gabaergic-neurons]] §5-7).
+- **[[concept-lateral-habenula]]의 방향 서술 보완 필요**: 그 페이지는 **MRN vGluT2⁺ → LHb**(Szőnyi 2019)를 "상류 허브"로 적는다. 본 논문은 **LHb → MRN**을 보인다. 둘은 모순이 아니라 **상호 연결(reciprocal)** 이지만, 페이지에 한 방향만 적혀 있어 오독 위험이 있다 — 양방향으로 병기해야 한다.
 - **[[jia-2026-novelty-exploration-activated-ensemble-in|Jia 2026]]과의 병치**: LH novelty·exploration ensemble이 LHb로 투사하며 상류 세포타입에 따라 통증 부호가 뒤집힌다는 결과와, 본 논문의 LHA^VGAT→MRN(고집)·LHb→MRN(포기)은 **같은 세 구조(LH·LHb·raphe)의 다른 조합**이다. LH·LHb·MRN 삼각형의 부호 지도가 아직 없다.
 - **[[zhao-2026-serotonin-neurons-in-the-dorsal|Zhao 2026]]과의 대비**: DRN 5-HT는 임신 상태에서 **기호식 추구(seeking)** 를 켜고(SK3 채널), MRN 5-HT는 **참여 자체**를 유지한다. 같은 신경전달물질이 핵에 따라 다른 계산 역할을 맡는다는 대비로 읽을 수 있다(두 논문이 서로를 다루지는 않는다).
 - **[[grima-2026-a-global-dopaminergic-learning-rate|Grima 2026]]·[[concept-goal-commitment]]의 patch-leaving과의 관계**: MVT형 stay/leave가 도파민 학습률로 구현된다는 설명과, 본 논문의 MRN 세포타입 전환은 **같은 행동(이탈)의 서로 다른 기질 후보**다. 어느 쪽이 "임계값"을 들고 있는지는 미해결.
@@ -169,10 +169,10 @@ LHb (음성 valence) ──흥분──> MRN^VGAT 일부 ──억제──> MRN
 ## 관련 페이지
 - [[overview-grand-quest-will-to-live]] — 본 논문을 1순위 ingest로 지목한 그랜드 퀘스트(삶의 의지) 페이지. "그만두라는 신호가 켜지는 사건"이라는 도전 가설에 본 논문이 회로 정체를 준다.
 - [[holton-2026-the-adaptive-value-of-stubborn]] · [[concept-goal-commitment]] — 본 논문을 "이탈 결정의 전용 신경 구조"로 인용한 계산 틀(patch-leaving·momentum·apathy 역설). 위키의 "원전 없음" 공백을 본 페이지가 메운다.
-- [[concept-lateral-habenula]] — LHb→MRN이 LHb의 두 번째 anhedonia 출력(VTA 비의존). ⚠️ 그 페이지의 MRR→LHb 방향 서술과 병기 필요.
+- [[concept-lateral-habenula]] — LHb→MRN이 LHb의 두 번째 anhedonia 출력(VTA 비의존). ⚠️ 그 페이지의 MRN→LHb 방향 서술과 병기 필요.
 - [[concept-lateral-hypothalamus]] · [[concept-lh-gabaergic-neurons]] · [[overview-lateral-hypothalamus-synthesis]] — LHA^VGAT→MRN = "계속할지"를 정하는 LH 출력축. ⚠️ 투사 자체는 [[liu-2026-granular-motivational-interaction-and|Liu 2026]]에 2차 인용으로 이미 있었고(본 논문이 1차 원전), 세포타입 표의 **Vgat→MRN 행**이 빠져 있었다. `LH^LepR→MRN`은 위키에 0건이다(2026-11-23 확인).
 - [[liu-2026-granular-motivational-interaction-and]] — 위키에서 LH^GABA→MRN^GABA를 **처음 담은 페이지**(Initiation 절의 2차 인용). 본 논문이 그 1차 원전.
-- [[bonnavion-2016-hubs-and-spokes-of]] · [[liu-2023-an-iterative-neural-processing]] — `LH^LepR→MRN` 질의의 핵심 근거: LepR/Nts의 raphe 투사는 **DR**로 기록돼 있고(Bonnavion), LH→DR^GABA의 "개시 vs 접촉 유지" 분담(Liu 2023)이 본 논문의 고집 문법과 형식적으로 같다.
+- [[bonnavion-2016-hubs-and-spokes-of]] · [[liu-2023-an-iterative-neural-processing]] — `LH^LepR→MRN` 질의의 핵심 근거: LepR/Nts의 raphe 투사는 **DRN**으로 기록돼 있고(Bonnavion), LH→DRN^GABA의 "개시 vs 접촉 유지" 분담(Liu 2023)이 본 논문의 고집 문법과 형식적으로 같다.
 - [[korotkova-2026-balancing-acts-lateral-hypothalamic]] · [[petzold-2023-complementary-lateral-hypothalamic-populations]] — LH arbitration framework. 그쪽이 "어느 동기가 이기는가", 본 논문이 "이긴 동기를 얼마나 붙드는가".
 - [[concept-compulsion]] · [[leow-2026-a-cortical-hypothalamic-neural]] — "처벌에도 지속"의 조작적 정의를 TMT 실험이 회로 조작으로 재현.
 - [[concept-will-volition-motivation]] · [[lodder-2026-tonic-dopamine-regulates-cell-type-specific-pka]] — 참여·활력·고집의 세 기질 분해(MRN^SERT / tonic DA / MRN^VGAT).

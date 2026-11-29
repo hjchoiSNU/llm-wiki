@@ -2,7 +2,7 @@
 title: "Lateral hypothalamus and eating: cell types, molecular identity, anatomy, temporal dynamics and functional roles"
 type: paper
 created: 2026-04-30
-updated: 2026-10-03
+updated: 2026-11-29
 source: "raw/2025 EMM Lateral hypothalamus and eating cell types, molecular identity, anatomy, temporal dynamics and functional roles.pdf"
 authors: [Cheon DH, Park S, Park J, Koo M, Kim HH, Han S, Choi HJ]
 year: 2025
@@ -105,7 +105,7 @@ LH의 세포 다양성, 4개 subdivision, 시간 동역학, 기능적 역할을 
 - [[jung-2022-a-forebrain-neural-substrate-for]] — 같은 LH^Vgat의 비섭식 기능: 행동성 체온조절에 필요, 열 자극 집단과 칼로리 집단 분리 (Neuron 2022, SNU 김성연 lab)
 - [[jennings-2015-visualizing-hypothalamic-network-dynamics]] — 이 리뷰의 "LH GABAergic은 별도의 appetitive·consummatory 집단" 서술과 Figure 3 표(LH^Vgat subset A/B)의 **1차 출처**. microendoscope로 nose-poke(appetitive)·lick(consummatory) 반응 세포가 비중첩임을 보임 (Cell 2015, Stuber lab).
 - [[siemian-2021-lateral-hypothalamic-lepr-neurons]] — 본 리뷰가 "Lepr = LH GABAergic의 ~20%"로 인용한 근거 계열(Schiffino 2019)을 쓴 같은 lab의 후속(Cell Rep 2021, NIDA Aponte). LH^Vgat 모집단과 LH^LepR를 같은 과제 묶음으로 비교해 **LepR는 섭취·체중·운동·불안 유사 행동을 전혀 바꾸지 않고 appetitive(cue 변별 학습·RTPP·sucrose CPP)만 바꾼다**고 보고한다. ⚠️ Figure 3 표의 "Lepr: appetitive 활성↑ / 별도 subset이 consummatory sustained↑"는 상관 영상 근거이고, 이 논문의 인과 조작은 consummatory 구동을 지지하지 않는다. 비율도 본 리뷰 ~20% vs 사용자 lab 실측 4%([[lee-2023-lateral-hypothalamic-leptin-receptor|Lee 2023]])로 갈려 있어, "부분집합 vs 모집단" 비교 해석 시 어느 비율을 쓰는지 밝혀야 한다(병기).
-- [[liu-2023-an-iterative-neural-processing]] — LH^GABA(GAD2)를 섭식 조각 **개시** 노드로 규정했다(ARC^AgRP 준비 → LH^GABA 개시 → DR^GABA 유지; Neuron 2023, Wang lab). ⚠️ 본 리뷰의 "LH GABAergic이 palatability 부호화"와 긴장: LH^GABA 반응 정점은 땅콩버터·일반 먹이·포만 탐침에서 비슷했고, 쾌락 섭식에서 정점이 커진 것은 DR^GABA였다(bulk photometry, onset 정점 기준).
+- [[liu-2023-an-iterative-neural-processing]] — LH^GABA(GAD2)를 섭식 조각 **개시** 노드로 규정했다(ARC^AgRP 준비 → LH^GABA 개시 → DRN^GABA 유지; Neuron 2023, Wang lab). ⚠️ 본 리뷰의 "LH GABAergic이 palatability 부호화"와 긴장: LH^GABA 반응 정점은 땅콩버터·일반 먹이·포만 탐침에서 비슷했고, 쾌락 섭식에서 정점이 커진 것은 DRN^GABA였다(bulk photometry, onset 정점 기준).
 - [[de-vrind-2019-effects-of-gaba-and]] — LH^LepR hM3Dq 활성 → 섭식↓·운동↑·체온↑, LH^Vgat 활성 → 체온↑·운동↓·갉기(실제 섭취 불변) (Obesity 2019, Adan lab). 주입 AP −1.2(10° 각도, 끝점 ML 약 1.0 mm로 위키 추정) → 본 리뷰 분류상 amLH/alLH 경계. 'anterior LepR 활성 = 섭식↓ vs pmLH LepR(Lee 2023) = ↑' 아영역 대비에 부합하는 사례(연결 가설).
 - [[sharpe-2017-lateral-hypothalamic-gabaergic-neurons]] — 본 리뷰 §Associative learning의 "LH GABAergic도 cue-food 연합 학습 필수"의 **실험 원전**(Curr Biol 2017, GAD-Cre rat). cue 구간 한정 광억제가 학습·발현을 모두 막고 섭취는 보존하며, **VTA 말단 억제는 학습을 촉진**한다. ⚠️ 리뷰가 LH를 Motivation 통합 hub로 둔 것과 달리 이 결과는 LH^GABA→VTA를 **학습 조절(teaching signal gain)** 축으로 본다 — 병기.
 - [[sharpe-2024-the-cognitive-lateral-hypothalamus]] — 본 리뷰 'Associative learning' 절의 'LH GABAergic도 cue-food 연합 학습 필수'를 이론으로 확장한 Sharpe의 Opinion(Trends Cogn Sci 2024). LH^GABA는 보상 **근접** cue 학습을 밀고 중립·원위 cue 학습은 억누르는 dial이라는 주장이다(과활성 = 중독, 저활성 = 조현병). 본 리뷰의 'LH = Motivation hub' 프레임에 **학습 편향 축**을 더하는 외부 레퍼런스다. ⚠️ Opinion은 항상성 중심 LH 리뷰들(Rossi 2023 등)을 비판 대상으로 삼고, LepR를 'leptin-releasing'으로 잘못 적는다.
