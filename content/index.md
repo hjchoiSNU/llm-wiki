@@ -206,7 +206,7 @@ _(섭식·동기 행동은 🍽️로)_
 - [[tan-2026-single-cell-multi-omics-identify-otp]] — ob/ob leptin 보충 시간대별 snRNA+snATAC(ARC·PVH): leptin은 세포 **정체성이 아니라 상태**만 바꾸고 ARC→PVH로 위계 전파; 공유 STAT3가 집단마다 다른 표적 사용. **OTP**(AgRP)는 leptin의 섭식 억제에 필수, **NOVA1**(PVH SIM1)은 섭식·체중 양방향 조절 (bioRxiv 2026, Friedman). · 🔑 OTP, NOVA1, STAT3, SCENIC+, snATAC-seq, SIM1
 - [[liu-2026-a-learned-oral-signal-drives]] — sham drinking(위루로 흡수 차단)에서도 MnPO^Agtr1a 갈증 뉴런이 **누적 섭취량에 비례해** 억제되고 음수 후 수십 분 지속. 핥기·삼킴이 아닌 **구강 내 물의 화학감지**가 필요하고, 반복 경험으로 소거·고장성 식염수에서는 역방향 학습 → 빠른 갈증 해소는 반사가 아니라 **학습된 예측** (bioRxiv 2026, Knight). · 🔑 thirst satiation, sham drinking, Agtr1a, MnPO, 구강 화학감지, lick bout
 - [[machado-2026-motivation-dependent-communication-between-cortex]] — 방향성 핥기 과제 MOs·MY-mot 동시 Neuropixels: medulla가 **핥기 주기 위상**으로 혀 방향을 부호화(개체·반구 넘어 공유되는 코드)하고, cortex–medulla 결합이 **appetitive에서 강하고 consummatory에서 약해짐**(광유전·CURBD) (bioRxiv 2026, Deisseroth lab). · 🔑 MOs, MY-mot, communication subspace, CURBD, lick phase, Neuropixels
-- ⚠️ [[essner-2026-brainstem-sensing-of-multiple-body]] — **작성 중(결과·한계 절 미완)**. LPBN 수백 뉴런 GRIN 2-광자 다일 이미징: 섭식이 만드는 구강→식도·위→위팽창 신호를 **공간적으로 분리된 집단**이 나눠 받고, insular cortex 입력은 post-ingestive·malaise 집단만 구동 (Neuron 2026, Andermann). · 🔑 LPBN, GRIN lens, InsCtx, malaise, gastric distension, post-ingestive
+- [[essner-2026-brainstem-sensing-of-multiple-body]] — LPBN 수백 뉴런 GRIN 2-광자 다일 이미징: 섭식이 만드는 구강(<0.9 s)→식도·위(≥0.9 s)→위팽창(수십 분) 신호를 **공간적으로 분리된 집단**이 나눠 받고, insular cortex 입력은 post-ingestive·malaise 집단만 구동(29.8%). 기능 집단은 *Calca*/*Pdyn* 분자 아형과 **1:1 대응하지 않고**, 꼬리자극 반응의 상당 부분은 실은 **달리기**였다 (Neuron 2026, Andermann). · 🔑 LPBN, GRIN lens, InsCtx, malaise, gastric distension, post-ingestive
 
 ### lateral hypothalamus (LH) 문헌 클러스터 (2026-10 일괄 수집)
 

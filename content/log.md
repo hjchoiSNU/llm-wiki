@@ -9,7 +9,7 @@
 ```
 
 ## 2026-11-29 — query (fNIRS 방법론 논문 발굴)
-위키 내 fNIRS 논문은 2편뿐: 방법론 [[von-luehmann-2020-using-the-general-linear]], 응용 [[wu-2022-rapid-learning-of-a]]. 추가 방법론 논문은 위키·raw에 없음 → 외부 검색 여부는 사용자 판단 대기.
+위키 내 fNIRS 논문은 2편뿐: 방법론 [[von-luehmann-2020-using-the-general-linear]], 응용 [[wu-2022-rapid-learning-of-a]]. 추가 방법론 논문은 위키·raw에 없음 → 사용자 요청으로 PubMed 검색, 후보 24편(방법론 20 + 섭식 응용 4) 제시. 위키 반영 없음(PDF가 raw에 들어오면 ingest).
 
 ## 2026-11-29 — ingest (미참조 raw 17편 전수 점검 → 신규 13편 + 기존 1편 보강, Opus 5.5 병렬 + Opus 5 마무리)
 
