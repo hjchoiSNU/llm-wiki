@@ -18,6 +18,29 @@ ingested_by: claude-opus5.5
 
 ## 핵심 내용
 
+### 0. 그림으로 보기 — HbO 계산 vs HRF 계산
+fNIRS 분석에는 계산이 두 번 들어간다. **계산 1(HbO)** 은 표본 하나마다 두 파장의 ΔOD로 ΔHbO·ΔHbR을 푸는 물리 계산이며 자극 시각을 쓰지 않는다. **계산 2(HRF)** 는 HbO 시계열 전체와 자극 시각으로 사건 뒤 반응의 모양·진폭을 추정하는 통계 계산이다. 계산 1의 오차(crosstalk, DPF)는 계산 2로 그대로 넘어가고, 계산 2는 넘겨받은 HbO가 뇌 신호만 담고 있다고 가정할 수 없다.
+
+> [!note] 그림 출처와 한계
+> 아래 4장은 위키에 적힌 식과 모수(Ward 2026 double-gamma, Gaussian 기저 σ 0.5 s 등)로 만든 **설명용 시뮬레이션**이다(2026-11-29, Opus 5.5). 실제 실험 자료가 아니다. 그림 2의 흡수계수는 가상값이다(위키에 혈색소 흡수계수 표 없음). 슬라이더로 조작하는 상호작용판은 비공개 아티팩트(https://claude.ai/artifact/Dvb4ygy4DSbvx3nao3mxj1)이며 소유자만 열 수 있다.
+
+**그림 1 — 두 계산의 흐름.** 빛 → ΔOD → MBLL → ΔHbO·ΔHbR(계산 1), ΔHbO + 자극 시각 + 잡음 regressor → block average 또는 GLM → HRF·β → 판정(계산 2). 처리 순서의 근거는 [[overview-fnirs-event-related-analysis]].
+
+![[fig-fnirs-hbo-vs-hrf-1-pipeline.svg]]
+
+**그림 2 — HbO는 두 직선의 교점.** 파장마다 식 하나(평면 위 직선 하나)가 나오고 답은 교점이다. 두 파장의 흡수 비율이 비슷하면 직선이 거의 평행해져, 같은 ΔOD 잡음에서도 오차 SD가 0.05 → 0.21(HbO)·0.42(HbR)로 커지고 HbO·HbR 오차 상관이 −0.99로 묶인다(crosstalk). 근거: mBLL 정의([[stute-2025-the-fnirs-glossary-project-a]]), crosstalk와 파장 보고([[tachtsidis-2016-false-positives-and-false]]), 파장 조합·스펙트럼에 따른 비율 변화([[kawaguchi-2025-phantom-for-standardization-in-functional]]). DPF 오차는 교점 위치가 아니라 크기만 바꾼다([[yucel-2021-best-practices-for-fnirs]]).
+
+![[fig-fnirs-hbo-vs-hrf-2-mbll.svg]]
+
+**그림 3 — HRF는 겹친 반응을 풀어내는 추정.** 사건 간격 16 s에서는 block average와 GLM이 비슷했다(참 반응과 상관 0.96 vs 0.94). 간격 8 s에서는 앞 사건 반응이 기저선·정점에 섞여 block average가 무너졌고(상관 0.38) GLM은 모양을 되찾았다(0.96). 간격 16 s에서 GLM이 약간 더 흔들린 것은 기저 37개를 적은 시행으로 푼 결과로, §7 표의 "유연한 기저는 시행이 적으면 분산 증가"와 맞는다(위키 해석). 근거: §2, [[von-luehmann-2020-using-the-general-linear]], [[von-luehmann-2020-improved-physiological-noise-regression]].
+
+![[fig-fnirs-hbo-vs-hrf-3-hrf-estimation.svg]]
+
+**그림 4 — HbO 하나로 판정하면.** 판정 규칙 3개(HbO만 / HbO↑·HbR↓ 방향 규칙 / SS·전신 regressor 포함 GLM)를 상황 4개에서 비교했다. PaCO₂ 상승(B)은 정상 반응 모양을 흉내 내 앞의 두 규칙을 모두 속인다([[scholkmann-2022-systemic-physiology-augmented-functional]]). 두 신호가 함께 오르면(C) 방향 규칙이 혼입을 의심할 수 있다([[tachtsidis-2016-false-positives-and-false]]). HbO에만 들어간 과제 동기 성분(D, [[kirilina-2012-the-physiological-origin-of]]처럼 HbR 불변)은 판정은 맞혀도 HbO 진폭을 1.59 vs 뇌 성분 0.97로 부풀린다. 세 번째 규칙은 regressor가 전신 성분을 완전히 설명하는 이상적 경우이며, 실제로는 SS 회귀가 뇌 신호 일부도 지울 수 있다(§4a 한계 1). 상세 논의는 §6.
+
+![[fig-fnirs-hbo-vs-hrf-4-hbo-only.svg]]
+
+
 ### 1. fNIRS의 HRF — 기대 모양과 시간
 
 **전형적 모양**
