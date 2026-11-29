@@ -108,6 +108,21 @@ VTA-DA neurons → CCK+ subset → **left anterior BLA D1R 뉴런**으로 가는
    - 그래서 **새 fMRI를 설계**했다: **n = 38**(여성 19, 평균 29.2 ± 6.4세, 공복 12.0 ± 1.7 h), 300 mL 25% 포도당 vs 물의 within-participant 설계, 섭취 중·후 20분 BOLD. 표본 수를 **사전 검정력 분석으로 결정**했다(power 0.85, α 0.05, 효과크기 0.25, 반복측정 상관 0.5, G*Power). 결과: post-ingestive 활동이 **좌 BLA > 우 BLA**(F(1,703) = 7.83, **P = 0.005**).
    - 프리프린트의 fMRI는 **n = 30**이었고 검정력 분석 서술이 없다. → **위키·원고에서 인간 쪽 근거를 인용할 때는 PET가 아니라 이 fMRI(n = 38)를 들어야 한다.**
 6. **좌우 비대칭 주장의 정밀화 — "시간척도 한정"**: Nature는 **분 단위 post-ingestive 신호는 좌 BLA가 크고**(18.2 ± 3.5% vs 5.3 ± 1.0%, P = 5.3 × 10⁻⁴), **초 단위 lick 유발 신호는 우 BLA가 크다**고 명시하고, 새 코호트에서 **양 반구 동시 기록**으로 확인했다. 프리프린트의 편측성 Extended Figure에는 초 단위 신호의 좌우 비교가 없다. → "좌측 우세"는 **post-ingestive 시간척도에 한정된 진술**이며, 그대로 일반화하면 안 된다.
+
+**해석·서술이 바뀐 곳**
+- **aBLA-D1R 침묵의 의미가 좁혀졌다.** 결과 자체는 같다 — 침묵하면 flavour–nutrient 학습이 **완전히** 차단되지만, 배고픈 쥐의 **Ensure 섭취는 줄지 않고**([[concept-conditioned-taste-aversion|CTA]]/CFA도 정상), CS+ 첫날 섭취만 감소한다. Nature는 여기에 **i.g. 포도당과 새로 짝지어진 비열량 용액의 섭취가 줄었다**는 결과를 함께 놓고, 이 뉴런의 역할을 **"음식의 영양가가 불확실할 때 맛의 가치를 갱신하는 일"**로 정식화했다(섭취 자체에는 불필요). → 이 회로를 치료 표적으로 볼 때 **기존에 학습된 선호가 아니라 '새 음식의 가치 학습'이 표적**이라는 뜻이다.
+- **sequential learning model이 그림에서 산문으로 내려갔다.** 프리프린트는 **Fig 6f에 모델 도식**을 두어 "1차 연합 = flavour ↔ nutrient(aBLA DA), 2차 연합 = flavour ↔ 환경 단서(NAc DA)"의 위계를 그림으로 주장했다. Nature 본문 그림은 **Fig 1–5뿐**이고 이 도식이 없으며, 같은 내용이 Summary 마지막 문단의 산문으로 흡수됐다 — "BLA 경로가 flavour–nutrient 연합을 **구동(또는 허용)**하고, NAc 같은 다른 경로가 그 flavour를 외부 단서와 잇는다". 모델 자체는 유지되지만 **도식화된 주장에서 해석 문장으로 지위가 내려갔고, "drives (or permits)"라는 유보가 붙었다.** → 위 본문 `### Claim — Sequential learning model`은 **프리프린트 기준 서술**로 읽을 것.
+- **NAc/DLS의 지위**: Nature는 "striatal DA 경로가 이 과정을 주도한다고 오랫동안 가정돼 왔으나, GI nutrient에 대한 반응이 약하거나 없고 flavour 학습을 만들기에 충분하지 않다"고 **정면으로** 적는다(프리프린트보다 대립이 선명해졌다).
+
+**인용 시 주의 (요약)**
+| 항목 | 프리프린트(위 Result 1–8) | Nature 2026 |
+|---|---|---|
+| 인간 근거 | PET 재분석을 양성 결과로 제시 | PET는 **검정력 부족**으로 강등, 새 **fMRI n = 38**이 주 근거 |
+| 편측성 | "좌측 우세" | **분 단위는 좌, 초 단위는 우** |
+| 비대칭의 원인 | 미제시 | 말초 비대칭 **기각**(미주 절단), **하향 insula(VISC)** 가설 |
+| 자극 표적 | aBLA·pBLA·NAc | + **CeA·DLS**, DLS는 선호 **감소** |
+| 위계 모델 | Fig 6f **도식** | Summary **산문**("drives or permits") |
+
 ## 관련 페이지
 - [[concept-flavor-nutrient-conditioning]] — Sclafani 50년 paradigm. 본 논문이 회로 정체 규명.
 - [[concept-basolateral-amygdala]] — 본 논문이 만든 새 hub 페이지.

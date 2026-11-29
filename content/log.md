@@ -8,6 +8,34 @@
 한 줄 요약. 변경된 페이지는 [[wikilink]]로.
 ```
 
+## 2026-11-29 — ingest (안전 분류기로 끊겼던 2건 마무리, Opus 5 이어 씀)
+
+CLAUDE.md §1 "모델 운용" 3–4항에 따라, 같은 날 Opus 5.5 병렬 ingest에서 생물학 안전 분류기로 중단됐던 **두 곳을 새 Opus 5 세션에서 이어 썼다**. 웹 미사용. raw PDF 미접촉(읽기 전용, pdftotext로 텍스트만 추출).
+
+**① [[essner-2026-brainstem-sensing-of-multiple-body]] 완성** (마지막 저장 절 `### 방법` → 결과 1–7 + 한계). 29행 → 105행.
+- **결과 1** 위장관 통과 시간(X-ray videofluoroscopy, 4마리): 핥기→첫 연하 1.52 ± 0.32 s, 식도 통과 1.15 ± 0.11 s, **핥기→위 진입 2.68 ± 0.30 s**(점도 무관). 위→십이지장은 빠르면 5초(= 섭취 후 **9–11초**면 십이지장 도달). 30분 세션에 위 면적 최대 **4.9배** 확장.
+- **결과 2** Ensure가 뉴런의 **38%(1,352/3,602)** 활성·11% 억제. 개시 **<0.9 s = Early**(transient/sustained), **≥0.9 s = Late**. **연하의 76%가 0.9–1.9 s**에 몰려 이 경계가 연하 시점과 맞고, 많은 Late가 2–4초(위 진입 ~2.7 s)에 켜진다.
+- **결과 3** Late = post-ingestive: LiCl(0.2 M) 28%(1,235/4,447) 활성 ≥25분·18% 억제; **LiCl 활성군의 51.9%가 위 신장 구동**(비-LiCl군 15.2%), **위 신장+Ensure군의 53.6%가 Late**(Ensure 전용군 23.2%). CCK·amylin도 같은 방향. ⚠️ **LiCl군과 CCK군은 25%만 겹친다**(포만 ≠ malaise). ⚠️ 위 신장 반응의 **크기** 자체는 집단 간 차이 없음(비율만 다름).
+- **결과 4 (가장 실용적)** 꼬리 전기자극 반응 뉴런이 **자발 달리기** 반응 뉴런과 강하게 겹친다. 달리기를 자극으로 포함하면 "하나 이상 자극에 반응" 비율이 **60% → 91%**. GLM 단일 예측자 비교: 달리기 60%(1,171/1,966)·핥기 26%·동공 10%/5%. Ensure 억제 뉴런의 **67%가 달리기**로 설명. 저자 경고 — 달리기를 안 쟀으면 **통증·놀람 부호화로 오독**했을 것.
+- **결과 5** 기능 집단은 공간적으로 모이지만(Early 후방·외측 / Late·LiCl·위 신장 전방 / 달리기 후방; LiCl 9/9·위 신장 7/7·달리기 8/9 마리 유의) **분자 아형과 1:1이 아니다** — LiCl 활성 뉴런이 *Pdyn* 구역에 오히려 더 많아 **기존 Fos 연구와 반대**(저자 설명: 큰 식사 직후 LiCl → 위 배출 지연 → 위 신장 과장). CGRP **집단 photometry**는 Ensure·LiCl·꼬리자극·달리기 전부에 증가 = 벌크가 세포 단위 분업을 지움.
+- **결과 6** 수십 분 규모 느린 변화가 이틀 재현(52%, 1,505/2,897), **각성 변화 없음**. ⚠️ 그런데 **Early/Late 소속과 무관** → 초 단위와 수십 분 단위를 다른 뉴런 패턴이 담당. 급성 반응은 안정적(세션 내 변화 4.1%)이고 **포만 후에만** 완만히 감소.
+- **결과 7** **InsCtx→LPBN 축삭 광자극이 29.8%(481/1,614)만 구동**하는데, 그 선택이 LiCl·위 신장·Late Ensure 쪽으로 치우친다(InsCtx+Ensure군 **65.2% Late** vs Ensure 전용군 15.1%). photometry에서 **5/5 마우스의 CGRP 뉴런 활성화**. → CTA 회로 가설(InsCtx가 malaise를 미리 모사)의 회로 근거. ⚠️ 자극은 naive 상태, CTA 행동 실험 없음 = 가설.
+- **한계** X-ray와 2-광자는 **별개 실험**(평균값 정렬이지 동시 기록 아님) · **Ensure 하나만**(영양소 분리 없음, 십이지장 도달 시각에 맞는 뉴런 미관찰) · 마취 하 위 팽창 · 느린 변화는 체액·체온도 섞임 · 분자 정체 미결 · GRIN 렌즈 **수술 성공률 ~30%** · **좌반구만**(InsCtx 좌우 비대칭 때문에 우반구는 다를 수 있음).
+- **원문 PDF의 사용자 주석 5개**를 한 절로 기록했다(Xodo 주석이 텍스트로 추출됨). 모두 같은 공백을 겨눈다 — "Ensure 말고 fat/carbohydrate 등 다양한 post-ingestive nutrition sensing은 왜 안 연구?", "gut x-ray result timing을 2p result와 직접 연결 안 했다", "CARMA 필요". [[liu-2023-an-iterative-neural-processing]]의 "사용자 주석본" 항목과 같은 형식.
+- frontmatter의 `status: in-progress` 제거 + `ingested_by: claude-opus5` 추가, `> [!warning] 작성 중` 제거. [[index|index.md]] `### 회로·세포` 항목의 `⚠️`·"작성 중" 문구 제거하고 요약을 실제 결과(0.9 s 경계·29.8%·분자 비대응·달리기 교란)로 교체.
+- **역링크 9곳 신설**(이 페이지는 2026-11-29 ingest에서 역링크가 보류돼 있었다): [[concept-parabrachial-cgrp-alarm]](CGRP 아형 ≠ 기능 집단) · [[livneh-2020-estimation-of-current-and-future]](같은 lab의 InsCtx 하류편) · [[concept-conditioned-taste-aversion]](InsCtx→LPBN malaise 모사 가설) · [[concept-interoception]](행동 기록 필수 경고) · [[concept-vagal-afferent-neurons]](위 신장·CCK·LiCl 공통 미주 경로) · [[concept-area-postrema]](전방 LPBN의 AP 축삭 밀도) · [[concept-spatial-transcriptomics]](좌표 정렬의 한계 사례) · [[zhao-2026-multimodal-imaging-of-gene-expression]] · [[grove-2025-lateralized-pathway-associating-nutrients]](편측성이 발견 vs 한계). [[singh-alvarado-2026-easi-pass-an-accessible-pipeline]]·[[machado-2026-motivation-dependent-communication-between-cortex]]에는 이미 있어 중복 추가하지 않았다.
+
+**② [[grove-2025-lateralized-pathway-associating-nutrients]]의 `## Nature 2026 출판본에서 달라진 점` 절 완성** (항목 1까지 → 항목 1–6 + 해석 변화 3 + 인용 주의 표). 원문 PDF(Nature 판)와 프리프린트 PDF를 **양쪽 다 다시 추출해 대조**했고, 앞선 세션 메모의 수치·표현을 그대로 쓰지 않고 전부 재확인했다.
+- **2** 광자극 표적 3개(aBLA·pBLA·NAc) → **5개**(+CeA·DLS), CFA 검사 추가. **DLS 자극은 선호를 낮춘다**(61.1 ± 6.2% → 36.7 ± 4.6%, P = 1.1 × 10⁻³). **CeA는 nutrient DA가 있어도 학습을 못 만든다**(대신 NAc처럼 섭식 증폭) → 이중 분리가 3분할로 확장.
+- **3** **편측 미주신경 절단(새 실험)**: 어느 쪽을 끊어도 **양쪽 반구** 반응이 감소 → "말초 비대칭 입력" 가설 **기각**. 세부: 포도당의 좌우차는 양쪽 절단 모두에 불변, **intralipid 좌우차만 우측 절단에서 소실**.
+- **4** **PRV-Introvert 다시냅스 역행추적(새 실험, 좌 8·우 6마리)**: 좌측 경로에서 **가장 농축된 구조가 visceral cortex(VISC, insula 분과)**. ⚠️ **NTS·ARC에는 좌우 차이 없음**(미주 결과와 같은 방향). 함께 들어간 rabies 단일시냅스 추적: **78 ± 7% 동측 VTA**, 반대측 SNc 0. → "비대칭은 하향 insula–amygdala가 부과한다"는 **가설**(조작 실험 없음).
+- **5 (가장 중요)** **인간 근거의 무게중심이 PET → fMRI로 이동.** 프리프린트는 ¹¹C-raclopride PET 재분석을 본문의 양성 결과로 제시했으나, Nature는 **n = 10(전원 남성)으로 좌우 비교 검정력 부족**이라 판정해 ED로 내렸다(ED 수치도 **좌–우 차이 자체는 비유의**). 대신 **새 fMRI n = 38**(여성 19, 29.2 ± 6.4세, 공복 12.0 ± 1.7 h; 300 mL 25% 포도당 vs 물; **사전 검정력 분석** power 0.85·α 0.05·효과크기 0.25·G*Power)에서 **좌 BLA > 우 BLA**(F(1,703) = 7.83, **P = 0.005**). 프리프린트 fMRI는 **n = 30**, 검정력 분석 없음. → **인간 쪽을 인용할 때는 PET가 아니라 fMRI(n = 38)를 들 것.**
+- **6** 편측성이 **시간척도 한정**으로 정밀화: 분 단위 post-ingestive는 **좌**(18.2 ± 3.5% vs 5.3 ± 1.0%), **초 단위 lick 유발은 우**. 양 반구 **동시 기록** 코호트로 확인(프리프린트에는 초 단위 좌우 비교가 없다).
+- **해석 변화**: aBLA-D1R의 역할이 **"영양가가 불확실할 때 맛의 가치를 갱신"**으로 정식화(섭취 자체에는 불필요) · 프리프린트 **Fig 6f의 sequential learning model 도식이 Nature 본문 그림에서 사라지고**(Fig 1–5뿐) Summary 산문으로 흡수, **"drives (or permits)"** 유보가 붙음 → 본문의 `### Claim — Sequential learning model`은 **프리프린트 기준 서술**로 읽어야 한다 · NAc/DLS 대립이 더 선명해짐.
+- `> [!warning] 이 절은 작성 중` 제거. 본문 전체는 원래 완성본이므로 `status: in-progress`는 넣지 않았다(그대로 없음).
+
+**검증**: 두 페이지에서 새로 넣은 `[[wikilink]]`가 전부 실제 파일을 가리킴을 확인(깨진 링크 0건). 새 페이지·카테고리 변경 없음.
+
 ## 2026-11-29 — query (fNIRS 방법론 논문 발굴)
 위키 내 fNIRS 논문은 2편뿐: 방법론 [[von-luehmann-2020-using-the-general-linear]], 응용 [[wu-2022-rapid-learning-of-a]]. 추가 방법론 논문은 위키·raw에 없음 → 사용자 요청으로 PubMed 검색, 후보 24편(방법론 20 + 섭식 응용 4) 제시. 위키 반영 없음(PDF가 raw에 들어오면 ingest).
 
@@ -48,6 +76,8 @@
 **⚠️ 다음 Opus 5 세션에서 이어 쓸 것 2건** (CLAUDE.md §1 "모델 운용" 3–4항; 둘 다 안전 분류기로 중단)
 1. **[[essner-2026-brainstem-sensing-of-multiple-body]]** — 마지막 저장 절 = `### 방법`. 결과 1–7·한계 절이 비어 있고 `status: in-progress`·`> [!warning] 작성 중` 표시가 있다. 원문은 raw의 Neuron Andermann 파일.
 2. **[[grove-2025-lateralized-pathway-associating-nutrients]]의 `## Nature 2026 출판본에서 달라진 점` 절** — `**새로 들어간 실험**` 항목 1(VTA-DA-LepR→CeA)까지만 저장됨. 남은 비교 항목(unilateral vagotomy, PRV-Introvert 역행추적, PET 10명→**새 fMRI n=38**로 설계 변경, DLS 자극의 선호 감소, aBLA-D1R, CeA 자극, sequential learning model 그림의 산문 흡수)은 **원문 재확인 후** 채울 것. 페이지 본문 전체는 완성본이라 frontmatter에는 `status: in-progress`를 넣지 않았다.
+
+> ✅ **2026-11-29 해결됨** — 둘 다 새 Opus 5 세션에서 이어 썼다(맨 위 "안전 분류기로 끊겼던 2건 마무리, Opus 5 이어 씀" 항목). Essner 페이지는 결과 1–7·한계 완성 + 미완성 표시 제거 + index 정리 + 역링크 9곳, Grove 페이지는 비교 항목 2–6·해석 변화·인용 주의 표까지 채웠다.
 
 **제안(미작성, 사용자 판단 필요)**: `concept-fnirs`(위키에 fNIRS hub 전무, 신규 3편이 즉시 연결) · `concept-thirst`/`concept-mnpo-median-preoptic` · `concept-torpor-energy-conservation` · `person-andermann-mark`(이번에 2편 진입, 기존 [[livneh-2020-estimation-of-current-and-future]]도 같은 lab) · `person-de-araujo-ivan` · `concept-communication-subspace` · `concept-self-administration-paradigm`.
 
