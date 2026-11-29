@@ -37,4 +37,4 @@ year: 2022
 - [[concept-loss-of-control-eating]] · [[concept-dopamine-reward-system]] — hedonic feeding 회로 맥락.
 - [[concept-lateral-hypothalamus]] — NAc D1R→LH "feeding authorization" 하류.
 - [[shivacharan-2022-pilot-study-of-responsive-nucleus]] — 본 기계론이 뒷받침하는 인간 NAc rDBS pilot(n=2). 단 인간 검출기는 specificity 48–59%로 마우스 delta-trigger와 동일하지 않음.
-- [[barbosa-2022-aberrant-impulse-control-circuitry]] — 인간 NAc-shell 폐루프 1례(pilot subject 2)와 vmPFC 회로 영상.
+- [[barbosa-2022-aberrant-impulse-control-circuitry]] — 인간 NAc-shell 폐루프 1례(pilot subject 2)와 [[concept-prefrontal-cortex-feeding|vmPFC]] 회로 영상.

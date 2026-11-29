@@ -23,7 +23,7 @@ year: 2023
   - D2 활성화 → 'liking'↓(ILI↑) + **역설적 'wanting'↑(bout↑)** + 총 섭취↑.
   - D1 억제 → 'liking'↑(ILI↓).
   - D1 자극을 least-preferred 맛과 짝지음 → 그 맛 선호가 'liking'·'wanting' **둘 다↑로 장기 전환**·과소비. (D2 자극은 선호 무변화.)
-- **모델**: D1 세포 = 'wanting'·'liking' **둘 다 양(+)으로 유도**; D2 세포 = 'wanting' 부호화하되 'liking'은 **음(−)으로 유도**. 회로: NAc shell D1 → VTA/ventral pallidum, [[concept-lateral-hypothalamus]] 관여. → [[concept-liking-wanting]]·[[concept-dopamine-reward-system]].
+- **모델**: D1 세포 = 'wanting'·'liking' **둘 다 양(+)으로 유도**; D2 세포 = 'wanting' 부호화하되 'liking'은 **음(−)으로 유도**. 회로: NAc shell D1 → VTA/[[concept-ventral-pallidum|ventral pallidum]], [[concept-lateral-hypothalamus]] 관여. → [[concept-liking-wanting]]·[[concept-dopamine-reward-system]].
 - **연구 함의**: 사용자 lab NMPU(Pleasure=liking, Motivation=wanting)의 세포수준 substrate. → [[concept-need-motivation-pleasure-utility]].
 
 ## 관련 페이지

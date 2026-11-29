@@ -60,7 +60,7 @@ ARC·PVN의 항상성 뉴런은 PBN·extended amygdala·LHA 같은 중간 노드
 - 소결: ARC·PVN 뉴런은 고차 상호작용을 통해 **항상성 섭식을 훨씬 넘어서는 기능**을 얻는다.
 
 ### Intermediate — PBN
-- 미각 처리 핵(NTS에서 입력). PBN 병변은 conditioned taste aversion 획득을 막지만 conditioned flavor preference는 보존한다(Reilly 1993). CeA·LHA와 상호연결되어 있다(Li 2005).
+- 미각 처리 핵(NTS에서 입력). PBN 병변은 [[concept-conditioned-taste-aversion|conditioned taste aversion]] 획득을 막지만 conditioned flavor preference는 보존한다(Reilly 1993). CeA·LHA와 상호연결되어 있다(Li 2005).
 - AgRP의 PBN 억제는 **malaise를 억누른다**고 여겨진다. AgRP의 GABA 방출을 유전적으로 제거하면 PBN이 과활성화되어 섭식이 멈춘다(Wu 2009, 2012). PBN은 malaise에 반응하고 음식의 보상성을 바꾼다(Söderpalm & Berridge 2000).
 - **PBN^CGRP**: Fos 유도가 섭취량과 **반비례**한다. 세포체나 CGRP→CeA 투사를 활성하면 섭식이 억제된다. 억제하면 식욕 억제 조건에서 섭식이 회복되지만, **배부른 마우스에서 섭식을 유도하지는 않는다**(Carter 2013; Campos 2017). → [[concept-parabrachial-cgrp-alarm]].
 - PBN은 LHA·VTA·PVN·BNST·CeA·NAc로 장거리 투사한다. 에너지 수요 신호와 내장 신호(malaise)를 통합해 목표 지향 행동을 조율하는 위치다.
@@ -82,7 +82,7 @@ ARC·PVN의 항상성 뉴런은 PBN·extended amygdala·LHA 같은 중간 노드
 - **LHA GABAergic(Vgat)**: Vglut2와 섞여 있으면서 기능적으로 대립한다. 급성 활성 → 먹이 동기↑·섭취↑·보상적. 급성 억제·ablation → 섭식↓·혐오적(Jennings 2015; Navarro 2016). → [[jennings-2015-visualizing-hypothalamic-network-dynamics]].
   - 인접 **zona incerta GABA** 활성 → 접근·섭식↑, palatable 선호(Zhang & van den Pol 2017). → [[concept-zona-incerta]].
   - rat에서 LHA GABA는 **cue–보상 관계 학습**에도 필요할 수 있다([[sharpe-2017-lateral-hypothalamic-gabaergic-neurons|Sharpe 2017]]).
-  - 이질적 하위집단: **galanin** LHA GABA 화학유전 활성 → palatable 음식 동기 섭식↑, chow 섭취는 불변(Qualls-Creekmore 2017). **Pdx1** LHA GABA→PVH 광자극 → 배부른 마우스 섭식↑(Wu 2015).
+  - 이질적 하위집단: **galanin** [[concept-lh-gabaergic-neurons|LHA GABA]] 화학유전 활성 → palatable 음식 동기 섭식↑, chow 섭취는 불변(Qualls-Creekmore 2017). **Pdx1** LHA GABA→PVH 광자극 → 배부른 마우스 섭식↑(Wu 2015).
 - **Orexin/hypocretin**: 섭취 직후 활동이 즉시 감소한다(González 2016). VTA로 투사하며, 급성 활성은 약물·음식 보상 추구를 모두 강화한다(Harris 2005; Inutsuka 2014). 더 일반적으로는 각성을 조절할 수 있다(Mahler 2014). → [[concept-orexin-neurons]].
 - **MCH**([[domingos-2013-hypothalamic-melanin-concentrating-hormone|Domingos 2013]]), **LepR**(Leinninger 2009) 부분집합도 VTA로 투사해 DA 방출과 palatable 섭취에 영향을 준다. → [[lee-2023-lateral-hypothalamic-leptin-receptor]].
 - **출력**: LHb(Stamatakis 2016), VTA(Nieh 2015, 2016), LC(Laque 2015) — 모두 섭식·보상에 영향을 준다.
@@ -144,7 +144,7 @@ ARC·PVN의 항상성 뉴런은 PBN·extended amygdala·LHA 같은 중간 노드
 - [[kim-2024-unified-theoretical-framework-underlying-regulation]] · [[concept-need-motivation-pleasure-utility]] — homeostatic/hedonic 이분법의 대안 축(NMPU)으로 읽는 연결 가설.
 - [[kim-2024-normative-framework-dissociates-need]] — AgRP=Need / LH^LepR=Motivation. AgRP valence 역설·3층 위계 해석의 틀.
 - [[lee-2023-lateral-hypothalamic-leptin-receptor]] — LHA^LepR→VTA(palatable 섭취)의 사용자 lab 정밀 규명. 본 리뷰가 든 LepR·MCH→VTA 축의 후속.
-- [[cheon-2025-lateral-hypothalamus-and-eating-cell]] — 사용자 lab LH 리뷰. homeostatic/pleasure/stress eating 3분류가 본 리뷰의 overlap 논지를 세포타입으로 재배치.
+- [[cheon-2025-lateral-hypothalamus-and-eating-cell]] — 사용자 lab LH 리뷰. homeostatic/pleasure/[[concept-emotional-eating|stress eating]] 3분류가 본 리뷰의 overlap 논지를 세포타입으로 재배치.
 - [[concept-npy-agrp-neurons]] — AgRP 맥락 의존 valence(Figure 2A)의 개념 hub.
 - [[betley-2013-parallel-redundant-circuit-organization-for]] — AgRP의 병렬·중복 투사(aBNST·PVH·LHA·CeA·PBN) 근거. 본 리뷰 ventricular→intermediate 배선의 원전.
 - [[krashes-2014-an-excitatory-paraventricular-nucleus-to]] — PVH→AgRP 흥분성 역투사. 본 리뷰가 "역설"로 든 투사.

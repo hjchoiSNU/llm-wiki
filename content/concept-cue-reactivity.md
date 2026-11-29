@@ -28,7 +28,7 @@ updated: 2026-11-29
 - [[concept-incentive-sensitization]] · [[concept-food-addiction]] · [[concept-liking-wanting]] — 상위 이론.
 - [[concept-digital-therapeutics]] — 임상 응용.
 - [[jeong-2022-mesolimbic-dopamine-release-conveys-causal]] · [[concept-anccr]] — 마우스 NAcc에서 **행동 소거 후에도 cue 도파민이 양성 유지**(회고적 연합은 보상 없이 갱신되지 않음) → 소거 기반 개입 뒤 재발 취약성의 회로 후보; cue 없는 보상으로 회고적 연합을 희석하면 소거보다 빨리 감소 (Science 2022).
-- [[concept-inhibitory-control-demand]] — VR cue provocation으로 올라간 craving에 비례해 dlPFC·ACC 제어부하가 증가하는 trouble-resisting 국면.
+- [[concept-inhibitory-control-demand]] — VR cue provocation으로 올라간 craving에 비례해 [[concept-prefrontal-cortex-feeding|dlPFC]]·ACC 제어부하가 증가하는 trouble-resisting 국면.
 - [[zhang-2026-inherited-input-and-local-transformations]] — 학습된 cue 가치가 **전역 표상으로 부과되지 않고** 선재하는 감각 scaffold(pDMS의 cue 위치 지도) 위에만 얹힘. cue reactivity의 부위·감각 채널 편중에 대한 회로 문법 (bioRxiv 2026).
 - [[lee-2026-distinct-lateral-hypothalamic-gabaergic-ensembles]] — 마우스 LH^Vgat의 음식 cue 반응 ensemble은 혐오 자극과 공유되는 salience 신호다. 동공 각성과 결합하지만 **중립 tone(동공 확장)만으로는 동원되지 않는다** → cue reactivity의 각성 성분과 가치 성분을 분리하는 대조 설계 근거 (Cell Rep 2026).
 - [[sharpe-2021-past-experience-shapes-the]] — **무관한 cue를 걸러내는 능력의 회로 근거**(Nat Neurosci 2021). rat LH^GABA를 cue 사전노출 구간에만 광억제하면 **latent inhibition이 소실**된다(eYFP S1<S2 F(1,17)=8.508 P=0.010 → NpHR S1≈S2 F(1,17)=0.492). 같은 억제는 중립·원위 cue 학습을 **촉진**한다 → "보상 근접 cue 학습 vs 원위·무관 cue 학습의 비"를 cue reactivity·DTx의 종결점 후보로 쓸 수 있다(연결 가설).
@@ -36,5 +36,5 @@ updated: 2026-11-29
 - [[hutelin-2026-metabolic-and-neural-responses-to]] — 식후 대사(carbohydrate oxidation·RER) 개인차가 UPF vs non-UPF 음식 사진의 striatal·STG 반응과 연관; value 부호화는 fusiform·lingual·striatum에서 가공도별로 반대 (Nat Metab 2026).
 - [[coddington-2023-mesolimbic-dopamine-adapts-the-rate]] — 보상 감각에 대한 초기 DA 반응이 큰 개체는 준비적 정책을 덜 배우고, 초생리 DA는 cue에 가치 같은 반응을 가르친다 → cue 과반응 개체차의 학습 모델 후보(저자는 약물 cue 과민성과 연결).
 - [[yucel-2021-best-practices-for-fnirs]] — 음식 cue 반응을 fNIRS로 잴 때의 설계·보고 기준(조건 순서·ISI 무작위화, 자율신경 혼입 제거).
-- [[fogarty-2025-functional-brain-mapping-using]] — 전두피 VHD-DOT(9.75 mm)가 같은 피험자 fMRI와 일치, 영화 장면 디코딩. 음식 영상 cue 설계 참조.
+- [[fogarty-2025-functional-brain-mapping-using]] — 전두피 [[concept-diffuse-optical-tomography|VHD-DOT]](9.75 mm)가 같은 피험자 fMRI와 일치, 영화 장면 디코딩. 음식 영상 cue 설계 참조.
 - [[yu-2025-neural-processing-of-childrens-theory]] — 연속 이야기 청취 중 단어 단위 event GLM(아동 ToM). 연속 자연 자극 + 사건 GLM 설계 틀.

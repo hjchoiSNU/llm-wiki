@@ -61,7 +61,7 @@ journal: Nature Metabolism
 - [[johansen-2025-brain-control-of-energy]] — incretin 약물·NTS satiety/AP aversion 종합 (Cell 2025).
 - [[stuber-2025-the-neurobiology-of-overeating]] — GLP1RA BBB·CVO 기전 논의 (Neuron 2025).
 - [[west-2025-are-glucagon-like-peptide-1-glp-1-receptor]] — ⚠️ **대비**: 본 논문이 semaglutide 1차 표적을 **AP**로 좁히는 데 비해, 이 리뷰는 Gabery 2020을 들어 semaglutide가 **ARC POMC/CART 활성·NPY/AgRP 억제**를 한다고 정리한다(CVO 인접부 경유). 전신 투여 semaglutide의 뇌 유입 Ki는 양쪽 모두 측정되지 않는다는 점은 공통 (Neurol Ther 2025).
-- [[concept-glp1ra-cns-access]] — "BBB를 거의 통과하지 못하고 CVO에 작용한다"는 본 논문 전제의 약물별·증거등급별 hub. 본 논문의 'AP=1차 작용부위'를 중추 접근 **4층 모델의 ①층**에 배치하고, 세마글루타이드가 애초에 **BBB를 통과하지 않는다**는 1차 근거(Gabery 2020, *JCI Insight* 5:e133429 — LSFM whole-brain 영상; Salameh 2020 — 아실화 약물 Ki 음성)를 붙임. ⚠️ tanycyte 경로(Imbernon 2022)·brainstem 상행 중계([[blid-skoldheden-2026-semaglutide-engages-distinct-brainstem|Blid Sköldheden 2026]])와의 **크기(magnitude) 충돌**을 병기.
+- [[concept-glp1ra-cns-access]] — "BBB를 거의 통과하지 못하고 CVO에 작용한다"는 본 논문 전제의 약물별·증거등급별 hub. 본 논문의 'AP=1차 작용부위'를 중추 접근 **4층 모델의 ①층**에 배치하고, 세마글루타이드가 애초에 **BBB를 통과하지 않는다**는 1차 근거(Gabery 2020, *JCI Insight* 5:e133429 — LSFM whole-brain 영상; Salameh 2020 — 아실화 약물 Ki 음성)를 붙임. ⚠️ [[concept-tanycytes|tanycyte]] 경로(Imbernon 2022)·brainstem 상행 중계([[blid-skoldheden-2026-semaglutide-engages-distinct-brainstem|Blid Sköldheden 2026]])와의 **크기(magnitude) 충돌**을 병기.
 - [[concept-basolateral-amygdala]] — CeA(세마글루타이드 Fos 동원) 구분.
 - [[duran-2026-the-central-amygdala-integrates]] — CeA가 말초 GLP-1RA(Ex-4)를 통합; 세포종류별(Prkcd·Glp1r) hypophagia 분업 (bioRxiv 2026).
 - [[concept-central-amygdala-glp1r]] — 세마글루타이드 Fos가 동원하는 CeA^Glp1r 노드 개념 hub.

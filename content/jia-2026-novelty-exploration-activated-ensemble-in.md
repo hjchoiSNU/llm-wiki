@@ -53,7 +53,7 @@ journal: "Nature Communications 17:4418; doi:10.1038/s41467-026-73205-x"
 - Fos(−) 대조 광조작 → 효과 없음 → ensemble 특이적.
 
 ### 7. Cell-type subtype: GABA·Glu 모두 효과
-- LH^GABA(Vgat-Cre)와 LH^Glu(Vglut2-Cre) novelty subtype **둘 다** 비슷한 somatic 진통+항불안 효과.
+- [[concept-lh-gabaergic-neurons|LH^GABA]](Vgat-Cre)와 LH^Glu(Vglut2-Cre) novelty subtype **둘 다** 비슷한 somatic 진통+항불안 효과.
 
 ### 8. 투사 표적별 분업 (LPO·LHb·VTA·LPAG)
 - **LH^GABA**: 진통은 **LHb 투사** 경유. LPO/VTA 투사 → CPA/불안(VTA는 통증 역치까지 낮춤). LPAG 무효. 항불안은 미검토 출력 경유.

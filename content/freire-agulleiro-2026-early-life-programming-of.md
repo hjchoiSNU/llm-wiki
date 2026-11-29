@@ -148,7 +148,7 @@ ARC melanocortin system (POMC vs AgRP/NPY + MC3R·MC4R)이 가장 sensitive. PVN
 - Sex-specific programming 메커니즘?
 - Non-neuronal cell long-term 기여?
 - Cell-type specific epigenetic vulnerability?
-- **임신 중 anti-obesity 약물 (GLP-1)의 안전성**?
+- **임신 중 anti-obesity 약물 ([[concept-glp-1|GLP-1]])의 안전성**?
 
 ## 사용자 lab 직격 함의
 - **모체 비만 = modifiable preconception 인자** — 사용자 lab의 임상 측면에 직접 활용 (서울대 산부인과·소아청소년과 협업 path).

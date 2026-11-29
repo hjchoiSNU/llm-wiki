@@ -98,7 +98,7 @@ aliases: [AHN stress sensitization, Pennington 2026, amygdala-AHN circuit, BLA-A
 - [[concept-early-life-adversity]] · [[concept-epigenetic-priming]] — two-hit 민감화 구조. 본 논문은 성체 두 스트레스판이고 저장 단위는 앙상블 크기다.
 - [[kim-2026-early-life-stress-alters-h3k4me1]] — 같은 stress sensitivity priming의 크로마틴(VTA SETD7/H3K4me1) 버전.
 - [[linders-2022-stress-driven-potentiation-of-lateral]] — 성체 급성 스트레스가 LH→VTA 시냅스에 저장되는 사례. 시냅스 vs 앙상블 저장의 층위 비교.
-- [[sharpe-2021-past-experience-shapes-the]] — 과거 경험이 hypothalamus(LH^GABA)의 공포 학습 관여 여부를 바꾼다는 선례. "경험 의존적 hypothalamus 모집"이라는 같은 주제.
+- [[sharpe-2021-past-experience-shapes-the]] — 과거 경험이 hypothalamus([[concept-lh-gabaergic-neurons|LH^GABA]])의 공포 학습 관여 여부를 바꾼다는 선례. "경험 의존적 hypothalamus 모집"이라는 같은 주제.
 - [[chen-2026-striatal-control-of-amygdalar]] — valence vs salience 구분 논리 대비(BLA ACh=salience).
 - [[concept-emotional-eating]] — 스트레스 이력이 섭식을 바꾸는지 검증할 다음 질문의 hub(본 논문은 섭식 미시험).
 - [[azevedo-2020-a-limbic-circuit-selectively-links]] — 스트레스 대처 양식(능동 도피 vs 부동) 층화의 필요성.

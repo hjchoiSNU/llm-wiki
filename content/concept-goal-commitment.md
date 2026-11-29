@@ -6,7 +6,7 @@ updated: 2026-11-23
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
-> "선택한 목표를 잘 버리지 못하는 것"은 sunk cost·perseveration bias로 불리며 결함 취급을 받았지만, [[holton-2026-the-adaptive-value-of-stubborn|Holton·Niv·O'Reilly 2026]]은 이를 **자원 절약·간섭 차단·동기 비계**라는 세 적응 기능의 부산물로 재정의했다. 사용자 연구에서 이 개념이 필요한 자리는 셋이다. ① **[[concept-compulsion|강박 섭식]]**은 "처벌에도 지속"이라는 행동 기준만 있을 뿐 **왜 지속하는지**의 계산적 분해가 없다 — 대안 둔감(주의 필터) vs 현재-목표 평가절하 둔감(감시 실패)을 나누면 강박의 정의가 좁아진다. ② **[[lee-2025-hijacked-brain-modern-obesity-cue|restraint 표현형]]·DTx**는 사후 억제(craving↑→dlPFC 제어) 모델인데, 목표 선점은 유혹이 애초에 덜 처리되는 **상류 기제**다. ③ **apathy**는 "안 움직임"뿐 아니라 "제때 그만두지 못함"으로 나타나므로 [[concept-effort-based-decision-making|effort 과제]]에 abandon 조건이 필요하다.
+> "선택한 목표를 잘 버리지 못하는 것"은 sunk cost·perseveration bias로 불리며 결함 취급을 받았지만, [[holton-2026-the-adaptive-value-of-stubborn|Holton·Niv·O'Reilly 2026]]은 이를 **자원 절약·간섭 차단·동기 비계**라는 세 적응 기능의 부산물로 재정의했다. 사용자 연구에서 이 개념이 필요한 자리는 셋이다. ① **[[concept-compulsion|강박 섭식]]**은 "처벌에도 지속"이라는 행동 기준만 있을 뿐 **왜 지속하는지**의 계산적 분해가 없다 — 대안 둔감(주의 필터) vs 현재-목표 평가절하 둔감(감시 실패)을 나누면 강박의 정의가 좁아진다. ② **[[lee-2025-hijacked-brain-modern-obesity-cue|restraint 표현형]]·DTx**는 사후 억제(craving↑→[[concept-prefrontal-cortex-feeding|dlPFC]] 제어) 모델인데, 목표 선점은 유혹이 애초에 덜 처리되는 **상류 기제**다. ③ **apathy**는 "안 움직임"뿐 아니라 "제때 그만두지 못함"으로 나타나므로 [[concept-effort-based-decision-making|effort 과제]]에 abandon 조건이 필요하다.
 
 # 목표 몰입과 포기 (Goal commitment & disengagement)
 

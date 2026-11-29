@@ -70,7 +70,7 @@ ORCID: 0000-0003-0593-6978
 - [[kim-2024-unified-theoretical-framework-underlying-regulation]] — NMPU framework (BioEssays 2024)
 - [[kim-2024-normative-framework-dissociates-need]] — NMPU 정량 backbone, AgRP=Need/LH^LepR=Motivation (Sci Adv 2024)
 - [[cheon-2025-lateral-hypothalamus-and-eating-cell]] — LH 종합 (EMM 2025)
-- [[park-2025-glucagon-like-peptide-1-and-hypothalamic]] — GLP-1 cognitive satiation (DMJ 2025)
+- [[park-2025-glucagon-like-peptide-1-and-hypothalamic]] — [[concept-glp-1|GLP-1]] cognitive satiation (DMJ 2025)
 - [[kim-2025-mechanisms-of-glucagon-like-peptide]] — 뇌 GLP-1R brain-wide 작용 기전 리뷰 (APEM 2025, Kim KS·Park JS·Choi)
 - [[lee-2025-hijacked-brain-modern-obesity-cue]] — Hijacked brain (JOMES 2025)
 - [[lee-2023-obesity-mechanism-after-hypothalamic]] — hypothalamus 손상 후 비만 다차원 phenotyping (Front Endocrinol 2023, 공동교신)

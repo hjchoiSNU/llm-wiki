@@ -155,7 +155,7 @@ VTA cell body GCaMP, NAc·DMS axon GCaMP, NAc·DMS dLight (DA release).
 4. **반복 reward 의 누적 효과**: 단일 trial stim 만 검증 — 만성·반복 stim 의 효과 미평가.
 5. **Sex 검증**: 7F/5M 균형이지만 sex difference 분석 안 됨.
 6. **Strain limitation**: 모두 DAT-Cre 또는 WT C57BL/6 — 다른 종 (rat, primate)에서 재현 필요.
-7. **Negative RPE 약함**: omission 효과 약함 — Bayer-Glimcher pause coding 가설과 충돌. lateral habenula 등 비-DA 회로 가능성 남음.
+7. **Negative RPE 약함**: omission 효과 약함 — Bayer-Glimcher pause coding 가설과 충돌. [[concept-lateral-habenula|lateral habenula]] 등 비-DA 회로 가능성 남음.
 
 ## 관련 페이지
 - [[gershman-2024-explaining-dopamine-prediction-errors-beyond]] — belief-state RPE framework. 본 논문이 DA signal 측면에서 지지, 학습 인과 측면에서 보완.

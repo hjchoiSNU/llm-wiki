@@ -32,7 +32,7 @@ updated: 2026-10-03
 ### 1-3. 방법론적 전환점 — 활성·정체·투사·인과의 통합
 전통적으로 in vivo 기능 영상은 "무엇을 하는가"만, 단일세포 전사체/공간전사체는 "누구인가"만 알려주어 둘이 분리돼 있었다. 최근 이 간극을 메우는 도구가 성숙했다([[concept-activity-molecular-registration]]):
 - **[[xu-2020-behavioral-state-coding-by|CaRMA]]**(Calcium and RNA Multiplexed Activity; Sternson 2020): in vivo 칼슘 영상 뉴런에 사후 다중 RNA-FISH로 분자정체 부여 → PVH가 **grouped-ensemble coding**(labeled-line 아님)을 씀을 발견.
-- **[[wang-2026-multimodal-alignments-of-in|TRU-FACT]]**(Schnitzer 2026): optomechanical 정합 + soma-print graph 매칭 + 통계적 신뢰도로 in vivo 영상 ↔ **MERFISH high-plex** ↔ **RNA-barcode retroAAV 투사**를 세포 단위로 정합(10,522 cells·precision 98%), **freely-behaving miniature 2P**까지 지원.
+- **[[wang-2026-multimodal-alignments-of-in|TRU-FACT]]**(Schnitzer 2026): optomechanical 정합 + soma-print graph 매칭 + 통계적 신뢰도로 in vivo 영상 ↔ **[[concept-spatial-transcriptomics|MERFISH]] high-plex** ↔ **RNA-barcode retroAAV 투사**를 세포 단위로 정합(10,522 cells·precision 98%), **freely-behaving miniature 2P**까지 지원.
 - **[[hyun-2022-tagging-active-neurons-by|Cal-Light]]**(Kwon 2022): Ca²⁺ AND 광 동시검출 → 영구 유전자 발현으로 특정 시점 활성 뉴런을 태깅 → 재활성/침묵(tag-then-manipulate). soma-targeting으로 SNR↑, 조건부 KI × cell-type Cre 가능.
 
 이 3종을 NMPU 분해 과제와 결합하면 처음으로 **"기능(NMPU 성분)–분자정체–투사–인과"를 한 세포에서** 규명할 수 있다.
@@ -134,7 +134,7 @@ flowchart LR
 
 ### Aim 2 (2–4년) — NAc: Pleasure/state-value 세포타입·입출력 발굴
 - **영상**: NAc(medial shell 포함) GRIN Ca²⁺; 동일 NMPU 과제.
-- **분자정체·투사**: CaRMA + TRU-FACT로 D1/D2/ChAT 및 MERFISH finer 하위형에 Pleasure/Utility/state-value tuning 매핑; VTA^DA·vHPC·BLA **입력**과 ventral pallidum 등 **출력** 정합([[jung-2024-dopamine-mediated-formation-of-a|memory module/state-value]] 확장).
+- **분자정체·투사**: CaRMA + TRU-FACT로 D1/D2/ChAT 및 MERFISH finer 하위형에 Pleasure/Utility/state-value tuning 매핑; VTA^DA·vHPC·BLA **입력**과 [[concept-ventral-pallidum|ventral pallidum]] 등 **출력** 정합([[jung-2024-dopamine-mediated-formation-of-a|memory module/state-value]] 확장).
 - **산출**: NAc Pleasure/Utility 담당 분자형·회로 지도, LOC eating biomarker([[shivacharan-2022-pilot-study-of-responsive-nucleus]])의 세포 기원 후보.
 
 ### Aim 3 (3–5년) — 인과 검증 + NHP 번역

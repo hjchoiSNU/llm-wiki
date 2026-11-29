@@ -7,7 +7,7 @@ aliases: [LH, lateral hypothalamus, lateral hypothalamic area, LHA]
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
-> LH는 **[[kim-2024-unified-theoretical-framework-underlying-regulation|Need-Motivation-Pleasure-Utility framework]]에서 Motivation의 통합 hub**. ARC AgRP의 need 신호 + 외부 cue + 호르몬을 받아 VTA/NAc 보상 회로로 전달. Cell type (GABAergic, glutamatergic, Lepr, Orx, Mch, Nts, Penk, Gal 등) × 4 anatomical subdivision (am·al·pm·plLH) × 시간 phase (appetitive vs consummatory)의 3차원 복잡성. Homeostatic·pleasure·stress eating 모두 매개. 사용자 lab의 EMM 2025 review가 정립.
+> LH는 **[[kim-2024-unified-theoretical-framework-underlying-regulation|Need-Motivation-Pleasure-Utility framework]]에서 Motivation의 통합 hub**. ARC AgRP의 need 신호 + 외부 cue + 호르몬을 받아 VTA/NAc 보상 회로로 전달. Cell type (GABAergic, glutamatergic, Lepr, Orx, Mch, Nts, Penk, Gal 등) × 4 anatomical subdivision (am·al·pm·plLH) × 시간 phase (appetitive vs consummatory)의 3차원 복잡성. Homeostatic·pleasure·[[concept-emotional-eating|stress eating]] 모두 매개. 사용자 lab의 EMM 2025 review가 정립.
 >
 > ★ **2026 framework 확장** ([[korotkova-2026-balancing-acts-lateral-hypothalamic|Korotkova 2026]]): LH가 **hunger × anxiety × loneliness 3 motivational drive의 arbitration node**. LepR LH 뉴런이 moderate hunger에서 식이 억제 + anxiety 감소 + social 촉진 + **anorexia nervosa 회로 매개**. Tac1·Galanin·Opcml·Ebf1 공발현 subset이 ED·anxiety 분자 substrate.
 

@@ -23,7 +23,7 @@ year: 2014
 - **Insulin**: VTA 도파민 뉴런 수용체; intra-VTA insulin→reward threshold↑·DAT↑·μ-opioid 억제→섭식 억제.
 - **Palatable food·D2**: 비만/고지방고당/binge에서 striatum·NAc **D2 다운레귤레이션**→보상 둔감화→보상 회복 위한 과식(악순환). DRD2 A1 allele 연관(불일치 존재). Sugar bingeing이 약물중독 유사 도파민·금단·갈망·재발.
 - **Opioid**: μ-opioid가 palatable 선호·binge 매개; NAc/mPFC μ-agonist→섭취↑. naltrexone이 달고 기름진 음식 pleasantness·섭취↓(liking).
-- **Food addiction**: YFAS(DSM 기반), BED 동반 시 유병 40–57%; craving·emotional eating 연관. 개념은 논쟁적이나 치료표적 함의.
+- **Food addiction**: YFAS(DSM 기반), BED 동반 시 유병 40–57%; craving·[[concept-emotional-eating|emotional eating]] 연관. 개념은 논쟁적이나 치료표적 함의.
 
 ## 관련 페이지
 - [[concept-dopamine-reward-system]] — mesolimbic VTA→NAc 보상 회로 허브.

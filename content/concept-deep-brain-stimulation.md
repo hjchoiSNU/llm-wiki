@@ -55,7 +55,7 @@ hypothalamus는 섭식 핵이자 limbic system hub여서 자극이 강한 정동
 - [[person-halpern-casey]] — NAc 폐루프 DBS 개척.
 - [[dupre-2015-deep-brain-stimulation-for]] · [[formolo-2019-deep-brain-stimulation-for]] · [[roh-2021-deep-brain-stimulation-for]] — 표적별 종합 리뷰.
 - [[contreras-lopez-2022-effectiveness-of-deep-brain]] · [[hsu-2022-effectiveness-of-deep-brain]] · [[dassen-2023-could-deep-brain-stimulation]] — 체계적 고찰(효능 정량).
-- [[yuen-2022-deep-brain-stimulation-for]] — 중독 DBS(food addiction 인접).
+- [[yuen-2022-deep-brain-stimulation-for]] — 중독 DBS([[concept-food-addiction|food addiction]] 인접).
 - [[overview-appetite-energy-homeostasis]] — 큰 그림(임상 축).
 - [[luscher-2021-consolidating-the-circuit-model-for]] · [[concept-drug-evoked-synaptic-plasticity]] — **"광유전학에서 착안한 DBS" 3원칙**: ① 고주파 연속이 아닌 **간헐·저주파**, ② **D1R 길항제 병용**(전기자극은 도파민도 함께 방출시키므로), ③ 자극 중에만이 아니라 **지속되는 효과**. 저주파 DBS+SCH 23390이 광유전 depotentiation과 동등하게 locomotor sensitization을 역전(Creed 2015); 쥐 OFC >100 Hz DBS가 morphine CPP 소거 촉진·재발 차단(Fakhrieh-Asl 2020) (Annu Rev Neurosci 2021).
 - [[shivacharan-2022-pilot-study-of-responsive-nucleus]] — 인간 NAc 폐루프 DBS first-in-human pilot(n=2, 6개월).
@@ -63,5 +63,5 @@ hypothalamus는 섭식 핵이자 limbic system hub여서 자극이 강한 정동
 - [[wu-2018-closing-the-loop-on]] — 마우스 NAc delta-triggered RNS 원전(폐루프 개념의 전임상 근거).
 - [[parker-2022-appetitive-mapping-of-the-human]] — 수술 중(급성·open-loop) NAc 자극이 용량의존적 기분 상승을 유발한 매핑.
 - [[choi-2025-brain-activity-associated-with-breakthrough]] — 이식 전극으로 약물(tirzepatide) 반응을 읽은 n=1 biomarker 사례.
-- [[de-vrind-2019-effects-of-gaba-and]] — LHA DBS 에너지 소비 축의 세포 후보. 마우스 LH GABA(Vgat)·LepR 활성 → 체온↑·체중↓, Vgat는 운동↓에도 체온↑ (Obesity 2019, Adan lab).
+- [[de-vrind-2019-effects-of-gaba-and]] — LHA DBS 에너지 소비 축의 세포 후보. 마우스 [[concept-lh-gabaergic-neurons|LH GABA]](Vgat)·LepR 활성 → 체온↑·체중↓, Vgat는 운동↓에도 체온↑ (Obesity 2019, Adan lab).
 - [[jo-2026-non-invasive-high-precision-and]] — omTIS가 정밀도 벤치마크로 삼는 침습 DBS의 비침습 대안 시도.

@@ -30,7 +30,7 @@ affiliation: MRC Metabolic Disease Unit, University of Cambridge
 
 ## 사용자 lab 관련성
 - **HypoMap·인간 atlas**가 사용자 lab의 LH·DMH·ARC 회로의 cell type-level 정의 ground truth.
-- **인간 POMC = LepR+GLP1R co-express** 발견이 사용자 lab GLP-1 임상 분자 정당성.
+- **인간 POMC = LepR+GLP1R co-express** 발견이 사용자 lab [[concept-glp-1|GLP-1]] 임상 분자 정당성.
 - 사용자 lab이 인간 sample (서울대 hospital cohort) 분석 시 reference.
 
 ## 관련 페이지

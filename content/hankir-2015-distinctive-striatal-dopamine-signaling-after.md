@@ -9,7 +9,7 @@ year: 2015
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
-> 체중감량 방식(다이어트 vs 위우회술)이 **striatum 도파민 재설정 방향을 정반대로** 몬다는 회로 가설 — 다이어트는 ghrelin·corticosterone↑로 **중limbic system(ventral) tone 우세→헤도닉 과식·요요**, RYGB는 GLP-1·PYY·amylin↑·ghrelin↓·장 지질(OEA/BHB)↑로 **substantia nigrastriatum(dorsal) tone 우세→지방 보상 재설정·유지**. 최형진 랩이 "왜 바리아트릭만 도파민 보상을 지속 리셋하는가"를 gut factor→striatum 도파민 축으로 설계할 프레임. dorsal striatum 도파민을 **섭취 지방의 negative-feedback 'counter'**로 보는 관점이 유용.
+> 체중감량 방식(다이어트 vs 위우회술)이 **striatum 도파민 재설정 방향을 정반대로** 몬다는 회로 가설 — 다이어트는 ghrelin·corticosterone↑로 **중limbic system(ventral) tone 우세→헤도닉 과식·요요**, RYGB는 [[concept-glp-1|GLP-1]]·PYY·amylin↑·ghrelin↓·장 지질(OEA/BHB)↑로 **substantia nigrastriatum(dorsal) tone 우세→지방 보상 재설정·유지**. 최형진 랩이 "왜 바리아트릭만 도파민 보상을 지속 리셋하는가"를 gut factor→striatum 도파민 축으로 설계할 프레임. dorsal striatum 도파민을 **섭취 지방의 negative-feedback 'counter'**로 보는 관점이 유용.
 
 # Distinctive striatal dopamine signaling after dieting and gastric bypass
 

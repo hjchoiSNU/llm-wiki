@@ -167,7 +167,7 @@ fNIRS 연구가 늘고 방법이 다양해지면서 보고 방식이 제각각�
 - [[cooper-2012-a-systematic-comparison-of]] — 움직임 아티팩트 사후 보정법 비교(합성 HRF): spline이 MSE, wavelet이 CNR 최고, 시행 배제는 이득 없음.
 - [[gerloff-2024-nireject-toward-automated-bad]] — bad channel 자동 탐지(NiReject)와 보고 카드. 최다 인용 100편 중 68%가 채널 배제를 보고하지 않음.
 - [[gemignani-2023-reproducibility-of-infant-fnirs]] — 영아 fNIRS 23개 연구 메타분석: 전처리를 통일하면 lab 간 효과가 재현.
-- [[collins-jones-2024-whole-head-high-density-diffuse-optical]] — 영아 머리 전체 wearable HD-DOT. SS 회귀·GLM 없이 분석한 사례.
+- [[collins-jones-2024-whole-head-high-density-diffuse-optical]] — 영아 머리 전체 wearable [[concept-diffuse-optical-tomography|HD-DOT]]. SS 회귀·GLM 없이 분석한 사례.
 - [[stute-2025-the-fnirs-glossary-project-a]] — fNIRS 용어 322개 합의 정의(glossary).
 - [[luke-2025-nirs-bids-brain-imaging-data]] — NIRS-BIDS 데이터 저장·공유 표준(BIDS v1.8.0, SNIRF). 채널 = 파장 하나 정의는 다른 문헌과 다름.
 - [[kawaguchi-2025-phantom-for-standardization-in-functional]] — IEC 80601-2-71 표준 phantom 구현. 장비 간 HbO/HbR 절대값은 직접 비교 불가.

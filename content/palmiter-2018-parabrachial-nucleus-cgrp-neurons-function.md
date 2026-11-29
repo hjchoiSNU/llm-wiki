@@ -19,7 +19,7 @@ Palmiter의 Trends Neurosci 2018 리뷰. parabrachial nucleus lateral part(exter
 ## 핵심 내용
 
 ### 배경·해부
-- lateral PBN lateral part에 국재. 주 입력 = **NTS**·spinal cord 후각; 주 출력 = **CeA lateral capsular part(CeAlc)·BNST 난형핵**(소량 미각thalamus·insular cortex·lateral hypothalamus). 글루탐산성 + PACAP·tachykinin1·neurotensin·CRH 공발현.
+- lateral PBN lateral part에 국재. 주 입력 = **NTS**·spinal cord 후각; 주 출력 = **CeA lateral capsular part(CeAlc)·BNST 난형핵**(소량 미각thalamus·insular cortex·[[concept-lateral-hypothalamus|lateral hypothalamus]]). 글루탐산성 + PACAP·tachykinin1·neurotensin·CRH 공발현.
 
 ### 포만·식욕억제
 - AgRP(GABA) 탈억제로 CGRP^PBN 과활성 → 심한 anorexia/기아. **식사 종료(meal termination)** 신호(큰 식사 후 활성↑, 섭취 직전엔 활성↓). 상류 = NTS **CCK·DBH(노르아드레날린) 뉴런**(미주 위장 포만신호로 구동). CCK·GLP1·leptin 식이억제가 CGRP^PBN 불활성화 시 감쇠. 위우회술이 CGRP^PBN 활성화.

@@ -68,7 +68,7 @@ updated: 2026-11-22
 - **Appetitive vs consummatory** ([[concept-appetitive-consummatory-phases]]) — 별도 ensemble.
 - LH GABAergic → VTA disinhibition → NAc DA → **pleasure-induced eating**.
 - LH-VTA glutamatergic 강화 → **stress-induced eating**.
-- **섭취 밖의 출력**: LH^Vgat·LH^LepR 화학유전 활성은 체온↑·체중↓를 내고(LH^Vgat는 수평 운동이 **줄어도** 체온↑), LH^Vgat의 "chow 섭취↑"는 상당 부분 갉기 spillage다 — [[de-vrind-2019-effects-of-gaba-and]] (Obesity 2019). LH는 섭식 driver이자 **에너지 소비 축**이기도 하다.
+- **섭취 밖의 출력**: [[concept-lh-gabaergic-neurons|LH^Vgat]]·LH^LepR 화학유전 활성은 체온↑·체중↓를 내고(LH^Vgat는 수평 운동이 **줄어도** 체온↑), LH^Vgat의 "chow 섭취↑"는 상당 부분 갉기 spillage다 — [[de-vrind-2019-effects-of-gaba-and]] (Obesity 2019). LH는 섭식 driver이자 **에너지 소비 축**이기도 하다.
 
 ### 인간 입증 현황 (Steinert 2017 Table 5)
 
@@ -130,9 +130,9 @@ updated: 2026-11-22
 - 본 lab Kim 2020 RCT (multidimensional CBT-DTx).
 
 ### Electroceuticals
-- tDCS·rTMS (dlPFC) → cue·habit 억제.
+- tDCS·rTMS ([[concept-prefrontal-cortex-feeding|dlPFC]]) → cue·habit 억제.
 - TIS·tFUS → 심부 회로 (NAc·LH).
-- taVNS → vagal interoception 회복.
+- [[concept-vagus-nerve-stimulation|taVNS]] → vagal interoception 회복.
 
 ### 3-stage diet-induced obesity
 [[de-lartigue-2026-critical-role-gut-brain-signalling|NRGH 2026]]:
@@ -157,11 +157,11 @@ updated: 2026-11-22
 ## 정리된 페이지
 
 ### 논문 (26)
-- [[gao-2026-semaglutide-drives-weight-loss-through]] — Nat Metab 2026 (Krashes lab); 세마글루타이드 1차 표적=area postrema·Gs–cAMP 필수·Gq permissive·PDE4·downstream elPBN.
+- [[gao-2026-semaglutide-drives-weight-loss-through]] — Nat Metab 2026 (Krashes lab); 세마글루타이드 1차 표적=[[concept-area-postrema|area postrema]]·Gs–cAMP 필수·Gq permissive·PDE4·downstream elPBN.
 - [[liskiewicz-2026-glp-1r-gipr-ppar]] — Nature 2026 (Müller lab); GLP-1R–GIPR 이중 펩타이드(MAR709)+PPARα/γ/δ(lanifibranor) 공유결합 5중작용제; 두 incretin 수용체+PPAR 모두 체중·당대사 기여, ARC POMC 활성 강화·BBB 미투과 (hindbrain AP/NTS 작용).
 - [[duran-2026-the-central-amygdala-integrates]] — bioRxiv 2026 (Hardaway lab); CeA가 말초 GLP-1RA(Ex-4) 통합 노드; Prkcd^CeA=hypophagia, Glp1r^CeA=hedonic feeding 전담 (사용자 Kim 2024 Science 인용).
 - [[johansen-2025-brain-control-of-energy]] — Cell 2025 field-spanning 종합 리뷰 (비만 원인론→회로→neuroplasticity→약물); 사용자 lab 3편 인용.
-- [[stuber-2025-the-neurobiology-of-overeating]] — Neuron 2025 (Lüscher·Stuber); 과식의 addiction-circuit·시냅스 가소성 모델; food addiction 신중론; 사용자 Kim 2024 인용.
+- [[stuber-2025-the-neurobiology-of-overeating]] — Neuron 2025 (Lüscher·Stuber); 과식의 addiction-circuit·시냅스 가소성 모델; [[concept-food-addiction|food addiction]] 신중론; 사용자 Kim 2024 인용.
 - [[liu-2026-granular-motivational-interaction-and]] — Neuron 2026 (Liu·Wang); 섭식을 granular motivational states로 분해, 5 phase별 회로 지도 + BBQSM/AI 자연주의 패러다임; NMPU의 자매 framework; 사용자 Lee 2023 인용.
 - [[godschall-2026-a-brain-reward-circuit-inhibited]] — Nature 2026; small-molecule GLP1RA가 NTS→CeA→VTA→NAc DA↓로 hedonic feeding 억제; 사용자 Kim 2024 Science 인용.
 - [[seiler-2026-dual-activation-of-mc3r-and]] — Nat Commun 2026 (Endevica Bio); 경구 MC3R/MC4R dual agonist 710GO가 비만 macaque에서 지방 선택적·제지방 보존 감량·semaglutide 시너지; MC3R=rheostat/MC4R=driver division of labor.

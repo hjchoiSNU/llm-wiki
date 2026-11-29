@@ -30,4 +30,4 @@ year: 2022
 - [[elyamany-2021-transcranial-alternating-current-stimulation]] · [[kang-2024-effects-and-safety-of]] — tACS·tDCS 증거.
 - [[kurtin-2021-investigating-the-interaction-between]] — brain-state·백질 의존성 실증.
 - [[concept-digital-therapeutics]] — 가정형 비침습 치료의 안전·근거 기준.
-- [[li-2026-fnirs-guided-neuronavigated-rtms-augments]] — 개인 fNIRS 활성 정점 채널을 rTMS 표적으로 쓴 실어증 이중맹검 RCT.
+- [[li-2026-fnirs-guided-neuronavigated-rtms-augments]] — 개인 [[concept-fnirs|fNIRS]] 활성 정점 채널을 rTMS 표적으로 쓴 실어증 이중맹검 RCT.

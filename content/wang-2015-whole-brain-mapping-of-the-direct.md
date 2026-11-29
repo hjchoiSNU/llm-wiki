@@ -73,7 +73,7 @@ journal: Frontiers in Neuroanatomy
 - PSTh를 제외하면, NTS POMC로 투사하는 hypothalamus 영역은 **모두 ARC POMC로도 투사**한다.
 
 ### 4. 축삭 투사 (순행)
-- **ARC POMC**: hypothalamus에 최다(AH · MPA/MPO · LH · DM · VMH · PVN · PSTh · PH). forebrain 조밀 영역 **BST · [[concept-lateral-septum|LS]] · DB · Acb(nucleus accumbens)**. midbrain **PAG · DpG · DpMe**. 종말에 분지·varicosity가 많아 fiber-of-passage가 아닌 **진짜 종말**임을 시사.
+- **ARC POMC**: hypothalamus에 최다(AH · MPA/MPO · LH · DM · VMH · PVN · PSTh · PH). forebrain 조밀 영역 **BST · [[concept-lateral-septum|LS]] · DB · Acb([[concept-nucleus-accumbens|nucleus accumbens]])**. midbrain **PAG · DpG · DpMe**. 종말에 분지·varicosity가 많아 fiber-of-passage가 아닌 **진짜 종말**임을 시사.
 - **NTS POMC**: rostral로 **Acb까지** 도달. PVN·PSTh에 중등도. 최다 섬유는 brainstem의 **PCRt · MdD · MdV · SubC · Gi · PnO · IRt · Su5 · LPB**.
 - **ARC AgRP**: ARC POMC와 대체로 유사하나 **POMC 쪽이 더 넓은 영역에 분포**.
 

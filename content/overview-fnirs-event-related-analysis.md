@@ -226,7 +226,7 @@ ingested_by: claude-opus5.5
 ### 14. 자연주의·연속 자극의 event-level GLM
 - **Yu 2025의 틀**: 아동 51명이 *이상한 나라의 앨리스* 1장(12.4분)을 듣는 동안, **단어마다 붙인 속성**을 canonical HRF와 합성곱해 GLM regressor로 썼다. 속성은 정신상태 단어 여부와 GPT-2 surprisal이다. 통제 regressor로 word rate(모든 단어 = 1)와 word frequency를 함께 넣었고, 초점 대비는 정신상태 단어 − 지각 단어였다. 개인 GLM은 AR 사전백색화 + 가중 최소제곱이었고, 집단은 LMEM, FWE 보정이었다. 세션 중단 0명, 움직임 배제 0건이었다([[yu-2025-neural-processing-of-childrens-theory]]).
 - **한계**(같은 페이지): short-separation·전신 생리 회귀가 없고 HbO 중심이다. 단어 사건이 초 단위로 촘촘해 합성곱 regressor 간 공선성이 클 수 있는데 상관이 보고되지 않았다. 사건 수도 본문에 없다. power 분석은 같은 자료로 한 사후 분석이다.
-- **비슷한 접근**: HD-DOT 영화 시청에서 평가자 3명이 1 s 단위로 이진 코딩한 feature(말소리·얼굴·손)를 canonical HRF와 합성곱해 voxel별로 상관을 냈다([[fogarty-2025-functional-brain-mapping-using]]).
+- **비슷한 접근**: [[concept-diffuse-optical-tomography|HD-DOT]] 영화 시청에서 평가자 3명이 1 s 단위로 이진 코딩한 feature(말소리·얼굴·손)를 canonical HRF와 합성곱해 voxel별로 상관을 냈다([[fogarty-2025-functional-brain-mapping-using]]).
 - **사건 시점을 모를 때**: 자연 상황에서는 비디오 코딩이 느리고 부정확하다. AIDE는 전처리된 fNIRS 패턴에서 사건 onset·지속시간을 찾는 brain-first 방법이다([[pinti-2020-the-present-and-future-use]]). 성능 검증 자료는 위키 자료 없음.
 - **섭식으로 옮기면(위키 해석)**: 요리 영상·음식 광고·식사 장면 안의 사건(음식 등장, 음식 단어, 한 입 먹는 순간)을 프레임·초 단위로 코딩해 regressor로 쓸 수 있다. 이때 (1) 시각 변화량·소리·말소리 같은 저수준 통제 regressor를 함께 넣고, (2) regressor 간 상관(VIF)을 보고하고([[scholkmann-2022-systemic-physiology-augmented-functional]]의 다중공선성 경고), (3) Yu 2025에 없던 SS·전신 생리 regressor를 추가한다. 반복 시행 과제가 어려운 아동·임상군 음식 cue 연구에 특히 맞는 설계다.
 

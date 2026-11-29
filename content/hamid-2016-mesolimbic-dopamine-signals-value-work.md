@@ -114,7 +114,7 @@ NAc DA는 **temporally discounted future reward (state value V)** 라는 단일 
 ### 식이 행동 ([[lee-2025-hijacked-brain-modern-obesity-cue]])
 - **Cue-evoked eating**: cue → V 점프 → 즉시 instrumental approach.
 - **Habit context**: stable reward rate → 높은 baseline V → 자동화.
-- **Restrained eating**: dlPFC top-down 제어가 V 신호의 즉시 행동 변환을 차단 — V는 정상이지만 hazard rate 차단.
+- **Restrained eating**: [[concept-prefrontal-cortex-feeding|dlPFC]] top-down 제어가 V 신호의 즉시 행동 변환을 차단 — V는 정상이지만 hazard rate 차단.
 - 비만에서 cue 반응 paradox: V 신호 결손이라기보다 V 가 행동으로 변환되는 단계 결손.
 
 ### Cue-induced relapse

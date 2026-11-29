@@ -46,7 +46,7 @@ ARC AgRP 뉴런이 **hormone + sensory + 환경 + circadian** 4개 modality를 �
 ### 4. Afferent (less mapped)
 - PVN·DMH·Arc local.
 - PVH^TRH/PACAP → AgRP excitatory (hunger 신호).
-- DMH GABA (LepR/dynorphin) → AgRP inhibitory (식사 시).
+- DMH GABA (LepR/[[concept-dynorphin-kappa-opioid|dynorphin]]) → AgRP inhibitory (식사 시).
 - LH·PBN·BNST·CeA·MeA → emotional/environmental loop.
 
 ### 5. Nutrient partitioning (★)

@@ -9,7 +9,7 @@ year: 2025
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
-> 만성 스트레스가 **amygdala-striatum 두 경로의 "one-two punch"**로 행동을 goal-directed에서 habit으로 뒤집는다: 보상-행동 학습의 [[concept-basolateral-amygdala|BLA]]→DMS(흥분성·agency)를 끄고, habit의 CeA→DMS(억제성)를 키운다. 사용자 [[concept-need-motivation-pleasure-utility|NMPU]] 관점에서 **스트레스가 outcome-value/Utility 연산을 무력화하고 자극-구동 습관을 고착**시키는 회로 모델 — stress eating·비만의 습관화·통제 상실을 설명하는 직접 기질.
+> 만성 스트레스가 **amygdala-striatum 두 경로의 "one-two punch"**로 행동을 goal-directed에서 habit으로 뒤집는다: 보상-행동 학습의 [[concept-basolateral-amygdala|BLA]]→DMS(흥분성·agency)를 끄고, habit의 CeA→DMS(억제성)를 키운다. 사용자 [[concept-need-motivation-pleasure-utility|NMPU]] 관점에서 **스트레스가 outcome-value/Utility 연산을 무력화하고 자극-구동 습관을 고착**시키는 회로 모델 — [[concept-emotional-eating|stress eating]]·비만의 습관화·통제 상실을 설명하는 직접 기질.
 
 # A dual-pathway architecture for stress to disrupt agency and promote habit (Giovanniello 2025)
 

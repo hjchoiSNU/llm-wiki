@@ -86,7 +86,7 @@ HypoMap (mouse) + 인간 hypothalamus spatio-cellular atlas (Tadross 2025 Nature
 ### 새 cell types
 - **BNC2+/Lepr+ ARC GABA** (Tan HL 2024 Nature, Friedman lab) ★: leptin 활성, 식이 cue 반응, **AgRP보다 빠른 식이 억제** + AgRP/NPY 직접 억제.
 - **Pnoc+** (Solheim 2025 Cell, Brüning): diet-induced hyperphagia 매개.
-- **LH GABA** in macaque (Ha 2024 Neuron) — non-human primate에서 palatable goal-directed eating 증명.
+- **[[concept-lh-gabaergic-neurons|LH GABA]]** in macaque (Ha 2024 Neuron) — non-human primate에서 palatable goal-directed eating 증명.
 
 ### Forward genetic 비만 유전자
 - **Gpr75** (Jiang 2024 JCI): ciliary GPR75 = lean phenotype. 인간 GPR75 PTV 비만 보호 (Akbari 2021).

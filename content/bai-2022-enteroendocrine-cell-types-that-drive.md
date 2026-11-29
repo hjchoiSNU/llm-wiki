@@ -18,7 +18,7 @@ year: 2022
 
 ## 핵심 내용
 
-**Background** — EEC는 장 상피 화학감각세포(~1%)로 CCK·GIP·GLP-1·PYY·5-HT 등 분비. 희소·빠른 회전·marker의 타조직 발현으로 in vivo 선택 조작이 어려웠다.
+**Background** — EEC는 장 상피 화학감각세포(~1%)로 CCK·GIP·[[concept-glp-1|GLP-1]]·PYY·5-HT 등 분비. 희소·빠른 회전·marker의 타조직 발현으로 in vivo 선택 조작이 어려웠다.
 
 **Method** — scRNA-seq로 EEC 8클러스터(I세포[CCK], N/L세포[Cck/Gcg/Pyy], K세포[Gip], X세포[Ghrl], D세포[Sst], EC[5-HT] 등). **교차유전학**: Villin-Flp × marker-Cre로 EEC 아형만 dual-recombinase actuator(hM3Dq) 전달. 행동: 화학유전 활성 + CTA/CFP, 수용체 길항, vagotomy·spinal afferent 제거(RTX).
 

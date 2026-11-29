@@ -83,8 +83,8 @@ aliases: [VTA, NAc, nucleus accumbens, ventral tegmental area, mesolimbic dopami
 - **Cue-evoked**: cue → DA ↑, OFC·ventral striatum hyperactive.
 - **Habit-context**: dorsolateral striatum 우세 (goal → habit 전이).
 - **Food addiction**: VTA → NAc DA, OFC, amygdala. D2R ↓, opioid 변화.
-- **Emotional eating**: 감정 cue → DA·amygdala·insula.
-- **Restrained eating**: NAc·OFC reward 민감 ↑, 동시에 dlPFC 제어 ↑.
+- **[[concept-emotional-eating|Emotional eating]]**: 감정 cue → DA·amygdala·insula.
+- **Restrained eating**: NAc·OFC reward 민감 ↑, 동시에 [[concept-prefrontal-cortex-feeding|dlPFC]] 제어 ↑.
 
 ## DA 자원별 sub-system (Knight 랩, 2022–2025) ★
 
@@ -154,10 +154,10 @@ aliases: [VTA, NAc, nucleus accumbens, ventral tegmental area, mesolimbic dopami
 - [[concept-primary-reward-signals]] — post-oral interoceptive primary.
 - [[concept-basolateral-amygdala]] — flavor-nutrient 학습 hub.
 - [[concept-flavor-nutrient-conditioning]] — primary reward 행동 paradigm.
-- [[jia-2026-novelty-exploration-activated-ensemble-in]] — LH novelty ensemble의 VTA 투사가 CPP/CPA(보상·혐오) 매개; LH^GABA→VTA는 혐오, LH^Glu→VTA는 진통 (Nat Commun 2026).
+- [[jia-2026-novelty-exploration-activated-ensemble-in]] — LH novelty ensemble의 VTA 투사가 CPP/CPA(보상·혐오) 매개; [[concept-lh-gabaergic-neurons|LH^GABA]]→VTA는 혐오, LH^Glu→VTA는 진통 (Nat Commun 2026).
 - [[liu-2026-granular-motivational-interaction-and]] — VTA^DA가 feeding initiation(approach)·hedonic maintenance phase 매개; LH^GABA→VTA 탈억제 (Neuron 2026).
 - [[bae-2019-glucagon-like-peptide-1-receptor]] — 비만 T2DM의 OFC·reward 영역 food cue 과반응을 인체 fMRI로 확인 (DMJ 2019, 본 lab).
-- [[lee-2017-glp-1-based-combination-therapy]] — GLP-1+naltrexone(opioid antagonist)이 reward계 작용으로 식이 시너지↓; 병용요법 editorial (JOMES 2017, 본 lab).
+- [[lee-2017-glp-1-based-combination-therapy]] — [[concept-glp-1|GLP-1]]+naltrexone(opioid antagonist)이 reward계 작용으로 식이 시너지↓; 병용요법 editorial (JOMES 2017, 본 lab).
 - [[kim-2025-mechanisms-of-glucagon-like-peptide]] — 뇌 GLP-1R brain-wide 리뷰; mesolimbic 보상계 GLP-1R 작용을 부위별로 정리 (APEM 2025, 본 lab).
 - [[wilbrecht-2024-experimental-biology-can-inform]] — 발달기 식품 불안정이 VTA→NAc DA(AMPA:NMDA↓·striatum DA 분비↓)를 장기 재프로그램 (J Exp Biol 2024).
 - [[concept-food-insecurity]] — 환경적 먹이 불확실성이 reward 회로를 reshape하는 상류.

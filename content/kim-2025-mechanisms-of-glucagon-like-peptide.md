@@ -39,7 +39,7 @@ journal: "Annals of Pediatric Endocrinology & Metabolism 2025;30:165-174; doi:10
 - **DMH GLP-1R/LepR 공발현(Rupp 2023)**: sensory 정보 반응→AgRP 억제 투사→anticipatory hunger↓. **자기 lab: GLP-1RA가 DMH GLP-1R→AgRP 조절로 preingestive satiation 유도**(Kim KS 2024 Science, ref61).
 - **BBB·침투**: GLP-1RA가 CVO·third ventricle·tanycyte로 hypothalamus 진입(Imbernon 2022). Ex-4(고지질친화, 고용량)는 VTA·NAc까지; **fluorescent liraglutide·semaglutide는 hypothalamus·brainstem까지만, limbic system 못 감**.
 - **brainstem AP vs NTS 해리(★ Huang 2024 Nature, ref74)**: AP GLP-1R=**aversion**(오심), NTS GLP-1R=**satiation**(비-혐오). AP는 food intake 감소에 불필요, NTS는 혐오 없이 satiation 유발 → **비-혐오성 GLP-1R 약물** 방향. AP는 NTS PPG로 투사 안 함; NTS PPG는 GLP-1RA 효과에 불필요 → **GLP-1RA 작용은 endogenous GLP-1(NTS PPG)와 독립**.
-- **기타**: LS GLP-1R 활성→feeding↓(consumption 중 비활성, DMH와 유사). CeA ICV GLP-1→conditioned taste aversion. NAc·VTA Ex-4→cocaine seeking↓. HP GLP-1R→food intake↓(NTS PPG volume transmission).
+- **기타**: LS GLP-1R 활성→feeding↓(consumption 중 비활성, DMH와 유사). CeA ICV GLP-1→[[concept-conditioned-taste-aversion|conditioned taste aversion]]. NAc·VTA Ex-4→cocaine seeking↓. HP GLP-1R→food intake↓(NTS PPG volume transmission).
 - → **단일 부위 환원 불가, brain-wide로 이해해야**. 특정 GLP-1R 뉴런 표적화로 preingestive·비-혐오성 satiation 등 선택적 조절 가능성.
 
 ## 4. 최신 GLP-1RA 발전

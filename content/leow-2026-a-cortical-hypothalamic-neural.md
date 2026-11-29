@@ -25,7 +25,7 @@ rostral zona incerta의 GABA성 뉴런(rZI^GABA)과 이를 구동하는 mPFC→r
 - **zona incerta(ZI)**: orexigenic hypothalamus 영역. 감각·정서·동기 신호를 통합, 결정 지속성·action initiation·positive valence에 관여. ZI GABA 뉴런은 비항상성(non-homeostatic) 섭취를 촉진하고 동기를 높임([[concept-zona-incerta]]).
 
 ### 패러다임 2종
-- **COE (Chemogenetic-induced Over-Eating)**: VGAT-Cre 마우스 rZI에 AAV-DIO-hM3D. 맥락 단서와 rZI^GABA 화학유전 활성을 반복 페어링 → **조건화 섭식**. LH^GABA·TN^SST 뉴런과 유사하게 조건화되나, rZI^GABA 조건화 섭식은 **extinction 후에도 지속**되고 **quinine(쓴맛) 첨가에도 저항** → 강박으로 전환. caudal ZI(cZI) 활성은 무효 → rostral 특이.
+- **COE (Chemogenetic-induced Over-Eating)**: VGAT-Cre 마우스 rZI에 AAV-DIO-hM3D. 맥락 단서와 rZI^GABA 화학유전 활성을 반복 페어링 → **조건화 섭식**. [[concept-lh-gabaergic-neurons|LH^GABA]]·TN^SST 뉴런과 유사하게 조건화되나, rZI^GABA 조건화 섭식은 **extinction 후에도 지속**되고 **quinine(쓴맛) 첨가에도 저항** → 강박으로 전환. caudal ZI(cZI) 활성은 무효 → rostral 특이.
 - **BiCOM (Binge-induced Compulsive eating)**: 2일마다 1시간 HFD 접근 → 야생형에서 견고한 binge 확립. 이후 금속 격자에 foot-shock을 걸어 **HFD 접근의 처벌 장벽**을 만드는 compulsion test. 대조군은 shock↑에 HFD 소비를 줄이나, **rZI^GABA 활성군은 shock 내성이 커져(threshold ~0.1 → 0.25 mA 초과) 처벌에도 HFD를 계속 추구**.
 
 ### rZI^GABA는 강박, TN^SST는 일반 식욕 (해리)
@@ -77,6 +77,6 @@ rostral zona incerta의 GABA성 뉴런(rZI^GABA)과 이를 구동하는 mPFC→r
 - [[concept-computational-ethology]] — 본 논문의 DeepLabCut 종단 행동 추적이 속한 도구 계열 hub; binge 세션의 미세행동 분해에 label-free 대안 여지.
 - [[concept-compulsion]] · [[luscher-2021-consolidating-the-circuit-model-for]] — 본 연구의 **처벌-저항 섭취**가 중독 연구의 compulsion 조작적 정의를 섭식에 이식한 사례. 양봉분포·표본 요건 등 설계 논리는 저쪽 hub 참조.
 - [[holton-2026-the-adaptive-value-of-stubborn]] · [[concept-goal-commitment]] — "기본 보상(배고픔) 목표는 포기가 쉬워야 정상"이라는 예측 → 처벌 저항 HFD 추구가 비정상인 이유의 계산적 근거.
-- [[proposal-habitual-overeating-dls-miniscope]] — 습관적 과식 DLS miniscope 연구 제안. 본 논문의 자유행동 miniscope 세션 간 추적(같은 시야 유지, 모든 세션에 있는 뉴런만 분석)과 음식 접촉 bout 정의를 영상·행동 설계의 선례로 인용.
+- [[proposal-habitual-overeating-dls-miniscope]] — [[concept-habit|습관적 과식]] DLS miniscope 연구 제안. 본 논문의 자유행동 miniscope 세션 간 추적(같은 시야 유지, 모든 세션에 있는 뉴런만 분석)과 음식 접촉 bout 정의를 영상·행동 설계의 선례로 인용.
 - [[overview-habitual-overeating-dls]] — 습관적 과식과 DLS의 원문 대조 분석: 위키 1차 자료가 지지하는 DLS의 역할, bout 구조 가설, miniscope 중심 연구 제안 8개.
 - [[concept-prefrontal-cortex-feeding]] — 본문이 "mPFC — 위키에 전용 hub 없음"이라 적어 둔 그 **hub가 신설**됐다. 본 논문의 mPFC→rZI가 drive 축의 대표 사례로 들어가며, PFC→LH(brake)·mPFC→VTA·vmPFC→NAc shell과 **출력 경로별 부호 표**로 대비된다. 본 논문의 표적이 **cortex 쪽 입구(PL·ORBm·ACAd)** 라 비침습 자극 사정권 안이라는 점도 거기 정리.

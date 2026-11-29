@@ -63,7 +63,7 @@ journal: "Neuron 114, April 1, 2026; doi:10.1016/j.neuron.2025.12.025"
 ## 환경 stressor·내부 상태의 조절
 - Predator: PMd^CCK → ARC^AgRP 억제(섭식↓); 그러나 hunger가 fear를 일시 override.
 - PBN = general alarm(visceral malaise·taste·temp·pain·itch); BNST·LC 경유.
-- Temperature: 고온 PBN→ARC(tanycyte)·LPBd→pMPOA→PVH 억제; 저온 LPBe 촉진.
+- Temperature: 고온 PBN→ARC([[concept-tanycytes|tanycyte]])·LPBd→pMPOA→PVH 억제; 저온 LPBe 촉진.
 - Stress 중 anorexia: BF^VGLUT2→VTA^VGLUT2 → NAc DA↓. **Post-stress hedonic feeding↑**: LH^Penk(predator stress 24h 후 HFD 반응↑), LH^VGLUT2→VTA^DA 시냅스 강화(social stress), CeA NPY→LH·LHb 억제.
 - Early-life trauma: LH^Lepr → vlPAG 경로 remodel → palatable food 선호·binge.
 

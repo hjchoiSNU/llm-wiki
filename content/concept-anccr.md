@@ -94,7 +94,7 @@ aliases: [ANCCR, anchor, retrospective causal learning, 회고적 인과 학습,
 ## 사용자 연구 연결 (연결 가설 — 원전 주장 아님)
 - **판별 지표 체크리스트** (음식 보상 photometry): ① 무경험 맥락에서 반복 무예측 보상의 도파민 추세(↑ = ANCCR, ↓ = RPE), ② 직전 보상 간격과의 상관 부호(양 = ANCCR, 음 = RPE), ③ 소거 후 cue 반응 잔존, ④ 지연 변경 시 cue 반응 불변 여부. 섭취 중 lick 성분은 [[gordon-2026-lateral-hypothalamic-control-of-the|LH 제어 striatum 도파민]]과 분리 필요.
 - **NMPU**: Pleasure의 "forward RPE" 서술 옆에 **회고적 credit assignment**를 병기할 근거. Utility(지연 결과)의 [[concept-flavor-nutrient-conditioning]]·[[concept-conditioned-taste-aversion]]·[[yang-2026-a-sync-state-in-the|sync state]] 학습에 eligibility-trace형 회고 추론이 후보가 될 수 있으나, 원전 실험 검증은 수 초–~100 s 범위. 원전 suppl. Note 7은 **24 h 지연 CTA**를 직접 예로 들어 "질병 시점에서 최근 자극을 salience 순으로 정렬해 credit 부여"를 회고 학습의 장점으로 논증(시뮬레이션·실험 없음).
-- **재발·DTx**: 소거 후에도 남는 cue 도파민([[concept-cue-reactivity]]·[[concept-food-addiction]]) vs 회고적 연합을 희석하는 contingency degradation — [[concept-digital-therapeutics|DTx]] cue 모듈의 대안 축.
+- **재발·DTx**: 소거 후에도 남는 cue 도파민([[concept-cue-reactivity]]·[[concept-food-addiction]]) vs 회고적 연합을 희석하는 [[concept-habit|contingency degradation]] — [[concept-digital-therapeutics|DTx]] cue 모듈의 대안 축.
 - **가치 × 인과성**: ANCCR는 incentive value로 스케일 → [[pascoli-2026-conditioned-accumbal-dopamine-transients|cue 도파민=주관적 가치]]·[[berridge-2023-separating-desire-from-prediction-of|갈망≠예측]]과의 분리 검정이 필요.
 
 ## 관련 페이지

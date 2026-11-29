@@ -38,7 +38,7 @@ LCFA → CD36/GPR120 → taste bud 세포내 Ca²⁺↑(CD36는 Src-PTK 경유) 
 | **장 지방(post-oral)** | 장 EEC/미주 | **GPR40/GPR120 필수, CD36 불요** | 선호 학습(지속) | Utility |
 
 - 구강과 장은 **같은 지방이라도 다른 수용체 조합** 사용([[li-2022-gut-brain-circuits-for-fat-preference|Li 2022]] CRISPR로 장 CD36 불요 명시 vs 구강 CD36 필수 [[laugerette-2005-cd36-involvement-in-orosensory-detection|Laugerette 2005]]).
-- 인체: 구강 지방 민감도↑ ↔ 에너지·지방 섭취·BMI↓라는 **횡단 상관** 보고(Stewart 2010, *Br J Nutr* 104:145–152). ⚠️ 위키는 이 논문의 원전을 보유하지 않으며, [[martin-2011-the-lipid-sensor-candidates-cd36|Martin 2011]] 고찰이 인용한 것을 옮긴 **2차 인용**이다(원문도 "inverse correlation"·association으로 서술). 상관 방향(둔감이 비만을 부르는지, 비만이 둔감을 만드는지)은 이 근거로 결정되지 않는다. 위키가 원전을 보유한 인체 근거는 [[ge-2026-identification-of-or5v1-olfr110|Ge 2026]](혈중 12(S)-HEPE ↔ BMI 역상관)와 [[garrido-2026-lipid-sensing-and-brain-hormone|Garrido 2026]](*CD36* rs3211938 → 식후 CCK·GIP·GLP-1 둔화)다.
+- 인체: 구강 지방 민감도↑ ↔ 에너지·지방 섭취·BMI↓라는 **횡단 상관** 보고(Stewart 2010, *Br J Nutr* 104:145–152). ⚠️ 위키는 이 논문의 원전을 보유하지 않으며, [[martin-2011-the-lipid-sensor-candidates-cd36|Martin 2011]] 고찰이 인용한 것을 옮긴 **2차 인용**이다(원문도 "inverse correlation"·association으로 서술). 상관 방향(둔감이 비만을 부르는지, 비만이 둔감을 만드는지)은 이 근거로 결정되지 않는다. 위키가 원전을 보유한 인체 근거는 [[ge-2026-identification-of-or5v1-olfr110|Ge 2026]](혈중 12(S)-HEPE ↔ BMI 역상관)와 [[garrido-2026-lipid-sensing-and-brain-hormone|Garrido 2026]](*CD36* rs3211938 → 식후 CCK·GIP·[[concept-glp-1|GLP-1]] 둔화)다.
 
 ## 근거 등급표 — 어느 층이 어디까지 검증됐나
 

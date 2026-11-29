@@ -10,7 +10,7 @@ journal: "bioRxiv 2026.11.04.764326 (posted 2026-11-06), doi:10.64898/2026.11.04
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
-> "하나의 호르몬(leptin)이 같은 수용체·같은 STAT3를 쓰면서 어떻게 AgRP는 끄고 POMC는 켜는가"라는 오래된 역설에, **STAT3가 세포유형마다 다른 표적 유전자를 쓴다**는 multi-omic 답을 준다. 사용자 lab에 주는 것: ① ARC→PVH **위계적 상태 전파**라는 회로 수준 틀(PVH 변화가 ARC보다 더 큼), ② 성인 AgRP 뉴런에서 leptin 반응을 가능케 하는 전사인자 **OTP**, ③ PVH SIM1 뉴런에서 섭식·체중을 **양방향으로** 조절하는 RNA 결합 단백질 **NOVA1** — 모두 GLP-1 비반응·leptin 저항 연구의 분자 표적 후보. GLP-1RA가 leptin 신호 없이는 듣지 않는다는 선행 사실과 직접 연결된다.
+> "하나의 호르몬(leptin)이 같은 수용체·같은 STAT3를 쓰면서 어떻게 AgRP는 끄고 POMC는 켜는가"라는 오래된 역설에, **STAT3가 세포유형마다 다른 표적 유전자를 쓴다**는 multi-omic 답을 준다. 사용자 lab에 주는 것: ① ARC→PVH **위계적 상태 전파**라는 회로 수준 틀(PVH 변화가 ARC보다 더 큼), ② 성인 AgRP 뉴런에서 leptin 반응을 가능케 하는 전사인자 **OTP**, ③ PVH SIM1 뉴런에서 섭식·체중을 **양방향으로** 조절하는 RNA 결합 단백질 **NOVA1** — 모두 [[concept-glp-1|GLP-1]] 비반응·leptin 저항 연구의 분자 표적 후보. GLP-1RA가 leptin 신호 없이는 듣지 않는다는 선행 사실과 직접 연결된다.
 
 # 단일세포 multi-omics로 찾은 leptin 작용 조절자 OTP와 NOVA1 (Tan & Tan 2026, Friedman lab)
 

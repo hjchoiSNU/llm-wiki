@@ -26,7 +26,7 @@ aliases: [CCK, cholecystokinin]
 - 간접 자극: pancreatic monitor peptide / intestinal CCK-releasing factor (단백분해 효소가 단백질·지방에 결합되어 CCK-RF 분해가 줄면 CCK 분비 ↑).
 
 ## 수용체
-- **CCK1R** (=CCKAR): 말초 우세 + brainstem(NTS, area postrema). 7-aa C-말단 + tyrosine sulfation 필요. **식욕 억제와 위 배출 지연의 주 매개**.
+- **CCK1R** (=CCKAR): 말초 우세 + brainstem(NTS, [[concept-area-postrema|area postrema]]). 7-aa C-말단 + tyrosine sulfation 필요. **식욕 억제와 위 배출 지연의 주 매개**.
 - **CCK2R** (=gastrin receptor): 말초 + 중추 광범위. 미술포화 헥사펩타이드 인식. CCK-8이 신경전달물질.
 
 ## 작용

@@ -6,7 +6,7 @@ updated: 2026-10-03
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
-> 사용자 lab 이론 [[concept-need-motivation-pleasure-utility|NMPU]](Need·Motivation·Pleasure·Utility)의 두 핵심 노드 **lateral hypothalamus(LH, Motivation)** 와 **nucleus accumbens(NAc, Pleasure/state-value)** 에서, **활성↔분자정체↔투사↔인과**를 한 파이프라인으로 잇는다. 도구 3종을 역할 분담: **[[xu-2020-behavioral-state-coding-by|CaRMA]]**(활성 뉴런에 분자정체 부여)·**[[wang-2026-multimodal-alignments-of-in|TRU-FACT]]**(+MERFISH·projection·통계·freely-behaving)로 **발굴** → **[[hyun-2022-tagging-active-neurons-by|Cal-Light]]**(NMPU epoch 활성 태깅)로 **인과 검증**. 목표: LH·NAc의 어떤 **분자 세포타입이 어떤 NMPU 성분을 담당**하는지 cell-type·projection 해상도로 발굴. [[kim-2024-normative-framework-dissociates-need|LH LepR=Motivation]]·[[jung-2024-dopamine-mediated-formation-of-a|NAc state-value]]를 cell-type 지도로 확장.
+> 사용자 lab 이론 [[concept-need-motivation-pleasure-utility|NMPU]](Need·Motivation·Pleasure·Utility)의 두 핵심 노드 **lateral hypothalamus(LH, Motivation)** 와 **nucleus accumbens(NAc, Pleasure/state-value)** 에서, **활성↔분자정체↔투사↔인과**를 한 파이프라인으로 잇는다. 도구 3종을 역할 분담: **[[xu-2020-behavioral-state-coding-by|CaRMA]]**(활성 뉴런에 분자정체 부여)·**[[wang-2026-multimodal-alignments-of-in|TRU-FACT]]**(+[[concept-spatial-transcriptomics|MERFISH]]·projection·통계·freely-behaving)로 **발굴** → **[[hyun-2022-tagging-active-neurons-by|Cal-Light]]**(NMPU epoch 활성 태깅)로 **인과 검증**. 목표: LH·NAc의 어떤 **분자 세포타입이 어떤 NMPU 성분을 담당**하는지 cell-type·projection 해상도로 발굴. [[kim-2024-normative-framework-dissociates-need|LH LepR=Motivation]]·[[jung-2024-dopamine-mediated-formation-of-a|NAc state-value]]를 cell-type 지도로 확장.
 
 # [연구계획서] LH·NAc의 NMPU 식욕 담당 신경 발굴
 

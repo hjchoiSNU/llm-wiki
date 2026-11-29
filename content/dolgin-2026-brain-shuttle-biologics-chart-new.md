@@ -10,7 +10,7 @@ year: 2026
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
-> 항체·펩타이드·효소 cargo를 뇌로 실어 나르는 **brain-shuttle 포맷 3종**이 임상·승인 단계로 진입 — 사용자의 GLP-1/항체 CNS 침투, 항비만·신경보호 biologic 설계에 직결된다. **TfR affinity를 낮춰 transient engagement로 튜닝**하는 원칙, monovalent shuttle arm, 말초 reticulocyte 독성(빈혈)·Fc effector 차폐 문제는 CNS-침투 항비만/신경보호 biologic을 설계할 때 그대로 적용되는 트레이드오프.
+> 항체·펩타이드·효소 cargo를 뇌로 실어 나르는 **brain-shuttle 포맷 3종**이 임상·승인 단계로 진입 — 사용자의 [[concept-glp-1|GLP-1]]/항체 CNS 침투, 항비만·신경보호 biologic 설계에 직결된다. **TfR affinity를 낮춰 transient engagement로 튜닝**하는 원칙, monovalent shuttle arm, 말초 reticulocyte 독성(빈혈)·Fc effector 차폐 문제는 CNS-침투 항비만/신경보호 biologic을 설계할 때 그대로 적용되는 트레이드오프.
 
 # 혈액뇌장벽을 넘는 brain-shuttle 바이오로직 (Dolgin 2026)
 

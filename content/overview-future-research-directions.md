@@ -26,11 +26,11 @@ updated: 2026-11-22
 > 📋 구체화된 연구계획서: [[proposal-dmh-glp1r-human-imaging]] (7T 음식 cue fMRI × GLP-1RA RCT, 3–5년).
 - **근거**: [[kim-2024-glp-1-increases-preingestive-satiation|Kim 2024 Science]] — 마우스 DMH GLP-1R→ARC AgRP 회로가 GLP-1RA preingestive satiation 매개 + 인간 RCT satiation index↑. 회로의 **인간 직접 영상 증거는 아직 간접**.
 - **제언**: GLP-1RA 투여 전후 **음식 cue fMRI**([[bae-2019-glucagon-like-peptide-1-receptor]] 패러다임 확장)로 hypothalamus(DMH/ARC) 반응·cognitive satiation 상관을 인간에서 매핑.
-- **lab 적합성**: 인간 fMRI + GLP-1 약물 라인 보유.
+- **lab 적합성**: 인간 fMRI + [[concept-glp-1|GLP-1]] 약물 라인 보유.
 
 ### 3. GLP-1RA rebound을 막는 microbiota 공동중재
 > 📋 구체화된 연구계획서: [[proposal-glp1ra-rebound-microbiota]] (Aim 1 기전분해→Aim 2 공동중재→Aim 3 NHP/인간, 5년).
-- **근거**: [[barros-2026-from-diet-to-hypothalamic-dysfunction]] — semaglutide·tirzepatide 효과가 **microbiota 의존**, 중단 시 12주 71% rebound; [[gao-2026-semaglutide-drives-weight-loss-through]]는 1차 표적=area postrema·cAMP. [[concept-microbiota-gut-brain-axis]] 허브.
+- **근거**: [[barros-2026-from-diet-to-hypothalamic-dysfunction]] — semaglutide·tirzepatide 효과가 **microbiota 의존**, 중단 시 12주 71% rebound; [[gao-2026-semaglutide-drives-weight-loss-through]]는 1차 표적=[[concept-area-postrema|area postrema]]·cAMP. [[concept-microbiota-gut-brain-axis]] 허브.
 - **제언**: GLP-1RA + **microbiome 공동중재**(Akkermansia·SCFA) 병용이 중단 후 rebound을 줄이는지 전임상→인간 pilot.
 - **한계**: 인과 분리 어려움; 장기 추적 필요.
 

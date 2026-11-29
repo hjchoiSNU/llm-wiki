@@ -20,7 +20,7 @@ updated: 2026-06-02
 ## 1. 연구개발과제의 필요성
 
 ### 1-1. 국내외 연구개발 동향
-- GLP-1RA(semaglutide·tirzepatide)는 비만 1차 약제가 됐으나 **중추 작용 회로**는 분산적이다 — area postrema·NTS·DMH·ARC([[kim-2025-mechanisms-of-glucagon-like-peptide]]·[[gao-2026-semaglutide-drives-weight-loss-through|AP 1차 표적]]).
+- GLP-1RA(semaglutide·tirzepatide)는 비만 1차 약제가 됐으나 **중추 작용 회로**는 분산적이다 — [[concept-area-postrema|area postrema]]·NTS·DMH·ARC([[kim-2025-mechanisms-of-glucagon-like-peptide]]·[[gao-2026-semaglutide-drives-weight-loss-through|AP 1차 표적]]).
 - 연구책임자 lab은 **DMH GLP-1R 뉴런이 음식 cue만으로 활성→ARC AgRP 억제→식사 전 cognitive satiation**을 유발함을 마우스에서 규명하고 인간 RCT에서 satiation index 상승을 보였다([[kim-2024-glp-1-increases-preingestive-satiation|Kim et al. 2024, Science]]·[[park-2025-glucagon-like-peptide-1-and-hypothalamic]]·[[concept-dorsomedial-hypothalamus]]).
 
 ### 1-2. 필요성

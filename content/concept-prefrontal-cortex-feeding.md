@@ -161,7 +161,7 @@ graph LR
 - 가장 오래된 근거는 [[stuber-2016-lateral-hypothalamic-circuits-for]]가 인용한 Kita & Oomura 1981 — "mPFC 전기자극은 LHA 뉴런에 **다양한 단·다시냅스 반응**"으로, 부호가 정해지지 않은 채 남아 있다(1차 원전 없음).
 - ⚠️ **대안 이론**: [[sharpe-2024-the-cognitive-lateral-hypothalamus]]가 정리한 Petrovich & Gallagher 2007 / O'Connor 2015 계열은 "학습은 **prelimbic cortex·NAc 같은 상위 구조**가 하고, 상위 구조가 '언제 먹을지'를 LH에 **지시**한다"고 본다(LH는 선천적 섭식 추동일 뿐). 같은 리뷰의 입력 표에서 PL은 **주의·맥락**을 싣는다. Figge-Schlensok의 "PFC→LH = 억제"와는 부호가 다르므로 병기.
 
-**인접 노드 rZI** — rostral zona incerta는 LH 인접·분자적으로 연속이고([[concept-zona-incerta]]), [[overview-lateral-hypothalamus-synthesis]]의 회로 표가 이를 "LH 경계, LH^GABA→VTA와 병렬"로 둔다. 즉 **PFC→LH 본체는 brake, PFC→rZI는 drive**로 부호가 갈린다.
+**인접 노드 rZI** — rostral zona incerta는 LH 인접·분자적으로 연속이고([[concept-zona-incerta]]), [[overview-lateral-hypothalamus-synthesis]]의 회로 표가 이를 "LH 경계, [[concept-lh-gabaergic-neurons|LH^GABA]]→VTA와 병렬"로 둔다. 즉 **PFC→LH 본체는 brake, PFC→rZI는 drive**로 부호가 갈린다.
 
 **주파수 접점 — 인간 쪽 readout이 이미 있다** ([[talakoub-2017-lateral-hypothalamic-activity-indicates]])
 - 살아있는 인간 LHA LFP에서 **배고픔 = beta/low-gamma, 포만 = alpha**. 선행 NHP와 수렴(배고픈 영장류 LHA ~20 Hz beta, glucose 후 ~5 Hz).
@@ -238,4 +238,4 @@ graph LR
 - [[concept-will-volition-motivation]] — '의지' 둘째 뜻(자기통제)의 회로 자리로 PFC brake 축을 참조하는 개념 hub.
 - [[horvath-2026-hypothalamus-driven-brain-health-through]] — hypothalamus → cortex의 두 경로를 제시한다: 발달기 AgRP 교란이 medial prefrontal cortex의 **뉴런 수·진동 활동·sensorimotor gating**을 바꾸고 도파민 조절로 되돌려지며, AgRP가 **순환 lysophospholipid**를 통해 cortical 흥분성을 바꾸는 **비뉴런 경로**도 있다.
 - [[machado-2026-motivation-dependent-communication-between-cortex]] — cortex 하향 제어의 세기가 동기 맥락에 따라 순간순간 달라진다는 근거(운동피질 MOs).
-- [[pinti-2020-the-present-and-future-use]] — 인지신경과학용 fNIRS 입문·전망 리뷰: 자연 상황 PFC 측정과 hyperscanning.
+- [[pinti-2020-the-present-and-future-use]] — 인지신경과학용 [[concept-fnirs|fNIRS]] 입문·전망 리뷰: 자연 상황 PFC 측정과 hyperscanning.

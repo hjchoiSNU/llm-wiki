@@ -47,7 +47,7 @@ extended amygdala(BNST)의 **억제성 입력이 LH의 glutamatergic 뉴런을 �
 - **혐오**: eArch3.0 마우스는 **광억제-짝 챔버를 유의하게 회피**했다(P = 0.004, n=6/group; Fig 2K). → 이 경로의 활동은 내인적으로 **양성 valence**를 띤다.
 
 ### Fig 3 ★ — BNST 억제성 입력은 LH^Vglut2를 선택적으로 겨냥한다 (논문의 심장)
-- **ChR2-assisted circuit mapping + 단일세포 multiplex 유전자발현**(Fig 3A): 슬라이스에서 Vgat^BNST 입력을 광자극하며 LH 뉴런을 whole-cell 기록해 **optically evoked IPSC(oIPSC) 진폭**으로 "강하게 innervated vs 약하게 innervated"를 가른 뒤, **같은 세포의 유전자발현**을 프로파일링했다. 표적 유전자 세트는 LH에서 이질적으로 발현하며 섭식에 관여한다고 보고된 것들(Berthoud & Münzberg 2011): **Vglut2, Vgat, DYN(dynorphin), MCH, NTS(neurotensin), OX(orexin/hypocretin), TH**.
+- **ChR2-assisted circuit mapping + 단일세포 multiplex 유전자발현**(Fig 3A): 슬라이스에서 Vgat^BNST 입력을 광자극하며 LH 뉴런을 whole-cell 기록해 **optically evoked IPSC(oIPSC) 진폭**으로 "강하게 innervated vs 약하게 innervated"를 가른 뒤, **같은 세포의 유전자발현**을 프로파일링했다. 표적 유전자 세트는 LH에서 이질적으로 발현하며 섭식에 관여한다고 보고된 것들(Berthoud & Münzberg 2011): **Vglut2, Vgat, DYN([[concept-dynorphin-kappa-opioid|dynorphin]]), MCH, NTS(neurotensin), OX(orexin/hypocretin), TH**.
 - **결과**: **강하게 innervated LH 뉴런의 Vglut2 평균 fold expression이 약하게 innervated 뉴런보다 유의하게 높았다**(U = 169.0, P = 0.016, n=6 mice, **n=48 cells**; U 통계량 — 검정명은 원문에 미기재, legend는 "t test 또는 ANOVA+Bonferroni, where applicable"만 적는다). 반대로 약하게 innervated 뉴런은 **Vglut2가 낮고 Vgat이 높았다**(Fig 3 B–C, fig. S7, table S2).
 - **수정 rabies 단시냅스 추적으로 교차검증**(Fig 3D): Vglut2-ires-Cre 또는 Vgat-ires-Cre 마우스 LH에 AAV5-FLEX-TVA-mCherry + AAV8-FLEX-RG를 넣고 2주 뒤 SADΔG-GFP(EnvA)를 LH에 주입, 7일 뒤 BNST 슬라이스를 공초점 영상.
   - **Vglut2^LH::Rabies → BNST에 조밀한 transsynaptic 표지**(Fig 3 E–F).

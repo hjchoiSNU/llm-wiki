@@ -55,7 +55,7 @@ aliases: [weight regain, rebound, 요요, 체중 재증가, defended adiposity, 
 [[petersen-2026-the-evolving-landscape-of|Petersen 2026]]은 이를 **defended adiposity**로 명명하고 세 갈래 대응을 정리한다:
 - **leptin 재감작** — 감량 후 저하된 leptin 신호를 되살려 reset 신호를 공급.
 - **LEAP2 유사체** — 내인성 ghrelin 수용체 길항으로 set 신호를 차단.
-- **부위특이 NMDA 길항**(GLP-1–NMDA 길항 [[concept-peptide-drug-conjugate|PDC]]) — **Grzelka의 NMDAR 관문과 정확히 같은 표적**. 위키 안에서 전임상 회로 근거와 임상 창약 전략이 직접 맞물리는 드문 지점이다.
+- **부위특이 NMDA 길항**([[concept-glp-1|GLP-1]]–NMDA 길항 [[concept-peptide-drug-conjugate|PDC]]) — **Grzelka의 NMDAR 관문과 정확히 같은 표적**. 위키 안에서 전임상 회로 근거와 임상 창약 전략이 직접 맞물리는 드문 지점이다.
 - 임상 운영 측면: [[aronne-2023-continued-treatment-with-tirzepatide-for|SURMOUNT-4]]의 결론은 **비만=만성질환, 장기 투약**이며, [[gonzalez-rellan-2026-weight-loss-independent-actions-of|González-Rellán 2026]]은 **체중만 1차 지표로 쓰면 유효 치료를 조기 중단하게 된다**고 경고한다.
 
 ## 사용자 lab이 바로 쓸 수 있는 각도

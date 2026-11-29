@@ -50,7 +50,7 @@ journal: Trends in Cognitive Sciences
 ## 사용자 lab 관점
 - **NMPU 직격**: ‘갈망’=Motivation 축이 Pleasure(liking)·결과가치 예측과 분리됨을 가장 강하게 입증 → [[kim-2024-unified-theoretical-framework-underlying-regulation|NMPU framework]]의 4성분 분리 논거. ‘Need=예측된 결핍’과도 호환되나, ‘wanting’은 예측조차 초과 가능.
 - **RPE 논쟁 진입**: TD/예측 도파민론에 대한 동기-기반 반론([[adam-2026-dopamine-takes-hit-how-neuroscience]], [[gershman-2024-explaining-dopamine-prediction-errors-beyond]], [[blanco-pozo-2024-dopamine-independent-effect-rewards-choices]])과 정렬 — 도파민=‘원함’ 분자(≠쾌락·≠순수 예측).
-- **비만·중독 치료**: incentive alliesthesia(스트레스·기아가 cue ‘wanting’ 증폭) → [[concept-food-addiction|음식 중독]]·stress eating·요요의 동기기전. ‘좋아함’ 아닌 ‘갈망’ 표적화.
+- **비만·중독 치료**: incentive alliesthesia(스트레스·기아가 cue ‘wanting’ 증폭) → [[concept-food-addiction|음식 중독]]·[[concept-emotional-eating|stress eating]]·요요의 동기기전. ‘좋아함’ 아닌 ‘갈망’ 표적화.
 
 ## 관련 페이지
 - [[concept-liking-wanting]] — ‘좋아함’/‘갈망’/‘학습’ 삼중 분리 개념 hub(본 논문 Box 1).

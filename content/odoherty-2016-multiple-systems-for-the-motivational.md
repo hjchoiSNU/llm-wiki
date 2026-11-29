@@ -20,7 +20,7 @@ journal: "Behavioral Neuroscience of Motivation (Curr Top Behav Neurosci 27), Ch
 ## 핵심 내용
 
 ### 세 의사결정 시스템
-- **Goal-directed(목표지향)** (Fig 2): action–outcome contingency + outcome value를 통합해 action-value 계산 → 결과 가치 절하(devaluation)에 민감. **vmPFC**가 relative goal-value·outcome value·chosen value·RPE 부호화; world "model" 사용.
+- **Goal-directed(목표지향)** (Fig 2): action–outcome contingency + outcome value를 통합해 action-value 계산 → 결과 가치 절하(devaluation)에 민감. **[[concept-prefrontal-cortex-feeding|vmPFC]]**가 relative goal-value·outcome value·chosen value·RPE 부호화; world "model" 사용.
 - **Habitual(습관)**: stimulus–response 연합, 결과 가치와 무관(devaluation에 둔감) → **결과가 더 이상 가치 없어도 활발히 추구**(중독·강박의 역설). 인간에서 **posterior putamen·premotor cortex**(설치류 dorsolateral striatum 상동).
 - **Pavlovian**: action 학습이 아니라 stimulus–outcome 통계로 반사적 접근·회피·준비반응. amygdala·ventral striatum·OFC.
 

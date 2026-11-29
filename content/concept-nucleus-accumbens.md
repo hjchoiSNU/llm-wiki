@@ -48,9 +48,9 @@ hypothalamus(homeostatic) 표적이 비일관·역설적이었던 데 비해, **
 - [[concept-hypothalamic-obesity]] — hypothalamus 손상에도 NAc는 표적으로 남음.
 - [[harat-2016-nucleus-accumbens-stimulation-in]] · [[tronnier-2018-massive-weight-loss-following]] · [[rezai-2018-feasibility-of-nucleus-accumbens]] · [[mantione-2010-smoking-cessation-and-weight]] — NAc-비만 DBS 사례/시리즈.
 - [[wu-2022-local-accumbens-in-vivo]] · [[barbosa-2022-aberrant-impulse-control-circuitry]] — NAc 폐루프 DBS의 기계론·영상 근거.
-- [[yuen-2022-deep-brain-stimulation-for]] — 중독 NAc DBS(food addiction 인접).
+- [[yuen-2022-deep-brain-stimulation-for]] — 중독 NAc DBS([[concept-food-addiction|food addiction]] 인접).
 - [[jung-2024-dopamine-mediated-formation-of-a]] — NAc가 목표(은신처) memory module 저장; VTA^DA=state-value (NN 2024, Kwon·Costa).
-- [[proposal-lh-nac-nmpu-neuron-discovery]] — NAc·LH의 NMPU 성분별 식욕 세포타입을 CaRMA·TRU-FACT·Cal-Light로 발굴하는 연구계획서.
+- [[proposal-lh-nac-nmpu-neuron-discovery]] — NAc·LH의 NMPU 성분별 식욕 세포타입을 [[concept-activity-molecular-registration|CaRMA]]·TRU-FACT·Cal-Light로 발굴하는 연구계획서.
 - [[hoang-2026-methamphetamine-potentiates-the-use-of]] — NAcC 도파민=cue의 **일반 흥분 성분**(결과 표상 없음, Taira 2024)과 대비; outcome-specific 학습은 VTADA→**LH** 채널이 전담 (Neuron 2026).
 - [[concept-bed-nucleus-stria-terminalis]] · [[guerrero-hreins-2026-bed-nucleus-of-the-stria]] — 스트레스가 BNST→NAc 출력을 ↓·보상 cue 시 NAc→BNST ↑ (인간 7T DCM, Nat Commun 2026).
 - [[pascoli-2026-conditioned-accumbal-dopamine-transients]] — **cue-유발 NAc 도파민(dLight)** 이 자연 vs 인공보상 선호·중독 취약성을 예측(reward 시점 도파민은 아님) (Nat Neurosci 2026, Lüscher lab).

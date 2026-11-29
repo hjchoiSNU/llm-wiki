@@ -47,7 +47,7 @@ MATLAB 중심(Homer2/3, AtlasViewer, Brain AnalyzIR, NeuroDOT, NIRStorm)으로 �
 - **파이프라인**: Snakemake 통합 — 단계별 입력·출력 선언, 의존성·병렬 자동 결정, 바뀐 단계만 재실행, 단계마다 다른 런타임(Python·MATLAB 버전) 공존, 노트북과 HPC에서 동일 실행, YAML 설정 파일로 비전문가도 조정.
 
 ### 7개 튜토리얼 (§2.2–2.8)
-주 예제는 **HD-DOT 손가락 두드리기 운동 과제 데이터셋**(S1, S3, S4, S5, S6 일부), 보조로 photogrammetry 스캔(S2), 합성 fNIRS–EEG(S6), resting-state(S7).
+주 예제는 **[[concept-diffuse-optical-tomography|HD-DOT]] 손가락 두드리기 운동 과제 데이터셋**(S1, S3, S4, S5, S6 일부), 보조로 photogrammetry 스캔(S2), 합성 fNIRS–EEG(S6), resting-state(S7).
 
 1. **Head model·forward model**: TwoSurfaceHeadModel(개인 MRI 분할 또는 ICBM-152·Colin27 atlas, Schaefer parcellation; Freesurfer·CAT12 피질면 가능). voxel 공간 vs scanner 공간 vs 디지타이저 좌표계를 명시적으로 추적. probe를 기준점 기반 정합, 머리 크기 스케일, 채널 거리 왜곡을 최소화하는 spring relaxation. ForwardModel이 **MCX/MCX-CL(Monte Carlo)**과 **NIRFASTer(FEM)**를 같은 인터페이스로 감싸 민감도 행렬 A 계산.
 2. **Photogrammetry 정합**: NIRx NIRSport2 optode 스프링 위 원형 색 스티커 → 구조광 3D 스캐너(EINSTAR)로 질감 mesh → HSV 색으로 스티커 검출 → 표면 법선 방향으로 optode 길이만큼 안쪽 이동해 두피 접촉점 → 5개 해부 기준점(Nz, Iz, Cz, LPA, RPA; 어려우면 optode 3개) → ICP로 몽타주와 대응해 라벨 할당 → BIDS tsv 또는 SNIRF로 저장. 스마트폰 스캔도 가능.

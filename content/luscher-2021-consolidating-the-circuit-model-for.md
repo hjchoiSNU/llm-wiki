@@ -92,7 +92,7 @@ doi: 10.1146/annurev-neuro-092920-123905
 
 ## 사용자 연구와의 연결
 - **과식의 개체차**: "같은 식품환경에서 왜 일부만 병적으로 먹는가"에 이 리뷰의 **양봉분포 + 후성유전 drift** 논리를 그대로 이식할 수 있다. [[leow-2026-a-cortical-hypothalamic-neural|처벌-저항 섭취]]가 이미 같은 조작적 정의(처벌 저항)를 섭식에 적용한 사례이며, 여기에 "표본 50–100 필요·기저는 단봉·처벌 도입 후 양봉"이라는 설계 요건까지 얻는다.
-- **음성강화 회로의 좌표계**: [[concept-emotional-eating|정서적 섭식]]·금단성 과식을 LHb→RMTg→VTA, BLA(CCK⁺)→D2-MSN, D2-MSN→VP(anhedonia) 축으로 옮겨 쓸 수 있다. [[vendruscolo-2026-neurobiology-of-negative-reinforcement|Koob 2026]]의 extended amygdala 축과 상보적(이쪽은 striatum·midbrain 좌표).
+- **음성강화 회로의 좌표계**: [[concept-emotional-eating|정서적 섭식]]·금단성 과식을 LHb→RMTg→VTA, BLA(CCK⁺)→D2-MSN, D2-MSN→VP(anhedonia) 축으로 옮겨 쓸 수 있다. [[vendruscolo-2026-neurobiology-of-negative-reinforcement|Koob 2026]]의 [[concept-bed-nucleus-stria-terminalis|extended amygdala]] 축과 상보적(이쪽은 striatum·midbrain 좌표).
 - **[[concept-need-motivation-pleasure-utility|NMPU]]**: 양성강화(Pleasure/Motivation)와 음성강화(음성 Utility 제거)가 **하나의 합산 회로**로 dorsalization을 구동한다는 서술은, NMPU 성분들이 독립 축이 아니라 순차적으로 결합해 병리를 만든다는 가설을 제공한다.
 - **신경조절 설계**: "optogenetically inspired DBS = 간헐·저주파 + 약리 보조 + 지속효과"는 사용자 lab의 [[concept-deep-brain-stimulation|DBS]]·[[concept-responsive-neurostimulation|폐루프]] 프로토콜 설계에 직접 적용 가능한 3원칙.
 

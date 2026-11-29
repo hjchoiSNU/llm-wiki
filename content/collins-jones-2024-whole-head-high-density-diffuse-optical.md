@@ -11,7 +11,7 @@ ingested_by: claude-opus5.5
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
-> **5–7개월 영아 16명에게 머리 전체를 덮는 wearable HD-DOT(Gowerlabs LUMO 33 tile, 광원 99·검출기 132, 약 480 g)를 씌워 깨어 있는 상태로 피질 전역을 찍은 첫 시연.** 사용자 관점에서 중요한 점: (1) 10–60 mm의 **다중 간격 채널**이 깔려 있어 짧은 채널(10 mm)이 두피 성분을 따로 잡을 수 있는 구조이며, 참가자당 **유효 채널 1,380개(<40 mm)**를 확보했다 — 영유아 섭식 연구에서 [[concept-prefrontal-cortex-feeding|전전두]]·측두·두정을 **한꺼번에** 보고 싶을 때의 현실적 상한선. (2) 그러나 이 논문 자체는 **GLM도 short-separation 회귀도 쓰지 않은 블록 평균 + 시각 검사로 고른 11–15 s 창**이다. 감각운동 영역의 "역전 반응"이 실은 **기저선 동안 영아가 보채며 움직인 결과**로 해석된 것은, 음식 cue 블록 사이 휴식기의 움직임·각성 변화가 **대조 조건 자체를 오염**시킬 수 있다는 직접적 경고다. (3) 장비 개발사(Gowerlabs) 소속 저자가 다수 — 이해충돌이 명시되어 있다.
+> **5–7개월 영아 16명에게 머리 전체를 덮는 wearable [[concept-diffuse-optical-tomography|HD-DOT]](Gowerlabs LUMO 33 tile, 광원 99·검출기 132, 약 480 g)를 씌워 깨어 있는 상태로 피질 전역을 찍은 첫 시연.** 사용자 관점에서 중요한 점: (1) 10–60 mm의 **다중 간격 채널**이 깔려 있어 짧은 채널(10 mm)이 두피 성분을 따로 잡을 수 있는 구조이며, 참가자당 **유효 채널 1,380개(<40 mm)**를 확보했다 — 영유아 섭식 연구에서 [[concept-prefrontal-cortex-feeding|전전두]]·측두·두정을 **한꺼번에** 보고 싶을 때의 현실적 상한선. (2) 그러나 이 논문 자체는 **GLM도 short-separation 회귀도 쓰지 않은 블록 평균 + 시각 검사로 고른 11–15 s 창**이다. 감각운동 영역의 "역전 반응"이 실은 **기저선 동안 영아가 보채며 움직인 결과**로 해석된 것은, 음식 cue 블록 사이 휴식기의 움직임·각성 변화가 **대조 조건 자체를 오염**시킬 수 있다는 직접적 경고다. (3) 장비 개발사(Gowerlabs) 소속 저자가 다수 — 이해충돌이 명시되어 있다.
 
 # Whole-head high-density diffuse optical tomography to map infant audio-visual responses to social and non-social stimuli
 

@@ -9,7 +9,7 @@ year: 2026
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
-> 중독을 "쾌락(양성 강화)"이 아니라 금단기의 **음성 정서 상태(hyperkatifeia)를 제거하려는 음성 강화**로 재정의하는 Koob의 "dark side" 프레임워크. 최형진 랩의 [[concept-food-addiction]]·정서적 폭식(emotional eating)·[[tomiyama-2019-stress-and-obesity]] 스트레스-비만 축에 그대로 이식 가능한 회로 지도(extended amygdala CeA/BNST + CRF·dynorphin·glucocorticoid)를 제공한다. 특히 [[concept-central-amygdala-glp1r]]·[[concept-bed-nucleus-stria-terminalis]]가 스트레스-음성강화의 허브라는 점, ghrelin·GLP-1 등 gut-brain 호르몬이 이 음성강화를 증폭/완충한다는 서술은 "부정적 정서에 의해 구동되는 음식 섭취" 가설의 회로 근거로 활용할 수 있다.
+> 중독을 "쾌락(양성 강화)"이 아니라 금단기의 **음성 정서 상태(hyperkatifeia)를 제거하려는 음성 강화**로 재정의하는 Koob의 "dark side" 프레임워크. 최형진 랩의 [[concept-food-addiction]]·정서적 폭식(emotional eating)·[[tomiyama-2019-stress-and-obesity]] 스트레스-비만 축에 그대로 이식 가능한 회로 지도(extended amygdala CeA/BNST + CRF·[[concept-dynorphin-kappa-opioid|dynorphin]]·glucocorticoid)를 제공한다. 특히 [[concept-central-amygdala-glp1r]]·[[concept-bed-nucleus-stria-terminalis]]가 스트레스-음성강화의 허브라는 점, ghrelin·[[concept-glp-1|GLP-1]] 등 gut-brain 호르몬이 이 음성강화를 증폭/완충한다는 서술은 "부정적 정서에 의해 구동되는 음식 섭취" 가설의 회로 근거로 활용할 수 있다.
 
 # 알코올 중독의 원동력으로서 음성 강화(negative reinforcement)의 신경생물학
 
@@ -19,7 +19,7 @@ year: 2026
 ## 핵심 내용
 
 ### 개념적 뼈대 — 3-stage / 3-domain / 3-circuit
-- 중독 사이클: **binge/intoxication → withdrawal/negative affect → preoccupation/anticipation** 3단계, 각각 basal ganglia(incentive salience·habit), **extended amygdala(음성 정서)**, frontal cortex(executive/craving)에 대응.
+- 중독 사이클: **binge/intoxication → withdrawal/negative affect → preoccupation/anticipation** 3단계, 각각 basal ganglia([[concept-liking-wanting|incentive salience]]·habit), **extended amygdala(음성 정서)**, frontal cortex(executive/craving)에 대응.
 - 기존 연구는 도파민·incentive salience(양성 강화)에 편중. 본 리뷰는 저평가된 **withdrawal/negative affect 단계**에 집중 — 중독 진행 시 이 단계가 지배적이 되어 강박 음주를 구동.
 
 ### Hyperkatifeia (금단 유발 음성 정서 상태)

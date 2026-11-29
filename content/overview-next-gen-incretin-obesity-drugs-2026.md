@@ -2,7 +2,7 @@
 title: "차세대 인크레틴·비만 약물 임상시험 모음 (2026)"
 type: overview
 created: 2026-06-21
-updated: 2026-10-25
+updated: 2026-11-29
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심

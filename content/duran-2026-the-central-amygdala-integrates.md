@@ -59,7 +59,7 @@ journal: bioRxiv (preprint)
 - [[concept-dorsal-vagal-complex]] — CeA로 GLP-1 신호를 중계하는 hindbrain 상류(NTS^Gcg).
 - [[kim-2024-glp-1-increases-preingestive-satiation]] — 본 논문이 인용(ref 37); hypothalamus cognitive satiation과 limbic hedonic 경로 대비 (사용자 lab).
 - [[concept-need-motivation-pleasure-utility]] — Glp1r^CeA hedonic 전담 = Pleasure 축 약리 진입점.
-- [[lee-2025-hijacked-brain-modern-obesity-cue]] — 기호식·food addiction 임상 표적 (사용자 lab).
+- [[lee-2025-hijacked-brain-modern-obesity-cue]] — 기호식·[[concept-food-addiction|food addiction]] 임상 표적 (사용자 lab).
 - [[park-2025-glucagon-like-peptide-1-and-hypothalamic]] — 부위별 GLP-1R 분업 review (사용자 lab).
 - [[person-choi-hyung-jin]] — 인용된 사용자 lab(Kim 2024 Science).
 - [[overview-appetite-energy-homeostasis]] — 약리·회로 통합.

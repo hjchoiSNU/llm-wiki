@@ -2,7 +2,7 @@
 title: "서울의대 미래발전위원회 교육분과 회의록 종합 (1~4차, 2026-03~07)"
 type: overview
 created: 2026-09-02
-updated: 2026-09-02
+updated: 2026-11-29
 source:
   - "내 드라이브/서울대학교/미래발전위원회 2026/미래발전위원회 교육분과 1차 회의록.docx"
   - "내 드라이브/서울대학교/미래발전위원회 2026/미래발전위원회_교육분과_회의록_2차 20260427.docx"
@@ -111,6 +111,6 @@ source:
 
 ## 관련 페이지
 - [[overview-snu-med-education-vision-2036]] — 프로젝트 전체 hub(타임라인·거버넌스·Blueprint 2036 스냅샷).
-- [[overview-snu-med-education-survey-2026]] — 이 회의들에서 설계된 설문의 결과.
-- [[concept-person-centered-care-education]] · [[concept-physician-x-career-track]] · [[concept-must-know-curriculum]] · [[concept-mission-based-faculty-track]] · [[concept-medical-education-governance]]
+- overview-snu-med-education-survey-2026 — 이 회의들에서 설계된 설문의 결과.
+- concept-person-centered-care-education · concept-physician-x-career-track · concept-must-know-curriculum · concept-mission-based-faculty-track · concept-medical-education-governance
 - [[person-choi-hyung-jin]] — 분과장.

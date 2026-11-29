@@ -11,7 +11,7 @@ updated: 2026-10-25
 > 2. **Posterior BLA = aversive 학습** (LiCl, LPS) — anterior와 분리.
 > 3. **Left lateralization** — mouse + human 모두. NAc/우반구 BLA과는 무관.
 > 4. **VTA-DA-CCK+ subset**이 source — [[concept-cck|CCK]]가 분자 marker.
-> 사용자 연구 활용: [[lee-2025-hijacked-brain-modern-obesity-cue|Hijacked Brain]]의 cue/habit/addiction (NAc) vs nutrient 가치 (BLA) 분리, [[kim-2024-unified-theoretical-framework-underlying-regulation|NMPU]]의 Utility 회로 candidate, GLP-1 agonist의 행동 변화 표적.
+> 사용자 연구 활용: [[lee-2025-hijacked-brain-modern-obesity-cue|Hijacked Brain]]의 cue/habit/addiction (NAc) vs nutrient 가치 (BLA) 분리, [[kim-2024-unified-theoretical-framework-underlying-regulation|NMPU]]의 Utility 회로 candidate, [[concept-glp-1|GLP-1]] agonist의 행동 변화 표적.
 
 # Basolateral amygdala (BLA)
 

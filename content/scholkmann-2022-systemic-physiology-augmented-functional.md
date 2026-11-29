@@ -11,7 +11,7 @@ journal: "Neurophotonics 9(3):030801 (2022-07-11, Outlook). DOI: 10.1117/1.NPh.9
 
 > [!takeaway] 연구 방향 관점의 핵심
 > [[concept-fnirs|fNIRS]]로 인간 섭식·음식 cue·[[concept-digital-therapeutics|DTx]]·비침습 자극 효과를 잴 때, 머리에서 잰 HbO/HbR 변화는 **뇌 활동(NVC) 하나가 아니라 여섯 성분의 합**이고 그중 전신 생리(PaCO2·혈압·자율신경)만으로도 **전형적인 "활성화" 모양을 그대로 만들 수 있다**(false positive) — 반대로 뇌 반응을 지워버릴 수도 있다(false negative). 그래서 저자들은 fNIRS와 함께 **최소 HR, RR, MAP(연속 비침습 혈압), PETCO2(capnograph), SpO2, SC(피부전도)** 를 재라고 권한다(SPA-fNIRS). 이유는 둘: (1) 혼입 제거(GLM regressor 등), (2) **뇌–몸 상호작용 자체를 연구**(neurosystemic functional connectivity). 원문은 위장 활동–뇌 alpha 리듬 결합, heartbeat-evoked response, neurovisceral integration을 "전신 생리가 뇌 활동을 직접 조절한다"는 근거로 든다.
-> 시사점(원문에 없는 연결): 음식 cue·식사·GLP-1 계열 약물·[[concept-vagus-nerve-stimulation|VNS]]처럼 **자율신경·호흡·혈압을 함께 움직이는 조작**에서는 SPA-fNIRS가 필수에 가깝고, 동시에 같은 데이터가 [[concept-interoception|interoception]] 측정치(뇌–몸 결합)로 쓰일 수 있다.
+> 시사점(원문에 없는 연결): 음식 cue·식사·[[concept-glp-1|GLP-1]] 계열 약물·[[concept-vagus-nerve-stimulation|VNS]]처럼 **자율신경·호흡·혈압을 함께 움직이는 조작**에서는 SPA-fNIRS가 필수에 가깝고, 동시에 같은 데이터가 [[concept-interoception|interoception]] 측정치(뇌–몸 결합)로 쓰일 수 있다.
 
 # Systemic physiology augmented functional near-infrared spectroscopy: a powerful approach to study the embodied human brain
 

@@ -22,7 +22,7 @@ Robinson & Berridge가 1993년 원전 IST를 재정리한 논문으로, 중독�
   (b) 이 감작은 매우 지속적이다(수개월~수년).
   (c) mesolimbic dopamine은 **incentive salience('wanting')**을 부호화하며 'liking'(쾌락 자체)이 아니다.
   → 결과적으로 'wanting'이 'liking'에 비해 과도하게 커진다. → [[concept-incentive-sensitization]], [[concept-liking-wanting]].
-- **신경 기질**: VTA→NAc 경로가 핵심이며 중독 진행 시 dorsal/등lateral striatum로 확장. NAc core MSN의 **수지상 가시(dendritic spine) 밀도 증가** 등 구조적 가소성 동반. **ventral pallidum**이 incentive salience를 부호화. → [[concept-nucleus-accumbens]], [[concept-dopamine-reward-system]].
+- **신경 기질**: VTA→NAc 경로가 핵심이며 중독 진행 시 dorsal/등lateral striatum로 확장. NAc core MSN의 **수지상 가시(dendritic spine) 밀도 증가** 등 구조적 가소성 동반. **[[concept-ventral-pallidum|ventral pallidum]]**이 incentive salience를 부호화. → [[concept-nucleus-accumbens]], [[concept-dopamine-reward-system]].
 - **맥락 의존성(occasion-setting)**: 감작된 도파민 과반응은 약물 연합 맥락에서 단서가 제시될 때 발현되고, 중립적 환경에서는 둔화된다. → 해독 중인 중독자가 낯선 스캐너 환경에서 도파민이 낮게 측정되는 모순을 설명.
 - **Incubation(잠복 증대)**: 금단 기간 중에도 단서 유발 갈망이 오히려 자란다.
 - **'wanting' without 'liking'**: cue-triggered 갈망은 금단·고통 같은 음성 상태 없이도 재발을 구동한다. 이는 Koob의 음성강화(부정 정서 회피) 관점과 구별되는 IST 고유의 주장.

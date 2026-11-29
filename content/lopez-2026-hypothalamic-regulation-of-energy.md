@@ -31,7 +31,7 @@ Reviews in Endocrine and Metabolic Disorders **2026 hypothalamus special issue e
 - **2024** Friedman lab — **BNC2** leptin-activated ARC 제3 집단 (Tan HL Nature 2024) — 30년 만의 신규 leptin 표적.
 
 ### 2. *Quid hypothalamus est* — 무엇인가 (modern paradigm)
-- Peripheral signal (leptin·ghrelin·insulin·PYY·GLP-1·T3·estradiol·BMP8B) × hypothalamus 핵 통합.
+- Peripheral signal (leptin·ghrelin·insulin·PYY·[[concept-glp-1|GLP-1]]·T3·estradiol·BMP8B) × hypothalamus 핵 통합.
 - **Intracellular sensor**: AMPK (López, Minokoshi·Kahn) — fatty acid metabolism, ceramide lipotoxicity 매개.
 - **mTOR** (Cota·Seeley) — nutrient sensor.
 - **ER stress** (Cai, Ozcan) — leptin resistance 유발.
@@ -44,7 +44,7 @@ Reviews in Endocrine and Metabolic Disorders **2026 hypothalamus special issue e
 - **Single-cell atlas**: **HypoMap** (Steuernagel 2022 mouse), **human atlas** (Tadross 2025) → [[concept-hypomap|HypoMap]] 참조.
 - **POMC heterogeneity**: Daniela Cota — mTOR subset; Carmelo Quarta — **"Ghost" POMC neurons** (Leon 2024 Nat Commun) → [[concept-ghost-pomc-neurons|Ghost POMC]] 참조.
 - **LH heterogeneity**: Korotkova — LepR vs Nts subset; Clemmensen·Kiehn — LH→PPN safety locomotion.
-- **Circuit dynamics**: Knight — hunger·satiety·thermoregulation. Sternson — CaRMA imaging. Fenselau — synaptic plasticity. Xu·Gong·Sun·Xu — projectome.
+- **Circuit dynamics**: Knight — hunger·satiety·thermoregulation. Sternson — [[concept-activity-molecular-registration|CaRMA]] imaging. Fenselau — synaptic plasticity. Xu·Gong·Sun·Xu — projectome.
 - **Glia가 active player**: 
   - Astrocytes (García-Segura, García-Cáceres, Horvath) — glucose·leptin transport.
   - Microglia (Velloso, Schwartz, Argente·Chowen, Koliwad) — neuroinflammation.

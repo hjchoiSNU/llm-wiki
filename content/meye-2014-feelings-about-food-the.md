@@ -9,7 +9,7 @@ year: 2014
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
-> VTA를 섭식·스트레스·큐(cue) 세 정보축이 수렴하는 통합 허브로 정리한 리뷰로, 최형진 랩의 "VTA 도파민 회로가 정서적(스트레스) 섭식을 매개한다"는 가설의 회로·펩타이드 지도를 제공. corticosterone·CRF·ghrelin·orexin이 VTA에 직접 작용해 정서적 과식을 유도하는 경로가 정서적 섭식 실험의 표적 후보이며, GLP-1/leptin/CB1 등 항비만 약물이 VTA에서 보상가치를 조절하되 기분장애 부작용 위험(rimonabant)을 동반한다는 지적은 DTx·약물 표적 선정에 시사점.
+> VTA를 섭식·스트레스·큐(cue) 세 정보축이 수렴하는 통합 허브로 정리한 리뷰로, 최형진 랩의 "VTA 도파민 회로가 정서적(스트레스) 섭식을 매개한다"는 가설의 회로·펩타이드 지도를 제공. corticosterone·CRF·ghrelin·orexin이 VTA에 직접 작용해 정서적 과식을 유도하는 경로가 정서적 섭식 실험의 표적 후보이며, [[concept-glp-1|GLP-1]]/leptin/CB1 등 항비만 약물이 VTA에서 보상가치를 조절하되 기분장애 부작용 위험(rimonabant)을 동반한다는 지적은 DTx·약물 표적 선정에 시사점.
 
 # Feelings about food: the ventral tegmental area in food reward and emotional eating
 

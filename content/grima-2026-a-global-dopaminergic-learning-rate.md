@@ -114,6 +114,6 @@ journal: "Neuron 114:3443–3458 (2026-09-16; 온라인 2026-05-08; 접수 2025-
 - [[overview-dopamine-roles-by-striatal-region]] · [[concept-striatal-dopamine-gradient]] · [[concept-nucleus-accumbens]] — NAcC vs DMS 차이.
 - [[concept-medium-spiny-neuron]] — D1 = α(burst) / D2 = β(pause) 가소성 구현 제안.
 - [[concept-goal-commitment]] · [[holton-2026-the-adaptive-value-of-stubborn]] — foraging patch-leaving/MVT를 목표 감시 알고리즘의 생태학적 원형으로 다룬 페이지. AQUA는 MVT의 stay/leave를 RL에 넣은 구현이다.
-- [[sharpe-2017-lateral-hypothalamic-gabaergic-neurons]] — LH^GABA→VTA가 행동이 아니라 cue 학습률을 조절한다는 rat 결과. 학습률을 조절하는 상류 회로 후보.
+- [[sharpe-2017-lateral-hypothalamic-gabaergic-neurons]] — [[concept-lh-gabaergic-neurons|LH^GABA]]→VTA가 행동이 아니라 cue 학습률을 조절한다는 rat 결과. 학습률을 조절하는 상류 회로 후보.
 - [[mathis-2026-leveraging-insights-from-neuroscience-to]] — 미로 마우스의 few-shot 학습. 본 논문은 "복잡한 환경에서 더 빠른 학습"의 근거로 Rosenberg 2021 미로 연구(ref 21)를 인용한다. Mathis 페이지의 미로 서술이 같은 연구를 가리키는지는 그 페이지에 출처 표기가 없어 확인하지 못했다.
 - [[burke-2026-duration-between-rewards-controls-the]] — 보상당 학습률을 시간 간격이 정한다는 반대 결과(과제 다름), 학습 초기 보상 DA 증가.

@@ -26,7 +26,7 @@ aliases: [MPOA, MPOA^Gal, MPOA^Esr1, MPOA^Calcr, medial preoptic nucleus, medial
 - **MPOA^Esr1**(ERα): MPOA^Gal의 ~80%. 새끼 접근·retrieval에 관여하며 **행동 개시 전에 활성 상승**. 다만 짝짓기·torpor에도 기여 → 특정 행동보다 **맥락 적합한 정동/동기 상태**의 표상일 가능성.
 - **MPOA^Calcr**(칼시토닌 수용체): 모성·alloparental 상호작용 모두에서 동원. 70–85% ESR1⁺, ~20% GAL⁺. 활성화 → infanticide↓·돌봄↑; 침묵 → 모성행동 교란.
 - **길항 회로**: **MPOA^Esr1(돌봄) ↔ BNST^Esr1(새끼 공격)** 이 상호 억제로 결합된 스위치. 생식 상태가 이 균형을 옮겨 행동을 결정.
-- **출력**: MPOA^Gal→**PAG**^VGAT = grooming, MPOA^VGAT→PAG = retrieval(양성 모두). MPOA→**VTA→NAc** = 새끼 자극에 incentive salience 부여. MPOA^Gal→**PeFA^Ucn3**(anti-parental)로도 투사.
+- **출력**: MPOA^Gal→**PAG**^VGAT = grooming, MPOA^VGAT→PAG = retrieval(양성 모두). MPOA→**VTA→NAc** = 새끼 자극에 [[concept-liking-wanting|incentive salience]] 부여. MPOA^Gal→**PeFA^Ucn3**(anti-parental)로도 투사.
 - **입력**: PIL TIP39(젖빨기 촉각), MeA·BNST(화학감각), A1·측두연합cortex(새끼 USV), **mPFC→MPOA^Esr1**(위협 시 새끼 보호 행동).
 
 ### 섭식과의 경쟁 — ★ 본 위키의 핵심 접점

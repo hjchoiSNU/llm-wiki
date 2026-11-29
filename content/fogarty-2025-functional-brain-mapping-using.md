@@ -11,7 +11,7 @@ ingested_by: claude-opus5.5
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
-> WashU Culver 그룹의 **전두피 very high-density DOT(VHD-DOT)**: 광원 255·검출기 252, 최근접 간격 **9.75 mm**, 40 mm 이내 측정 약 **1만 개**. 같은 8명의 fMRI와 맞대어 "fMRI 대용(surrogate)" 수준을 보였다. 섭식 연구자에게 주는 의미는 다음과 같다.
+> WashU Culver 그룹의 **전두피 very high-density DOT([[concept-diffuse-optical-tomography|VHD-DOT]])**: 광원 255·검출기 252, 최근접 간격 **9.75 mm**, 40 mm 이내 측정 약 **1만 개**. 같은 8명의 fMRI와 맞대어 "fMRI 대용(surrogate)" 수준을 보였다. 섭식 연구자에게 주는 의미는 다음과 같다.
 > - **해상도·시야**: 시뮬레이션 FWHM 10–13 mm(기존 HD 13–16 mm), 전두·두정까지 덮어 MRI 피질 voxel의 약 **37%**. 전전두·측두 피질의 음식 cue 반응을 fMRI와 비교 가능한 지도로 그리려면 이 계열이 기준이다. 다만 **깊은 구조(시상하부·선조체·섬엽 깊은 부분)는 원리상 보이지 않는다**.
 > - **자연 자극 디코딩**: 10분 영화의 4-way 디코딩 68.8%(fMRI 75%), 6-way localizer 76.4%(fMRI 87.5%). 음식 영상·광고 같은 자연 자극을 쓰는 cue 연구 설계(feature regressor + template matching)를 그대로 옮겨 볼 수 있다.
 > - **한계**: 이 장비는 **fiber 기반·고정형**(천장 구조물에서 fiber가 내려옴, 의자에 앉아서)이다. 착용형이 아니므로 실제 식사 장면에는 쓸 수 없고, 저자들도 다음 단계를 wearable VHD로 둔다([[obrien-2024-ninjanirs-an-open-hardware]]와 비교).

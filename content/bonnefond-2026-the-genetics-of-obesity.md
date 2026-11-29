@@ -65,7 +65,7 @@ journal: "Nature Metabolism 8:778–794 (April 2026; published online 24 Mar 202
 
 ### 6. Oligogenic obesity (Table 2)
 - 희귀/저빈도 변이, 단독으론 불충분 — 추가 환경·polygenic·다른 희귀 변이 필요. 세 전략:
-  1. **후보유전자 희귀변이**: **FFAR4** p.Arg270His(OR ~1.6, 확인 필요), **KSR2**, **GLP1R**(in vitro 유해 희귀변이 burden; n=188,000; BMI **~+1.1 kg/m²**). **SEMA3 경로**(SEMA3A–G·PLXNA1–4·NRP1–2) burden OR **~1.4**(suggestive만).
+  1. **후보유전자 희귀변이**: **[[concept-free-fatty-acid-receptors|FFAR4]]** p.Arg270His(OR ~1.6, 확인 필요), **KSR2**, **GLP1R**(in vitro 유해 희귀변이 burden; n=188,000; BMI **~+1.1 kg/m²**). **SEMA3 경로**(SEMA3A–G·PLXNA1–4·NRP1–2) burden OR **~1.4**(suggestive만).
   2. **대규모 엑솜**: 64만 엑솜(Akbari 2021) → ANKRD27·ANO4·BLTP1·SPARC·SRRM2·PDE3B·ROBO1·UBR2; 42만 UK Biobank(성별 분리) → **APBA1**(BMI ~+2.1), **PTPRG**(여성만, BMI ~+2.6), **SLTM**(BMI ~+2.9, 남성 ~+3.3). BSN·DGKI·DIDO1·SLC12A5는 OR >3으로 **monogenic으로 재분류**(확인 대기).
   3. **CNV**: 22q11.2 중복(빈도 0.3%, n=405,000) BMI ~+1.6.
 

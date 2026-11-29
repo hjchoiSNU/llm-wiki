@@ -9,7 +9,7 @@ year: 2026
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
-> **VTA 도파민 → LH 라는 새 회로**가 cue와 **특정 결과(outcome-specific)** 사이의 연합 학습·의사결정을 필요·충분하게 구동한다는 첫 인과 증명. 사용자 wiki가 잘 정립한 **LH GABA→VTA**([[grove-2022-dopamine-subsystems-track-internal|Grove 2022]] water reward·[[concept-lateral-hypothalamus|LH]] motivation hub)의 **역방향**을 채운다. ① LH의 도파민은 **고전적 RPE가 아님** — cue 동안 보상 전달이 가까워질수록 ramp(보상 근접 cue 편향), 이는 [[person-sharpe-melissa|Sharpe의 "cognitive LH"]] 가설과 정합. ② **메스암페타민**이 **outcome-specific PIT를 강화**(cue가 결과 표상을 담은 채 의사결정을 더 강하게 통제) → 중독의 **habit 이론**(약물 행동이 결과 표상 없이 자동화한다는 통설)에 정면 반박. ③ 함의: cue가 결과 표상을 통해 행동을 구동한다면 중독·과식 행동은 **의지 제어 가능 영역**일 수 있고, **LH 회로 표적**이 drug/food cue의 통제력을 낮추면서 다른 보상 학습 균형까지 회복할 수 있다. NMPU의 **Motivation(target-dependent)** 축·[[concept-food-addiction|food addiction]]·[[concept-loss-of-control-eating|LOC eating]]에 직접 연결.
+> **VTA 도파민 → LH 라는 새 회로**가 cue와 **특정 결과(outcome-specific)** 사이의 연합 학습·의사결정을 필요·충분하게 구동한다는 첫 인과 증명. 사용자 wiki가 잘 정립한 **[[concept-lh-gabaergic-neurons|LH GABA]]→VTA**([[grove-2022-dopamine-subsystems-track-internal|Grove 2022]] water reward·[[concept-lateral-hypothalamus|LH]] motivation hub)의 **역방향**을 채운다. ① LH의 도파민은 **고전적 RPE가 아님** — cue 동안 보상 전달이 가까워질수록 ramp(보상 근접 cue 편향), 이는 [[person-sharpe-melissa|Sharpe의 "cognitive LH"]] 가설과 정합. ② **메스암페타민**이 **outcome-specific PIT를 강화**(cue가 결과 표상을 담은 채 의사결정을 더 강하게 통제) → 중독의 **habit 이론**(약물 행동이 결과 표상 없이 자동화한다는 통설)에 정면 반박. ③ 함의: cue가 결과 표상을 통해 행동을 구동한다면 중독·과식 행동은 **의지 제어 가능 영역**일 수 있고, **LH 회로 표적**이 drug/food cue의 통제력을 낮추면서 다른 보상 학습 균형까지 회복할 수 있다. NMPU의 **Motivation(target-dependent)** 축·[[concept-food-addiction|food addiction]]·[[concept-loss-of-control-eating|LOC eating]]에 직접 연결.
 
 # Hoang et al. 2026 — Methamphetamine potentiates outcome-specific associations via a VTADA→LH circuit
 

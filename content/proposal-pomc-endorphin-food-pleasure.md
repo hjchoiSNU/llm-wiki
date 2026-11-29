@@ -59,7 +59,7 @@ flowchart LR
 
 ### Aim 1 — POMC 이원 분비의 세포타입·시점 분해 *(CaRMA + TRU-FACT + photometry)*
 - **과제**: [[concept-appetitive-consummatory-phases|appetitive(seeking)]] vs **consummatory(palatable 섭취)** vs satiety를 분리하는 패러다임([[liu-2026-granular-motivational-interaction-and|granular states]]·[[lee-2019-food-craving-seeking-and|craving→seeking→consumption]] 활용)에서 POMC 활성을 추적.
-- **방법**: *Pomc*-Cre GRIN microendoscope/fiber photometry로 ARC POMC 활성 → **[[concept-activity-molecular-registration|CaRMA]]**(사후 RNA-FISH로 *Pomc·Cartpt·Cnr1*(CB1R)·*Lepr·Glp1r·Drd2* 정체) + **[[wang-2026-multimodal-alignments-of-in|TRU-FACT]]**(MERFISH high-plex + retroAAV barcode로 **PVT·NAc·VP·PVN 투사 표적**). β-endorphin/MOR 활성은 유전자 부호화 opioid/peptide sensor 및 *Pomc*-derived 펩타이드 면역으로 보강.
+- **방법**: *Pomc*-Cre GRIN microendoscope/fiber photometry로 ARC POMC 활성 → **[[concept-activity-molecular-registration|CaRMA]]**(사후 RNA-FISH로 *Pomc·Cartpt·Cnr1*(CB1R)·*Lepr·Glp1r·Drd2* 정체) + **[[wang-2026-multimodal-alignments-of-in|TRU-FACT]]**([[concept-spatial-transcriptomics|MERFISH]] high-plex + retroAAV barcode로 **PVT·NAc·VP·PVN 투사 표적**). β-endorphin/MOR 활성은 유전자 부호화 opioid/peptide sensor 및 *Pomc*-derived 펩타이드 면역으로 보강.
 - **성공지표**: "**consummatory pleasure epoch에 활성·PVT/NAc로 투사하는 β-endorphin-우세 POMC subset**"의 분자형·투사 지도 — α-MSH-우세(anticipation/sustained satiety) subset과 분리.
 
 ### Aim 2 — liking vs wanting 인과 분리 *(phase-specific 광유전 + Cal-Light)*
@@ -75,7 +75,7 @@ flowchart LR
 - **방법**:
   - MOR 길항(전신·표적 국소)이 palatable food의 hedonic liking·만족·과식을 선택적으로 줄이는지 — α-MSH satiety(setmelanotide 논리)와 **분리 측정**.
   - **[[ha-2024-hypothalamic-neuronal-activation-non-human|NHP 플랫폼]]**(macaque ARC chemogenetic/광유전)에서 β-endorphin-POMC 회로 보존 검증(rodent→primate).
-  - [[lee-2025-hijacked-brain-modern-obesity-cue|hijacked brain]] type(특히 food addiction·cue-evoked) 환자의 Pleasure 둔감화/폭주와 회로 매핑(번역 가설).
+  - [[lee-2025-hijacked-brain-modern-obesity-cue|hijacked brain]] type(특히 [[concept-food-addiction|food addiction]]·cue-evoked) 환자의 Pleasure 둔감화/폭주와 회로 매핑(번역 가설).
 - **성공지표**: "**포만(α-MSH/setmelanotide) vs 쾌락(β-endorphin/naltrexone)을 hypothalamus 단일 집단에서 분리 표적**"하는 정밀 약리 논리 확립.
 
 ## 5. 예상 결과 및 해석

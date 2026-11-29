@@ -23,7 +23,7 @@ parabrachial nucleus(PBN) lateral part의 CGRP(Calca) 발현 글루탐산성 뉴
 
 ## 영양소 정보 입력 — 받는 것과 받지 않는 것
 
-> **한 줄 결론**: PBN은 영양 정보를 **받지만**, 이 위키 자료 범위에서는 **영양소 종류를 식별하는 1차 감지소가 아니라 이미 미각·호르몬·기계 신호로 변환된 것의 중계·결정 층**이다. 영양소 identity 분해는 위키 안에서 vagal afferent·NTS 수준까지만 해상도가 있다.
+> **한 줄 결론**: PBN은 영양 정보를 **받지만**, 이 위키 자료 범위에서는 **영양소 종류를 식별하는 1차 감지소가 아니라 이미 미각·호르몬·기계 신호로 변환된 것의 중계·결정 층**이다. 영양소 identity 분해는 위키 안에서 [[concept-vagal-afferent-neurons|vagal afferent]]·NTS 수준까지만 해상도가 있다.
 
 ### 1. 미각 — 당(탄수화물) 정보의 필수 중계점
 - 미각 경로가 `TRC → ganglion → brainstem rNST → **PBN** → thalamus → gustatory cortex`로 지난다([[jin-2021-top-down-control-of-sweet]]). 단맛(=에너지원 섭취, appetitive)과 쓴맛(=독성 차단, aversive)은 말초에서 서로 cross-modulation이 없는 labeled-line인데, 둘 다 PBN을 통과한다.
@@ -42,7 +42,7 @@ parabrachial nucleus(PBN) lateral part의 CGRP(Calca) 발현 글루탐산성 뉴
 - 고지방식 관련 별건: **신기 고지방식 첫 노출 시 bite마다 CGRP 활성**, 순치되면 억제로 전환, TetTox는 food neophobia를 약화시킨다([[campos-2018-encoding-of-danger-by-parabrachial]]). 이는 지질의 **영양가** 부호화가 아니라 **신기성·위협** 축으로 읽어야 한다.
 
 ### 4. PBN을 요구하지 않는 축 (경계선)
-- **PBN 병변은 conditioned taste aversion 획득을 막지만 conditioned flavor preference는 보존한다**(Reilly 1993 — [[rossi-2018-overlapping-brain-circuits-for]]). post-oral 영양소 **강화 학습**은 PBN 없이도 성립한다는 뜻이다.
+- **PBN 병변은 [[concept-conditioned-taste-aversion|conditioned taste aversion]] 획득을 막지만 conditioned flavor preference는 보존한다**(Reilly 1993 — [[rossi-2018-overlapping-brain-circuits-for]]). post-oral 영양소 **강화 학습**은 PBN 없이도 성립한다는 뜻이다.
 - [[concept-flavor-nutrient-conditioning]]의 회로 정체는 `VAN → hindbrain → VTA-DA-CCK → left aBLA D1R`이고([[grove-2025-lateralized-pathway-associating-nutrients]]) PBN이 명시되지 않는다. 영양소의 **혐오·포만 출력**은 PBN을 지나지만 **보상·선호 출력**은 다른 길이다.
 - PBN 세포체 억제가 절식 마우스의 자유 섭식을 **증가**시킨다는 결과도 같은 방향이다(PB 절제와 유사, Nagai 1987 — [[jung-2022-a-forebrain-neural-substrate-for]]).
 
@@ -66,7 +66,7 @@ parabrachial nucleus(PBN) lateral part의 CGRP(Calca) 발현 글루탐산성 뉴
 - [[douglass-2017-central-amygdala-circuits-modulate-food]] — CeA^Htr2a가 **PBN-투사 PKC-δ 뉴런을 억제**해 경보를 완화(섭식촉진).
 - [[betley-2013-parallel-redundant-circuit-organization-for]] — 소수 AgRP→PBN 투사 = 배고픔↔경보 회로의 접점.
 - [[wang-2015-whole-brain-mapping-of-the-direct]] — **LPB가 멜라노코르틴 세 갈래 모두에 직접 투사하는 12개 공통 상류 핵** 중 하나이자, NTS POMC의 주요 **상호 연결** 상대(NTS POMC 축삭이 LPB로 되돌아감). 경보 hub가 POMC 포만 회로와 양방향으로 묶여 있음 (Front Neuroanat 2015).
-- [[jung-2022-a-forebrain-neural-substrate-for]] — PB의 다른 출력: LPB(주로 Vglut2+)→LH^Vgat 흥분성 입력이 체온조절 행동에 필요하고 섭식에는 불필요; LPB 세포체 억제는 절식 후 섭식을 늘림 (Neuron 2022)
+- [[jung-2022-a-forebrain-neural-substrate-for]] — PB의 다른 출력: LPB(주로 Vglut2+)→[[concept-lh-gabaergic-neurons|LH^Vgat]] 흥분성 입력이 체온조절 행동에 필요하고 섭식에는 불필요; LPB 세포체 억제는 절식 후 섭식을 늘림 (Neuron 2022)
 - [[jin-2021-top-down-control-of-sweet]] — 미각 경로에서 PBN의 위치(rNST→PBN→thalamus→gustatory cortex). 당 정보가 PBN을 지나는 근거.
 - [[liu-2026-granular-motivational-interaction-and]] — cNTS^GCG(nutrient)·TH(mechano)·PRLH(taste) 분업의 하류 satiation hub가 PBN; cVTA^DA→lPBN^D1R.
 - [[johansen-2025-brain-control-of-energy]] — 같은 입력의 혐오/비혐오 분기(CCK-NTS→lPBN = aversive, →PVH = non-aversive)와 GDF15–GFRAL→lPBN-CGRP.

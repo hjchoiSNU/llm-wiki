@@ -111,7 +111,7 @@ aliases: [habitual overeating DLS, 습관적 과식 DLS, DLS 심층 분석, dors
 - **질문**: LH의 seeking 관련 신호가 DLS 도파민을 거쳐 다음 bout의 개시로 이어지는가. 과훈련에 따라 그 의존성이 줄어드는가.
 - **근거**:
   - LH^LepR 집단 활성(광계측)의 onset은 자발적 seeking 개시를 평균 약 6초 앞선다(Lee 2023, PDF 2). 별도의 단일세포 영상에서 seeking에만 반응하는 세포(15개)와 consummatory에만 반응하는 세포(25개)가 구분됐다(4마리, PDF 5–6). seeking 세포만의 선행 시간은 보고되지 않았다.
-  - LHA GABA 활동은 갈증 상태 물·NaCl 섭취 중 NAcCC·DMS·DLS 도파민과 양의 상관이 강해졌고 TS에서는 아니었다(Gordon, PDF 14). 저자 요약으로는 결합이 가장 강한 곳은 전방·ventral 아구역이다(PDF 16). 음식 조건의 자료는 아니다.
+  - [[concept-lh-gabaergic-neurons|LHA GABA]] 활동은 갈증 상태 물·NaCl 섭취 중 NAcCC·DMS·DLS 도파민과 양의 상관이 강해졌고 TS에서는 아니었다(Gordon, PDF 14). 저자 요약으로는 결합이 가장 강한 곳은 전방·ventral 아구역이다(PDF 16). 음식 조건의 자료는 아니다.
 - **설계**: lab의 단계 분리 과제(Lee 2023, PDF 11–12)에서 LH는 miniscope, DLS와 DMS는 도파민 센서로 동시 기록한다. Gordon의 "이번 시행 도파민 → 다음 시행 핥기" 회귀를 음식 조건에서 개체 효과와 시행 순서를 넣어 다시 한다.
 - **주의**: LH에서 DLS로 가는 단시냅스 투사는 위키에서 확인되지 않는다. 리뷰 한 문장(Onimus 2026, PDF 10: LH 뉴런이 dorsal striatum로 투사한다는 일반 서술, 세포형·아구역 특정 없음)이 있고, LepRb 아집단에 대해서는 striatum 투사가 관찰되지 않았다는 위키 서술이 있다([[leinninger-2009-leptin-acts-via-leptin]] 페이지, 원문 미확인). 두 서술은 대상 집단이 달라 직접 충돌하지는 않는다. Gordon의 예측 분석은 음식 조건에서는 보고되지 않았다.
 
@@ -147,8 +147,8 @@ aliases: [habitual overeating DLS, 습관적 과식 DLS, DLS 심층 분석, dors
 ### 제안 8. 인간과 디지털 치료제로의 번역
 
 - **Habit 차원의 타당도**: DTx 코호트에 인간 가치 절하 과제와 PIT 과제를 넣고, 일상 기록 문항을 "음식이 있을 때만 먹는가"와 "없어도 그 시간·장소에서 찾는가"로 나눈다. 위키에는 Habit 차원을 재는 검증된 과제가 없다.
-- **개입이 바꾸는 것**: Lee 2025의 개인화 치료 예시(Fig. 6)에서 Cue-Habit형의 개입은 cue 노출 치료와 가정용 tDCS이고, 표지는 dlPFC 저하와 OFC 상승이다(PDF 11). 이 예시의 표지에는 DLS가 없다. tDCS가 갈망 척도가 아니라 가치 절하 민감성을 바꾸는지 sham 대조로 본다. 비교군으로 중재 영역(양측 vlPFC와 우측 frontopolar; Lee et al. 2014의 결과를 [[odoherty-2016-multiple-systems-for-the-motivational|O'Doherty 2016]]이 인용, PDF 312. 1차 문헌은 위키에 없음)을 둔다.
-- **약물**: GLP-1 수용체 작용제가 습관 성분에 미치는 효과는 위키에 근거가 없다. 외부 자극에 끌리는 섭식 성향이 체중 감소를 예측했다는 관찰 연구가 있다([[koide-2025-association-between-eating-behavior|Koide 2025]], 원문 미확인).
+- **개입이 바꾸는 것**: Lee 2025의 개인화 치료 예시(Fig. 6)에서 Cue-Habit형의 개입은 cue 노출 치료와 가정용 tDCS이고, 표지는 [[concept-prefrontal-cortex-feeding|dlPFC]] 저하와 OFC 상승이다(PDF 11). 이 예시의 표지에는 DLS가 없다. tDCS가 갈망 척도가 아니라 가치 절하 민감성을 바꾸는지 sham 대조로 본다. 비교군으로 중재 영역(양측 vlPFC와 우측 frontopolar; Lee et al. 2014의 결과를 [[odoherty-2016-multiple-systems-for-the-motivational|O'Doherty 2016]]이 인용, PDF 312. 1차 문헌은 위키에 없음)을 둔다.
+- **약물**: [[concept-glp-1|GLP-1]] 수용체 작용제가 습관 성분에 미치는 효과는 위키에 근거가 없다. 외부 자극에 끌리는 섭식 성향이 체중 감소를 예측했다는 관찰 연구가 있다([[koide-2025-association-between-eating-behavior|Koide 2025]], 원문 미확인).
 - **인간 도파민**: [[thanarajah-2019-food-intake-recruits-orosensory|Thanarajah 2019]]에서 섭취 직후 양측 putamen 도파민 방출이 있었고(PET n=10, PDF 3–4), wanting이 높을수록 지연기 putamen 도파민이 낮았다(상관 분석 n=9, PDF 7, 11). 정상체중 중년 남성 표본이고 습관 척도는 없다. 비만·습관형 과식군에 같은 측정을 적용하는 것이 대응 실험이다.
 - **심부 자극**: Lee 2025는 기존 비침습 자극이 subcortical에 닿지 못한다고 쓴다(PDF 9–11). 위키에는 인간 striatum를 겨냥한 시간간섭 자극이 운동학습과 강화학습을 바꿨다는 2차 기록이 있다([[hummel-2024-non-invasive-deep-brain|Hummel 2024]], 원문 미확인). 위키 기록에는 섭식이나 습관을 대상으로 한 시간간섭 자극 연구가 없다(문헌 전체는 미확인).
 - **영장류**: lab의 영장류 과제([[ha-2024-hypothalamic-neuronal-activation-non-human|Ha 2024]], 원문 미확인)에 과훈련과 특이 포만 가치 절하를 더하면 추구의 습관화와 자유 섭취를 함께 재는 중간 단계가 된다.

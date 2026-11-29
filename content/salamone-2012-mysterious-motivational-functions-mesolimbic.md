@@ -120,8 +120,8 @@ NAc DA는 reward·hedonia 신호가 아니라 **effort·behavioral activation·c
 
 ### Hijacked brain ([[lee-2025-hijacked-brain-modern-obesity-cue]])
 - **Cue-evoked eating**: cue → NAc DA → instrumental approach 활성화 (Salamone-Berridge 공유 메커니즘).
-- **Restrained eating**: NAc·OFC 보상 민감 ↑ vs dlPFC 제어 ↑ — DA의 effort/wanting 신호와 cortex 통제의 길항.
-- **Food addiction**: DA의 reinforcement learning 역할 (Salamone는 핵심 instrumental learning 신호로 한정 부정, but cue 반응성·activation은 인정).
+- **Restrained eating**: NAc·OFC 보상 민감 ↑ vs [[concept-prefrontal-cortex-feeding|dlPFC]] 제어 ↑ — DA의 effort/wanting 신호와 cortex 통제의 길항.
+- **[[concept-food-addiction|Food addiction]]**: DA의 reinforcement learning 역할 (Salamone는 핵심 instrumental learning 신호로 한정 부정, but cue 반응성·activation은 인정).
 
 ### 비만에서의 DA
 - D2R↓ (Johnson & Kenny 2010) → effort·activation 감소로 해석 가능 (anhedonia로만 해석하면 부정확).
@@ -144,7 +144,7 @@ NAc DA는 reward·hedonia 신호가 아니라 **effort·behavioral activation·c
 - [[lee-2025-hijacked-brain-modern-obesity-cue]] — cue·habit·addiction에서 DA.
 - [[concept-vagal-afferent-neurons]] — gut-DA reinforcement (다른 채널).
 - [[mingote-2019-dopamine-glutamate-neuron-projections-to]] — NAc 도파민을 'reward'가 아닌 **행동 활성화·전환**으로 읽는 계보의 후속. medial shell 도파민 길항은 섭취량이 아니라 **섭식 미세구조와 다른 행동으로의 전환**을 바꾼다(Baldo 2002).
-- [[nieh-2016-inhibitory-input-from-the]] — DA disinhibition(LH^GABA→VTA)이 feeding·사회·물체 조사를 가로질러 behavioral activation을 일으킴 = DA의 activational·motivational salience 역할의 회로 사례 (Neuron 2016, Tye lab).
+- [[nieh-2016-inhibitory-input-from-the]] — DA disinhibition([[concept-lh-gabaergic-neurons|LH^GABA]]→VTA)이 feeding·사회·물체 조사를 가로질러 behavioral activation을 일으킴 = DA의 activational·motivational salience 역할의 회로 사례 (Neuron 2016, Tye lab).
 - [[schultz-2016-dopamine-reward-prediction-error-signalling]] — Box 1: 초–분 단위의 느린 도파민 변화는 RPE와 무관할 수 있다 — "다른 시간척도로 양립" 해석의 RPE 쪽 근거.
 - [[kang-2011-dopamine-system-and-antipsychotic-drugs]] — 노력 선택 실험 도식을 소개한 국문 종설. Kang은 Salamone & Correa 2002를 인용하며, 그림 4는 'D2 blocking' 라벨의 모식도.
 - [[touponse-2026-cholinergic-modulation-of-dopamine-release]] — 노력·활성화 진영의 **국소 기전**: 들인 노력이 NAc core 보상 도파민을 키우고, 그 증폭은 ChI의 ACh → 도파민 축삭 α4/α6 nAChR가 만든다. 차단하면 고노력(FR10·21) 보상 획득만 줄고 FR1 섭취는 그대로다(Nature 2026).

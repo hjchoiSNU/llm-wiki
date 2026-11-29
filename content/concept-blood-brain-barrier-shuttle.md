@@ -6,7 +6,7 @@ updated: 2026-10-03
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
-> BBB 셔틀은 뇌혈관 내피의 수송수용체(TfR·CD98hc·IGF-1R)를 "탈취"해 항체·효소·펩타이드를 뇌로 실어 나른다. 다만 위키에 기록된 임상 사례는 **항체·효소 cargo**뿐이다([[dolgin-2026-brain-shuttle-biologics-chart-new]] — tividenofusp alfa=효소 ERT, trontinemab=항체). GLP-1/incretin 펩타이드를 이 RMT 셔틀에 태우는 것은 **아직 위키 안에 데이터가 없는 설계 아이디어**이며, 위키에 있는 뇌투과 설계 GLP-1RA 사례([[du-2026-oral-glp1-receptor-agonist-promotes|OHP2]], 마우스 전임상·임상 미진입)는 RMT가 아니라 **caveolae 수송** 기반이다. 그럼에도 affinity tuning·monovalent shuttle arm·말초(reticulocyte) 독성이라는 설계 원칙은 사용자의 CNS-침투 항비만/신경보호 biologic 설계에 그대로 적용된다.
+> BBB 셔틀은 뇌혈관 내피의 수송수용체(TfR·CD98hc·IGF-1R)를 "탈취"해 항체·효소·펩타이드를 뇌로 실어 나른다. 다만 위키에 기록된 임상 사례는 **항체·효소 cargo**뿐이다([[dolgin-2026-brain-shuttle-biologics-chart-new]] — tividenofusp alfa=효소 ERT, trontinemab=항체). [[concept-glp-1|GLP-1]]/incretin 펩타이드를 이 RMT 셔틀에 태우는 것은 **아직 위키 안에 데이터가 없는 설계 아이디어**이며, 위키에 있는 뇌투과 설계 GLP-1RA 사례([[du-2026-oral-glp1-receptor-agonist-promotes|OHP2]], 마우스 전임상·임상 미진입)는 RMT가 아니라 **caveolae 수송** 기반이다. 그럼에도 affinity tuning·monovalent shuttle arm·말초(reticulocyte) 독성이라는 설계 원칙은 사용자의 CNS-침투 항비만/신경보호 biologic 설계에 그대로 적용된다.
 
 # Blood–brain barrier shuttle (BBB 셔틀)
 

@@ -43,7 +43,7 @@ striatum 도파민 방출은 아구역마다 **다른 변수**를 싣고, **다�
 ventral→dorsal로 도파민 의존 정보가 상행한다는 Haber 계열 모델은 **해부와 분 단위 신경화학**에 근거하며, 중독의 **dorsalization→[[concept-compulsion|compulsion]]** 서사의 척추다([[luscher-2021-consolidating-the-circuit-model-for|Lüscher & Janak 2021]]). Gordon 2026은 이를 반증한 것이 아니라 **"초 단위 소비 시간척도에는 적용되지 않는다"** 고 경계지었다. ⚠️ 위키에서 dorsalization을 인용할 때는 **학습 시간척도**라는 단서를 붙일 것.
 
 ### (c) 상류 통제자들 — 부위별로 다르다
-- **hypothalamus**: [[concept-lateral-hypothalamus|LHA]] GABA/Glut 비가 전후축 DA를 **반대 부호로** 민다(GABA=전방↑, Glut=후방/TS↑) ([[gordon-2026-lateral-hypothalamic-control-of-the|Gordon 2026]]); LH GABA→VTA가 물 보상 채널([[grove-2022-dopamine-subsystems-track-internal|Grove 2022]]).
+- **hypothalamus**: [[concept-lateral-hypothalamus|LHA]] GABA/Glut 비가 전후축 DA를 **반대 부호로** 민다(GABA=전방↑, Glut=후방/TS↑) ([[gordon-2026-lateral-hypothalamic-control-of-the|Gordon 2026]]); [[concept-lh-gabaergic-neurons|LH GABA]]→VTA가 물 보상 채널([[grove-2022-dopamine-subsystems-track-internal|Grove 2022]]).
 - **말초·미주**: 미주 tone 차단이 **NAc DA만 약화시키고 DS DA는 보존**([[onimus-2026-the-gut-brain-vagal-axis-governs|Onimus 2026]]).
 - **대사·수술**: 다이어트는 중limbic system(ventral) tone, 위우회술은 substantia nigrastriatum(dorsal) tone을 우세하게 만든다는 가설([[hankir-2015-distinctive-striatal-dopamine-signaling-after|Hankir 2015]]).
 - **striatum 내부**: 콜린성 interneuron가 도파민 방출을 국소 조절([[concept-striatal-cholinergic-interneuron]]; [[mohebi-2019-dissociable-dopamine-dynamics-learning-motivation|Mohebi 2019]]의 "local control").

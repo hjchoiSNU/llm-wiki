@@ -30,7 +30,7 @@ LCFA → CD36 결합 → **Src-PTK 인산화** → 세포내 Ca²⁺ 급증 → 
 - **구강 지방 미각·자발선호**: CD36 필수([[laugerette-2005-cd36-involvement-in-orosensory-detection|Laugerette 2005]]).
 - **장 gut-brain 지방 선호(post-oral wanting)**: **CD36 불요, [[concept-free-fatty-acid-receptors|GPR40/GPR120]] 필수**([[li-2022-gut-brain-circuits-for-fat-preference|Li 2022]] CRISPR).
 
-> ⚠️ **'장 CD36 불요'는 지표 한정 명제다.** [[li-2022-gut-brain-circuits-for-fat-preference|Li 2022]]가 CD36 결손에서 정상으로 확인한 것은 **장내 지방 투여에 대한 nodose 미주 반응(칼슘 이미징)과 48h 지방 선호 형성(행동)** 두 가지뿐이고(Fig.6), **장호르몬 분비는 측정하지 않았다**. 반면 [[garrido-2026-lipid-sensing-and-brain-hormone|Garrido 2026]]은 같은 장 CD36에 대해 **호르몬 분비 축**의 근거를 정리한다 — 설치류 CD36 결손 시 위내 올리브유 부하에 대한 [[concept-cck|CCK]] 분비 교란, 그리고 *CD36* rs3211938(G/T) 보유 집단(비만·인슐린저항 흑인계 미국 여성)에서 CD36 발현 50%↓와 고지방식 후 **흡수 전(pre-absorptive) GIP·CCK·GLP-1 반응 둔화**. 즉 **선호 학습 ≠ 장호르몬 분비**이며, CD36을 장 지질 감지 표적에서 배제할 근거는 아직 없다.
+> ⚠️ **'장 CD36 불요'는 지표 한정 명제다.** [[li-2022-gut-brain-circuits-for-fat-preference|Li 2022]]가 CD36 결손에서 정상으로 확인한 것은 **장내 지방 투여에 대한 nodose 미주 반응(칼슘 이미징)과 48h 지방 선호 형성(행동)** 두 가지뿐이고(Fig.6), **장호르몬 분비는 측정하지 않았다**. 반면 [[garrido-2026-lipid-sensing-and-brain-hormone|Garrido 2026]]은 같은 장 CD36에 대해 **호르몬 분비 축**의 근거를 정리한다 — 설치류 CD36 결손 시 위내 올리브유 부하에 대한 [[concept-cck|CCK]] 분비 교란, 그리고 *CD36* rs3211938(G/T) 보유 집단(비만·인슐린저항 흑인계 미국 여성)에서 CD36 발현 50%↓와 고지방식 후 **흡수 전(pre-absorptive) GIP·CCK·[[concept-glp-1|GLP-1]] 반응 둔화**. 즉 **선호 학습 ≠ 장호르몬 분비**이며, CD36을 장 지질 감지 표적에서 배제할 근거는 아직 없다.
 
 - **hypothalamus FA 감지**: CD36 주도([[moulle-2013-fatty-acid-transporter-cd36-mediates|Moullé 2013]]).
 - [[grove-2025-lateralized-pathway-associating-nutrients|Grove 2025]]는 fat gut sensor를 "GPR40/120 + CD36"로 함께 기술(문헌 강조 차이).

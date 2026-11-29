@@ -62,5 +62,5 @@ aliases: [one-shot learning, single-trial learning, one-trial learning, eCB-LTP,
 - [[giovanniello-2025-a-dual-pathway-architecture-for]] — goal-directed↔habit 전환(반복 경험 축).
 - [[fallon-2026-striatal-pathways-dissociably-control-action]] — 같은 DLS의 dSPN/iSPN 출력 분업.
 - [[huang-2024-dopamine-mediated-interactions-between-short]] — 단기↔장기 기억 gating의 도파민 기전(초파리 MB).
-- [[proposal-habitual-overeating-dls-miniscope]] — 습관적 과식 DLS miniscope 연구 제안. 후속 질문 5(한 번의 현저한 음식 경험이 장기 패턴을 남기는가)에서 Piette 2026의 짧은 경험 가소성을 가설의 출발점으로 사용(음식·습관 검사는 미검증).
+- [[proposal-habitual-overeating-dls-miniscope]] — [[concept-habit|습관적 과식]] DLS miniscope 연구 제안. 후속 질문 5(한 번의 현저한 음식 경험이 장기 패턴을 남기는가)에서 Piette 2026의 짧은 경험 가소성을 가설의 출발점으로 사용(음식·습관 검사는 미검증).
 - [[wu-2022-rapid-learning-of-a]] — 5시간 노출로 음운 표상이 바뀌는 인간 발달 초기 사례.

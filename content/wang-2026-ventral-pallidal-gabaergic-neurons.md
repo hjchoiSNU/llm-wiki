@@ -34,7 +34,7 @@ ventral pallidum([[concept-ventral-pallidum|ventral pallidum, VP]])의 **GABA성
 - **미심사 preprint**: bioRxiv 2026-06-23 게시, "not certified by peer review". 수치·결론은 심사 과정에서 바뀔 수 있다.
 - **자극의 특이성**: VP^GABA 활성은 HFD·기호성 액체 섭취를 신뢰성 있게 유발했으나 **일반 사료 섭취는 12마리 중 3마리에서만** 유발됐다. 또 일부 개체에서 사료·**플라스틱 레고 블록**과의 **비-섭취 상호작용**이 나타났고 모든 개체에서 재현되지는 않았다 → 비특이적 구강·소비 운동 성분을 배제하지 못한다.
 - **정동 부작용**: 활성 시 개방장 **중심부 체류시간 감소**(평균 속도는 불변). Arc^AgRP 활성의 anxiolytic 효과와 방향이 반대다.
-- **수용체 지도는 직접 측정이 아니다**: 12개 섭식 관련 수용체 지도는 공개 MERFISH + scSeq의 **클러스터 수준 기대값 투영**이며 저자 스스로 "rather than direct measurement"라고 명시.
+- **수용체 지도는 직접 측정이 아니다**: 12개 섭식 관련 수용체 지도는 공개 [[concept-spatial-transcriptomics|MERFISH]] + scSeq의 **클러스터 수준 기대값 투영**이며 저자 스스로 "rather than direct measurement"라고 명시.
 - **성차 검출 검정력 없음**(저자 명시). 인간 데이터 없음.
 → 인용 시 "preprint 단계의 마우스 인과 증거"로 등급을 밝힐 것. [[concept-ventral-pallidum]]
 

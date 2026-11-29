@@ -61,7 +61,7 @@ aliases: [hedonic devaluation, 쾌락 가치 저하, 기호성 저하, reward de
 
 ## 열린 질문
 - 인간 비만에서 **NAc 기원 NTS 신호**를 측정한 자료는 이 위키에 없다. (Halpern 라인의 인간 NAc 전기생리는 저주파 LFP biomarker 축 — [[concept-nucleus-accumbens]])
-- Hedonic devaluation이 **GLP-1RA 치료 반응**과 어떻게 상호작용하는가? 약물이 이미 낮아진 hedonic 축을 더 낮추는지, 아니면 정상화하는지는 미해결 ([[stuber-2025-the-neurobiology-of-overeating]]의 weight regain 논의와 연결).
+- Hedonic devaluation이 **GLP-1RA 치료 반응**과 어떻게 상호작용하는가? 약물이 이미 낮아진 hedonic 축을 더 낮추는지, 아니면 정상화하는지는 미해결 ([[stuber-2025-the-neurobiology-of-overeating]]의 [[concept-weight-regain-defended-adiposity|weight regain]] 논의와 연결).
 - 임상 subtyping에서 **hedonic devaluation형**을 restraint·habit형과 구분할 측정 도구가 있는가 ([[lee-2025-hijacked-brain-modern-obesity-cue]]의 방사형 차트 확장 여지).
 
 ## 관련 페이지

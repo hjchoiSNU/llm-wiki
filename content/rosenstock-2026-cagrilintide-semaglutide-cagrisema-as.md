@@ -30,7 +30,7 @@ journal: "Lancet"
 - **결론**: basal insulin 사용 T2D에서 CagriSema가 혈당·체중을 임상적으로 의미있게 개선.
 
 ## 사용자 lab 관점
-- **amylin + GLP-1 상보성**: amylin은 hindbrain(area postrema·NTS)·hypothalamus에서 포만 신호 → GLP-1과 다른 경로의 식욕 억제. 다중 식욕 호르몬 통합 회로 연구 표적.
+- **amylin + GLP-1 상보성**: amylin은 hindbrain([[concept-area-postrema|area postrema]]·NTS)·hypothalamus에서 포만 신호 → GLP-1과 다른 경로의 식욕 억제. 다중 식욕 호르몬 통합 회로 연구 표적.
 - **체중과 혈당 동시**: 인슐린 유발 체중증가·저혈당이라는 임상 난제를 회피.
 - **동일 제1저자 경구약**: [[rosenstock-2026-oral-small-molecule-glp|aleniglipron(ACCESS)]].
 

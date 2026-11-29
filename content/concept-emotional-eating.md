@@ -17,7 +17,7 @@ aliases: [emotional eating, stress eating, comfort eating, 정서적 섭식, 스
 ## 핵심 내용
 - **정의·측정**: 부정 정서에 반응한 과식(DEBQ의 emotional eating 하위척도). external/restrained eating과 구분되나 실제로는 얽힘.
 - **내분비·회로**([[meye-2014-feelings-about-food-the]]): **corticosterone/glucocorticoid**(VTA 도파민 뉴런 GR)·**CRF**(HPA·BNST·CeA→VTA 발화↑; CeA CRF가 팔라터블 과식)·**ghrelin**(만성 스트레스 고지방 보상, GHSR 의존)·**orexin**이 VTA→NAc 도파민을 편향 → 정서적 과식.
-- **음성강화 프레임**: 정서적 섭식은 부정 정서(hyperkatifeia)를 제거하려는 **negative reinforcement**로 볼 수 있음(extended amygdala CRF/dynorphin). → [[concept-negative-reinforcement-hyperkatifeia]].
+- **음성강화 프레임**: 정서적 섭식은 부정 정서(hyperkatifeia)를 제거하려는 **negative reinforcement**로 볼 수 있음([[concept-bed-nucleus-stria-terminalis|extended amygdala]] CRF/[[concept-dynorphin-kappa-opioid|dynorphin]]). → [[concept-negative-reinforcement-hyperkatifeia]].
 - **스트레스-비만**: 만성 스트레스·cortisol이 보상 민감화·복부지방을 통해 비만으로([[tomiyama-2019-stress-and-obesity]]).
 - **발달**: 초기 역경이 leptin 반응성 LH-brainstem 경로를 재편해 폭식 습관을 촉진.
 - **임상**: emotional eater는 GLP-1RA의 food-cue 억제 반응이 덜함(약물 반응 이질성).

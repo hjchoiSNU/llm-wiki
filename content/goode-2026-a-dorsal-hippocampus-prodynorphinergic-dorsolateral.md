@@ -12,7 +12,7 @@ aliases: [DLS Pdyn, DHPC-DLS-LHA, contextual gating of feeding, Goode 2026]
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
-> **"어디서 먹는가"가 "얼마나 먹는가"를 정하는 회로가 세포 수준에서 확정됐다.** dorsal hippocampus(DHPC) → **lateral septum dorsal의 prodynorphin 뉴런(DLS^Pdyn)** → **LHA GABA(Vgat) 뉴런 단시냅스 억제**. 이 축을 어느 지점에서 끊어도(입력·세포체·종말·`Pdyn` 유전자 삭제) **맥락 조건화 섭식만 선택적으로 무너진다** — 총 섭취량은 그대로인 채 "보상 맥락 특이성"이 사라진다.
+> **"어디서 먹는가"가 "얼마나 먹는가"를 정하는 회로가 세포 수준에서 확정됐다.** dorsal hippocampus(DHPC) → **lateral septum dorsal의 prodynorphin 뉴런(DLS^Pdyn)** → **[[concept-lh-gabaergic-neurons|LHA GABA]](Vgat) 뉴런 단시냅스 억제**. 이 축을 어느 지점에서 끊어도(입력·세포체·종말·`Pdyn` 유전자 삭제) **맥락 조건화 섭식만 선택적으로 무너진다** — 총 섭취량은 그대로인 채 "보상 맥락 특이성"이 사라진다.
 > ① 이것이 [[bhatti-mazo-2026-feature-specific-threat-coding-in|Bhatti Mazo 2026]] 정리 때 제가 남긴 **LS↔LH 방향성 질문의 답**이다. Bhatti Mazo가 LHA→LS(상행)를 매핑했다면, 본 논문은 **LS→LHA(하행, 억제성)** 를 전기생리로 확정한다. [[gruzdeva-2026-hunger-neurons-track-available-food|Gruzdeva 2026]]의 **hippocampus→LS→LH→DMH→AgRP** 가설에서 **hippocampus→LS→LH 구간이 이제 실증**됐다(DMH·AgRP 구간은 여전히 미검증).
 > ② **hippocampus의 dorsal/ventral 분업**이 드러난다: **dorsal HPC(CA3/2)→DLS^Pdyn = 맥락**(본 논문), **ventral HPC→LS^Crhr2 = cue-결과 예측**(Bhatti Mazo). LS는 두 종류의 hippocampus 정보를 서로 다른 세포군으로 나눠 받는다.
 > ③ 사용자 lab의 [[concept-need-motivation-pleasure-utility|NMPU]]에 **"맥락"이라는 조절 변수**를 넣을 자리를 준다. DLS^Pdyn 억제는 Motivation(총 섭취량)을 건드리지 않고 **맥락 귀속(context attribution)만** 무너뜨렸다 — Utility 계산의 맥락 게이팅에 해당.
@@ -93,7 +93,7 @@ snRNA-seq(Drop-seq) · RNA-FISH 지형 매핑 · 단시냅스 rabies 입력 매�
 2. **hippocampus dorsal/ventral 분업**. dorsal CA3/2→DLS^Pdyn(맥락) vs ventral HPC→LS^Crhr2(cue-결과). LS를 "하나의 중계소"가 아니라 **hippocampus 정보 종류별 분배기**로 볼 것. → [[concept-hippocampus-feeding]] 갱신 필요.
 3. **맥락 = 독립 조절 변수**. DLS^Pdyn 억제는 총 섭취량을 바꾸지 않고 **맥락 귀속만** 무너뜨렸다. [[concept-need-motivation-pleasure-utility|NMPU]]의 Motivation 크기와 **맥락 게이팅**이 분리 가능한 계산임을 보이는 드문 실험 증거. 사용자 lab의 [[concept-food-environment-access|음식 환경]]·[[concept-cue-reactivity|cue 반응성]] 연구에 "환경이 섭취량을 정하는" 회로 근거.
 4. **LS^Glp1r 삼중 수렴**. `Glp1r`가 (i) 본 논문의 `Pdyn` 세포와 공발현, (ii) [[azevedo-2020-a-limbic-circuit-selectively-links|Azevedo 2020]]의 LS^Nts 뉴런의 **70%** 에서 공발현, (iii) [[bhatti-mazo-2026-feature-specific-threat-coding-in|Bhatti Mazo 2026]]의 LS^Crhr2 10아형 중 **독립 아형(8.4%)**. → **`Glp1r`가 LS의 세 독립 좌표계에서 반복 등장하는 수렴 마커**. GLP-1RA의 limbic system 작용점 가설을 세울 때 이 삼중 교차가 근거가 된다. → [[concept-lateral-septum]]
-5. **dynorphin/KOR**. `Pdyn` 삭제만으로 맥락 섭식이 무너진다는 것은 **펩티드 자체가 계산에 필요**하다는 뜻. Koob의 [[concept-negative-reinforcement-hyperkatifeia|음성 강화]] 프레임에서 dynorphin은 주로 extended amygdala 스트레스 축으로 다뤄져 왔는데, 여기서는 **맥락 학습**의 매개자다. → [[concept-dynorphin-kappa-opioid]]
+5. **dynorphin/KOR**. `Pdyn` 삭제만으로 맥락 섭식이 무너진다는 것은 **펩티드 자체가 계산에 필요**하다는 뜻. Koob의 [[concept-negative-reinforcement-hyperkatifeia|음성 강화]] 프레임에서 dynorphin은 주로 [[concept-bed-nucleus-stria-terminalis|extended amygdala]] 스트레스 축으로 다뤄져 왔는데, 여기서는 **맥락 학습**의 매개자다. → [[concept-dynorphin-kappa-opioid]]
 
 ## 관련 페이지
 - [[concept-lateral-septum]] — LS hub. 본 논문으로 LS→LHA 출력 축이 확정.

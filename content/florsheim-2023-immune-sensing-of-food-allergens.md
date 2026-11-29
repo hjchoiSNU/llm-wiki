@@ -22,7 +22,7 @@ year: 2023
 
 **행동 표현형** — OVA+alum 감작 후 two-bottle(OVA vs 물). 감작 마우스는 **용량 의존적 OVA 선호 감소**(회피). 항원 특이적(BSA 무반응), 신속, **장기 지속**(≥48주), TRPM5(미각) 비의존.
 
-**뇌 활성화** — OVA 경구 challenge 90분 후 **NTS·external lateral PBN·CeA**에서 FOS↑(area postrema·LH·PVH는 무변).
+**뇌 활성화** — OVA 경구 challenge 90분 후 **NTS·external lateral PBN·CeA**에서 FOS↑([[concept-area-postrema|area postrema]]·LH·PVH는 무변).
 
 **IgE·비만세포 의존성** — 감작이 IgE↑. **IgE-KO**·조혈 FCER1-KO·**비만세포 고갈** 시 회피 소실. 회피는 IgE 필요하나 anaphylaxis 불필요하며 장 염증보다 **선행**. LPS로도 IgE만 오르면 회피 가능.
 

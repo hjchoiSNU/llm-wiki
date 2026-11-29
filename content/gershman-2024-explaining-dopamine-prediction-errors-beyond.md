@@ -181,7 +181,7 @@ Cortex (state, world model)
 - [[mohebi-2019-dissociable-dopamine-dynamics-learning-motivation]] — broadcast + local control framework.
 - [[salamone-2012-mysterious-motivational-functions-mesolimbic]] — average reward 통합.
 - [[morales-2017-ventral-tegmental-area-cellular-heterogeneity]] — vector PE anatomical.
-- [[hjort-2026-prefrontal-to-ventral-tegmental-area]] — meta-RPE(RPE의 rolling-gain) 모델이 단순 RPE 변형들을 능가; contingency degradation (Nature 2026).
+- [[hjort-2026-prefrontal-to-ventral-tegmental-area]] — meta-RPE(RPE의 rolling-gain) 모델이 단순 RPE 변형들을 능가; [[concept-habit|contingency degradation]] (Nature 2026).
 - [[concept-dopamine-reward-system]] — DA 회로.
 - [[concept-need-motivation-pleasure-utility]] — NMPU 분해.
 - [[kim-2024-unified-theoretical-framework-underlying-regulation]] — NMPU framework.

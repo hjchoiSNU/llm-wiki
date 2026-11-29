@@ -87,7 +87,7 @@ ingested_by: claude-opus5.5
 ## 관련 페이지
 - [[concept-fnirs]] — fNIRS hub. 이 논문은 "장비·HD" 축의 오픈 하드웨어 사례.
 - [[vidal-rosas-2023-wearable-high-density-fnirs-and]] — 착용형 HD-fNIRS/DOT의 지형도. NinjaNIRS를 민주화·오픈소스 사례로 들고, 전두피·무선·머리카락 과제를 정리했다. 본 논문은 그중 전두피·머리카락(실시간 결합 피드백) 과제에 대한 한 해답이고, 무선은 아직 미해결.
-- [[fogarty-2025-functional-brain-mapping-using]] — 같은 시기 전두피 HD 장비의 다른 계열(WashU, fiber 기반 VHD-DOT, 광원 255·검출기 252). 착용성 vs 밀도·성능 비교 대상.
+- [[fogarty-2025-functional-brain-mapping-using]] — 같은 시기 전두피 HD 장비의 다른 계열(WashU, fiber 기반 [[concept-diffuse-optical-tomography|VHD-DOT]], 광원 255·검출기 252). 착용성 vs 밀도·성능 비교 대상.
 - [[markow-2025-ultra-high-density-imaging]] — HD 밀도를 더 높인 UHD-DOT(6.5 mm). 본 논문이 HD 이점의 근거로 인용.
 - [[middell-2026-cedalion-tutorial-a-python-based]] — 같은 Boston–Berlin 그룹의 분석 프레임워크. ninjaNIRS 계열 HD 데이터의 GLM·영상 재구성을 Python으로 처리하는 사례가 실려 있다.
 - [[yucel-2021-best-practices-for-fnirs]] — §3.3.3(장비 개발 논문 보고 항목: 블록도, crosstalk, 안전 기준, phantom 평가)과 대어 볼 사례. 본 논문은 벤치 성능은 상세하나 phantom 영상 평가는 없다.

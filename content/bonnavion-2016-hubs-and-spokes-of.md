@@ -47,7 +47,7 @@ LHA 뉴런을 신경화학 표현형으로 세 갈래(Hcrt/Ox, MCH, LepRb/Nts/Ga
 #### ② MCH 뉴런
 - Hcrt와 섞여 분포하지만 각기 다른 국소 분포를 보인다(Hahn & Swanson 2010). **nesfatin-1** 공발현. **약 50%가 CART 공발현**. Dbx1⁺·Lhx9⁻.
 - **GABA 근거**: GAD65·GAD67 공존. rat에서 MCH-IR 뉴런 **대다수가 GAD67⁺**. hypothalamus CART 뉴런의 **약 67%가 GAD67 mRNA⁺**. LC의 MCH-IR 말단 중 **약 6%만 VGAT 공존**(del Cid-Pellitero & Jones 2012). 광활성 시 TMN HA 뉴런에 **GABA 방출**(Jego 2013).
-- **Glutamate 근거**: 일부 MCH 뉴런이 VGLUT1·VGLUT2 발현. **lateral septum(LS) 투사 MCH 뉴런은 VGLUT2⁺이고 광자극 시 GABA가 아니라 glutamate를 단시냅스 방출**(Chee 2015). 또 Vgat-Cre·Gad65-EGFP로 표지한 LHA GABA 뉴런은 **MCH-IR과 겹치지 않는다**(Chee 2015; Jennings 2015; Karnani 2013).
+- **Glutamate 근거**: 일부 MCH 뉴런이 VGLUT1·VGLUT2 발현. **lateral septum(LS) 투사 MCH 뉴런은 VGLUT2⁺이고 광자극 시 GABA가 아니라 glutamate를 단시냅스 방출**(Chee 2015). 또 Vgat-Cre·Gad65-EGFP로 표지한 [[concept-lh-gabaergic-neurons|LHA GABA]] 뉴런은 **MCH-IR과 겹치지 않는다**(Chee 2015; Jennings 2015; Karnani 2013).
 - 저자 해석: **표적 특이 신호(target-specific signalling)**의 가능성. MCH를 단순히 "GABAergic"으로 부를 수 없다.
 
 #### ③ 세 번째 집단 — leptin 감수성 펩타이드 뉴런(LepRb/Nts/Gal/MC4R)

@@ -30,7 +30,7 @@ updated: 2026-09-19
 
 ### 기계론·영상·경제성 (rDBS 보강 축)
 - **[[wu-2022-local-accumbens-in-vivo]]** (PNAS 2022) — 자극 중 photometry로 NAc D1-MSN ramp가 hedonic feeding을 추진함을 직접 보고, **폐루프 rDBS가 상시 cDBS보다 지속·저용량**임을 입증(rDBS 우월성의 마우스 mechanism).
-- **[[barbosa-2022-aberrant-impulse-control-circuitry]]** (Mol Psychiatry 2022) — vmPFC→NAc shell 충동조절 회로가 비만에서 약화(BMI 역상관·우울 무관); tractography-유도 개인맞춤 NAc-shell rDBS 1례로 LOC↓(이 1례는 [[shivacharan-2022-pilot-study-of-responsive-nucleus]] subject 2의 12주 시점 결과로 판단 — 별도 사례로 합산하지 말 것).
+- **[[barbosa-2022-aberrant-impulse-control-circuitry]]** (Mol Psychiatry 2022) — [[concept-prefrontal-cortex-feeding|vmPFC]]→NAc shell 충동조절 회로가 비만에서 약화(BMI 역상관·우울 무관); tractography-유도 개인맞춤 NAc-shell rDBS 1례로 LOC↓(이 1례는 [[shivacharan-2022-pilot-study-of-responsive-nucleus]] subject 2의 12주 시점 결과로 판단 — 별도 사례로 합산하지 말 것).
 - **[[mahajan-2022-can-responsive-deep-brain]]** (Obesity 2022) — rDBS가 위우회술 대비 비용효과적이 되는 BMI 감소 임계값(≈13.7–15.2 kg/m²/5년) 모델링.
 - **[[parvizi-2022-complex-negative-emotions-induced]]** (Brain Stimul 2022) — 인간 ventromedial hypothalamus 자극이 복합 음성정동(수치·슬픔·공포)을 인과 유발; DBS-for-obesity의 hypothalamus 정동 부작용 경고. (교신저자는 Josef Parvizi; Halpern은 최종저자로 협력 — 그의 rDBS 프로그램 논문은 아님.)
 

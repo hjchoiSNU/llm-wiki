@@ -107,8 +107,8 @@ journal: "Nature 570:65–70"
 ### Hijacked brain ([[lee-2025-hijacked-brain-modern-obesity-cue]])
 - **Cue-evoked eating**: VTA burst → broadcast → NAc release. Schultz RPE 작동.
 - **Habit, restrained**: NAc 국소 ramping — VTA 자극으로 보존.
-- **Food addiction**: NAc 국소 sensitization 이 hyperdopaminergic 보다 더 정확한 표적.
-- **Restrained**: NAc V signal 정상 + dlPFC 통제 우세 — V 자체 결손 아님.
+- **[[concept-food-addiction|Food addiction]]**: NAc 국소 sensitization 이 hyperdopaminergic 보다 더 정확한 표적.
+- **Restrained**: NAc V signal 정상 + [[concept-prefrontal-cortex-feeding|dlPFC]] 통제 우세 — V 자체 결손 아님.
 - **5 type별 회로 분리**의 정량 framework.
 
 ### Cue-induced relapse 재해석
@@ -122,7 +122,7 @@ journal: "Nature 570:65–70"
 2. **공간 해상도 ~100 µm**: 더 작은 scale 의 국소 조절 가능성 미해결.
 3. **수컷 rat만**: 성차 미검증.
 4. **Pavlovian과의 비교 부족**: head-fixed Pavlovian에서 ramping이 약한 이유는 본 논문에서 부분 설명 (discrete state, instrumental component 부족) 만.
-5. **Negative RPE 약함의 의미**: dopamine pause 가 negative RPE 인코딩한다는 가설이 흔들림 — 보상 누락 학습이 다른 메커니즘 (lateral habenula 등)에 의존할 가능성.
+5. **Negative RPE 약함의 의미**: dopamine pause 가 negative RPE 인코딩한다는 가설이 흔들림 — 보상 누락 학습이 다른 메커니즘 ([[concept-lateral-habenula|lateral habenula]] 등)에 의존할 가능성.
 
 ## 관련 페이지
 - [[hamid-2016-mesolimbic-dopamine-signals-value-work]] — Berke lab 의 이전 unified 가설 (본 논문이 부분 수정).

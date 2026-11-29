@@ -40,13 +40,13 @@ doi: 10.1038/s41583-026-01073-x
 - **Anti-parental 축**:
   - **PeFA^Ucn3**(perifornical area urocortin-3): 양성 모두에서 새끼 방치·경도 공격 촉진. **PVN^CRH·MPOA^Gal에서 단일시냅스 입력**을 받음. 투사별 분업 — PeFA→VMH는 새끼 탐색 억제, PeFA→lateral septum는 repulsion, PeFA→amygdalohippocampal area는 새끼 공격.
   - **BNST^Esr1**(principal BNST): 새끼 공격 촉진. **MPOA^Esr1(돌봄) ↔ BNST^Esr1(공격)이 상호 억제로 결합된 스위치** — 생식 상태가 이 길항 회로의 균형을 옮겨 행동을 결정.
-  - **LHb(lateral habenula)**: 새끼 distress 발성이 **BNST→LHb**를 동원하고 이들이 음성 정동을 부호화; LHb 병변·만성 침묵은 초산 dam의 retrieval·nest building을 교란.
+  - **LHb([[concept-lateral-habenula|lateral habenula]])**: 새끼 distress 발성이 **BNST→LHb**를 동원하고 이들이 음성 정동을 부호화; LHb 병변·만성 침묵은 초산 dam의 retrieval·nest building을 교란.
   - MPOA^Gal→PeFA 투사는 **살아있는 새끼와 새끼 냄새에는 반응하나 새끼 울음 재생·새끼 유사 물체에는 반응하지 않음** → BNST·MPOA 회로 요소들이 서로 다른 새끼 특징을 부호화.
 
 ### 3) 강화와 행동 출력
 - **새끼는 그 자체로 강력한 강화자**: 산후 쥐에서 새끼 접근을 위한 lever-press 빈도가 **코카인에 대한 것을 초과**할 수 있다.
 - 다만 모든 새끼 신호가 유인성인 것은 아님 — **처녀 암컷에게 새끼 distress 발성은 혐오 가치**.
-- **MPOA → VTA → NAc**: MPOA가 VTA 도파민계를 recruit해 새끼 자극에 **incentive salience**를 부여한다는 고전 모델. 처녀 암컷에서 **VTA^DA 활성은 새끼 접촉 시 peak → retrieval이 능률화되며 감소**; 새끼 접촉 중 일시적 VTA^DA 억제는 **이후 retrieval 수행을 저하**.
+- **MPOA → VTA → NAc**: MPOA가 VTA 도파민계를 recruit해 새끼 자극에 **[[concept-liking-wanting|incentive salience]]**를 부여한다는 고전 모델. 처녀 암컷에서 **VTA^DA 활성은 새끼 접촉 시 peak → retrieval이 능률화되며 감소**; 새끼 접촉 중 일시적 VTA^DA 억제는 **이후 retrieval 수행을 저하**.
 - **NAc shell**: DA 고갈은 retrieval·grooming을 손상, DA 수용체 차단도 교란. 개체별 모성행동 차이가 **모–자 상호작용 중 DA 신호 강도와 상관**. 인간 영상도 모체에서 **자기 아이**에게 더 강한 ventral striatum·VTA 반응, 애착 척도와 상관.
 - **PAG(수도관주위회백질)** = 하류 운동·자율 실행부. 미부lateral·ventrolateral PAG 병변은 젖빨기 유발 kyphosis(활 자세)를 줄이고 모성 방어를 바꿈; 더 rostral 병변은 retrieval 교란. **MPOA^Gal→PAG는 grooming, MPOA^VGAT→PAG는 retrieval**을 양성 모두에서 매개. posterior substantia innominata→PAG는 수컷에서 새끼 공격 촉진.
 - **cortex**: mPFC 교란 → 모성 행동의 **순서 조직(sequencing)** 손상. mPFC→MPOA 투사는 모성 방어 때 우선 동원되며, 교란 시 위협 반응 손상. **OFC→VTA^DA**는 처녀에서 경험 의존 alloparenting을 형성. 인간에서는 medial prefrontal·대상회 네트워크가 유아 신호·distress에 반응.

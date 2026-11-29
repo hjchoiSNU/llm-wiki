@@ -51,7 +51,7 @@ aliases: [maternal obesity programming, developmental programming hypothalamus, 
 - **Melatonin** (obese dam): IL ↑·NPY/POMC 정상화.
 - **Cross-fostering to lean mother**: BBB·tanycyte 회복 — postnatal modifiable.
 - **Maternal exercise**: miR-505-5p 정상화.
-- **GLP-1 agonist 임신 중**: 안전성 미해명 — 핵심 미래 issue.
+- **[[concept-glp-1|GLP-1]] agonist 임신 중**: 안전성 미해명 — 핵심 미래 issue.
 
 ## 임상 / 모체 보호
 > ⚠️ 이 절은 1차 리뷰([[freire-agulleiro-2026-early-life-programming-of]])의 권고가 아니라 위키의 임상 추론이 섞여 있다. 리뷰 본문이 명시한 임상 개입 논의는 GLP-1 기반 약물의 임신 중 안전성 공백뿐이다. 각 항목의 출처 표시를 확인하고, 출처 없음으로 표시된 항목은 인용하지 말 것.
@@ -101,4 +101,4 @@ aliases: [maternal obesity programming, developmental programming hypothalamus, 
 - [[concept-glia-stress-plasticity]] — 본 축의 non-neuronal 소견(astrocyte↑; [[freire-agulleiro-2026-early-life-programming-of]]의 microglia 제거 보호)과 반대 방향의 ELS 글리아 근거를 대조.
 - [[zhao-2026-serotonin-neurons-in-the-dorsal]] — 모체 과잉 섭취의 상류 기전 후보(임신기 5-HT^DRN SK3↑→발화↓→기호식 추구↑)를 회로로 제시 (Nat Neurosci 2026).
 - [[wu-2022-rapid-learning-of-a]] — 반대 방향의 증거: 태내 학습으로 설명되지 않는 출생 직후 가소성을 분리.
-- [[rene-2025-prenatal-linguistic-exposure-shapes]] — 태내 언어 노출이 출생 시 피질 반응을 바꾼다는 신생아 fNIRS. 태내 감각 경험 설계의 틀.
+- [[rene-2025-prenatal-linguistic-exposure-shapes]] — 태내 언어 노출이 출생 시 피질 반응을 바꾼다는 신생아 [[concept-fnirs|fNIRS]]. 태내 감각 경험 설계의 틀.

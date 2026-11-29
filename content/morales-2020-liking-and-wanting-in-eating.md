@@ -21,11 +21,11 @@ year: 2020
 ### 'liking'과 'wanting'의 분리
 - **'liking'** = 쾌락적 충격(hedonic impact); **'wanting'** = 유인 동기(incentive salience)·식욕·갈구. 둘은 보통 함께 가지만 뇌에서 분리 가능. → [[concept-liking-wanting]].
 - 'liking' 측정 = **affective taste reactivity**: 단맛 → 혀 내밀기(tongue protrusion) 등 긍정 반응, 퀴닌 → gape(혐오) 반응. 인간 영아·영장류·설치류에서 **상동(homologous)**.
-- 상태 의존적 가변성: **alliesthesia**(배고픔에서 'liking'↑, 포만에서 ↓), 나트륨 결핍 시 진한 소금 자극이 'disgust' → 'liking'으로 전환, conditioned taste aversion(CTA)으로 역전.
+- 상태 의존적 가변성: **alliesthesia**(배고픔에서 'liking'↑, 포만에서 ↓), 나트륨 결핍 시 진한 소금 자극이 'disgust' → 'liking'으로 전환, [[concept-conditioned-taste-aversion|conditioned taste aversion]](CTA)으로 역전.
 
 ### 음식 'liking' hedonic hotspot
 - ① **NAc medial shell rostrodorsal quadrant** (~1 mm³): mu-opioid agonist **DAMGO**가 sucrose 'liking'을 약 2배↑. 델타(DPDPE)·카파(U50488H) agonist도 증대.
-- ② **posterior VP**(ventral pallidum, ~0.8 mm³): DAMGO가 'liking' 2배↑. **posterior VP는 정상 'liking'에 필수** — 병변 시 'disgust' 반응 발생.
+- ② **posterior VP**([[concept-ventral-pallidum|ventral pallidum]], ~0.8 mm³): DAMGO가 'liking' 2배↑. **posterior VP는 정상 'liking'에 필수** — 병변 시 'disgust' 반응 발생.
 - ③ **cortex hotspot**: anteromedial OFC, far-posterior insula. → [[concept-orbitofrontal-cortex]].
 - ④ brainstem **parabrachial nucleus**(benzodiazepine 매개).
 - orexin·endocannabinoid(anandamide, **내인성 opioid 의존**)도 'liking'↑. → [[concept-hedonic-hotspot]].

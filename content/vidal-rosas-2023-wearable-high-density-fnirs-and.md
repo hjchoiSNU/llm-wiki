@@ -23,7 +23,7 @@ ingested_by: claude-opus5.5
 - **이해상충**: Vidal-Rosas는 Gowerlabs(LUMO 제조사) 연구원, von Lühmann은 NIRx 유급 자문, Pinti는 Gowerlabs 유급 자문, Cooper는 Gowerlabs 공동창업자·전 CSO(현재 재정적 이해관계 없음, CoMind Ltd. CSO). 본문이 LUMO·NIRSport2를 사례로 많이 든다는 점을 감안해 읽는다.
 
 ## 한 줄 요약
-광전자 기술 발전으로 **착용형·고밀도 fNIRS와 diffuse optical tomography(DOT)**가 처음으로 가능해졌다는 진단 아래, 이 기술의 역사(fiber 기반 HD-DOT → 착용형 fNIRS → 모듈형 착용 HD-DOT·TD 장비), 남은 과제(시야, 무선, 무게·착용감, 머리카락, 다중모달, 분석 도구), 향후 10년 방향(장비, 민주화·오픈소스, 표준화, 클라우드·윤리, 지능형 분석)을 정리한 관점 논문.
+광전자 기술 발전으로 **착용형·고밀도 fNIRS와 diffuse optical tomography(DOT)**가 처음으로 가능해졌다는 진단 아래, 이 기술의 역사(fiber 기반 [[concept-diffuse-optical-tomography|HD-DOT]] → 착용형 fNIRS → 모듈형 착용 HD-DOT·TD 장비), 남은 과제(시야, 무선, 무게·착용감, 머리카락, 다중모달, 분석 도구), 향후 10년 방향(장비, 민주화·오픈소스, 표준화, 클라우드·윤리, 지능형 분석)을 정리한 관점 논문.
 
 ## 핵심 내용
 

@@ -19,7 +19,7 @@ year: 2015
 ## 핵심 내용
 - **행동(fcHFHS diet, rat)**: NAc shell NPY(0.6μg) → **fat 섭취만 2h째 유의 증가**(sugar·chow 불변). Y1R 길항제(GR231118)가 **완전 차단** → Y1R 매개.
 - **전기생리(in vivo)**: NPY가 NAc 뉴런발화 억제(~69% units 25–50%↓) — **NPY가 NAc 발화 억제한다는 최초 보고**. "발화 억제→섭식 촉진" 모델 부합.
-- **분자(ISH)**: Y1R이 **enkephalin 뉴런 ~59%**·dynorphin ~18%에 공존. NPY 주입→**ppENK mRNA 하향**. ENK=D2·GABA 공발현 → NPY→ENK 억제=**D2-MSN GABA 출력 감소**.
+- **분자(ISH)**: Y1R이 **enkephalin 뉴런 ~59%**·[[concept-dynorphin-kappa-opioid|dynorphin]] ~18%에 공존. NPY 주입→**ppENK mRNA 하향**. ENK=D2·GABA 공발현 → NPY→ENK 억제=**D2-MSN GABA 출력 감소**.
 - **회로(CTB)**: NAc shell 주입 CTB가 **ARC ventromedial NPY 뉴런 역행 표지** → ARC NPY→NAc 직접 투사(leptin·insulin·ghrelin·glucocorticoid 수용체 보유=말초 대사상태를 NAc로 전달).
 - **모델**: NAc→VP→[[concept-lateral-hypothalamus]] GABA 출력↓ 추정. NPY-ARC→NAc 축이 지방 과식·hyperphagia에 기여.
 

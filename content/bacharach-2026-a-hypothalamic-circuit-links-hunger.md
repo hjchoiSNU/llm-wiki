@@ -10,7 +10,7 @@ journal: "bioRxiv 2026.09.10.750730 v2 (2026-10-30), doi:10.64898/2026.09.10.750
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
-> 위키의 두 축 — **AgRP 항상성 회로**와 **mesolimbic dopamine 보상 회로** — 를 직접 잇는 회로 다리를 세운다. 핵심: hunger(AgRP 활성)는 dopamine을 **전반적으로 올리지 않고 "음식에만"** 선택적으로 증폭하며, 그 경로가 **AgRP→PVH의 Y1R(NPY1R) 글루탐산 뉴런 억제**다. 사용자 lab의 PVH(특히 `Npy1r`·MC4R·GLP-1R integrator) 연구와 정확히 겹치는 좌표이고, [[kim-2024-normative-framework-dissociates-need|Need(AgRP)→Motivation]] 전환의 세포·회로 구현 후보를 준다. 임상 함의: 이 회로가 HFD·비만에서 어떻게 깨지는지가 다음 질문 — DTx·GLP-1 표적으로서 PVH Y1R 노드가 후보.
+> 위키의 두 축 — **AgRP 항상성 회로**와 **mesolimbic dopamine 보상 회로** — 를 직접 잇는 회로 다리를 세운다. 핵심: hunger(AgRP 활성)는 dopamine을 **전반적으로 올리지 않고 "음식에만"** 선택적으로 증폭하며, 그 경로가 **AgRP→PVH의 Y1R(NPY1R) 글루탐산 뉴런 억제**다. 사용자 lab의 PVH(특히 `Npy1r`·MC4R·GLP-1R integrator) 연구와 정확히 겹치는 좌표이고, [[kim-2024-normative-framework-dissociates-need|Need(AgRP)→Motivation]] 전환의 세포·회로 구현 후보를 준다. 임상 함의: 이 회로가 HFD·비만에서 어떻게 깨지는지가 다음 질문 — DTx·[[concept-glp-1|GLP-1]] 표적으로서 PVH Y1R 노드가 후보.
 
 # 배고픔을 mesolimbic dopamine에 잇는 시상하부 회로: AgRP→PVH Y1R (Bacharach 2026)
 

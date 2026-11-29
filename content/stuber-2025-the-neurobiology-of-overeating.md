@@ -10,7 +10,7 @@ journal: "Neuron 113:1–14 (June 4, 2025)"
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
-> **중독 신경과학의 거장들**(Lüscher = drug-evoked synaptic plasticity, Stuber = LHA·NAc feeding 회로)이 과식을 **addiction circuit model**로 재해석한 Neuron 리뷰. 핵심 thesis: 과식의 세포적 기질은 **시냅스 가소성** — 약물 중독에서 입증된 NAc D1R-MSN potentiation·dorsal striatum compulsion 모델이 hedonic overeating에 부분 매핑. 사용자 lab 직접 인용: [[kim-2024-normative-framework-dissociates-need|Kim 2024 normative framework]](ref61)를 "AgRP=need, LH^LepR=motivation, medial vs lateral 분리"로 본문에서 비중 있게 소개. 연구 방향 hook 3가지: (1) **NAc D1R-MSN→LHA GABA "feeding authorization" 회로**(O'Connor & Lüscher 2015, ref47)가 closed-loop으로 배고픔/포만 무시하고 섭식 on/off — LH 작업의 mesolimbic 상류 gate; (2) **acute food restriction이 이 시냅스를 depress시켜 overeating 게이트를 열음**(Thoeni 2020) → NMPU의 motivation 회로 가소성 기질; (3) **"food addiction"은 신경생물학적으로 미입증**이라 신중해야 한다는 명시적 경고([[lee-2025-hijacked-brain-modern-obesity-cue|Lee 2025]]의 5 maladaptive types 중 food addiction type과 긴장). [[johansen-2025-brain-control-of-energy|Johansen 2025 Cell]]과 같은 GLP-1-NMDAR conjugate(Petersen 2024) 차세대 표적 언급.
+> **중독 신경과학의 거장들**(Lüscher = drug-evoked synaptic plasticity, Stuber = LHA·NAc feeding 회로)이 과식을 **addiction circuit model**로 재해석한 Neuron 리뷰. 핵심 thesis: 과식의 세포적 기질은 **시냅스 가소성** — 약물 중독에서 입증된 NAc D1R-MSN potentiation·dorsal striatum compulsion 모델이 hedonic overeating에 부분 매핑. 사용자 lab 직접 인용: [[kim-2024-normative-framework-dissociates-need|Kim 2024 normative framework]](ref61)를 "AgRP=need, LH^LepR=motivation, medial vs lateral 분리"로 본문에서 비중 있게 소개. 연구 방향 hook 3가지: (1) **NAc D1R-MSN→[[concept-lh-gabaergic-neurons|LHA GABA]] "feeding authorization" 회로**(O'Connor & Lüscher 2015, ref47)가 closed-loop으로 배고픔/포만 무시하고 섭식 on/off — LH 작업의 mesolimbic 상류 gate; (2) **acute food restriction이 이 시냅스를 depress시켜 overeating 게이트를 열음**(Thoeni 2020) → NMPU의 motivation 회로 가소성 기질; (3) **"food addiction"은 신경생물학적으로 미입증**이라 신중해야 한다는 명시적 경고([[lee-2025-hijacked-brain-modern-obesity-cue|Lee 2025]]의 5 maladaptive types 중 food addiction type과 긴장). [[johansen-2025-brain-control-of-energy|Johansen 2025 Cell]]과 같은 GLP-1-NMDAR conjugate(Petersen 2024) 차세대 표적 언급.
 
 # The neurobiology of overeating (Stuber, Schwitzgebel & Lüscher 2025)
 
@@ -30,7 +30,7 @@ journal: "Neuron 113:1–14 (June 4, 2025)"
 - **LHA GABA → VTA disinhibition → DA** → food-seeking·palatable 소비 (배고프지 않아도) (Jennings 2013, Nieh 2016).
 - **NAc D1R-MSN → LHA GABA "feeding authorization"** ★ (O'Connor & Lüscher 2015): 섭식 개시 시 silent → 섭식 가능; 종료 시 재활성. **Closed-loop optogenetics**: 자극 → 배고픈 마우스도 즉시 섭식 중단; 억제 → 포만 마우스도 섭식 개시. = NAc-LHA 투사가 metabolic need 초과 섭식 유지 가능.
 - **LHA glutamate → LHb/VTA = 섭식 억제** (Stamatakis 2016). Ablation → 과식·체중↑. DIO에서 활성 둔화 (Rossi 2019). HFD가 LHA cell-type별 유전자 발현 변화.
-- **VTA DA transients (Fig 4)**: novice는 sensory/cephalic phase(licking에 최대) + gastric/intestinal phase(수십 분 후 흡수); expert는 conditioned cue로 이동 (Grove 2022, Swift, Schultz, Roitman, Tellez). **fat+sugar intragastric → nigrostriatal DA·과식이 fat/sugar 단독보다 supra-additive** (McDougle 2024).
+- **VTA DA transients (Fig 4)**: novice는 sensory/[[concept-cephalic-phase-response|cephalic phase]](licking에 최대) + gastric/intestinal phase(수십 분 후 흡수); expert는 conditioned cue로 이동 (Grove 2022, Swift, Schultz, Roitman, Tellez). **fat+sugar intragastric → nigrostriatal DA·과식이 fat/sugar 단독보다 supra-additive** (McDougle 2024).
 - 비만에서 striatal **D2R↓**(인간 영상 Wang 2001; rat D2R knockdown → compulsive seeking, Johnson & Kenny 2010).
 
 ### 3. Medial-lateral 통합 — 사용자 lab framework ★
@@ -64,7 +64,7 @@ journal: "Neuron 113:1–14 (June 4, 2025)"
 - **GLP-1R agonist**: 내인성 GLP-1은 국소 신경 작용(intestinofugal·NTS GLP-1 뉴런); agonist는 BBB 투과 낮아 주로 CVO(AP·ARC)·ventricle 인접부. ARC AgRP/POMC GLP-1R → Gs → cAMP → Ca²⁺ → **SK3 K⁺ → 활성↓** (Fig 5). **NTS GLP-1R 두 집단: satiety vs aversion 분리** (Huang 2024 Nature).
 - semaglutide·tirzepatide 15–20%; chronic 시 **OFC가 palatable cue에 활성↑**(hedonic 과식 favoring, Farr 2019). 부작용: 근육량↓·anhedonia·우울.
 - **GCG·GIP 병용**. GIPR **agonist와 antagonist 둘 다 weight loss**(desensitization 역설).
-- **Transient efficacy → weight regain**(AgRP 급성 억제로 설명 가능) → 장기 전략 필요.
+- **Transient efficacy → [[concept-weight-regain-defended-adiposity|weight regain]]**(AgRP 급성 억제로 설명 가능) → 장기 전략 필요.
 - **두 최신 연구**: Zhu 2025 Science(peri-LC glutamate→VTA GABA 억제 → DA disinhibit → semaglutide satiety 상쇄, hedonic 과식 지속); [[gazit-shimoni-2025-changes-in-neurotensin-signalling-drive|Gazit Shimoni 2025 Nature]](HFD가 lateral NAc→VTA **neurotensin** 신호 교란 → [[concept-hedonic-devaluation|hedonic devaluation]]).
 
 ## 진영·관점

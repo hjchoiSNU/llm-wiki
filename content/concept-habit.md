@@ -15,7 +15,7 @@ aliases: [habit, habitual control, 습관, 습관적 섭식, 습관적 과식, h
 # 습관 (Habit)
 
 ## 한 줄 요약
-습관은 **결과의 가치와 무관하게 자극이 반응을 직접 일으키는(S-R) 행동 통제 방식**으로, 설치류 dorsolateral striatum(DLS)·인간 posterior 조가비핵이 담당하고 목표지향 통제(DMS·vmPFC)와 경쟁한다. 습관적 과식은 스트레스·정서·반복 노출·발달기 역경이 이 경쟁을 습관 쪽으로 기울이는 여러 경로의 산물이며, 그 각 경로는 위키에 분리된 회로 근거를 갖는다.
+습관은 **결과의 가치와 무관하게 자극이 반응을 직접 일으키는(S-R) 행동 통제 방식**으로, 설치류 dorsolateral striatum(DLS)·인간 posterior 조가비핵이 담당하고 목표지향 통제(DMS·[[concept-prefrontal-cortex-feeding|vmPFC]])와 경쟁한다. 습관적 과식은 스트레스·정서·반복 노출·발달기 역경이 이 경쟁을 습관 쪽으로 기울이는 여러 경로의 산물이며, 그 각 경로는 위키에 분리된 회로 근거를 갖는다.
 
 > 📌 범위와 근거 표기: 이 페이지는 위키 안의 페이지만 근거로 쓴다. **섭식을 직접 측정한 근거**와 **다른 행동(약물·grooming·회피)에서 온 근거를 섭식으로 옮긴 가설**을 구분해 `[섭식 직접]` / `[타 행동→섭식 가설]`로 표시한다.
 
@@ -239,7 +239,7 @@ flowchart LR
 
 ## 4. 반론과 긴장 — 과식을 "습관"으로 설명할 때의 함정
 
-1. **cue 통제는 결과 표상을 담는다** ([[hoang-2026-methamphetamine-potentiates-the-use-of|Hoang 2026]]): VTA 도파민→LH 회로가 cue–**특정 결과** 연합을 만들고, 메스암페타민이 **outcome-specific PIT를 강화**한다. 중독 cue의 힘이 "결과 표상 없는 자동 습관"이 아니라 **결과 표상을 통한 의사결정 왜곡**이라면, 과식·중독 행동은 **의지 제어 가능한 영역**일 수 있다. ⚠️ 약물(메스) 모델이며 음식으로의 일반화는 가설. LH GABA 억제는 devaluation 후에도 conditioned reinforcement를 남겨 **"결과 표상 사용"을 차단** — [[person-sharpe-melissa|Sharpe의 "cognitive LH"]]와 정합.
+1. **cue 통제는 결과 표상을 담는다** ([[hoang-2026-methamphetamine-potentiates-the-use-of|Hoang 2026]]): VTA 도파민→LH 회로가 cue–**특정 결과** 연합을 만들고, 메스암페타민이 **outcome-specific PIT를 강화**한다. 중독 cue의 힘이 "결과 표상 없는 자동 습관"이 아니라 **결과 표상을 통한 의사결정 왜곡**이라면, 과식·중독 행동은 **의지 제어 가능한 영역**일 수 있다. ⚠️ 약물(메스) 모델이며 음식으로의 일반화는 가설. [[concept-lh-gabaergic-neurons|LH GABA]] 억제는 devaluation 후에도 conditioned reinforcement를 남겨 **"결과 표상 사용"을 차단** — [[person-sharpe-melissa|Sharpe의 "cognitive LH"]]와 정합.
 2. **food addiction은 미입증** ([[stuber-2025-the-neurobiology-of-overeating|Stuber 2025]]): 특정 음식의 약물성·특정 개인의 통제 상실 취약성이라는 두 가정이 모두 미입증; "일상 섭식의 의료화" 비판. 회로 모델은 해부에 쓰되 진단 틀로 쓰지 말 것.
 3. **한 행동 안에 두 통제가 공존** ([[fallon-2026-striatal-pathways-dissociably-control-action|Fallon 2026]]: 속도는 devaluation 민감, 횟수 구조는 둔감) · ([[holton-2026-the-adaptive-value-of-stubborn|Holton 2026]]: 목표 선택은 습관적, 실행은 목표지향적) → "이 환자는 습관형"이라는 이분법보다 **행동 성분별 측정**이 맞다.
 4. **dorsalization의 시간척도** ([[gordon-2026-lateral-hypothalamic-control-of-the|Gordon 2026]]): 초 단위 소비에서 도파민은 국소 설정 — 나선 전파는 학습 시간척도에서만 주장할 것.

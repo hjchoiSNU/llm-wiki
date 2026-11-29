@@ -42,7 +42,7 @@ updated: 2026-11-23
 
 ### (1) 올해 처음으로 '의지'에 해당하는 느린 상태 변수를 재고 조작할 수 있게 되었다 ★
 - [[concept-will-volition-motivation]]에 정리된 대로 [[kang-2011-dopamine-system-and-antipsychotic-drugs|Kang 2011]]은 **의지(will) = 자극 없는 상태의 tonic dopamine 반응준비성**, 의욕(volition) = phasic dopamine이라는 대응을 제시했으나, 위키는 이를 "**직접 검증한 실험은 없다**"로 닫아 두었다.
-- 그 실험이 2026년 11월에 나왔다. [[lodder-2026-tonic-dopamine-regulates-cell-type-specific-pka|Lodder & Sabatini 2026]]: nucleus accumbens core의 분 단위 tonic DA를 lifetime 광도측정으로 **절대값** 측정하고 Gq/Gi DREADD로 양방향 조작해 **progressive ratio breakpoint·poke rate를 인과적으로 결정**. 결정적으로 **보상 시 phasic DA의 크기는 이후 얼마나 일할지를 예측하지 못했다.**
+- 그 실험이 2026년 11월에 나왔다. [[lodder-2026-tonic-dopamine-regulates-cell-type-specific-pka|Lodder & Sabatini 2026]]: [[concept-nucleus-accumbens|nucleus accumbens]] core의 분 단위 tonic DA를 lifetime 광도측정으로 **절대값** 측정하고 Gq/Gi DREADD로 양방향 조작해 **progressive ratio breakpoint·poke rate를 인과적으로 결정**. 결정적으로 **보상 시 phasic DA의 크기는 이후 얼마나 일할지를 예측하지 못했다.**
 
 이 한 자료가 과제의 세 축을 동시에 받친다.
 
@@ -397,7 +397,7 @@ Chu & Schulz 2022(투자 없는 몰입) · Holton 2024 Nat Hum Behav(frustration
 
 **축마다 사다리 길이가 다르다는 것을 설계에 못 박는다**(§2.4) — 생존 **완전** / 관계 **부분** / 이상 **없음**. "다 하겠다"가 아니라 **"여기까지가 분자, 여기부터는 인간 전용"**을 선언하는 쪽이 방어에 유리하고, 그것이 분자 철학이 실제로 할 일이다. 이상 축에는 길이 하나 있다 — '이상'을 **"기본 보상과 무관하게 스스로 생성된 목표에 붙는 몰입"**으로 정의하면 동물에서 **자기 선택 목표 vs 외부 보상 목표의 이탈 임계값 차이**로 측정된다(§3.4 길 A).
 
-**관계 축에는 이미 분자 표적 후보가 있다** — lateral hypothalamus LepR 뉴런이 적당한 배고픔에서 섭식을 억제하면서 사회적 상호작용을 촉진하고 불안을 낮춘다([[korotkova-2026-balancing-acts-lateral-hypothalamic]]·[[petzold-2023-complementary-lateral-hypothalamic-populations]]·[[figge-schlensok-2025-a-lateral-hypothalamic-neuronal]]). **생존 축과 관계 축이 한 분자 정의 집단에서 중재되는 현존하는 유일한 전례**다.
+**관계 축에는 이미 분자 표적 후보가 있다** — [[concept-lateral-hypothalamus|lateral hypothalamus]] LepR 뉴런이 적당한 배고픔에서 섭식을 억제하면서 사회적 상호작용을 촉진하고 불안을 낮춘다([[korotkova-2026-balancing-acts-lateral-hypothalamic]]·[[petzold-2023-complementary-lateral-hypothalamic-populations]]·[[figge-schlensok-2025-a-lateral-hypothalamic-neuronal]]). **생존 축과 관계 축이 한 분자 정의 집단에서 중재되는 현존하는 유일한 전례**다.
 
 ### 8.5 대안적 미래
 

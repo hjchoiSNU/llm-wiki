@@ -2,7 +2,7 @@
 title: HypoMap — single-cell hypothalamus atlas
 type: concept
 created: 2026-05-25
-updated: 2026-10-03
+updated: 2026-11-29
 aliases: [HypoMap, hypothalamus single-cell atlas, human hypothalamus atlas]
 ---
 
@@ -40,16 +40,19 @@ aliases: [HypoMap, hypothalamus single-cell atlas, human hypothalamus atlas]
 
 ## Macaque atlas (Lei 2024 Cell Metab)
 - 8 male macaque, **465,632 세포** (3 control + 3 obese + 2 T2DM).
-- Obesity vs T2DM 별 differential expression — INF·PVN·neuron·microglia·tanycyte 모두 변화.
+- Obesity vs T2DM 별 differential expression — INF·PVN·neuron·microglia·[[concept-tanycytes|tanycyte]] 모두 변화.
 - POMC+/TBX3+ in INF (인간 ARC 대응).
 - CRH+ macaque = glutamatergic vs mouse GABAergic.
 
 ## Functional 신회로
 HypoMap·atlas 시대의 발견:
 - **Webster 2024 Nat Metab** (RAMPANT): AgRP synaptic input 14 type, **Trh+/Glp1r+/Lepr+ caudal ARC subset**이 liraglutide 매개.
+  - ⚠️ 이 집단의 좌표는 아직 확정되지 않았다. [[belmont-rausch-2026-leptin-sensitive-hypothalamic-lepr-glp1r-neurons|Belmont-Rausch 2026]]은 같은 세포를 "caudal ARC subset"이 아니라 **ventral DMH–caudal ARC에 걸친 하나의 GABA성 집단**으로 다루고 양쪽 모두 AgRP에 직접 입력한다고 보고한다(역행 rabies 표지 중 Glp1r⁺ ARC 약 36%·DMH 약 48%). 위 Webster 2024 기반 서술(caudal ARC)과 함께 읽을 것.
 - **BNC2+/Lepr+ ARC GABA** (Tan HL 2024 Nature, Friedman lab): leptin 활성 신규 anorexigenic cluster.
 - **Pnoc+** (Solheim 2025 Cell, Brüning): diet-induced hyperphagia.
 - **VMH^BDNF** (Kosse 2024 Nature): premotor jaw movement 식이.
+- **Xenium + pSTAT3 동일 절편** ([[belmont-rausch-2026-leptin-sensitive-hypothalamic-lepr-glp1r-neurons|Belmont-Rausch 2026 EMBO J]]): custom 300-유전자 패널로 >312,000 hypothalamus 세포를 읽어 뉴런 17집단·기존 Lepr 집단 7개를 식별하고, DIO에서 pSTAT3⁺ Lepr 뉴런의 **60% 초과**가 **Lepr/Glp1r 집단 하나**에 몰린다고 보고(해당 집단 21.1 ± 1.1% vs chow 0.33 ± 0.2%, P < 1 × 10⁻¹⁰). atlas 주석에 **신호 상태(pSTAT3)를 같은 절편에서 겹쳐 읽는** 설계 사례.
+- **ARC·PVH snRNA-seq + snATAC-seq 시계열** ([[tan-2026-single-cell-multi-omics-identify-otp|Tan & Tan 2026, Friedman lab]]): ob/ob + leptin 보충(3·27·75 h), snRNA **24,198 핵** / snATAC **33,899 핵**, ARC 21·PVH 23 cluster. **모든 조건에서 cluster 구조가 동일** → leptin은 성숙 뉴런의 정체성이 아니라 **상태(state)만** 바꾼다. 새 집단으로 ARC **LEF1 뉴런**, PVH **PIEZO2 뉴런**을 추가하고, 공유된 STAT3가 집단마다 다른 표적을 쓴다(AGRP/LepR → `Otp`·`Acvr1c`, POMC/LepR → `Ryr3`·`Lin28b`, BNC2/LepR → `Prex2`·`Kctd8`). preprint(미심사).
 
 ## Single-cell methodology Fig 2 (Littleton 2025)
 | Method | 용도 |
@@ -65,7 +68,7 @@ HypoMap·atlas 시대의 발견:
 ## 사용자 lab 직격 함의
 - **LH 4 subdivision × cell type** ([[cheon-2025-lateral-hypothalamus-and-eating-cell|Cheon 2025]])를 HypoMap·인간 atlas로 cross-validation 가능.
 - **DMH GLP-1R cognitive satiation** ([[park-2025-glucagon-like-peptide-1-and-hypothalamic|Park 2025]])의 cluster identity가 atlas에서 정의됨.
-- **인간 POMC = LepR+GLP1R co-express**: 사용자 lab GLP-1 임상 연구의 분자 정당성.
+- **인간 POMC = LepR+GLP1R co-express**: 사용자 lab [[concept-glp-1|GLP-1]] 임상 연구의 분자 정당성.
 - 사용자 lab이 인간 sample 분석 시 직접 reference.
 
 ## 관련 페이지
@@ -73,7 +76,7 @@ HypoMap·atlas 시대의 발견:
 - [[concept-pomc-neurons]] · [[concept-npy-agrp-neurons]] — heterogeneity.
 - [[concept-ghost-pomc-neurons]] — atlas-defined subtype.
 - [[littleton-2025-from-identity-to-function-unveiling]] — 본 atlas review.
-- [[yang-2026-spatial-transcriptomics-identifies-the-molecular]] — 인간 hypothalamus 공간전사체 3D 아틀라스(serial ST+HD+MERFISH+snRNA); DMH 비보존·Ltu 인간특이·GWAS 질환 niche (preprint 2026).
+- [[yang-2026-spatial-transcriptomics-identifies-the-molecular]] — 인간 hypothalamus 공간전사체 3D 아틀라스(serial ST+HD+[[concept-spatial-transcriptomics|MERFISH]]+snRNA); DMH 비보존·Ltu 인간특이·GWAS 질환 niche (preprint 2026).
 - [[jouque-2025-beyond-satiety-unraveling-the]] — POMC atlas integration.
 - [[lopez-2026-hypothalamic-regulation-of-energy]] — editorial.
 - [[overview-appetite-energy-homeostasis]] — 큰 그림.

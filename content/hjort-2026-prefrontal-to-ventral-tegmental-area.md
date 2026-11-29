@@ -11,7 +11,7 @@ journal: Nature
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
-> **Contingency degradation (CD) = "이 cue가 더 이상 결과를 예측하지 않는다"를 학습하는 인지 유연성**이며, 이를 단순 RPE가 아니라 **meta-RPE(mRPE; RPE의 rolling-average gain 조절)** 로 설명. mPFC → VTA 도파민 루프가 그 신경기질 — mPFC의 ~13%가 CD를 인코딩, mPFC→VTA 뉴런 자극은 degradation을 가속, 억제는 지연. [[concept-need-motivation-pleasure-utility|NMPU]]의 **Utility(지연 결과로 알고리즘 reshape)** 차원에 직접 대응하며, [[concept-dopamine-reward-system|도파민=순수 RPE]] 재정의 논쟁([[adam-2026-dopamine-takes-hit-how-neuroscience]])에 mRPE라는 구체적 대안을 더한다. 같은 lab의 [[stuber-2025-the-neurobiology-of-overeating]]와 회로(mPFC hypofrontality → 보상)·임상(중독·재발) 관점에서 연결.
+> **[[concept-habit|Contingency degradation]] (CD) = "이 cue가 더 이상 결과를 예측하지 않는다"를 학습하는 인지 유연성**이며, 이를 단순 RPE가 아니라 **meta-RPE(mRPE; RPE의 rolling-average gain 조절)** 로 설명. mPFC → VTA 도파민 루프가 그 신경기질 — mPFC의 ~13%가 CD를 인코딩, mPFC→VTA 뉴런 자극은 degradation을 가속, 억제는 지연. [[concept-need-motivation-pleasure-utility|NMPU]]의 **Utility(지연 결과로 알고리즘 reshape)** 차원에 직접 대응하며, [[concept-dopamine-reward-system|도파민=순수 RPE]] 재정의 논쟁([[adam-2026-dopamine-takes-hit-how-neuroscience]])에 mRPE라는 구체적 대안을 더한다. 같은 lab의 [[stuber-2025-the-neurobiology-of-overeating]]와 회로(mPFC hypofrontality → 보상)·임상(중독·재발) 관점에서 연결.
 
 # Prefrontal to ventral tegmental area dynamics drive contingency degradation (Hjort et al. 2026)
 
@@ -49,7 +49,7 @@ Pavlovian reversal 과제에서 cue–결과 contingency가 무너질 때(CD), m
 
 ## 관련 페이지
 - [[stuber-2025-the-neurobiology-of-overeating]] — 동일 senior author(Stuber); mPFC·VTA·보상 회로 관점 공유.
-- ★ [[gordon-2026-lateral-hypothalamic-control-of-the]] — 동일 lab·**공저자 중복**(본 논문 제1저자 M.M. Hjort가 공저, 통계는 같은 D. Witten 그룹, GLM 유의성 검정에 본 논문의 **circular-shift permutation**을 차용). 역할 분담으로 읽으면: Hjort 2026 = cortex(mPFC→VTA)이 **언제** 도파민 gain을 바꾸는가(시간적 meta-RPE), Gordon 2026 = hypothalamus(LH GABA/Glut 균형)가 섭취 중 **어디에** 도파민을 배치하는가(striatum 전후축 공간 지형) (Neuron 2026).
+- ★ [[gordon-2026-lateral-hypothalamic-control-of-the]] — 동일 lab·**공저자 중복**(본 논문 제1저자 M.M. Hjort가 공저, 통계는 같은 D. Witten 그룹, GLM 유의성 검정에 본 논문의 **circular-shift permutation**을 차용). 역할 분담으로 읽으면: Hjort 2026 = cortex(mPFC→VTA)이 **언제** 도파민 gain을 바꾸는가(시간적 meta-RPE), Gordon 2026 = hypothalamus([[concept-lh-gabaergic-neurons|LH GABA]]/Glut 균형)가 섭취 중 **어디에** 도파민을 배치하는가(striatum 전후축 공간 지형) (Neuron 2026).
 - [[person-stuber-garret]] — 교신저자 인물 hub.
 - [[concept-dopamine-reward-system]] — VTA DA·RPE의 핵심 hub; 본 논문은 mRPE 변형 제시.
 - [[adam-2026-dopamine-takes-hit-how-neuroscience]] — "도파민 ≠ 순수 RPE" 논쟁; mRPE가 구체적 대안.

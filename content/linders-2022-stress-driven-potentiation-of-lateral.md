@@ -115,7 +115,7 @@ journal: "Nature Communications 13:6898 (2022-11-15); doi:10.1038/s41467-022-346
 - [[azevedo-2020-a-limbic-circuit-selectively-links]] — ⚠️ 스트레스성 섭식 **억제** 회로. 대처 양식 축으로 병기.
 - [[guerrero-hreins-2026-bed-nucleus-of-the-stria]] — 인간 7T 스트레스×음식 cue. 본 논문의 인간 측 대응 좌표.
 - [[shin-2023-early-adversity-promotes-binge-like-eating]] · [[kim-2026-early-life-stress-alters-h3k4me1]] — 초기 역경 two-hit 저장. 급성 시냅스 저장과 층위 비교.
-- [[de-vrind-2019-effects-of-gaba-and]] — 같은 Utrecht Adan lab의 LH^Vgat/LepR 화학유전 연구(공저자 Wolterink-Donselaar·Luijendijk 중복).
+- [[de-vrind-2019-effects-of-gaba-and]] — 같은 Utrecht Adan lab의 [[concept-lh-gabaergic-neurons|LH^Vgat]]/LepR 화학유전 연구(공저자 Wolterink-Donselaar·Luijendijk 중복).
 - [[concept-deep-brain-stimulation]] · [[whiting-2019-deep-brain-stimulation-of]] — 저주파 depotentiation 프로토콜의 임상 번역 축.
 - [[concept-loss-of-control-eating]] — 2 h limited access binge 모델의 임상 대응(폭식).
 - [[harris-2005-a-role-for-lateral]] — LH orexin과 보상 cue. 본 논문이 미해결로 남긴 "orexin 공방출 하위집단" 질문의 배경.

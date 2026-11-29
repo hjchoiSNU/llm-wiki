@@ -25,11 +25,11 @@ updated: 2026-10-11
 
 ### 회로 biomarker
 - **NAc 저주파 ramp-up**: LOC 한입 ~1–2초 전 [[concept-nucleus-accumbens|NAc]] delta–theta(≤7–8 Hz) 전력↑ → [[concept-responsive-neurostimulation|responsive DBS]]의 trigger. 마우스 고지방 binge delta biomarker([[wu-2018-closing-the-loop-on]])의 인간 대응물.
-- **충동·습관 회로 이상**: [[barbosa-2022-aberrant-impulse-control-circuitry|Barbosa 2022]](Mol Psychiatry) — vmPFC→NAc shell 충동조절 회로가 비만에서 약화(연결성↓·우울 무관), 개인맞춤 폐루프 NAc-shell DBS로 LOC↓. Wang 2023(Sci Transl Med, "human habit neural circuitry … in eating disorders") 등이 같은 그룹에서 reward·habit 축 이상을 보고.
+- **충동·습관 회로 이상**: [[barbosa-2022-aberrant-impulse-control-circuitry|Barbosa 2022]](Mol Psychiatry) — [[concept-prefrontal-cortex-feeding|vmPFC]]→NAc shell 충동조절 회로가 비만에서 약화(연결성↓·우울 무관), 개인맞춤 폐루프 NAc-shell DBS로 LOC↓. Wang 2023(Sci Transl Med, "human habit neural circuitry … in eating disorders") 등이 같은 그룹에서 reward·habit 축 이상을 보고.
 - **폐루프 DBS 근거**: 마우스에서 NAc D1-MSN ramp가 hedonic feeding을 추진하고 [[concept-responsive-neurostimulation|responsive DBS]]가 상시 자극보다 지속·저용량 효과([[wu-2022-local-accumbens-in-vivo]]). 비용효과 임계값도 모델링됨([[mahajan-2022-can-responsive-deep-brain]]).
 
 ### 약물 시대와의 교차
-- incretin 치료(GLP-1RA, GLP-1/GIP dual=**tirzepatide**)가 food preoccupation을 줄이지만 **내성(tolerance)**이 보고됨. [[choi-2025-brain-activity-associated-with-breakthrough]]는 tirzepatide 최대 용량에도 NAc delta-theta biomarker가 재등장하며 **severe food preoccupation**이 돌파(breakthrough)하는 단일 사례를 포착 — 약물 반응의 회로 readout 가능성. (논문의 종결점은 월 7회로 증가한 severe food preoccupation episode이며, LOC eating episode의 돌파는 보고되지 않았다 — food preoccupation은 위 '개념 스펙트럼'에서 LOC의 상류 상태로 구분한 별개 구성개념.)
+- incretin 치료(GLP-1RA, [[concept-glp-1|GLP-1]]/GIP dual=**tirzepatide**)가 food preoccupation을 줄이지만 **내성(tolerance)**이 보고됨. [[choi-2025-brain-activity-associated-with-breakthrough]]는 tirzepatide 최대 용량에도 NAc delta-theta biomarker가 재등장하며 **severe food preoccupation**이 돌파(breakthrough)하는 단일 사례를 포착 — 약물 반응의 회로 readout 가능성. (논문의 종결점은 월 7회로 증가한 severe food preoccupation episode이며, LOC eating episode의 돌파는 보고되지 않았다 — food preoccupation은 위 '개념 스펙트럼'에서 LOC의 상류 상태로 구분한 별개 구성개념.)
 
 ## 관련 페이지
 - [[concept-nucleus-accumbens]] — LOC 직전 biomarker 발생지.
@@ -40,7 +40,7 @@ updated: 2026-10-11
 - [[concept-digital-therapeutics]] — 식이 충동의 비침습 치료 라인(사용자 lab).
 - [[barbosa-2022-aberrant-impulse-control-circuitry]] — vmPFC→NAc shell 충동조절 회로 이상(Halpern).
 - [[concept-deep-brain-stimulation]] — NAc 폐루프 DBS의 표적 행동으로서 LOC eating.
-- [[giovanniello-2025-a-dual-pathway-architecture-for]] — 만성 스트레스가 goal-directed→habit으로 전환(BLA→DMS↓/CeA→DMS↑); stress eating·습관적 통제 상실 회로 모델 (Nature 2025).
+- [[giovanniello-2025-a-dual-pathway-architecture-for]] — 만성 스트레스가 goal-directed→habit으로 전환(BLA→DMS↓/CeA→DMS↑); [[concept-emotional-eating|stress eating]]·습관적 통제 상실 회로 모델 (Nature 2025).
 - [[concept-food-insecurity]] — feast-famine·cyclic restriction이 binge/LOC을 구동하는 환경 상류.
 - [[bidopia-2023-food-insecurity-and-disordered]] · [[loth-2025-food-insecurity-and-disordered]] — FI→binge/LOC eating(소아·성인 인구 근거).
 - [[concept-food-addiction]] — 통제 상실 섭식과 겹치는 addiction framing.

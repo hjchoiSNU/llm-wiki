@@ -80,7 +80,7 @@ dLS의 **GLP-1R 발현 뉴런**은 **LHA로 GABA성 단시냅스 억제**를 보
 
 ### Discussion 요점
 - LS→thalamus 경로는 불안을 양방향으로 조절한다고 보고돼 왔으나, **dLS^GLP-1R→LHA는 섭식에 선택적**이다.
-- 하류 표적은 **LHA^Vgat로 추정**(저자 speculation). 논거: LHA GABA 뉴런은 food seeking·섭취·양성 에너지균형을 촉진하므로([[rossi-2023-control-of-energy-homeostasis|Rossi 2023]]), **dLS 억제 → LHA^Vgat 탈억제 → 섭취↑**라는 부호가 맞는다. **직접 검증은 안 했다.**
+- 하류 표적은 **LHA^Vgat로 추정**(저자 speculation). 논거: [[concept-lh-gabaergic-neurons|LHA GABA]] 뉴런은 food seeking·섭취·양성 에너지균형을 촉진하므로([[rossi-2023-control-of-energy-homeostasis|Rossi 2023]]), **dLS 억제 → LHA^Vgat 탈억제 → 섭취↑**라는 부호가 맞는다. **직접 검증은 안 했다.**
 - **저자가 미해결로 명시한 것은 두 가지뿐**: ① dLS 국소 억제 미세회로의 구조·기능, ② LHA 하류 세포 정체. (③ 체중·만성 효과를 측정하지 않은 점, ④ 전부 수컷 6–8주인 점은 **원문이 한계로 적지 않았고**, 본 위키의 지적이다.)
 - 선행 약리와의 연결: LS 내 GLP-1 주입이 섭취를 줄인다(Terrill 2016 AJP·2019 Physiol Behav), septal GLP-1R은 cocaine 유발 행동 억제를 결정한다(Harasta 2015 Neuropsychopharmacology).
 

@@ -15,7 +15,7 @@ journal_alt: "Nature (2026) — The neural basis of flavour–nutrient learning.
 > ★★ **flavor-nutrient learning의 회로 정체 규명**. Knight 랩의 결정타 — VTA-DA 뉴런이 **NAc(canonical reward)가 아닌 left anterior basolateral amygdala (aBLA)** 로 보내는 분리된 신호로 nutrient 가치 학습을 매개. 게다가 mouse·human 모두 **left hemisphere lateralized**. 사용자 lab 관점:
 > 1. **[[lee-2025-hijacked-brain-modern-obesity-cue|Hijacked Brain]] 회로 분리**의 실증 — cue/habit (NAc DA) vs nutrient 가치 (BLA DA) 두 채널 분리 → DTx·electroceutical 표적이 회로별로 달라짐.
 > 2. **CCK+ VTA-DA 뉴런** subset이 source — [[concept-cck|CCK]]가 이 회로의 분자 marker. CCK 길항제(devazepide)로 lipid의 BLA DA 차단됨을 실증.
-> 3. **GLP-1 agonist의 행동 변화 기전** 후보 — anti-obesity 약물의 식이 선호 변화는 NAc보다 이 BLA-D1R 회로 매개일 가능성. ARC AgRP 회로([[park-2025-glucagon-like-peptide-1-and-hypothalamic|Park 2025]])와 평행 검증 필요.
+> 3. **[[concept-glp-1|GLP-1]] agonist의 행동 변화 기전** 후보 — anti-obesity 약물의 식이 선호 변화는 NAc보다 이 BLA-D1R 회로 매개일 가능성. ARC AgRP 회로([[park-2025-glucagon-like-peptide-1-and-hypothalamic|Park 2025]])와 평행 검증 필요.
 > 4. **Sugar+fat supra-additive** ([[concept-dopamine-reward-system]])의 회로 단위 설명 — sugar(SGLT1)·fat(GPR40/120/CD36) 각각 vagal→nodose→hindbrain→VTA-DA-CCK→aBLA로 평행 전달, aBLA에서 통합.
 
 # A lateralized pathway for associating nutrients with flavors

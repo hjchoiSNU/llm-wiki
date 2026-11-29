@@ -7,7 +7,7 @@ aliases: [BNST, bed nucleus of the stria terminalis, bed nucleus, extended amygd
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
-> BNST는 **스트레스 회로와 보상·섭식 회로를 잇는 extended amygdala 허브**로, "valence surveillance"(정서가 감시) 역할을 한다. 내수용·항상성 신호를 [[concept-orbitofrontal-cortex|OFC]]·[[concept-nucleus-accumbens|NAc]]·[[concept-insula|insula]]으로 relay해 가치를 부여하고, 마우스에서 **BNST→[[concept-lateral-hypothalamus|LH]] GABAergic 투사가 포만 상태에서도 기호식 섭취를 구동**한다. 사용자의 **stress eating·[[concept-food-insecurity|식품 불안정]]·[[concept-interoception|내수용감각]]·인간 보상 회로 번역** 관심의 교차점이며, [[guerrero-hreins-2026-bed-nucleus-of-the-stria|Guerrero-Hreins 2026]]이 7T fMRI로 인간 BNST를 stress×food cue 맥락에서 처음 매핑했다.
+> BNST는 **스트레스 회로와 보상·섭식 회로를 잇는 extended amygdala 허브**로, "valence surveillance"(정서가 감시) 역할을 한다. 내수용·항상성 신호를 [[concept-orbitofrontal-cortex|OFC]]·[[concept-nucleus-accumbens|NAc]]·[[concept-insula|insula]]으로 relay해 가치를 부여하고, 마우스에서 **BNST→[[concept-lateral-hypothalamus|LH]] GABAergic 투사가 포만 상태에서도 기호식 섭취를 구동**한다. 사용자의 **[[concept-emotional-eating|stress eating]]·[[concept-food-insecurity|식품 불안정]]·[[concept-interoception|내수용감각]]·인간 보상 회로 번역** 관심의 교차점이며, [[guerrero-hreins-2026-bed-nucleus-of-the-stria|Guerrero-Hreins 2026]]이 7T fMRI로 인간 BNST를 stress×food cue 맥락에서 처음 매핑했다.
 
 # Bed nucleus of the stria terminalis (BNST)
 

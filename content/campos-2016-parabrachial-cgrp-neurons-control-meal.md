@@ -19,7 +19,7 @@ lateral parabrachial nucleus(PBel)의 **CGRP 뉴런**이 CCK·GLP-1·leptin 같�
 ## 핵심 내용
 
 ### Background
-- 식사 크기는 장 포만신호(CCK, GLP-1 등)가 미주감각→NTS/area postrema→**PBN**으로 오르는 상행 내장경로가 결정. CGRP^PBel은 이전(Carter 2013)에 활성 시 심한 anorexia·CTA 유발하는 "질병성 식욕부진" 노드로 알려졌으나 **생리적 포만** 역할은 미해결.
+- 식사 크기는 장 포만신호(CCK, GLP-1 등)가 미주감각→NTS/[[concept-area-postrema|area postrema]]→**PBN**으로 오르는 상행 내장경로가 결정. CGRP^PBel은 이전(Carter 2013)에 활성 시 심한 anorexia·CTA 유발하는 "질병성 식욕부진" 노드로 알려졌으나 **생리적 포만** 역할은 미해결.
 
 ### Method
 - Calca^Cre 마우스에 Cre-의존 AAV: **활성화**(hM3Dq+CNO, Ex-4/CCK 후 Fos), **영구 침묵**(tetanus toxin TetTox). meal-pattern(BioDAQ), CCK·leptin·Ex-4 반응. 상류: rabies 역행추적 → **AgRP** 확인; AgRP→PBel ChR2 광자극.

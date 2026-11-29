@@ -40,8 +40,8 @@ hypothalamus 3V 양옆 dorsal. ARC와 DMH의 ventral, magnocellular + parvocellu
 ## 사용자 lab 함의
 - **PVN MC4R = 모체 비만 hypertension** 매개 ([[freire-agulleiro-2026-early-life-programming-of|Freire-Agulleiro 2026]]).
 - **OXT 회로 손상** → 자손 사회행동 결손 + 비만 [[concept-need-motivation-pleasure-utility|NMPU]]의 social 차원.
-- **CRH stress 회로** → [[lee-2025-hijacked-brain-modern-obesity-cue|hijacked brain]] emotional eating type.
-- **Npy1R+ → NTS^Th+** = AgRP/POMC integration node — 사용자 lab의 GLP-1·BDNF 회로 연구와 합류.
+- **CRH stress 회로** → [[lee-2025-hijacked-brain-modern-obesity-cue|hijacked brain]] [[concept-emotional-eating|emotional eating]] type.
+- **Npy1R+ → NTS^Th+** = AgRP/POMC integration node — 사용자 lab의 [[concept-glp-1|GLP-1]]·BDNF 회로 연구와 합류.
 
 ## 관련 페이지
 - [[concept-arcuate-nucleus]] — upstream.
@@ -53,7 +53,7 @@ hypothalamus 3V 양옆 dorsal. ARC와 DMH의 ventral, magnocellular + parvocellu
 - [[concept-ventromedial-hypothalamus]] · [[concept-dorsomedial-hypothalamus]] — 인근 핵.
 - [[freire-agulleiro-2026-early-life-programming-of]] — programming.
 - [[littleton-2025-from-identity-to-function-unveiling]] — atlas.
-- [[xu-2020-behavioral-state-coding-by]] — PVH 세포타입 ensemble의 grouped-ensemble 행동상태 부호화 + CaRMA imaging (Sternson 2020).
+- [[xu-2020-behavioral-state-coding-by]] — PVH 세포타입 ensemble의 grouped-ensemble 행동상태 부호화 + [[concept-activity-molecular-registration|CaRMA]] imaging (Sternson 2020).
 - [[krashes-2014-an-excitatory-paraventricular-nucleus-to]] — PVH를 satiety 중추가 아닌 양극 회로로 재정의: TRH⁺/PACAP⁺ 글루타메이트성 PVH→AgRP 흥분 + AgRP→PVH satiety GABA 억제(상호 hunger 회로) (Nature 2014, Lowell lab).
 - [[walker-2026-a-hypothalamic-circuit-for]] — anterior PVH의 **Sim2⁺ Trh/Adcyap1 흥분성 소집단**(satiety MC4R/Pdyn과 분리)이 ARC^AgRP를 흥분시켜 미래 에너지 결핍 예측 cue로 hunger 구동 (Neuron 2026, Lowell lab).
 - [[yang-2026-spatial-transcriptomics-identifies-the-molecular]] — 인간 PVH 6 소구역·magnocellular(AVP/OXT)↔parvocellular(CRH/TRH/SST) 분리 (공간전사체, preprint 2026).

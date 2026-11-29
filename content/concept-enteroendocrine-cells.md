@@ -66,7 +66,7 @@ GI 상피 (epithelium) 사이에 산재된 단일 호르몬 분비 세포들. �
 Lamina propria → mesenteric capillary → hepatic portal vein → systemic circulation. 가장 희석되는 농도.
 
 ### 2) Neurocrine (neuroendocrine)
-Lamina propria의 vagal afferent terminal (~5-10 µm 거리)을 직접 자극. 농도가 systemic보다 훨씬 높음.
+Lamina propria의 [[concept-vagal-afferent-neurons|vagal afferent]] terminal (~5-10 µm 거리)을 직접 자극. 농도가 systemic보다 훨씬 높음.
 
 ### 3) Paracrine
 인접 epithelial / 다른 enteroendocrine / 면역 세포에 작용. Lamina propria 내 short-range 작용.

@@ -27,7 +27,7 @@ trial: NCT03465306
 - 기간 **8주**.
 
 ### 다차원 CBT 구성
-- 단순 식이·운동 로깅을 넘어 **인지(왜곡된 신념)·감정(emotional eating)·동기(motivation)·행동(habit)** 다축 개입.
+- 단순 식이·운동 로깅을 넘어 **인지(왜곡된 신념)·감정([[concept-emotional-eating|emotional eating]])·동기(motivation)·행동(habit)** 다축 개입.
 - 심리학자 human-in-the-loop.
 
 ### 결과
@@ -48,7 +48,7 @@ trial: NCT03465306
 
 ## 한계
 - N=70, 단일 성별(여성), 8주 단기, open-label.
-- 장기 유지·재증가(weight regain) 미검증.
+- 장기 유지·재증가([[concept-weight-regain-defended-adiposity|weight regain]]) 미검증.
 
 ## 관련 페이지
 - [[concept-digital-therapeutics]] — DTx 개념 hub.

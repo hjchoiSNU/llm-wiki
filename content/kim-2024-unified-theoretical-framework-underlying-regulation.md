@@ -48,7 +48,7 @@ journal: "BioEssays e2400016"
 ### 고전 행동주의 실험 재해석
 - **Pavlovian conditioning**: Utility가 Need를 reshape (cue가 결핍 예측 신호로 바뀜).
 - **Operant conditioning**: Pleasure/Utility가 Motivation을 reshape.
-- **Conditioned taste aversion**: Utility (해로움)가 Pleasure (단맛)를 reshape.
+- **[[concept-conditioned-taste-aversion|Conditioned taste aversion]]**: Utility (해로움)가 Pleasure (단맛)를 reshape.
 
 ## 회로 매핑 (음식 맥락)
 
@@ -90,7 +90,7 @@ journal: "BioEssays e2400016"
 - [[concept-lateral-hypothalamus]] — Motivation 통합.
 - [[concept-dopamine-reward-system]] — Pleasure / Motivation.
 - [[cheon-2025-lateral-hypothalamus-and-eating-cell]] — LH 세부.
-- [[park-2025-glucagon-like-peptide-1-and-hypothalamic]] — GLP-1 cognitive satiation.
+- [[park-2025-glucagon-like-peptide-1-and-hypothalamic]] — [[concept-glp-1|GLP-1]] cognitive satiation.
 - [[de-lartigue-2026-critical-role-gut-brain-signalling]] — gut-brain의 utility 신호.
 - [[lee-2025-hijacked-brain-modern-obesity-cue]] — framework 임상 응용.
 - [[liu-2026-granular-motivational-interaction-and]] — 자매 framework: NMPU(동기 구성요소)와 직교 보완하는 동기의 시간적 sub-state(seeking→satiation) 분해 (Neuron 2026).
@@ -99,7 +99,7 @@ journal: "BioEssays e2400016"
 - [[lee-2026-distinct-lateral-hypothalamic-gabaergic-ensembles]] — LH^Vgat의 valence 무관 **salience** ensemble(Motivation 활성화 후보)과 금식×영양 농도에 따라 조절되는 **value-scaled consumption** ensemble(consummatory Utility 후보)의 분리 (Cell Rep 2026; NMPU 매핑은 연결 가설).
 - [[bonnefond-2026-the-genetics-of-obesity]] · [[concept-obesity-genetics]] — 유전학적 분해(연결 가설): 단일유전자 비만(leptin–melanocortin)=Need 축 결손, 흔한 polygenic 비만(insula·SN 농축)=Pleasure/Motivation 축 개인차 (Nat Metab 2026).
 - [[wang-2026-a-hypothalamic-circuit-links]] — PVNCRH를 **정서/스트레스 입력을 Need-Motivation 변환에 주입하는 modulator**로 읽는 연결 가설: 만성 HFD가 이 modulator를 상시 켜 AgRP(Need)→LHA(Motivation) 축을 불안으로 오염, anxiety-associated hyperphagia를 생성 (Nat Commun 2026).
-- [[jennings-2015-visualizing-hypothalamic-network-dynamics]] — 회로 매핑의 "LH neurons (Vgat) ✦" = **Motivation hub 배치의 실험적 뿌리**(Cell 2015, Stuber lab). LH^Vgat 양방향 광유전 조작이 섭식·보상을 함께 켜고 끄며 ablation은 체중·섭취·PR break point를 모두 낮춘다. 단 화학유전 bulk 활성은 **lick(소비)만 늘리고 nose poke·break point(동기)는 불변**이고, 단일세포 영상에서 appetitive·consummatory 반응 세포가 거의 비중첩이다 → LH 안에서 **Motivation 축과 consummatory(Utility 쪽) 축이 분리 가능**하다는 초기 신호(연결 가설).
+- [[jennings-2015-visualizing-hypothalamic-network-dynamics]] — 회로 매핑의 "LH neurons (Vgat) ✦" = **Motivation hub 배치의 실험적 뿌리**(Cell 2015, Stuber lab). [[concept-lh-gabaergic-neurons|LH^Vgat]] 양방향 광유전 조작이 섭식·보상을 함께 켜고 끄며 ablation은 체중·섭취·PR break point를 모두 낮춘다. 단 화학유전 bulk 활성은 **lick(소비)만 늘리고 nose poke·break point(동기)는 불변**이고, 단일세포 영상에서 appetitive·consummatory 반응 세포가 거의 비중첩이다 → LH 안에서 **Motivation 축과 consummatory(Utility 쪽) 축이 분리 가능**하다는 초기 신호(연결 가설).
 - [[liu-2023-an-iterative-neural-processing]] — NMPU를 시간축으로 펼친 실험 단면: preparation(ARC^AgRP=Need가 경쟁 동기 억제)·initiation(LH^GABA=Motivation 역치 K 돌파)·maintenance(DR^GABA=Pleasure 유지) 매핑 가설(Neuron 2023, 연결 가설).
 - [[de-vrind-2019-effects-of-gaba-and]] — NMPU에 **에너지 소비 출력(체온·운동·체중)** 축을 붙이는 사례: Motivation 노드로 매핑된 LH^LepR를 포만 상태에서 hM3Dq로 수 시간 켜면 Need 신호 없이도 빈 우리 운동↑·눈 온도↑·3일 반복 시 체중↓가 나오고, 섭취 감소는 **먹이가 쉽게 닿을 때만**(바닥 chow) 나타나 cage-top에서는 사라진다 → "Motivation이 목표 없는 locomotion과 EE로 새어 나간다"는 연결 가설(Obesity 2019; NMPU 매핑은 원문 주장 아님).
 - [[siemian-2021-lateral-hypothalamic-lepr-neurons]] — NMPU의 Motivation/Utility 축에 LH^LepR를 매핑하는 독립 lab 인과 증거: LepR 조작은 섭취(소비) 무변·appetitive 학습만 변화 → "Motivation = 접근·학습 단계 변수" 해석과 방향 일치. LH^LepR→VTA 억제가 학습 asymptote를 올리는 것은 Utility→Motivation 되먹임 회로 후보(Cell Rep 2021, NIDA Aponte).

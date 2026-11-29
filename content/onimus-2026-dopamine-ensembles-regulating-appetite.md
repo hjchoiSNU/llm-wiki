@@ -43,15 +43,15 @@ Trends in Endocrinology & Metabolism 2026 리뷰. "homeostatic hypothalamus vs h
 - ⟶ 이 Box는 본 그룹의 [[concept-vagal-afferent-neurons]] 및 Onimus 2026 Sci Adv (gut-brain vagal axis governs mesolimbic dopamine) 와 직결.
 
 ### 3. NAc — dopaminoceptive 제어 (D1R-SPN vs D2R-SPN)
-- **D1R-SPN 활성화**: 대체로 food intake↓ + effort·voluntary exercise↑ + EE↑ (수컷 특이적인 경우도). D1R-SPN→LH^GABA, →VTA 투사로 섭식 양방향 조절. D1R-SPN+D2R-SPN억제 병행 → 지속 체중·지방 감소.
+- **D1R-SPN 활성화**: 대체로 food intake↓ + effort·voluntary exercise↑ + EE↑ (수컷 특이적인 경우도). D1R-SPN→[[concept-lh-gabaergic-neurons|LH^GABA]], →VTA 투사로 섭식 양방향 조절. D1R-SPN+D2R-SPN억제 병행 → 지속 체중·지방 감소.
   - 단, 상반 보고도: 감미료에 활성·고미질에 억제, rostral NAc에서 AMPA 차단 시 D1R만으로 food seeking 유발 → 'go' 신호.
   - **NAc^Sh D1R^Serpinb2 아형(Liu 2024 Nat Metab)**: 섭식 중 활성, food seeking·소비·EE 양방향 조절. **→ LH LepR 뉴런으로 투사, leptin의 anorectic 효과를 override** = mesolimbic→hypothalamic가 homeostatic satiety를 우회. ★ 사용자 lab [[lee-2023-lateral-hypothalamic-leptin-receptor]]의 LH^LepR 회로와 정면 연결.
   - **glucose 항상성 brain-to-body 축**: NAc → LH(orexin/HCRT) → hepatic vagus → 간 포도당 생산↓. DIO는 NAc D1R-SPN(D2R 아님) 활성·흥분성 선택적 증강; D1R-SPN 억제로 seeking effort·체중↓.
-- **D2R-SPN 활성화**: food intake↑·체중↑ (D1R과 반대). 단 D2R **과발현**은 fasting schedule에서 체중감소·glucose 개선. GLP-1R agonist의 satiety에 민감, area postrema·caudal NTS 투사로 meal termination 매개 가능.
+- **D2R-SPN 활성화**: food intake↑·체중↑ (D1R과 반대). 단 D2R **과발현**은 fasting schedule에서 체중감소·glucose 개선. GLP-1R agonist의 satiety에 민감, [[concept-area-postrema|area postrema]]·caudal NTS 투사로 meal termination 매개 가능.
 - **핵심 메시지**: 단순 길항이 아니라 **D1R/D2R 활성 균형(balance)** 이 feeding↔EE 행동 배분을 결정. 둘은 협조적으로도 작동(Soares-Cunha 등).
 
 ### 4. PFC (mesocortical VTA→PFC)
-- PFC D1R 뉴런은 섭식에 동원되고, 자극 시 sated 상태에서도 intake·seeking↑. palatable food 후 biphasic DA 방출(vmPFC/OFC 빠름, dmPFC 느림). NAc·VTA·amygdala·LH 투사 → food choice·decision-making corticolimbic loop.
+- PFC D1R 뉴런은 섭식에 동원되고, 자극 시 sated 상태에서도 intake·seeking↑. palatable food 후 biphasic DA 방출([[concept-prefrontal-cortex-feeding|vmPFC]]/OFC 빠름, dmPFC 느림). NAc·VTA·amygdala·LH 투사 → food choice·decision-making corticolimbic loop.
 
 ### 5. hypothalamus DA (noncanonical, A12–A15)
 - **ARC A12 (tuberoinfundibular)**: ARC^DA/GABA 자극 → POMC·PVN 억제로 feeding·체중↑ (ghrelin 민감, leptin 둔감). DA는 **D2R로 POMC 억제**(섭식↓·체온↑), **D1R로 AgRP 흥분**(Zhang 2016, Zhang 2022). ARC로의 DA는 ARC^DA 외 ZI(A13)·PeVN(A14)에서도.

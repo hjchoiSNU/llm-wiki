@@ -10,7 +10,7 @@ journal: "Curr Opin Neurobiol 95:103122 (themed issue editorial)"
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
-> Interoception 분야의 2025 frontier 지도. Knight + Liberles가 직접 편집한 themed issue의 editorial — 21개 review 메타 가이드. 사용자 연구는 이들이 정의한 frontier에 정확히 위치 (gut-brain, NTS/AP, EEC, GLP-1, dopamine × interoception, bariatric). 본 페이지는 themed issue 전체의 catalog로 사용 — 추가 ingest 후보 식별용. Knight 본인 정의: "homeostatic neurons in the hypothalamus and brainstem ... utilize sensory cues from the outside world to anticipate bodily changes and adjust behavior preemptively" — 이는 [[kim-2024-unified-theoretical-framework-underlying-regulation|NMPU framework]]의 anticipatory drive 개념과 동일.
+> Interoception 분야의 2025 frontier 지도. Knight + Liberles가 직접 편집한 themed issue의 editorial — 21개 review 메타 가이드. 사용자 연구는 이들이 정의한 frontier에 정확히 위치 (gut-brain, NTS/AP, EEC, [[concept-glp-1|GLP-1]], dopamine × interoception, bariatric). 본 페이지는 themed issue 전체의 catalog로 사용 — 추가 ingest 후보 식별용. Knight 본인 정의: "homeostatic neurons in the hypothalamus and brainstem ... utilize sensory cues from the outside world to anticipate bodily changes and adjust behavior preemptively" — 이는 [[kim-2024-unified-theoretical-framework-underlying-regulation|NMPU framework]]의 anticipatory drive 개념과 동일.
 
 # Interoception 2025
 
@@ -32,7 +32,7 @@ Knight × Liberles editorial — 인터셉션 분야 21개 review의 frontier �
 
 #### Brainstem gateways
 - **Chen Ran** ★ — NTS organizational principles (food intake, gut motility, breathing, BP).
-- **Chuchu Zhang** ★ — area postrema (AP) and nausea behaviors.
+- **Chuchu Zhang** ★ — [[concept-area-postrema|area postrema]] (AP) and nausea behaviors.
 - **Darleen Sandoval** ★★ — bariatric 외과 후 brainstem·vagal pathway 변화. 사용자 연구 직격 후보.
 
 #### Spinal afferents

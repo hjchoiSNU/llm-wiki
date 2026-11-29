@@ -12,7 +12,7 @@ aliases: [VAN, vagal afferent, vagal afferent neurons]
 # Vagal afferent neurons (VANs)
 
 ## 정의
-vagus nerve의 sensory (afferent) 뉴런. Cell body는 **nodose ganglia**에 위치, 말단이 gastrointestinal tract·간·췌장·심장·폐 등에 분포. 중추 종착은 brainstem **NTS** (nucleus of the solitary tract) + **area postrema** (AP).
+vagus nerve의 sensory (afferent) 뉴런. Cell body는 **nodose ganglia**에 위치, 말단이 gastrointestinal tract·간·췌장·심장·폐 등에 분포. 중추 종착은 brainstem **NTS** (nucleus of the solitary tract) + **[[concept-area-postrema|area postrema]]** (AP).
 
 ## 분자 다양성
 
@@ -98,7 +98,7 @@ Single-cell transcriptomics (Kupari 2019, Bai 2019, Zhao 2022)로 ~30+ subpopula
 
 ## 임상
 
-- **GLP-1RA**는 vagus 우회 → 근본 dysfunction 미해결, 중단 시 weight regain.
+- **GLP-1RA**는 vagus 우회 → 근본 dysfunction 미해결, 중단 시 [[concept-weight-regain-defended-adiposity|weight regain]].
 - **Bariatric surgery** (RYGB)가 vagal function 일부 회복 (Ballsmider 2015) → 장기 효과 가설.
 - **taVNS** (transcutaneous auricular vagus stimulation): 만복 시 음식 'liking' ↓ (Salaris 2025) — 차세대 electroceutical ([[lee-2025-hijacked-brain-modern-obesity-cue|JOMES 2025]]).
 - **Microbiota 개입**: prebiotics·FMT로 vagal 회복 가능성.

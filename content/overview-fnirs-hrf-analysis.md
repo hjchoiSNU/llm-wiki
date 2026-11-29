@@ -45,7 +45,7 @@ ingested_by: claude-opus5.5
 - 지연(latency)도 결과 변수가 될 수 있다. 신생아 음운 학습에서는 진폭보다 **HbO 정점 지연**이 먼저 바뀌었다([[wu-2022-rapid-learning-of-a]]).
 
 **정형 HRF가 아닌 경우**
-- **영아**: 신경혈관 결합이 발달 중이라 어린 영아는 가변적이거나 **반대 방향의 반응**을 보일 수 있다. HbO·HbR의 위상 관계는 생후 나이에 따라 동위상에서 역위상으로 바뀌고, 이 변화는 최소 10개월까지 이어진다. 미숙아에서는 EEG 반응은 정상인데 NIRS 반응이 약한 탈동조도 보고됐다([[gervain-2023-using-functional-near-infrared-spectroscopy]]). 그래서 영아 HD-DOT 연구는 "영아용 정형 HRF 모수"가 없어 GLM을 쓰지 않았다([[collins-jones-2024-whole-head-high-density-diffuse-optical]]).
+- **영아**: 신경혈관 결합이 발달 중이라 어린 영아는 가변적이거나 **반대 방향의 반응**을 보일 수 있다. HbO·HbR의 위상 관계는 생후 나이에 따라 동위상에서 역위상으로 바뀌고, 이 변화는 최소 10개월까지 이어진다. 미숙아에서는 EEG 반응은 정상인데 NIRS 반응이 약한 탈동조도 보고됐다([[gervain-2023-using-functional-near-infrared-spectroscopy]]). 그래서 영아 [[concept-diffuse-optical-tomography|HD-DOT]] 연구는 "영아용 정형 HRF 모수"가 없어 GLM을 쓰지 않았다([[collins-jones-2024-whole-head-high-density-diffuse-optical]]).
 - **질환·생리 상태**: 제2형 당뇨, 고혈압, Alzheimer병 등에서 NVC가 대개 줄어든다. Hypercapnia는 NVC를 약하게 하고, 심폐 체력도 반응 진폭에 영향을 준다([[scholkmann-2022-systemic-physiology-augmented-functional]]). 임상군에서는 병리가 신경혈관 결합과 조직 광학 특성을 모두 바꿀 수 있다([[yucel-2021-best-practices-for-fnirs]]). 비만·당뇨 집단에서 HRF 모양을 정상 성인 canonical로 가정하는 것이 맞는지는 위키 자료 없음.
 - **두피 성분의 모양**: 이마 두피 정맥 성분은 과제 block 동안 **계속 감소**하고 휴지 중에 서서히 돌아온다. 전형적 HRF와 다른 모양이다([[kirilina-2012-the-physiological-origin-of]]).
 - **기저선 오염**: 영아 감각운동 영역의 "역전 반응"(HbO↓·HbR↑)은 기저선 동안 보채며 움직인 결과로 해석됐다. 대조 구간의 상태가 반응의 부호까지 바꿀 수 있다([[collins-jones-2024-whole-head-high-density-diffuse-optical]]).

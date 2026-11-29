@@ -10,7 +10,7 @@ journal: "J Obes Metab Syndr 34:196–212"
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
-> **사용자 lab의 비만 임상 framework 종합.** 현대 비만을 **5가지 maladaptive 신경행동 표현형** (cue·habit·addiction·emotion·restraint)으로 분해. 각 표현형이 **별도의 뇌 회로 dysregulation**과 연결되어 personalized 표적이 가능. 치료는 (1) **DTx**(digital therapeutics) — CBT 기반 + ecological momentary assessment + AI 코칭, (2) **Electroceuticals** — tDCS·rTMS·TIS·tFUS·taVNS. 다차원 subtyping (방사형 차트)으로 환자 표현형 매핑 → 개인화 치료. [[kim-2024-unified-theoretical-framework-underlying-regulation|Need-Motivation-Pleasure-Utility framework]]의 임상 적용.
+> **사용자 lab의 비만 임상 framework 종합.** 현대 비만을 **5가지 maladaptive 신경행동 표현형** (cue·habit·addiction·emotion·restraint)으로 분해. 각 표현형이 **별도의 뇌 회로 dysregulation**과 연결되어 personalized 표적이 가능. 치료는 (1) **DTx**(digital therapeutics) — CBT 기반 + ecological momentary assessment + AI 코칭, (2) **Electroceuticals** — tDCS·rTMS·TIS·tFUS·[[concept-vagus-nerve-stimulation|taVNS]]. 다차원 subtyping (방사형 차트)으로 환자 표현형 매핑 → 개인화 치료. [[kim-2024-unified-theoretical-framework-underlying-regulation|Need-Motivation-Pleasure-Utility framework]]의 임상 적용.
 
 # Lee T et al. 2025 — Hijacked Brain in Modern Obesity (JOMES SOTA)
 
@@ -59,7 +59,7 @@ journal: "J Obes Metab Syndr 34:196–212"
 ### 도구
 - **CBT** module (5 phenotype 별 별도)
 - **Cue exposure therapy** (반복 노출 → 둔감화)
-- **Mindfulness** (RAIN exercise → emotional eating 분리)
+- **Mindfulness** (RAIN exercise → [[concept-emotional-eating|emotional eating]] 분리)
 - **Ecological Momentary Assessment** (EMA) — 실시간 감정·cue 모니터링
 - **AI chatbot 코칭** (LLM 기반)
 - **VR cue exposure** + **VR body image** exercise
@@ -106,7 +106,7 @@ journal: "J Obes Metab Syndr 34:196–212"
 - [[bae-2019-glucagon-like-peptide-1-receptor]] — 비만 T2DM의 food cue 과반응(hypothalamus·OFC·visual cortex)을 인체 fMRI로 **시사**(n=29·급성 단회·**다중비교 미보정 P<0.001**의 탐색적 결과) — cue-evoked eating type의 영상 근거이되 확증 아님 (DMJ 2019, 본 lab).
 - [[de-lartigue-2026-critical-role-gut-brain-signalling]] — gut-brain dysfunction 보완.
 - [[adam-2026-dopamine-takes-hit-how-neuroscience]] — DA 회로 재해석 맥락.
-- [[stuber-2025-the-neurobiology-of-overeating]] — food addiction 개념에 신중론 (긴장); circuit model은 공유.
+- [[stuber-2025-the-neurobiology-of-overeating]] — [[concept-food-addiction|food addiction]] 개념에 신중론 (긴장); circuit model은 공유.
 - [[huang-2024-dopamine-mediated-interactions-between-short]] — habit이 끊기 어려운 분자/회로 단서 (paradoxical extinction).
 - [[godschall-2026-a-brain-reward-circuit-inhibited]] — GLP1RA의 binge eating·substance-use 적용 회로 근거 (Nature 2026).
 - [[duran-2026-the-central-amygdala-integrates]] — Glp1r^CeA가 기호식(palatable) 섭취 억제 전담 — food addiction·hedonic eating 약리 표적 (bioRxiv 2026).

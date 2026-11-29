@@ -89,7 +89,7 @@ year: 2026
 ### 저자 주장 (Discussion)
 - 단회 semaglutide는 **"공간을 가로질러 glucose를 능동적으로 쫓으려는 의지"만 정확히 제거**한다. 생쥐는 지도(과제 구조)·나침반(영양소 특이 추적)·palatability(liking)를 지닌 채 **걸어갈 의지(wanting)** 만 일시적으로 잃는다. 환자가 "음식 맛이 나빠졌다"가 아니라 "쫓으려는 충동이 조용해졌다"고 말하는 것과 같은 표현형이라는 주장.
 - lick-triggered taste alternation는 저자들이 아는 한 자유행동 생쥐에서 **노력이 드는 목표지향 칼로리 추구와 노력 없는 정지 소비를 같은 과제 안에서 가르는 첫 행동 검사**다. 기존 IG 주입·Trpm5 KO·neuropod·SGLT1-cNTS 패러다임은 누적 섭취·선호를 잴 뿐 active/passive hit를 구분하지 못한다고 정리한다.
-- 선행 문헌과의 정렬: exendin-4가 progressive ratio breakpoint를 낮춘다는 rat 연구(Dickson 2012), semaglutide가 nose-poke PR breakpoint를 낮추고 trial 완료 시간을 늦춘다는 생쥐 preprint(Jones 2026, area postrema GLP-1R → NTS 경로), wheel running PR 감소(Foscue 2025).
+- 선행 문헌과의 정렬: exendin-4가 progressive ratio breakpoint를 낮춘다는 rat 연구(Dickson 2012), semaglutide가 nose-poke PR breakpoint를 낮추고 trial 완료 시간을 늦춘다는 생쥐 preprint(Jones 2026, [[concept-area-postrema|area postrema]] GLP-1R → NTS 경로), wheel running PR 감소(Foscue 2025).
 - **chow 지향 반동**: 회복 서열은 chow → glucose → lipid. 저자들은 GLP-1R 신호가 균일한 식욕부진이 아니라 **음식 선택**을 바꾼다는 선행 연구(Gabery 2020 등)와 mesolimbic GLP-1R의 hedonic 지방·당 섭취 억제([[zhu-2025-hedonic-eating-is-controlled-by|Zhu 2025]] 등)를 인용하고, lipid 회복이 가장 늦은 이유로 latent inhibition(익숙한 chow 보호)과 **지방에 의한 위배출 지연이 GLP-1 유발 gastroparesis를 악화**시킬 가능성을 든다.
 - 번역 함의: wanting 선택 억제는 알코올·니코틴·opioid **갈망**을 줄이는 중독 치료 효과도 일부 설명할 수 있다([[volkow-2026-glp-1-receptor-agonists-in|Volkow & Wargo 2026]] 인용).
 - 인간 미각 자료는 엇갈린다고 정리: GLP-1RA 중 미각 탐지↓(Khan & Doty 2025) vs semaglutide 중 저강도 단맛 인식↑(Jensterle 2025), liraglutide 3개월 중 단맛 역치↓(민감도↑)·단 탄수화물 wanting↓(Brindisi 2019).

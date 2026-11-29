@@ -45,7 +45,7 @@ GLP-1 기반 비만약과 GIP·glucagon·amylin 병용 약리가 인지에 미�
 - **작용 vs 길항 역설**: GIPR 작용은 중추 포만 경로를 직접 모집하고, GIPR 길항은 식욕 억제 경로를 탈억제해 GLP-1R 신호를 증강할 수 있다 — 같은 신호 변화가 아니라 **다른 신경 기전**. 인지 효과도 갈리는지는 미지.
 
 **Amylin** ([[concept-amylin-receptor-agonists]])
-- 체중 감소는 주로 **area postrema**와 연결된 hindbrain 회로의 수용체를 거치며, 팔방핵·hypothalamus·limbic system로 퍼질 수 있다(동기·인지 영향의 개연적 경로).
+- 체중 감소는 주로 **[[concept-area-postrema|area postrema]]**와 연결된 hindbrain 회로의 수용체를 거치며, 팔방핵·hypothalamus·limbic system로 퍼질 수 있다(동기·인지 영향의 개연적 경로).
 - 전임상은 **양방향**: 응집성 인간 amylin·만성 고아밀린혈증 → 뇌 대사 손상·tau 병리·기억 저하. 비응집 유사체 pramlintide → 일부 모델에서 기억 개선·Aβ 병리 감소. 장기 작용 AMYR 작용제는 당뇨 설치류에서 인지 이득.
 - 결론: amylin 신호는 본래 이롭거나 해로운 것이 아니라 **리간드의 분자·약리 성질과 대사 맥락**에 달렸다. cagrilintide·eloralintide·CagriSema·amycretin(zenagamtide)의 효과는 천연 amylin이나 단기 pramlintide로 예측할 수 없고 **직접 시험해야 한다**.
 

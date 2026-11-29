@@ -9,7 +9,7 @@ year: 2022
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
-> 중독 [[concept-deep-brain-stimulation|DBS]](주로 [[concept-nucleus-accumbens|NAc]]) 47편 체계적 종합. 비만 연구에 직접 닿는 두 통찰: ① **STN DBS가 약물 동기는 낮추되 음식(자연보상) 동기는 높였다** — 보상 표적의 비특이성 경고, ② DBS 발견이 **food addiction/비만 DBS로 번역**될 수 있다는 명시. mesolimbic(VTA→NAc, D1/D2) 회로와 LFP·도파민 biomarker를 강조 — 사용자의 보상 회로·food addiction 관점과 호응.
+> 중독 [[concept-deep-brain-stimulation|DBS]](주로 [[concept-nucleus-accumbens|NAc]]) 47편 체계적 종합. 비만 연구에 직접 닿는 두 통찰: ① **STN DBS가 약물 동기는 낮추되 음식(자연보상) 동기는 높였다** — 보상 표적의 비특이성 경고, ② DBS 발견이 **[[concept-food-addiction|food addiction]]/비만 DBS로 번역**될 수 있다는 명시. mesolimbic(VTA→NAc, D1/D2) 회로와 LFP·도파민 biomarker를 강조 — 사용자의 보상 회로·food addiction 관점과 호응.
 
 # Deep brain stimulation for addictive disorders—where are we now? (Yuen 2022)
 
@@ -17,7 +17,7 @@ year: 2022
 난치 물질의존(알코올·니코틴·오피오이드·코카인·메스암페타민)에 대한 동물 25 + 인간 22편의 [[concept-deep-brain-stimulation|DBS]]를 PRISMA로 종합하고, NAc 중심·biomarker 기반 폐루프를 제언한 review(Neurotherapeutics).
 
 ## 핵심 내용
-- **표적**: NAc(core/shell) 중심 + STN·PFC(IL/PL/OFC/ACC/dlPFC)·insula·ALIC·BNST·amygdala·habenula·LH 등.
+- **표적**: NAc(core/shell) 중심 + STN·PFC(IL/PL/OFC/ACC/[[concept-prefrontal-cortex-feeding|dlPFC]])·insula·ALIC·BNST·amygdala·habenula·LH 등.
 - **동물 NAc**: 고/저주파 모두 약물 섭취·추구·CPP↓(알코올·니코틴·코카인·메스·오피오이드). 효과는 timing 의존(금단기 자극이 재발↓). 일부 효과 단명(<4시간~1일), 일부 cue 효과 4주+. 1편(Hadar)은 역설적으로 알코올 재발↑·도파민↑.
 - **STN**: 코카인/헤로인 동기↓ + **음식(자연보상) 동기↑**; 비정상 STN 저-beta가 강박적 추구 예측.
 - **PFC**: 혼재. mPFC/IL 자극이 코카인 추구↓·NAc 위상 도파민 유발; PL 무효; OFC가 morphine CPP 학습 차단·소거 촉진; insula는 만성 시 재발.

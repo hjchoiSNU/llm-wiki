@@ -65,7 +65,7 @@ journal: "Biological Psychiatry 73(9):851–859 (2013). doi:10.1016/j.biopsych.2
 - **Extinction**: 초기에 짧은 상승(**~109%**) 후 빠르게 반전, 꾸준히 감소해 **기저선 아래 ~90%**까지 내려감.
 - 결정적 대조: extinction 동안 동물은 **격렬한 dry licking을 유지**했다 → maintenance에서 본 도파민 상승은 **핥기 운동 자체로 설명되지 않는다**. 위에 들어온 칼로리가 원인.
 - **Reinstatement**: 도파민이 빠르게 회복해 maintenance 수준에 근접.
-- → 약물 자가투여(단, 그쪽은 주로 nucleus accumbens 측정)에서 보고된 도파민 동역학을 **dorsal striatum에서 칼로리로 재현**.
+- → 약물 자가투여(단, 그쪽은 주로 [[concept-nucleus-accumbens|nucleus accumbens]] 측정)에서 보고된 도파민 동역학을 **dorsal striatum에서 칼로리로 재현**.
 
 ### Claim
 - Intragastric 지방 자가투여는 psychostimulant 자가투여의 행동·신경화학 특징을 "한계 내에서" 재현한다.

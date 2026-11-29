@@ -71,7 +71,7 @@ journal: "Science 387, eadt0773 (2025-03-28), doi:10.1126/science.adt0773 — UC
 
 ### Claim / 저자 해석
 - VTA^DA는 섭식의 세 국면 모두에 관여하지만, 본 논문이 채운 것은 **소비 국면(1–60초)** 이다. 요약 그림(Fig. 8)은 ① 단서 ~0.1초 **보상 예측 오류** ② 음식 접촉 시 **보상 효용**(단서로 예측되지 않은 부분) ③ **1–60초 소비 지속**(기호성 +, 부정적 쾌락 대비·포만 −) ④ **600–3600초 섭취 후 강화**로 배열한다.
-- 하류 기전 가설: NAc → LH^GABA 탈억제로 소비 운동 출력이 유지된다는 기존 회로([[oconnor-2015-accumbal-d1r-neurons-projecting|O'Connor 2015]] 등)에 **기호성 부호화**를 얹는 그림.
+- 하류 기전 가설: NAc → [[concept-lh-gabaergic-neurons|LH^GABA]] 탈억제로 소비 운동 출력이 유지된다는 기존 회로([[oconnor-2015-accumbal-d1r-neurons-projecting|O'Connor 2015]] 등)에 **기호성 부호화**를 얹는 그림.
 - 번역 함의: GLP-1RA 치료 중 체중이 빠질수록 **단 음식에 다시 취약해질 수 있고**, 그 과정에 VTA^DA 반응이 **필요**하다.
 
 ## ⚠️ 한계와 읽을 때 주의
@@ -97,7 +97,7 @@ journal: "Science 387, eadt0773 (2025-03-28), doi:10.1126/science.adt0773 — UC
 - [[wang-2026-ventral-pallidal-gabaergic-neurons]] — 폐루프로 **bout를 연장**하는 또 하나의 노드(VP^GABA). "유지"를 맡는 비도파민 후보와의 분업 질문.
 - [[stuber-2025-the-neurobiology-of-overeating]] — 본 논문을 "peri-LC glutamate→VTA GABA 억제 → DA 탈억제 → 세마글루타이드 포만 상쇄"로 요약·인용한 리뷰.
 - [[godschall-2026-a-brain-reward-circuit-inhibited]] — 반대 방향의 짝: GLP-1RA가 **NTS^Gcg → CeA^Glp1r → VTA → NAc DA↓** 로 쾌락 섭식을 억제. 두 논문을 합치면 "GLP-1R 포만 ↔ VTA DA"는 **양방향 길항**으로 읽힌다.
-- [[gao-2026-semaglutide-drives-weight-loss-through]] — 세마글루타이드의 1차 작용부위(area postrema) 논의; 본 논문의 "satiety pathway 관여"가 어디에서 시작하는지에 대한 상류 자료.
+- [[gao-2026-semaglutide-drives-weight-loss-through]] — 세마글루타이드의 1차 작용부위([[concept-area-postrema|area postrema]]) 논의; 본 논문의 "satiety pathway 관여"가 어디에서 시작하는지에 대한 상류 자료.
 - [[coppin-2022-does-glp-1-receptor-agonist]] — 사람에서 GLP-1RA가 **liking을 바꾸지 않았다**는 null. 본 논문의 "쾌락 반응 회복"과 같은 방향의 임상 신호.
 - [[aronne-2023-continued-treatment-with-tirzepatide-for]] — 끊으면 되돌아오는 임상 사실. 본 논문은 **끊기 전에도** 보상 반응이 먼저 회복될 수 있음을 시사.
 - [[concept-weight-regain-defended-adiposity]] — 유지 실패의 회로 기전 목록에 "소비 국면 도파민 회복"을 추가.

@@ -21,7 +21,7 @@ affiliation: University of Bordeaux, INSERM, Neurocentre Magendie U1215
 - **POMC neuronal heterogeneity 개념 framework** (Quarta 2021 Nat Metab).
 - **Tbx3가 POMC 정체성 유지 필수** (Quarta 2019 Nat Metab).
 - **Ghost POMC neurons** ★ (Leon, Simon, Lee TH et al. 2024 Nat Commun): 비만 마우스에서 POMC가 atypical identity로 shift — neurogenesis 없이 functional reprogramming.
-- POMC polyagonist 개발 (GLP-1/glucagon, GLP-1/glucocorticoid, GLP-1/tesaglitazar) — Müller·Tschöp 그룹과.
+- POMC polyagonist 개발 ([[concept-glp-1|GLP-1]]/glucagon, GLP-1/glucocorticoid, GLP-1/tesaglitazar) — Müller·Tschöp 그룹과.
 - "Can brain neurons change identity? Lessons from obesity" (Nicolas JC, Lee TH, Quarta 2025 Trends Endocrinol Metab) — 패러다임 정립.
 
 ## 공저 (이 wiki cluster)

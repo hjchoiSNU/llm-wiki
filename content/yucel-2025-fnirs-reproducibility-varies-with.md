@@ -153,6 +153,6 @@ Sørensen 유사도가 높은 팀 vs 나머지:
 - [[gerloff-2024-nireject-toward-automated-bad]] — bad channel 자동 탐지(NiReject)와 보고 카드. 최다 인용 100편 중 68%가 채널 배제를 보고하지 않음.
 - [[gemignani-2023-reproducibility-of-infant-fnirs]] — 영아 fNIRS 23개 연구 메타분석: 전처리를 통일하면 lab 간 효과가 재현.
 - [[ward-2026-full-model-optimisation-of-the]] — 파이프라인 자동 최적화(PSO). ⭐ HbO 단독 block 평균 판정기라 가설 확인 쪽으로 최적화될 위험.
-- [[sherafati-2025-a-high-density-diffuse-optical]] — 공개 HD-DOT 자연 시청 데이터셋(58명). 데이터 품질(pulse SNR)에 따라 ISC 결과가 달라짐.
+- [[sherafati-2025-a-high-density-diffuse-optical]] — 공개 [[concept-diffuse-optical-tomography|HD-DOT]] 자연 시청 데이터셋(58명). 데이터 품질(pulse SNR)에 따라 ISC 결과가 달라짐.
 - [[rahimpour-jounghani-2025-wearable-fnirs-platform-for]] — 가정 자가 착용 fNIRS + 클라우드 dense sampling: 다세션으로 개인 신뢰도 0.25 → 0.92.
 - [[kelly-2026-evaluating-the-reliability-of-functional]] — fNIRS 재검사 신뢰도: 개인 활성 ICC 0.13–0.18로 낮고 연결성은 안정. 차이 점수 바이오마커 경고.

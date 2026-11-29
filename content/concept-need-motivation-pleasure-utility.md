@@ -35,7 +35,7 @@ aliases: [NMPU, Need Motivation Pleasure Utility]
 - 즉각 (초~분) 결과 가치 (e.g. 입 안의 단맛 가치).
 - Forward: 다음 motivation에 영향 (RPE).
 - Reverse: 현재 motivation에 즉시 영향 (실망 → 즉시 중단).
-- 음식 회로: NAc, ventral pallidum (VP), insular cortex (IC), 도파민.
+- 음식 회로: NAc, [[concept-ventral-pallidum|ventral pallidum]] (VP), insular cortex (IC), 도파민.
 - Pain/aversion은 부정적 pleasure.
 
 ### 4. Utility — delayed outcome teacher
@@ -88,8 +88,8 @@ aliases: [NMPU, Need Motivation Pleasure Utility]
 ### 5 maladaptive eating types와의 매핑
 - **Cue-evoked**: 외부 cue가 Need·Motivation 비정상적 활성.
 - **Habit-context**: Motivation의 자동화 (goal-directed → habitual).
-- **Food addiction**: Pleasure 둔감화 + Motivation 폭주.
-- **Emotional eating**: 부정 감정이 Need·Motivation reshape.
+- **[[concept-food-addiction|Food addiction]]**: Pleasure 둔감화 + Motivation 폭주.
+- **[[concept-emotional-eating|Emotional eating]]**: 부정 감정이 Need·Motivation reshape.
 - **Restrained eating**: 인지 통제가 Motivation 억제 → 역설적 disinhibition.
 
 ## 2026 hypothalamus cluster 통합
@@ -117,7 +117,7 @@ REMD 2026 special issue 7편 ingest 이후 NMPU 회로 매핑 갱신:
 - **Microbiota-hypothalamus axis** ([[barros-2026-from-diet-to-hypothalamic-dysfunction|Barros 2026]]): SCFA·LPS·bile acid가 Utility 신호의 분자 매개자.
 - ARC acetate → POMC GPR43-AMPK 회로 = post-ingestive Utility의 새 회로.
 - TGR5 hypothalamus가 Utility-Pleasure decoding 매개 (Castellanos-Jankiewicz 2021).
-- **VAN neuropod → vagal afferent** (millisecond) = Utility의 빠른 입력 (이미 [[de-lartigue-2026-critical-role-gut-brain-signalling|de Lartigue 2026]]에서 정립).
+- **VAN neuropod → [[concept-vagal-afferent-neurons|vagal afferent]]** (millisecond) = Utility의 빠른 입력 (이미 [[de-lartigue-2026-critical-role-gut-brain-signalling|de Lartigue 2026]]에서 정립).
 
 ### Algorithm reshape — POMC 정체성 가소성
 - **Ghost POMC** ([[concept-ghost-pomc-neurons|Leon 2024 Nat Commun]], Quarta lab): 비만 환경에서 POMC functional identity 자체가 atypical로 shift. 
@@ -233,7 +233,7 @@ eating 외에 갈증·체온·사회 행동·약물 추구에도 framework 적�
 - [[coppin-2022-does-glp-1-receptor-agonist]] — GLP-1RA가 Pleasure(liking) 축을 바꾸지 않는다는 **인간 null 결과**. ⚠️ 근거 등급 주의: **미심사 preprint·분석 n=44·사전 설계된 검정력 없음** — 저자 스스로 확정 아님이라 명시(단 상호작용항 BF=0.041로 null 쪽을 지지).
 - [[meye-2014-feelings-about-food-the]] — need vs hedonic/정서 drive 구분(VTA 회로).
 - [[petzold-2023-complementary-lateral-hypothalamic-populations]] — LH^LepR Motivation의 다중 욕구 arbitration.
-- [[concept-inhibitory-control-demand]] — Utility(자기통제·미래가치) 성분의 회로 구현: craving-비례 dlPFC·ACC 제어부하(trouble resisting).
+- [[concept-inhibitory-control-demand]] — Utility(자기통제·미래가치) 성분의 회로 구현: craving-비례 [[concept-prefrontal-cortex-feeding|dlPFC]]·ACC 제어부하(trouble resisting).
 - [[weinreb-2026-spontaneous-behavior-is-a]] — 자발적 행동을 self-directed task(목표)의 연속으로 분해; 섭식을 상태화된 과제로 보고 dmPFC 상태 코딩에 매핑하는 프레임(goal/utility 접점).
 - [[concept-effort-based-decision-making]] · [[mehrhof-2026-computational-phenotyping-of-effort]] — Motivation/Utility(effort·미래가치) 축의 인간 계산 정량화; T2D에서 대사적 손상.
 - [[fleming-2026-metabolism-and-the-mind]] · [[concept-metabolic-interoception]] — Need(에너지 상태)→보상학습/기분 다리.

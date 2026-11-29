@@ -10,7 +10,7 @@ journal: "bioRxiv 2026.10.06.756421 (posted 2026-10-11), doi:10.64898/2026.10.06
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
-> 굶주림 신호(AgRP)가 섭식만이 아니라 **에너지 지출(EE) 자체를 끄는 출력**을 갖는다는 회로 증거 — ARC^AgRP→MnPO^EP3R 경로가 fasting-induced torpor(저체온·서맥·BAT 열생성 억제)를 **필요·충분**하게 만든다. 사용자 NMPU 틀에서 Need(에너지 결핍)가 Motivation(먹기)뿐 아니라 **대사 소비 억제**로도 분기함을 보여, 체중감량 치료(GLP-1·DTx)에서 흔히 문제되는 **적응적 EE 감소(metabolic adaptation)의 회로 후보**를 제공한다. 표적 후보: POA^Npy1r interneuron(활성화 시 torpor 완전 차단 = EE 감소 방지).
+> 굶주림 신호(AgRP)가 섭식만이 아니라 **에너지 지출(EE) 자체를 끄는 출력**을 갖는다는 회로 증거 — ARC^AgRP→MnPO^EP3R 경로가 fasting-induced torpor(저체온·서맥·BAT 열생성 억제)를 **필요·충분**하게 만든다. 사용자 NMPU 틀에서 Need(에너지 결핍)가 Motivation(먹기)뿐 아니라 **대사 소비 억제**로도 분기함을 보여, 체중감량 치료([[concept-glp-1|GLP-1]]·DTx)에서 흔히 문제되는 **적응적 EE 감소(metabolic adaptation)의 회로 후보**를 제공한다. 표적 후보: POA^Npy1r interneuron(활성화 시 torpor 완전 차단 = EE 감소 방지).
 
 # 에너지 절약을 위한 시상하부 경로: ARC^AgRP→MnPO^EP3R와 torpor (Douglass 2026)
 

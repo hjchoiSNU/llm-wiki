@@ -44,7 +44,7 @@ aliases: [MC4R, melanocortin 4 receptor]
 
 ## 사용자 lab 함의
 - 사용자 lab의 비만 임상 환자 일부 = MC4R 변이 가능성.
-- **DMH GLP-1R cognitive satiation** ([[park-2025-glucagon-like-peptide-1-and-hypothalamic|Park 2025]])이 MC4R 회로와 회로적으로 직렬 — GLP-1·setmelanotide 병용 path.
+- **DMH GLP-1R cognitive satiation** ([[park-2025-glucagon-like-peptide-1-and-hypothalamic|Park 2025]])이 MC4R 회로와 회로적으로 직렬 — [[concept-glp-1|GLP-1]]·setmelanotide 병용 path.
 - **PVN MC4R → BP** = 사용자 lab의 비만-심혈관 합병증 임상 path.
 
 ## 관련 페이지

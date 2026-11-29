@@ -85,7 +85,7 @@ journal: "Nature Communications (2026, Article in Press); doi:10.1038/s41467-026
 - [[concept-arcuate-nucleus]] — ArcAgRP 모집의 출발핵.
 - [[concept-emotional-eating]] — ★ 정서적 섭식의 **hypothalamus-내 회로 기질**(보상계 비경유 축); midazolam 실험=정서→섭식 인과.
 - [[tomiyama-2019-stress-and-obesity]] — HFD→HPA축 과활성(corticosterone↑)→과식·비만 유지를 회로로 구현.
-- [[concept-negative-reinforcement-hyperkatifeia]] — 불안 상태 완화를 향한 과식(음성강화) 프레임과 호응(단 본 논문은 extended amygdala 대신 hypothalamus 축).
+- [[concept-negative-reinforcement-hyperkatifeia]] — 불안 상태 완화를 향한 과식(음성강화) 프레임과 호응(단 본 논문은 [[concept-bed-nucleus-stria-terminalis|extended amygdala]] 대신 hypothalamus 축).
 - [[kim-2024-unified-theoretical-framework-underlying-regulation]] — NMPU: PVNCRH를 Need-Motivation 변환의 정서 modulator로 읽는 연결 가설.
 - [[krashes-2014-an-excitatory-paraventricular-nucleus-to]] — ★ **직접 긴장**: PVH-AgRP 흥분의 방향·세포 정체가 본 논문(AgRP→PVNCRH)과 반대·충돌.
 - [[walker-2026-a-hypothalamic-circuit-for]] — 같은 PVH↔AgRP 무대의 **예측-hunger 축**(PVH^Sim2→AgRP). 본 논문은 정서-과식 축으로, 동일 핵의 상이한 소집단·방향.

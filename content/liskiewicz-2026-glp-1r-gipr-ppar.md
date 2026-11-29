@@ -68,7 +68,7 @@ DIO 마우스 (10 nmol/kg/day):
 
 ## 중추신경 작용 (Fig 5) — 사용자 관점 핵심
 
-- 단회 피하투여(50 nmol/kg, n=3–4) 후 GLP-1–GIP–Lani와 GLP-1–GIP가 **ARC·DMH·AP·NTS 네 부위 모두에서 동일한 FOS** 활성 (Fig 5c–f; [[concept-arcuate-nucleus|ARC]]·[[concept-dorsomedial-hypothalamus|DMH]]·area postrema·[[concept-dorsal-vagal-complex|NTS]]).
+- 단회 피하투여(50 nmol/kg, n=3–4) 후 GLP-1–GIP–Lani와 GLP-1–GIP가 **ARC·DMH·AP·NTS 네 부위 모두에서 동일한 FOS** 활성 (Fig 5c–f; [[concept-arcuate-nucleus|ARC]]·[[concept-dorsomedial-hypothalamus|DMH]]·[[concept-area-postrema|area postrema]]·[[concept-dorsal-vagal-complex|NTS]]).
 - **BBB 미투과**: liraglutide·semaglutide·acyl-GIP처럼 혈액뇌장벽 통과 못함(in vitro human BBB 모델).
 - 그럼에도 brainstem proteome 강하게 변동(350 단백질 vs GLP-1–GIP 94) — neurotransmitter receptor internalization 관련.
 - **POMC 활성**: GLP-1–GIP–Lani가 GLP-1–GIP보다 **[[concept-pomc-neurons|POMC]] 뉴런 활성을 더 강하게 유도** (Pomc-cre fiber photometry + Pomc-GFP whole-cell patch).

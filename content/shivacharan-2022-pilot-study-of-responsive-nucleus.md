@@ -35,6 +35,6 @@ Nat Med 28:1791–1796. 난치성 고도비만 + BED 여성 2인에서 **양측 
 - [[person-halpern-casey]] — 저자 hub.
 - [[lee-2025-hijacked-brain-modern-obesity-cue]] · [[concept-digital-therapeutics]] — electroceutical 비만 치료 라인.
 - [[wu-2022-local-accumbens-in-vivo]] — 본 pilot의 rDBS>cDBS 선택을 뒷받침하는 마우스 photometry 기계론(D1-MSN ramp, 습관화 회피).
-- [[barbosa-2022-aberrant-impulse-control-circuitry]] — 본 pilot subject 2의 12주 시점 결과를 vmPFC→NAc shell 회로 맥락으로 보고(동일 피험자).
+- [[barbosa-2022-aberrant-impulse-control-circuitry]] — 본 pilot subject 2의 12주 시점 결과를 [[concept-prefrontal-cortex-feeding|vmPFC]]→NAc shell 회로 맥락으로 보고(동일 피험자).
 - [[mahajan-2022-can-responsive-deep-brain]] — 본 pilot을 효능 근거로 삼은 비용효과 모델(단 임계 BMI −13.7~15.2/5년은 본 데이터 −2.2/−2.9와 큰 간극).
 - [[nho-2026-human-orbitofrontal-neural-activity-is]] — 같은 NAc 자극 논리의 강박(OCD)편(급성 open-loop).

@@ -8,7 +8,7 @@ updated: 2026-11-29
 > [!takeaway] 연구 방향 관점의 핵심
 > Anthony Sclafani 1969–2018의 50년 paradigm — **칼로리 함량이 oral taste보다 식이 선호 결정에 우월**함을 밝힌 행동 패러다임. [[weber-2025-interoceptive-origin-reinforcement-learning|Weber 2025]] RL framework의 행동적 토대, [[grove-2025-lateralized-pathway-associating-nutrients|Grove 2025]]가 회로 정체 규명 (left aBLA). 사용자 연구 활용:
 > 1. **사용자 임상 환자 행동 진단 도구** — "음식 선호가 어떻게 형성되었는가"의 회로별 분류.
-> 2. **GLP-1·bariatric 후 식이 변화 측정 paradigm** — FNC 기반.
+> 2. **[[concept-glp-1|GLP-1]]·bariatric 후 식이 변화 측정 paradigm** — FNC 기반.
 > 3. **Hijacked brain 5 type 중 'cue/habit'과 'food preference (post-ingestive 학습)' 구분**.
 
 # Flavor-nutrient conditioning (FNC)

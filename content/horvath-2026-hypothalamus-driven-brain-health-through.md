@@ -33,7 +33,7 @@ journal: "Neuron 115 (2027-01-06 호), Review, in press 2026; doi:10.1016/j.neur
 - 들어오는 신호: 영양소 가용성, 호르몬, 삼투압, 온도, 염증·면역 상태, circadian 위상, 내장 입력.
 - **leptin**: adipose tissue가 장기 지방량을 보고 → ARC의 leptin 반응 뉴런이 AgRP·POMC를 조절. 그런데 leptin 수용체는 **hippocampus·cortex·midbrain**에도 있어 시냅스 가소성·수상돌기 구조·인지 수행에 영향을 주고, 탐색·학습·사회적 상호작용을 에너지 상태에 묶는다([[concept-leptin]]).
 - **insulin**: 말초의 포도당 흡수 역할을 넘어, hypothalamus·hippocampus·cortex·amygdala·mesolimbic 경로의 중추 insulin 신호가 섭식·보상·기억·실행기능을 조절한다. **뇌 insulin 저항성은 노화와 Alzheimer병의 hallmark**가 됐다.
-- **gastrointestinal tract**: 신경 구심성 섬유와 ghrelin·GLP-1·peptide YY·CCK로 영양 섭취와 소화 상태를 계속 보고([[steinert-2017-ghrelin-cck-glp-1-pyy-secretory]]). 단식 중 분비되는 **ghrelin**은 AgRP 뉴런을 활성화해 섭식을 촉진하지만 보상·동기·학습·스트레스 반응도 조절한다 → 저자들의 해석: 장 신호는 단순한 배고픔·포만 cue가 아니라 **행동 상태의 조절자**다([[concept-ghrelin]]).
+- **gastrointestinal tract**: 신경 구심성 섬유와 ghrelin·[[concept-glp-1|GLP-1]]·peptide YY·CCK로 영양 섭취와 소화 상태를 계속 보고([[steinert-2017-ghrelin-cck-glp-1-pyy-secretory]]). 단식 중 분비되는 **ghrelin**은 AgRP 뉴런을 활성화해 섭식을 촉진하지만 보상·동기·학습·스트레스 반응도 조절한다 → 저자들의 해석: 장 신호는 단순한 배고픔·포만 cue가 아니라 **행동 상태의 조절자**다([[concept-ghrelin]]).
 - **면역계**: cytokine과 염증 매개체가 행동을 **"질병 행동(sickness)" 배치**로 재편한다 — 피로, 동기 감소, 사회적 위축, 식욕부진, 인지 변화. 이는 에너지와 행동을 방어·수선으로 재배분한다. 역으로 hypothalamic 회로에서의 cytokine 작용이 신경내분비 기능·자율 출력·섭식·체온조절을 조정한다.
 - 정리: hypothalamus는 **내부 상태가 분산된 신경계로 들어가는 1차 관문**이고, 생리 정보를 진행 중인 신경 연산에 끼워 넣어 인지·동기·정서 과정이 펼쳐지는 조건을 설정한다.
 
@@ -48,7 +48,7 @@ journal: "Neuron 115 (2027-01-06 호), Review, in press 2026; doi:10.1016/j.neur
 - ARC는 median eminence에 인접한 특권적 위치. 안에 서로 길항적인 두 집단: orexigenic **AgRP/NPY/GABA** 뉴런과 anorexigenic **POMC** 뉴런([[concept-arcuate-nucleus]], [[concept-npy-agrp-neurons]], [[concept-pomc-neurons]], [[concept-melanocortin-system]]).
 - POMC는 α-MSH 등 melanocortin을 만들어 melanocortin 수용체를 활성화해 섭식을 억제; AgRP는 AgRP·NPY·GABA를 만들어 섭취를 늘리고 에너지 소비를 줄인다. 둘 다 leptin·insulin·ghrelin·glucocorticoid·성스테로이드·영양 관련 cue에 반응한다.
 - ★ **"배고픔 vs 포만의 단순 균형"이라는 관점은 생물학적 복잡성을 크게 과소평가한다.** 섭식은 칼로리 소비가 아니라 감각 처리·동기·학습·기억·위험 평가·운동 계획·보상 평가·사회적 적응을 요구하는 고도로 조직된 행동 과정이다. 따라서 섭식을 조절하는 뉴런 집단은 **필연적으로 뇌 기능의 여러 영역에 영향을 주는 위치**에 있다.
-- **회로 구조**: AgRP는 인접 POMC 뉴런에 조밀한 억제성 입력을 주면서 hypothalamus·brainstem·forebrain 전역으로 투사한다. 표적에 paraventricular hypothalamus, lateral hypothalamus, parabrachial nucleus, bed nucleus of the stria terminalis, lateral septum 등이 포함되는데, 이들은 정서 조절·위협 평가·보상 처리·행동 유연성에 관여한다 → **melanocortin 계의 해부학적 조직 자체가 섭식에만 국한된 해석을 반박한다**.
+- **회로 구조**: AgRP는 인접 POMC 뉴런에 조밀한 억제성 입력을 주면서 hypothalamus·brainstem·forebrain 전역으로 투사한다. 표적에 paraventricular hypothalamus, [[concept-lateral-hypothalamus|lateral hypothalamus]], parabrachial nucleus, bed nucleus of the stria terminalis, [[concept-lateral-septum|lateral septum]] 등이 포함되는데, 이들은 정서 조절·위협 평가·보상 처리·행동 유연성에 관여한다 → **melanocortin 계의 해부학적 조직 자체가 섭식에만 국한된 해석을 반박한다**.
 - ★ **AgRP와 "필요(need)"의 생물학**: NPY나 AgRP 같은 **개별 신호 분자**의 유전적 결손은 섭식에 비교적 미미한 효과를 냈지만, **AgRP 뉴런 자체의 제거는 성체에서 심각한 식욕부진과 사망**을 초래했다. → 임계적인 생물학적 실체는 어느 단일 분자가 아니라 **뉴런 집단**이다. 배고픔은 하나의 분자가 만드는 것이 아니라 **뇌 전역 활동을 재조직할 수 있는 뉴런 상태**다.
 - AgRP 뉴런은 **섭취 직전에 빠르게 억제**되고 음식 가용성과 연관된 감각 cue에 반응한다 → 현재 에너지 결핍을 단순 반영한다는 고전적 항상성 모형과 어긋나고, **미래 생리 조건에 대한 예측 정보**를 담을 수 있음을 뜻한다. 위키의 [[liu-2012-fasting-activation-of-agrp-neurons]]·[[faour-2025-emerging-role-of-agrp]]와 같은 축.
 - ★ **생존 신호로서의 GABA**: AgRP 뉴런의 생존 촉진 작용은 상당 부분 **억제성 GABA 신호**에 의존한다. AgRP의 GABA 출력을 교란하면 섭식이 크게 변하고 생존이 위협되며, **하류 표적에서 GABA 신호를 복원하면 AgRP 뉴런 상실 표현형의 일부가 구제된다**. → 시스템 관점의 해석: 배고픔은 섭식 경로의 활성화만으로 생기는 것이 아니라 **경쟁하는 행동 프로그램의 선택적 억제**를 통해 창발할 수 있다. 에너지 결핍기에 음식 추구를 우선화하면서 덜 급한 활동을 억누르는 기전.
@@ -56,7 +56,7 @@ journal: "Neuron 115 (2027-01-06 호), Review, in press 2026; doi:10.1016/j.neur
 
 ### 4. 섭식을 넘어 — 상위 뇌 기능
 - **분산된 뇌 상태로서의 배고픔**: 배고픔은 주의·지각·정서 반응성·보상 평가·기억 인출·의사결정·위험 감수를 바꾸는 **뇌 전역 상태**다. 칼로리 결핍 중 음식 연관 감각 cue의 현저성이 커지고, 인지 자원이 음식 관련 정보 식별·평가에 우선 배분되며, 경쟁 우선순위는 **능동적으로 억제**된다. AgRP 활성화는 음식 추구를 늘리고 **foraging 관련 회로의 장기강화(LTP)를 촉진**하며 음식 지향 행동의 지속성을 높인다. POMC는 melanocortin 방출로 반대 방향 — 섭식 억제, 음식의 동기적 현저성 감소, 에너지가 보충되면 비섭식 우선순위로의 복귀.
-- **보상·동기**: AgRP·POMC는 ventral tegmental area·nucleus accumbens 투사를 포함해 mesolimbic 도파민 회로와 광범위하게 소통한다. leptin·ghrelin·melanocortin이 도파민 뉴런 활동과 보상 평가를 조절해 **내부 에너지 상태가 동기 우선순위를 재교정**하게 한다.
+- **보상·동기**: AgRP·POMC는 ventral tegmental area·[[concept-nucleus-accumbens|nucleus accumbens]] 투사를 포함해 mesolimbic 도파민 회로와 광범위하게 소통한다. leptin·ghrelin·melanocortin이 도파민 뉴런 활동과 보상 평가를 조절해 **내부 에너지 상태가 동기 우선순위를 재교정**하게 한다.
   - **anorexia nervosa 모형**: 음식 제한 동물에게 running wheel을 주면 음의 에너지 균형에서도 **강박적으로 달린다**. 이 조건에서 AgRP 활성화는 **달리기 지속력을 높이면서 동시에 말초 연료 분배 조절로 생존을 보장**한다. 저자들은 이동 욕구가 "먹을 것이 있을 다른 장소를 찾는" 필요와 일치한다고 해석한다.
   - AgRP의 광·화학유전학적 조작은 섭식뿐 아니라 **음식과 엄격히 묶이지 않은** 보상 추구·강화 학습도 조절한다.
   - **발달 임계기**의 AgRP 신호 교란은 medial prefrontal cortex 구조와 도파민 입력을 재편해 sensorimotor gating과 상위 행동 조절에 영향을 남긴다.

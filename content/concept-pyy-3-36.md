@@ -24,12 +24,12 @@ PYY: 36-aa peptide. 분비 시 PYY(1-36) 형태, **DPP-4가 N-말단 Tyr-Pro 잔
 ## 자극원
 - **지방 > 단백질 > 탄수화물**.
 - ≥C12 long-chain FA 필수 (가수분해 필요).
-- TAS1R1/TAS1R3, FFAR4 (가능, GLP-1과 공유), CASR (단백질).
+- TAS1R1/TAS1R3, [[concept-free-fatty-acid-receptors|FFAR4]] (가능, GLP-1과 공유), CASR (단백질).
 - BA — taurocholate ileal infusion이 PYY 자극.
 - Acarbose → 탄수화물 distal 도달 → PYY ↑.
 
 ## 수용체
-- **NPY2R**: GI tract, vagal afferent, 뇌 (ARC 등). PYY(3-36) 선택적.
+- **NPY2R**: GI tract, [[concept-vagal-afferent-neurons|vagal afferent]], 뇌 (ARC 등). PYY(3-36) 선택적.
 - 다른 NPY family receptor (NPY1R, NPY4R, NPY5R)는 PYY(1-36)에만 반응. 인간 NPY2R 길항제 임상 부재.
 
 ## 분비 패턴

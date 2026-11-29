@@ -30,7 +30,7 @@ Ghrelin, CCK, GLP-1, PYY(3-36)의 분비 기전과 식사·혈당 조절 기여�
 
 ### 4가지 signaling modes (Figure 3)
 1. **Endocrine** — lamina propria → 모세혈관 → portal → systemic.
-2. **Neurocrine (vagal neuroendocrine)** — lamina propria에서 vagal afferent 직접 자극.
+2. **Neurocrine (vagal neuroendocrine)** — lamina propria에서 [[concept-vagal-afferent-neurons|vagal afferent]] 직접 자극.
 3. **Paracrine** — 인접 세포에 작용.
 4. **Neuropod** — [[concept-enteroendocrine-cells|enteroendocrine cell]]의 axon-like 돌기 → enteric glia/neuron과 synapse-like apposition (Bohórquez & Liddle 2014). CCK, PYY 세포에서 보고. Rabies virus 역행성 수송 입증.
 
@@ -63,7 +63,7 @@ Ghrelin, CCK, GLP-1, PYY(3-36)의 분비 기전과 식사·혈당 조절 기여�
 ## CCK (I-cells of duodenum/proximal jejunum, 개방형)
 
 - CCK-58이 주 순환형 (대부분 RIA는 <20% 회수 — 절대농도 부정확). 1928년 Ivy & Oldberg 발견.
-- 자극: 단백질 가수분해물, ≥**C12 long-chain FA**, 탄수화물(약함). 영양소 수용체: FFAR1/FFAR4/CD36 (지방), CASR/LPAR5/TAS1R1·R3 (단백질).
+- 자극: 단백질 가수분해물, ≥**C12 long-chain FA**, 탄수화물(약함). 영양소 수용체: FFAR1/[[concept-free-fatty-acid-receptors|FFAR4]]/CD36 (지방), CASR/LPAR5/TAS1R1·R3 (단백질).
 - 수용체: **CCK1R** (말초/brainstem), CCK2R = gastrin receptor.
 - **인간 satiation의 paradigmatic endocrine 신호** (Figure 8 — 3개 RCT):
   - Lieverse 1995: physiological dose (0.24 pmol/kg/min) IV → 식사량 18%↓ in lean and obese women.

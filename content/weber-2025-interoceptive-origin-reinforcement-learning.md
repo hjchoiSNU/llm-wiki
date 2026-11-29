@@ -96,7 +96,7 @@ journal: "Trends Cogn Sci 29(9):840–854"
   - Motivation = NAc/cue learning (Mohebi 2019)
   - Pleasure = oral proxy / VS hedonic
   - Utility = post-oral primary / DS / **aBLA** ([[grove-2025-lateralized-pathway-associating-nutrients]])
-- **GLP-1 agonist의 RL 효과**: cognitive satiation([[park-2025-glucagon-like-peptide-1-and-hypothalamic]])이 primary reward signal을 직접 조절 vs proxy 조절인지 구분 필요.
+- **[[concept-glp-1|GLP-1]] agonist의 RL 효과**: cognitive satiation([[park-2025-glucagon-like-peptide-1-and-hypothalamic]])이 primary reward signal을 직접 조절 vs proxy 조절인지 구분 필요.
 - **Hijacked brain 5 types** ([[lee-2025-hijacked-brain-modern-obesity-cue]])의 RL 진단:
   - Cue type → secondary reward 과대
   - Habit type → proxy 과대 (taste-driven)

@@ -32,7 +32,7 @@ LHA는 ≥30개 세포타입으로 구성된 hub로, **GABAergic(LHA^Vgat=섭식
 - [[concept-orexin-neurons]] — LHA^OX(arousal·motivation) subset.
 - [[concept-dopamine-reward-system]] — LHA→VTA→NAc interface.
 - [[concept-need-motivation-pleasure-utility]] — LHA^LepR=Motivation 매핑.
-- [[siemian-2021-lateral-hypothalamic-lepr-neurons]] — 본 리뷰의 "**LepR ablation → appetitive learning 손상**" 서술의 1차 출처(Cell Rep 2021, NIDA Aponte lab). taCasp3 ablation이 Pavlovian CS+/CS− 변별을 완전히 막으면서(block 5 변별 p=0.50) 체중·섭취·lick는 전혀 바꾸지 않았고(p=0.95·0.90·0.75), LH^Vgat ablation에서만 체중·섭취가 줄었다. LepR→VTA 억제는 학습을 **강화**한다.
+- [[siemian-2021-lateral-hypothalamic-lepr-neurons]] — 본 리뷰의 "**LepR ablation → appetitive learning 손상**" 서술의 1차 출처(Cell Rep 2021, NIDA Aponte lab). taCasp3 ablation이 Pavlovian CS+/CS− 변별을 완전히 막으면서(block 5 변별 p=0.50) 체중·섭취·lick는 전혀 바꾸지 않았고(p=0.95·0.90·0.75), [[concept-lh-gabaergic-neurons|LH^Vgat]] ablation에서만 체중·섭취가 줄었다. LepR→VTA 억제는 학습을 **강화**한다.
 - [[jennings-2015-visualizing-hypothalamic-network-dynamics]] — 본 리뷰가 LHA^Vgat(food seeking·consumption·self-stimulation; appetitive/consummatory subset)의 근거로 삼는 foundational paper. 광유전·ablation + microendoscope 단일세포 영상(743 뉴런)으로 세움 (Cell 2015, Stuber lab).
 - [[sharpe-2024-the-cognitive-lateral-hypothalamus]] — ⚠️ 본 리뷰를 원문 [26]으로 들어 **'항상성 중심 LH 이론'의 대표 사례로 비판**한 Sharpe의 Opinion(Trends Cogn Sci 2024). LH^GABA는 섭식 스위치가 아니라 보상 근접 cue 학습↑·중립/원위 cue 학습↓의 학습 편향 dial이라는 주장이다. 데이터 모순이 아니라 설명 수준의 경쟁이다. 본 리뷰도 LepR의 appetitive learning 손상을 언급하지만 이론 중심에 두지 않는다는 점이 쟁점이다(병기).
 - [[rossi-2019-obesity-remodels-activity-and]] — 같은 1저자(Rossi)의 Stuber lab 원저(Science 2019). 본 리뷰의 LHA^Vglut2 "포만·섭식 억제(brake)" 축의 **상태·식이 의존성 근거**: 같은 뉴런의 sucrose 반응이 prefed > fasted, 만성 HFD 12주에서 반응·흥분성↓; LHA scRNA-seq에서 HFD 전사체 변화·인간 BMI 연관이 Vglut2 클러스터에 최대.

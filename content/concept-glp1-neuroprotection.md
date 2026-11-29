@@ -68,7 +68,7 @@ aliases: [GLP-1 neuroprotection, GLP-1RA 신경보호, incretin repurposing, GLP
 - **바이오마커–임상 해리**: EVOKE에서 CSF tau·neurogranin·YKL-40이 5–10% 감소했으나 CDR-SB는 불변 → GLP-1RA가 신경병리·염증에 실제 영향을 주지만 **증상기에는 궤적을 못 바꿈**(표적 병기·시점 문제). 대사 개선·체중감소가 인지보호로 전환되지 않음.
 
 > [!warning] BBB 가설은 여러 후보 중 하나 — 위키 안의 반대 근거
-> - **말초 GLP-1RA도 CNS에 신호가 닿는다**: [[concept-glp-1]]에 정리된 tanycyte GLP-1R 매개 hypothalamus 수송(Imbernon 2022), 그리고 [[sabbagh-2026-repurposing-glucagon-like-peptide-1|Sabbagh 2026]]의 관찰 — "큰 분자(maridebart cafraglutide·albiglutide)도 제한적 침투에도 CNS FOS를 강하게 유발 → 접근 가능한 CNS GLP-1R가 미정의 세포간 경로로 신호를 중계". 같은 리뷰는 liraglutide·semaglutide·exenatide의 BBB 통과 자체는 전임상에서 보고됐다고 적는다. → '뇌에 전혀 못 간다'는 서술은 과장.
+> - **말초 GLP-1RA도 CNS에 신호가 닿는다**: [[concept-glp-1]]에 정리된 [[concept-tanycytes|tanycyte]] GLP-1R 매개 hypothalamus 수송(Imbernon 2022), 그리고 [[sabbagh-2026-repurposing-glucagon-like-peptide-1|Sabbagh 2026]]의 관찰 — "큰 분자(maridebart cafraglutide·albiglutide)도 제한적 침투에도 CNS FOS를 강하게 유발 → 접근 가능한 CNS GLP-1R가 미정의 세포간 경로로 신호를 중계". 같은 리뷰는 liraglutide·semaglutide·exenatide의 BBB 통과 자체는 전임상에서 보고됐다고 적는다. → '뇌에 전혀 못 간다'는 서술은 과장.
 > - **배제되지 않은 대안**: 경구 sema의 **순환농도 부족**, **이미 진행된 병기**(예방 창 통과), **용량-반응 미확립**, 바이오마커-임상 연결 불확실, 최적 시점·기간 미상 — 모두 [[sabbagh-2026-repurposing-glucagon-like-peptide-1]]이 뇌 침투 제한과 **병렬로** 나열한다.
 > - **근거의 종(種)·투여경로 불일치**: [[du-2026-oral-glp1-receptor-agonist-promotes|Du 2026]]은 마우스에서 **경구(i.g.) OHP2 vs 피하(s.c.) 세마글루타이드**를 비교한 전임상이며, 저자 스스로 "더 높은 뇌 전달 효율이 AD 치료효과 향상으로 이어지는지는 추가 검증이 필요하다"고 명시한다. [[cummings-2026-efficacy-and-safety-of-oral|EVOKE/EVOKE+]](**경구** sema 14 mg) 실패의 직접 설명으로 쓸 수 없다.
 

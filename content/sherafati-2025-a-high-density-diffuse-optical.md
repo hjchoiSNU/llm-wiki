@@ -11,7 +11,7 @@ ingested_by: claude-opus5.5
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
-> 건강 성인 **58명(18–76세), 106 세션**이 영화 *The Good, the Bad, and the Ugly* 10분을 보는 동안 잰 **HD-DOT 공개 데이터셋**(OpenNeuro ds004569, SNIRF·NeuroDOT·NIfTI, BIDS). 섭식 연구자에게는 세 가지 쓸모가 있다.
+> 건강 성인 **58명(18–76세), 106 세션**이 영화 *The Good, the Bad, and the Ugly* 10분을 보는 동안 잰 **[[concept-diffuse-optical-tomography|HD-DOT]] 공개 데이터셋**(OpenNeuro ds004569, SNIRF·NeuroDOT·NIfTI, BIDS). 섭식 연구자에게는 세 가지 쓸모가 있다.
 > - **파이프라인 연습장**: 음식 영상·광고 같은 자연 자극 fNIRS/DOT 연구를 설계하기 전에, intersubject correlation(ISC)·움직임 censoring·품질 지표를 실제 HD 데이터로 먼저 돌려 볼 수 있다([[middell-2026-cedalion-tutorial-a-python-based]]의 SNIRF 입력과 호환).
 > - **품질이 결과를 바꾼다는 실증**: pulse SNR 상위 집단에서만 ISC가 감각 영역 밖으로 넓어졌다(집단 평균 r 0.0084 vs 0.0019–0.0021, Welch ANOVA F = 13.4). 섭식 연구에서 "고차 영역 반응이 없다"는 결과가 데이터 품질 탓일 수 있음을 보여 준다.
 > - **한계**: 객관적 움직임 측정(가속도계)·심박·호흡 기록이 없고, 신호 기반 움직임 대용 지표(GVTD)만 있다. 자율신경 혼입을 따로 분리할 수 없는 데이터다([[scholkmann-2022-systemic-physiology-augmented-functional]]).

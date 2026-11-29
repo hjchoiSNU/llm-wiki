@@ -11,7 +11,7 @@ journal: "bioRxiv preprint (posted 2026-04-08; not peer reviewed). DOI: 10.64898
 
 > [!takeaway] 연구 방향 관점의 핵심
 > **in vivo 2-photon 기록 뉴런 610개에 사후 MERSCOPE(MERFISH, 500-유전자) 정체를 붙인** 파이프라인. 결과의 핵심은 "세포타입 = 이산 범주"가 아니라 **연속 전사체 축(tPC2, Pvalb→Lamp5)** 위의 위치가 속도 조절·새 맥락 반응·**보상 선택성**을 정렬한다는 것.
-> 사용자에게: (1) [[concept-activity-molecular-registration|활성–분자정체 정합]]의 MERFISH 기반 구현 사례(고다중 패널 + 층 위치 보존) — hypothalamus feeding 뉴런 기록 후 [[concept-hypomap|HypoMap]] 타입을 붙이는 설계에 그대로 참고 가능. (2) 연속 축 개념은 AgRP/POMC/LH GABA 같은 "타입"의 기능 이질성을 해석하는 틀이 될 수 있다. 다만 전처리 preprint, 4마리, 보상 반응은 공간 항해 과제의 물 보상이다.
+> 사용자에게: (1) [[concept-activity-molecular-registration|활성–분자정체 정합]]의 MERFISH 기반 구현 사례(고다중 패널 + 층 위치 보존) — hypothalamus feeding 뉴런 기록 후 [[concept-hypomap|HypoMap]] 타입을 붙이는 설계에 그대로 참고 가능. (2) 연속 축 개념은 AgRP/POMC/[[concept-lh-gabaergic-neurons|LH GABA]] 같은 "타입"의 기능 이질성을 해석하는 틀이 될 수 있다. 다만 전처리 preprint, 4마리, 보상 반응은 공간 항해 과제의 물 보상이다.
 
 # A transcriptomic axis aligns with in vivo functional dynamics in hippocampal inhibitory circuits
 
@@ -71,7 +71,7 @@ VGAT-Cre 마우스 dorsal CA1 interneuron(IN)을 VR 맥락 전환 과제 중 2-p
 - [[zhao-2026-multimodal-imaging-of-gene-expression]] — IMC: 같은 뉴런의 활성 + 전뇌 형태 + 30-유전자 2cEASI-FISH(VISp). 유전자 수는 적지만 형태·세포 내 RNA 위치를 더한 3-modal 접근.
 - [[concept-spatial-transcriptomics]] — 공간전사체(MERFISH 등) 방법론 hub.
 - [[concept-hippocampus-feeding]] — hippocampus의 섭식 관련 역할 hub. 이 논문은 섭식이 아니라 공간 항해·물 보상 과제지만, 보상 위치 선택성이 IN 전사체 축과 정렬됨을 보인다.
-- [[goode-2026-a-dorsal-hippocampus-prodynorphinergic-dorsolateral]] — dorsal hippocampus → lateral septum → LHA 맥락–섭식 회로. 맥락(familiar vs novel)에 따른 CA1 억제 회로 변화와 같이 읽을 만하다.
+- [[goode-2026-a-dorsal-hippocampus-prodynorphinergic-dorsolateral]] — dorsal hippocampus → [[concept-lateral-septum|lateral septum]] → LHA 맥락–섭식 회로. 맥락(familiar vs novel)에 따른 CA1 억제 회로 변화와 같이 읽을 만하다.
 - [[trouche-2019-a-hippocampus-accumbens-tripartite-neuronal]] — dCA1 → NAc의 PV⁺ feedforward 억제가 공간 보상 기억을 행동으로 옮김. 이 논문의 Pvalb subclass 보상 선택성과 연결.
 - [[zong-2022-large-scale-two-photon-calcium]] — CA1 공간 튜닝을 대규모 2-photon으로 기록한 도구(MINI2P).
 - [[singh-alvarado-2026-easi-pass-an-accessible-pipeline]] — 같은 활성→전사체 정합 계열(EASI-FISH 기반, 통상 현미경).

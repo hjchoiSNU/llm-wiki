@@ -41,7 +41,7 @@ aliases: [PVT, aPVT, pPVT, paraventricular thalamus, midline thalamus]
 
 ## 왜 중요한가 (연구 활용)
 - PVT는 **Need(항상성) 신호가 Motivation(추구) 회로로 번역되는 병목**이다 — [[concept-need-motivation-pleasure-utility|NMPU]] 프레임에서 Need↔Motivation 경계에 놓인다.
-- 특히 aPVT–NAc 축은 **섭취량을 건드리지 않고 추구의 지속성만 조절**할 수 있어, 포만 기반 개입(GLP-1 등)과 **다른 차원의 표적**이 된다.
+- 특히 aPVT–NAc 축은 **섭취량을 건드리지 않고 추구의 지속성만 조절**할 수 있어, 포만 기반 개입([[concept-glp-1|GLP-1]] 등)과 **다른 차원의 표적**이 된다.
 
 ## 관련 페이지
 - [[marcus-2026-endocannabinoids-facilitate-reward-engagement-through]] — aPVT^NTS→NAc의 eCB 역행성 gain control (핵심 원전).

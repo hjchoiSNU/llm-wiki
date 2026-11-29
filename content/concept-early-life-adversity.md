@@ -53,5 +53,5 @@ aliases: [early life adversity, ELT, early life trauma, 초기 역경, 모성분
 - [[person-maze-ian]] — 위 종합의 출처 그룹.
 - [[jamieson-2026-neural-circuits-for-mammalian-parental]] — 자손 역경의 **상류인 양육 행동** 쪽 리뷰: 스트레스·CRH가 retrieval·grooming·nursing을 낮추고 방치를 늘리며, 감작·경험이 그 억제를 완충한다.
 - [[pennington-2026-an-amygdala-to-anterior-hypothalamic]] — two-hit 민감화의 성체판(발달기 창 아님): 성체 족부충격 10일 뒤 약한 청각 스트레스에 freezing↑, 저장 단위는 AHN^GAD 반응 앙상블 크기 (Nature 2026).
-- [[gervain-2023-using-functional-near-infrared-spectroscopy]] — 영유아 fNIRS 25년 perspective: 미성숙 신경혈관 결합, global·wearable·다기관 복제.
+- [[gervain-2023-using-functional-near-infrared-spectroscopy]] — 영유아 [[concept-fnirs|fNIRS]] 25년 perspective: 미성숙 신경혈관 결합, global·wearable·다기관 복제.
 - [[greenhalgh-2026-cross-paradigm-fnirs-brain-activity]] — Gambia·영국 1개월 영아 fNIRS(BRIGHT). 식량 불안정·저자원 환경의 영아 뇌 지표.

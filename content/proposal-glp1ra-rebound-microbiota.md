@@ -20,7 +20,7 @@ updated: 2026-09-19
 
 - **세 갈래 기전 후보**:
   1. **Microbiota 의존**: GLP-1RA 효과가 microbiota 매개 — ARC acetate→**POMC GPR43-AMPK** 회로, **Akkermansia(Akk11) 시너지**, bile acid **TGR5**([[barros-2026-from-diet-to-hypothalamic-dysfunction]]·[[concept-microbiota-gut-brain-axis]]).
-  2. **중추 회로 표적**: semaglutide 1차 표적=**area postrema·Gs–cAMP 필수**·downstream elPBN([[gao-2026-semaglutide-drives-weight-loss-through]]); 뇌 GLP-1R brain-wide 작용([[kim-2025-mechanisms-of-glucagon-like-peptide]]·[[concept-dorsal-vagal-complex]]).
+  2. **중추 회로 표적**: semaglutide 1차 표적=**[[concept-area-postrema|area postrema]]·Gs–cAMP 필수**·downstream elPBN([[gao-2026-semaglutide-drives-weight-loss-through]]); 뇌 GLP-1R brain-wide 작용([[kim-2025-mechanisms-of-glucagon-like-peptide]]·[[concept-dorsal-vagal-complex]]).
   3. **항상성 set-point 복귀**: 약물이 누른 체중 set-point가 중단 시 원상 복귀([[concept-leptin|leptin resistance]]·[[concept-hypothalamic-ampk]]).
 - **공백**: rebound이 microbiota·회로·set-point 중 **무엇이 먼저·어떻게** reset되어 일어나는지, 그리고 **공동중재로 차단 가능한지** 미규명.
 

@@ -89,7 +89,7 @@ vagus nerve 구심성 뉴런(VAN)을 중심으로 식이의 3 phases (seeking, c
 
 - **GLP-1RA**는 vagus를 우회 — 근본 vagal dysfunction 미해결, 중단 시 weight regain.
 - **Bariatric surgery** (RYGB)가 vagal function 일부 회복 → 장기 효과 (Ballsmider 2015).
-- **차세대**: GLP-1RA + microbiota 개입 + neuromodulation (taVNS) 병용.
+- **차세대**: GLP-1RA + microbiota 개입 + neuromodulation ([[concept-vagus-nerve-stimulation|taVNS]]) 병용.
 - 사용자의 [[lee-2025-hijacked-brain-modern-obesity-cue|JOMES 2025]]가 환자 phenotype별 personalized 접근 제시.
 
 ## 관련 페이지

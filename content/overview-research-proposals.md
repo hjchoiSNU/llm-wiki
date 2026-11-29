@@ -6,7 +6,7 @@ updated: 2026-11-22
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
-> 위키에 축적된 자료에서 도출한 **사용자 lab 연구계획서 10개 과제**를 한눈에 비교하는 hub. 공통 spine은 lab 자체 이론 [[concept-need-motivation-pleasure-utility|NMPU]]이며, 각 과제는 NMPU를 ① 인간으로 번역(NMPU 인간 번역), ② 세포타입으로 분해(LH/NAc 발굴), ③ 특정 축을 표적(tTIS 신경조절·DMH GLP-1R), ④ 환경·약물 맥락으로 확장(식품 불안정·GLP-1RA rebound)한다. #10(습관적 과식 DLS miniscope)은 striatum의 습관 통제를 다루며 NMPU와의 대응은 가설이다. 실현가능성·기간·중견 양식 여부로 정렬해 **우선순위 의사결정**을 돕는다.
+> 위키에 축적된 자료에서 도출한 **사용자 lab 연구계획서 10개 과제**를 한눈에 비교하는 hub. 공통 spine은 lab 자체 이론 [[concept-need-motivation-pleasure-utility|NMPU]]이며, 각 과제는 NMPU를 ① 인간으로 번역(NMPU 인간 번역), ② 세포타입으로 분해(LH/NAc 발굴), ③ 특정 축을 표적(tTIS 신경조절·DMH GLP-1R), ④ 환경·약물 맥락으로 확장(식품 불안정·GLP-1RA rebound)한다. #10([[concept-habit|습관적 과식]] DLS miniscope)은 striatum의 습관 통제를 다루며 NMPU와의 대응은 가설이다. 실현가능성·기간·중견 양식 여부로 정렬해 **우선순위 의사결정**을 돕는다.
 
 # 연구계획서 비교 hub
 
@@ -32,7 +32,7 @@ updated: 2026-11-22
 
 ## 주제 축별 그룹
 - **이론(NMPU) 직접**: #2(4축 인간 번역)·#3(세포 발굴)·#7(POMC β-endorphin Pleasure 기원)·#8(구강 지방 Pleasure/Motivation/Utility 분리)·#9(Need=배고픔 축 심화·인간 번역) — lab 이론을 인간·세포·hypothalamus 기원·감각 단계·Need 정의로.
-- **약물(GLP-1)**: #1(cognitive satiation 영상)·#5(rebound) — lab GLP-1 라인 확장.
+- **약물([[concept-glp-1|GLP-1]])**: #1(cognitive satiation 영상)·#5(rebound) — lab GLP-1 라인 확장.
 - **신경조절(electroceutical)**: #4(tTIS) — 비침습 심부 치료.
 - **사회결정요인**: #6(식품 불안정) — 환경→회로.
 - **습관 통제(striatum)**: #10(습관적 과식 DLS miniscope) — 음식 추구의 습관화와 실제 섭취의 연결. NMPU와의 대응(Motivation의 자동화)은 가설.

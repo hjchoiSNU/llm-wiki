@@ -38,6 +38,6 @@ MDD 환자 52명 + 건강대조 51명에서, 음식의 **소비적 즐거움(lik
 - [[concept-dopamine-reward-system]] — anticipatory wanting = 중변연 도파민/incentive salience.
 - [[concept-ghrelin]] — acyl ghrelin의 incentive motivation·appetizer effect.
 - [[coppin-2022-does-glp-1-receptor-agonist]] — liraglutide가 liking 불변=wanting 축 조절(자매 방법).
-- [[neuser-2020-vagus-nerve-stimulation-boosts]] — Kroemer 그룹 taVNS invigoration/wanting↑.
+- [[neuser-2020-vagus-nerve-stimulation-boosts]] — Kroemer 그룹 [[concept-vagus-nerve-stimulation|taVNS]] invigoration/wanting↑.
 - [[person-kroemer-nils]] — 교신저자. gut-brain×reward×depression 라인.
 - [[kang-2011-dopamine-system-and-antipsychotic-drugs]] — 같은 구도(예기 wanting 저하·소비 liking 보존)를 조현병 음성 증상에서 제시한 국문 종설(2011).

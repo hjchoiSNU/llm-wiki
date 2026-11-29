@@ -7,7 +7,7 @@ aliases: [dynorphin, Pdyn, prodynorphin, KOR, kappa opioid receptor, Oprk1, 다�
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
-> `Pdyn`(prodynorphin)은 이 위키에서 **여러 섭식 회로의 마커로 반복 등장하면서도 hub가 없던 분자**다 — vDMH^LepR/**pDYN**→AgRP 식전 억제([[garfield-2016-dynamic-gabaergic-afferent-modulation|Garfield 2016]]), LH orexin 뉴런의 공발현, PVH MC4R/**Pdyn** satiety 집단, D1 MSN 마커, Koob 음성강화 프레임의 extended amygdala 스트레스 축. [[goode-2026-a-dorsal-hippocampus-prodynorphinergic-dorsolateral|Goode 2026]]이 여기에 **인과적 무게**를 더했다: lateral septum에서 `Pdyn`을 **유전자 수준에서 삭제하는 것만으로 맥락 조건화 섭식이 무너진다**. 즉 dynorphin은 마커가 아니라 **계산에 필요한 펩티드**다.
+> `Pdyn`(prodynorphin)은 이 위키에서 **여러 섭식 회로의 마커로 반복 등장하면서도 hub가 없던 분자**다 — vDMH^LepR/**pDYN**→AgRP 식전 억제([[garfield-2016-dynamic-gabaergic-afferent-modulation|Garfield 2016]]), LH orexin 뉴런의 공발현, PVH MC4R/**Pdyn** satiety 집단, D1 MSN 마커, Koob 음성강화 프레임의 [[concept-bed-nucleus-stria-terminalis|extended amygdala]] 스트레스 축. [[goode-2026-a-dorsal-hippocampus-prodynorphinergic-dorsolateral|Goode 2026]]이 여기에 **인과적 무게**를 더했다: lateral septum에서 `Pdyn`을 **유전자 수준에서 삭제하는 것만으로 맥락 조건화 섭식이 무너진다**. 즉 dynorphin은 마커가 아니라 **계산에 필요한 펩티드**다.
 > 사용자에게 두 갈래로 유용하다. ① **KOR은 이미 임상 개발 중인 표적**인데(작용제=불쾌감 위험, 길항제=항우울·항중독 시도), 섭식 쪽 세포·회로 좌표가 이제야 생기고 있다. ② Koob의 [[concept-negative-reinforcement-hyperkatifeia|음성강화/hyperkatifeia]]에서 dynorphin은 "괴로움을 만드는 스트레스 펩티드"인데, Goode 2026에서는 **맥락 학습의 매개자**다 — 같은 분자의 **두 얼굴**을 어떻게 화해시킬지가 열린 질문.
 
 # 다이노르핀–카파 오피오이드 (Dynorphin / KOR)
@@ -36,7 +36,7 @@ aliases: [dynorphin, Pdyn, prodynorphin, KOR, kappa opioid receptor, Oprk1, 다�
 ## lateral septum DLS^Pdyn — 인과가 확립된 지점 (Goode 2026)
 [[goode-2026-a-dorsal-hippocampus-prodynorphinergic-dorsolateral|Goode 2026 (Neuron)]]:
 - **DLS^Pdyn = lateral septum dorsal part Sst 뉴런의 소수 아집단**(진화적으로 보존). LS의 다른 신경펩티드 계열과 분자·지형적으로 구별되며, **`Nts`·`Penk`와 거의 중첩하지 않는다**.
-- 회로: **dorsal hippocampus CA3/2 → DLS^Pdyn → LHA GABA(Vgat) 뉴런 단시냅스 억제**(광유발 IPSC, TTX+4-AP 검증; EPSC 없음).
+- 회로: **dorsal hippocampus CA3/2 → DLS^Pdyn → [[concept-lh-gabaergic-neurons|LHA GABA]](Vgat) 뉴런 단시냅스 억제**(광유발 IPSC, TTX+4-AP 검증; EPSC 없음).
 - **`Pdyn` 조건부 삭제만으로** 맥락 조건화 섭식이 둔화 — 세포 활성 억제와 **같은 표현형**. 총 섭취량·체중·운동량은 불변.
 - KOR 길항제 **norBNI**가 DLS^Pdyn→LHA(Vgat) 시냅스의 IPSC 진폭을 변화시킴 → **dynorphin-KOR가 이 시냅스를 조율**.
 - LS snRNA-seq에서 **`Oprd1`·`Oprk1`·`Oprm1` 모두 검출** → LS는 세 오피오이드 수용체가 함께 있는 지형.

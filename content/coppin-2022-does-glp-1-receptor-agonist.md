@@ -9,7 +9,7 @@ year: 2022
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
-> 최형진 랩 [[concept-need-motivation-pleasure-utility|NMPU]]의 **Pleasure(=liking)** 축을 인간에서 직접 겨냥한 음성(null) 증거: liraglutide 3.0 mg 16주가 큰 체중감소를 내면서도 밀크셰이크의 **주관적 pleasantness도, 그 vmPFC/amygdala 신경반응도 바꾸지 않았다**. 즉 GLP-1RA의 감량은 소비 시 **'좋아함(liking)' 감소로 설명되지 않으며**, 저자도 '갈망(wanting)/incentive motivation'으로 넘어가야 한다고 결론 — [[godschall-2026-a-brain-reward-circuit-inhibited|Godschall 2026]]의 CeA^Glp1r→VTA→NAc DA↓(=wanting 회로)와 정합. 단 n=44·저검정력 **preprint**라 'null'은 확정 아님.
+> 최형진 랩 [[concept-need-motivation-pleasure-utility|NMPU]]의 **Pleasure(=liking)** 축을 인간에서 직접 겨냥한 음성(null) 증거: liraglutide 3.0 mg 16주가 큰 체중감소를 내면서도 밀크셰이크의 **주관적 pleasantness도, 그 [[concept-prefrontal-cortex-feeding|vmPFC]]/amygdala 신경반응도 바꾸지 않았다**. 즉 GLP-1RA의 감량은 소비 시 **'좋아함(liking)' 감소로 설명되지 않으며**, 저자도 '갈망(wanting)/incentive motivation'으로 넘어가야 한다고 결론 — [[godschall-2026-a-brain-reward-circuit-inhibited|Godschall 2026]]의 CeA^Glp1r→VTA→NAc DA↓(=wanting 회로)와 정합. 단 n=44·저검정력 **preprint**라 'null'은 확정 아님.
 
 # GLP-1RA liraglutide는 비만 환자의 food-related sensory pleasure를 바꾸는가?
 

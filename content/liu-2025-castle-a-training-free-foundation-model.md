@@ -9,7 +9,7 @@ year: 2025
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
-> **라벨도 재학습도 없이(training-free) 영상에서 행동 클래스를 발견하는 파이프라인.** SAM(분할)+DeeAOT(추적)+DINOv2(시각 잠재특징)를 조합해 ROI별 "focused visual latent"를 뽑고, UMAP→DBSCAN 위계 군집으로 행동 클래스를 만든다. 사용자 lab 관점의 실용 포인트 세 가지: (1) **섭식 미세행동 발견** — reach-and-grasp에서 전문가가 놓친 *"food approaching mouth"·"food releasing at mouth"* 하위행동을 자동 분리해냈다. [[liu-2026-granular-motivational-interaction-and|granular motivational state]] 분해나 [[concept-need-motivation-pleasure-utility|NMPU]]의 consummatory 미세구조를 사람 손으로 라벨링하지 않고 얻을 여지. (2) **keypoint 없이도 신경 디코딩 정확도가 [[concept-computational-ethology|DeepLabCut]]과 동등**(R²≈0.855 vs 0.852) — 라벨링 노동을 줄여도 신경생리 해석이 손실되지 않는다는 벤치마크. (3) **질환 표현형 자동 검출** — MPTP/6-OHDA 파킨슨 모델의 rearing·immobility 변화를 라벨 없이 잡아냄 → DIO·GLP-1 투여 등 대사 모델의 행동 표현형 스크리닝에 그대로 옮길 수 있는 설계. 단, preprint·단일개체 검증·오케스트레이션 비용(회전 24배 추론)이 한계.
+> **라벨도 재학습도 없이(training-free) 영상에서 행동 클래스를 발견하는 파이프라인.** SAM(분할)+DeeAOT(추적)+DINOv2(시각 잠재특징)를 조합해 ROI별 "focused visual latent"를 뽑고, UMAP→DBSCAN 위계 군집으로 행동 클래스를 만든다. 사용자 lab 관점의 실용 포인트 세 가지: (1) **섭식 미세행동 발견** — reach-and-grasp에서 전문가가 놓친 *"food approaching mouth"·"food releasing at mouth"* 하위행동을 자동 분리해냈다. [[liu-2026-granular-motivational-interaction-and|granular motivational state]] 분해나 [[concept-need-motivation-pleasure-utility|NMPU]]의 consummatory 미세구조를 사람 손으로 라벨링하지 않고 얻을 여지. (2) **keypoint 없이도 신경 디코딩 정확도가 [[concept-computational-ethology|DeepLabCut]]과 동등**(R²≈0.855 vs 0.852) — 라벨링 노동을 줄여도 신경생리 해석이 손실되지 않는다는 벤치마크. (3) **질환 표현형 자동 검출** — MPTP/6-OHDA 파킨슨 모델의 rearing·immobility 변화를 라벨 없이 잡아냄 → DIO·[[concept-glp-1|GLP-1]] 투여 등 대사 모델의 행동 표현형 스크리닝에 그대로 옮길 수 있는 설계. 단, preprint·단일개체 검증·오케스트레이션 비용(회전 24배 추론)이 한계.
 
 # CASTLE: a training-free foundation-model pipeline for cross-species behavioral classification
 

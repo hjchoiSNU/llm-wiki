@@ -12,7 +12,7 @@ aliases: [activity-molecular registration, CaRMA, TRU-FACT, calcium-RNA registra
 # 활성–분자정체 정합 (Activity–Molecular Registration)
 
 ## 한 줄 요약
-동일 개별 뉴런에서 **in vivo 활성**(2-photon/miniscope 칼슘)과 **분자 정체**(다중 RNA-FISH/MERFISH)·(선택적으로) **투사 표적**(RNA-barcode)을 정합하는 방법론. 기능(활성)과 정체(transcriptome)의 분리라는 신경과학의 오랜 간극을 메운다.
+동일 개별 뉴런에서 **in vivo 활성**(2-photon/miniscope 칼슘)과 **분자 정체**(다중 RNA-FISH/[[concept-spatial-transcriptomics|MERFISH]])·(선택적으로) **투사 표적**(RNA-barcode)을 정합하는 방법론. 기능(활성)과 정체(transcriptome)의 분리라는 신경과학의 오랜 간극을 메운다.
 
 ## 왜 필요한가
 - **기능 영상**: 뉴런이 hunger·cue·reward에 어떻게 반응하는지 알려주나 **정체 모름**(pan-neuronal GRIN 영상은 Cre 비의존).

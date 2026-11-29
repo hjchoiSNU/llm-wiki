@@ -2,7 +2,7 @@
 title: "서울의대 10년 미래 교육 비전 (Blueprint 2036) — 미래발전위원회 교육분과"
 type: overview
 created: 2026-09-02
-updated: 2026-09-02
+updated: 2026-11-29
 source:
   - "내 드라이브/서울대학교/미래발전위원회 2026/미래발전위원회 교육분과 1차 회의록.docx"
   - "내 드라이브/서울대학교/미래발전위원회 2026/미래발전위원회_교육분과_회의록_2차 20260427.docx"
@@ -13,7 +13,7 @@ source:
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
-> 사용자([[person-choi-hyung-jin|최형진]])가 **분과장(위원장)** 을 맡은 서울대학교 의과대학 미래발전위원회 **교육분과**의 10년 비전 프로젝트("Blueprint 2036") 전체 지도. 2026-03-25 1차 회의부터 2026-09-04 대학·병원 발전 세미나 공청회 발표, 2027-04-30 최종보고서 제출까지의 **거버넌스·타임라인·4대 이슈·근거(설문 n=300/243)** 를 한 페이지에 묶는다. 사용자에게의 의미: 본 wiki가 축적해 온 연구 지식과 별개로, **연구실 밖 기관 리더십 활동의 의사결정 근거**를 추적 가능한 형태로 보존하는 hub. 4대 이슈 중 [[concept-must-know-curriculum|Must-know 재정의]]와 [[concept-mission-based-faculty-track|미션 기반 교수 트랙]]이 사용자 본인의 교육·연구 시간 배분에 직접 영향을 준다.
+> 사용자([[person-choi-hyung-jin|최형진]])가 **분과장(위원장)** 을 맡은 서울대학교 의과대학 미래발전위원회 **교육분과**의 10년 비전 프로젝트("Blueprint 2036") 전체 지도. 2026-03-25 1차 회의부터 2026-09-04 대학·병원 발전 세미나 공청회 발표, 2027-04-30 최종보고서 제출까지의 **거버넌스·타임라인·4대 이슈·근거(설문 n=300/243)** 를 한 페이지에 묶는다. 사용자에게의 의미: 본 wiki가 축적해 온 연구 지식과 별개로, **연구실 밖 기관 리더십 활동의 의사결정 근거**를 추적 가능한 형태로 보존하는 hub. 4대 이슈 중 Must-know 재정의와 미션 기반 교수 트랙이 사용자 본인의 교육·연구 시간 배분에 직접 영향을 준다.
 
 # 서울의대 10년 미래 교육 비전 (Blueprint 2036)
 
@@ -41,12 +41,12 @@ source:
 
 ## 4대 혁신 방향
 
-1. **[[concept-person-centered-care-education|사람 중심 의료 교육]]** — AI가 대체할 수 없는 인간다움. 별도 과목 확대가 아니라 전 학년·전 과목 나선형 통합.
-2. **[[concept-physician-x-career-track|학생 커리어패스 다각화 (Physician+X)]]** — 의사과학자·창업가·정책가·교육자 등 제2전문성 트랙.
-3. **[[concept-must-know-curriculum|교육구조·지식전달 재편]]** — Must-know 재정의, Blended Learning, 조기 임상 노출, 평가 패러다임 전환.
-4. **[[concept-mission-based-faculty-track|지속가능한 교육 생태계 (교수 제도)]]** — 미션 기반 교수 트랙, 교육전담교수, 교육 업적의 정당한 인정.
+1. **사람 중심 의료 교육** — AI가 대체할 수 없는 인간다움. 별도 과목 확대가 아니라 전 학년·전 과목 나선형 통합.
+2. **학생 커리어패스 다각화 (Physician+X)** — 의사과학자·창업가·정책가·교육자 등 제2전문성 트랙.
+3. **교육구조·지식전달 재편** — Must-know 재정의, Blended Learning, 조기 임상 노출, 평가 패러다임 전환.
+4. **지속가능한 교육 생태계 (교수 제도)** — 미션 기반 교수 트랙, 교육전담교수, 교육 업적의 정당한 인정.
 
-여기에 5번째 안건으로 **대학원생 교육**(4차 회의 신규 추가)과, 이슈들을 관통하는 공통 논점 **[[concept-medical-education-governance|교실 중심 구조 vs 교육 총괄 기구]]** 가 붙는다.
+여기에 5번째 안건으로 **대학원생 교육**(4차 회의 신규 추가)과, 이슈들을 관통하는 공통 논점 **교실 중심 구조 vs 교육 총괄 기구** 가 붙는다.
 
 ## 방법론 — Backward Design
 
@@ -82,7 +82,7 @@ source:
 
 ## 근거 — 구성원 설문
 
-상세: [[overview-snu-med-education-survey-2026]]
+상세: overview-snu-med-education-survey-2026
 
 핵심 3수치(발표자료 기준, n=243):
 - **92%** — 10년 후 의사의 역할(환자의 삶·가치 이해, 불확실 상황의 책임 있는 판단)이 더 중요해진다.
@@ -120,6 +120,6 @@ source:
 
 ## 관련 페이지
 - [[overview-snu-med-edu-committee-minutes]] — 1~4차 회의록 종합, 이슈가 어떻게 진화했는지의 시간축.
-- [[overview-snu-med-education-survey-2026]] — 설문 결과 원수치.
-- [[concept-person-centered-care-education]] · [[concept-physician-x-career-track]] · [[concept-must-know-curriculum]] · [[concept-mission-based-faculty-track]] · [[concept-medical-education-governance]] — 4대 이슈 + 공통 논점.
+- overview-snu-med-education-survey-2026 — 설문 결과 원수치.
+- concept-person-centered-care-education · concept-physician-x-career-track · concept-must-know-curriculum · concept-mission-based-faculty-track · concept-medical-education-governance — 4대 이슈 + 공통 논점.
 - [[person-choi-hyung-jin]] — 본 프로젝트의 분과장, 본 wiki 사용자.

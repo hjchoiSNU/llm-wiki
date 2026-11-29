@@ -7,7 +7,7 @@ aliases: [Stuber, Garret Stuber, Stuber lab]
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
-> Stuber lab은 사용자 lab과 **같은 구조(lateral hypothalamus)에서 같은 질문(동기·소비)** 을 다루되, 축이 하나 다르다 — **"어떤 LH 세포가 섭식을 켜는가"가 아니라 "LH가 하류 도파민계에 무엇을 보내는가"**. 2013–2016년에 **LHA^GABA→VTA(섭식 촉진) / LHA^Glut→LHb(혐오·억제)** 라는 지금의 교과서 구도를 세운 그룹이고, 2026년에는 그 구도를 **"두 집단의 비가 striatum 전역 도파민 지형을 세운다"** 로 다시 썼다([[gordon-2026-lateral-hypothalamic-control-of-the|Gordon 2026]]). 사용자에게 실질적인 접점 셋: (1) **머리고정 다중-spout 미각 과제(OHRBETS)** 라는 오픈소스 행동 플랫폼 — 가치와 운동을 분리하는 설계가 NMPU 검증에 바로 쓰인다. (2) [[stuber-2025-the-neurobiology-of-overeating|과식 리뷰]]에서 사용자 lab의 **medial(Need)/lateral(Motivation) 분해를 인용·채택**했다 — 이미 열려 있는 인용 채널. (3) **Daniela Witten(통계)·Nick Steinmetz 등과의 상시 협업** 구조가, 다중 광섬유·GLM·permutation 검정 같은 분석 인프라를 논문마다 재사용하게 만든다.
+> Stuber lab은 사용자 lab과 **같은 구조(lateral hypothalamus)에서 같은 질문(동기·소비)** 을 다루되, 축이 하나 다르다 — **"어떤 LH 세포가 섭식을 켜는가"가 아니라 "LH가 하류 도파민계에 무엇을 보내는가"**. 2013–2016년에 **[[concept-lh-gabaergic-neurons|LHA^GABA]]→VTA(섭식 촉진) / LHA^Glut→LHb(혐오·억제)** 라는 지금의 교과서 구도를 세운 그룹이고, 2026년에는 그 구도를 **"두 집단의 비가 striatum 전역 도파민 지형을 세운다"** 로 다시 썼다([[gordon-2026-lateral-hypothalamic-control-of-the|Gordon 2026]]). 사용자에게 실질적인 접점 셋: (1) **머리고정 다중-spout 미각 과제(OHRBETS)** 라는 오픈소스 행동 플랫폼 — 가치와 운동을 분리하는 설계가 NMPU 검증에 바로 쓰인다. (2) [[stuber-2025-the-neurobiology-of-overeating|과식 리뷰]]에서 사용자 lab의 **medial(Need)/lateral(Motivation) 분해를 인용·채택**했다 — 이미 열려 있는 인용 채널. (3) **Daniela Witten(통계)·Nick Steinmetz 등과의 상시 협업** 구조가, 다중 광섬유·GLM·permutation 검정 같은 분석 인프라를 논문마다 재사용하게 만든다.
 
 # Garret D. Stuber
 
@@ -24,11 +24,11 @@ University of Washington(Seattle)의 신경과학자. **Center for the Neurobiol
 - 2026: [[gordon-2026-lateral-hypothalamic-control-of-the|Gordon et al., Neuron]] — **LHA^GABA/LHA^Glut의 "비"** 가 가치·valence를 연속 변수로 싣고, striatum **전후축 도파민 지형**을 인과적으로 세운다. LHA를 "먹을지 말지의 스위치"에서 **"도파민을 어디에 배치할지의 통제기"** 로 재정의.
 
 ### 2. cortex–midbrain 도파민의 인지 유연성
-- [[hjort-2026-prefrontal-to-ventral-tegmental-area|Hjort et al., Nature 2026]]: mPFC↔VTA 도파민 루프가 **contingency degradation**을 **meta-RPE**(RPE의 rolling-gain)로 표상·구동. holographic SLM 광유전으로 ensemble 인과 검증.
+- [[hjort-2026-prefrontal-to-ventral-tegmental-area|Hjort et al., Nature 2026]]: mPFC↔VTA 도파민 루프가 **[[concept-habit|contingency degradation]]**을 **meta-RPE**(RPE의 rolling-gain)로 표상·구동. holographic SLM 광유전으로 ensemble 인과 검증.
 - 그 이전: OFC 뉴런이 행동 적응을 이끄는 **장기 기억**을 획득·유지한다(Namboodiri …, Stuber, Nat Neurosci 2019) — ANCCR 라인([[jeong-2022-mesolimbic-dopamine-release-conveys-causal|Namboodiri]])과 인적 계보가 겹친다.
 
 ### 3. 과식·중독의 회로 모델
-- [[stuber-2025-the-neurobiology-of-overeating|Stuber, Schwitzgebel & Lüscher, Neuron 2025]]: 과식을 **약물중독의 시냅스 가소성 회로 모델**로 해석하되 **"food addiction"은 신경생물학적으로 미입증**이라 신중해야 한다고 명시. 사용자 lab의 [[kim-2024-normative-framework-dissociates-need|Kim 2024 Sci Adv]](AgRP=Need / LH^LepR=Motivation)를 본문에서 비중 있게 인용.
+- [[stuber-2025-the-neurobiology-of-overeating|Stuber, Schwitzgebel & Lüscher, Neuron 2025]]: 과식을 **약물중독의 시냅스 가소성 회로 모델**로 해석하되 **"[[concept-food-addiction|food addiction]]"은 신경생물학적으로 미입증**이라 신중해야 한다고 명시. 사용자 lab의 [[kim-2024-normative-framework-dissociates-need|Kim 2024 Sci Adv]](AgRP=Need / LH^LepR=Motivation)를 본문에서 비중 있게 인용.
 - 종설: Gordon-Fennell & Stuber, *Illuminating subcortical GABAergic and glutamatergic circuits for reward and aversion*, Neuropharmacology 2021.
 
 ### 4. 도구·플랫폼

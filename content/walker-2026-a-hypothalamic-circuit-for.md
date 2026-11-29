@@ -55,7 +55,7 @@ PVH의 **Sim2 발현 흥분성 뉴런**(Trh⁺/Adcyap1⁺)이 ARC^AgRP hunger �
 - 광견병 monosynaptic tracing(QUINT whole-brain mapping): 입력의 **~33%만 hypothalamus**, 나머지는 forebrain 광범위 —
   - **전cingulate cortex ACC(ACAv, prefrontal layer 5/6)** — 감각·맥락을 contingency 변화로 업데이트.
   - **ventral hippocampus(CA1/ProS, prosubiculum)** — **최상위 개별 입력처**; 맥락 cue→동기·정동. **ProS-v→PVH^Sim2가 특이적**(CRACM: ProS-v fiber가 PVH^Sim2의 31/60 연결, 다른 PVH는 1/15).
-  - **lateral septum(LSr/LSv)**, BNST, MeA, **LH**, PBN, ARC(단, ARC 입력은 **NPY⁻** = AgRP가 아님).
+  - **[[concept-lateral-septum|lateral septum]](LSr/LSv)**, BNST, MeA, **LH**, PBN, ARC(단, ARC 입력은 **NPY⁻** = AgRP가 아님).
 - 해석: PVH^Sim2는 항상성 뉴런이면서도 **"higher-order"·인지 처리된 맥락 cue**를 받는 비전형 구조 → AgRP에 **cognitively-processed feedforward 예측**을 전달.
 
 ### 6. 필요성 — 장기 ad libitum 섭취 유지

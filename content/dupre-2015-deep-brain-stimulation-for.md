@@ -19,10 +19,10 @@ year: 2015
 ## 핵심 내용
 - **과거/현재 인간 표적**: [[concept-ventromedial-hypothalamus|VMH]](Hamani 2008, n=1, 식욕 효과 없음·부작용), [[concept-lateral-hypothalamus|LHA]]([[whiting-2013-lateral-hypothalamic-area-deep|Whiting 2013]], n=3, RMR↑·식욕↓), [[concept-nucleus-accumbens|NAc]](우연 감량), subcallosal cingulate(SCC, 거식증 6명 중 3명 BMI 50%↑).
 - **미래 후보 회로 3+1**:
-  - 보상/craving/중독: NAc·VTA·striatum·OFC·anterior insula·operculum·ventral pallidum 등.
+  - 보상/craving/중독: NAc·VTA·striatum·OFC·anterior insula·operculum·[[concept-ventral-pallidum|ventral pallidum]] 등.
   - 포만 신호: VMH·amygdala·stria terminalis·inferior thalamic peduncle.
-  - 에너지항상성: lateral/medial habenula·area postrema·NTS.
-  - 인지조절: dlPFC·thalamus·GPi·lateral OFC.
+  - 에너지항상성: lateral/medial habenula·[[concept-area-postrema|area postrema]]·NTS.
+  - 인지조절: [[concept-prefrontal-cortex-feeding|dlPFC]]·thalamus·GPi·lateral OFC.
 - **기계론 근거**: BMI↑에 따라 striatal D2 가용성↓(Wang), operculum/OFC/striatum DA 활성 이상이 미래 체중증가 예측(Stice).
 - **합성**: orexin LHA가 thermogenesis·reward·항상성·포만을 아우르는 hub라 **LHA를 obesity DBS의 표적 of choice**로 제시. VTA·NAc·SCC도 유망. "compound obesity"엔 multinodal 자극 가능성.
 - **안전성 경고**: VMH 자극의 déjà vu·공황(전류 확산), ventral striatum의 웃음/정동 효과, brainstem 표적(area postrema·NTS)의 높은 위험, DBS 위약효과 최대 39%.

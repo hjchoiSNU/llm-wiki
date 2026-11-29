@@ -32,5 +32,5 @@ year: 2018
 - [[concept-deep-brain-stimulation]] — 방법론 hub.
 - [[concept-loss-of-control-eating]] — 폭식(BES) 소실과 연결.
 - [[mantione-2010-smoking-cessation-and-weight]] · [[harat-2016-nucleus-accumbens-stimulation-in]] · [[rezai-2018-feasibility-of-nucleus-accumbens]] — 다른 NAc-비만 사례/시리즈.
-- [[concept-dopamine-reward-system]] — incentive salience("wanting" vs "liking") 회로.
+- [[concept-dopamine-reward-system]] — [[concept-liking-wanting|incentive salience]]("wanting" vs "liking") 회로.
 - [[stuber-2025-the-neurobiology-of-overeating]] — 과식의 보상·incentive 모델.

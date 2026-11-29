@@ -83,7 +83,7 @@ aliases: [appetitive phase, consummatory phase, eating phases]
 
 - 약물·DTx·electroceutical 표적 선택에 phase 고려:
   - Pre-ingestive cognitive intervention (cue exposure, DMH GLP-1R) → appetitive 단계 감쇠.
-  - Satiation 약물 (CCK·GLP-1) → consummatory 종료.
+  - Satiation 약물 (CCK·[[concept-glp-1|GLP-1]]) → consummatory 종료.
   - Postprandial satiety 연장 (PYY·long-acting GLP-1RA) → non-prandial 단계.
 
 ## 관련 페이지

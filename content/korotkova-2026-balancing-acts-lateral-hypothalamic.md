@@ -73,7 +73,7 @@ LH 뉴런 identity = **molecular marker × oscillatory phase × connectivity × 
 ## 사용자 lab 직격 함의
 - [[cheon-2025-lateral-hypothalamus-and-eating-cell|Cheon 2025 EMM LH review]]가 cell type × 4 subdivision 정리. 본 paper가 **3 motivational drive arbitration framework**로 격상.
 - **Hijacked brain 5 type** ([[lee-2025-hijacked-brain-modern-obesity-cue|Lee 2025 JOMES]]):
-  - **Emotional eating** = anxiety-LepR LH 회로 dysfunction (Figge-Schlensok 2025).
+  - **[[concept-emotional-eating|Emotional eating]]** = anxiety-LepR LH 회로 dysfunction (Figge-Schlensok 2025).
   - **Restraint** = AN-like LH 회로 overactivation.
 - **LH electroceutical/DTx 표적 분화**: GABAergic (식이 ↑) vs LepR (anxiety↓·social↑·moderate-hunger 식이↓) — 비만 vs AN 양방향 치료 path.
 - **NMPU framework** ([[kim-2024-unified-theoretical-framework-underlying-regulation]])에서 LH가 motivation hub인 것과 정합 — Need (hunger) × Safety × Social 3축 인코딩.
@@ -104,7 +104,7 @@ LH 뉴런 identity = **molecular marker × oscillatory phase × connectivity × 
 - [[sumarli-2026-multidimensional-control-of-ingestive-behavior]] — LH^Nts를 arbitration의 'drive' 성분이 아니라 **licking 운동량·각성·자발적 운동의 tonic 조율 신호**로 읽는 경쟁 해석 (bioRxiv 2026).
 - [[lee-2026-distinct-lateral-hypothalamic-gabaergic-ensembles]] — LH^Vgat의 영역을 가로지르는 **motivational salience** ensemble(열 처벌 + 음식 cue)과 공통 consumption ensemble(먹이 + 물). 다중 동기 arbitration의 단일세포 수준 후보 신호 (Cell Rep 2026).
 - [[wang-2026-a-hypothalamic-circuit-links]] — **같은 무대, 다른 세포**: LH를 hunger×anxiety arbitration 노드로 본 본 리뷰(주로 LepR)와 달리, Wang은 **LHAGlu(Vglut2)** 가 만성 HFD에서 PVNCRH에 의해 **억제→brake 해제=과식**(CRHR2 매개)되는 축을 제시. 불안-섭식 교차의 LH 노드라는 큰 그림은 공유하되 cell type·방향이 다름 (Nat Commun 2026).
-- [[de-vrind-2019-effects-of-gaba-and]] — ⚠️ LH^LepR hM3Dq 활성(ad lib, 빈 우리) → 수평 운동↑(P=0.002)·체온↑·섭식↓·체중↓ (Obesity 2019, Adan lab). 본 리뷰의 'ABA에서 LepR 활성 → compulsive exercise 중단'과 운동 방향이 반대 — ad lib vs 제한+wheel, 측정법이 달라 상태 의존적 운동 조절로 병기. LH^Vgat 활성은 Box 1의 'behavioral activation'과 달리 운동↓(영상 추적; 저자도 측정 민감도 한계 인정).
+- [[de-vrind-2019-effects-of-gaba-and]] — ⚠️ LH^LepR hM3Dq 활성(ad lib, 빈 우리) → 수평 운동↑(P=0.002)·체온↑·섭식↓·체중↓ (Obesity 2019, Adan lab). 본 리뷰의 'ABA에서 LepR 활성 → compulsive exercise 중단'과 운동 방향이 반대 — ad lib vs 제한+wheel, 측정법이 달라 상태 의존적 운동 조절로 병기. [[concept-lh-gabaergic-neurons|LH^Vgat]] 활성은 Box 1의 'behavioral activation'과 달리 운동↓(영상 추적; 저자도 측정 민감도 한계 인정).
 - [[bonnavion-2016-hubs-and-spokes-of]] — **hunger×anxiety arbitration 틀의 10년 전 원형**: LHA^LepR를 leptin 의존 HPA·각성 조절 노드이자 불안장애–섭식장애(AN·폭식) 공존의 교차점으로 지목 (de Lecea·Jackson, J Physiol 2016).
 - [[figge-schlensok-2025-a-lateral-hypothalamic-neuronal]] — ★ 본 리뷰가 "Figge-Schlensok 2025"로 요약한 **1차 자료**(Nat Neurosci 28:2262–2272, 같은 lab). 수치: EPM open arm-excited **34% vs closed 8%**(P=1.1e-9, n=193 cells/16 mice), ChR2·hM3Dq 활성 → open arm 체류↑(P=0.0386 / 0.0028, 운동량 불변), **LH에서 LepR 수용체 제거 → open arm 체류↓(P=0.0027)**, PFC→LH 자극이 LepR를 억제하되 **고불안 개체에서만**(P=0.034; 억제 크기 × 불안 R=−0.86), NSFT 섭식 개시 앞당김(P=0.0286)이나 **익숙·어두운 우리에서는 무효**, ABA 제한기 running을 기저로 낮추고 불안–운동 결합을 끊음(F(1.88,23.19)=7.337 P=0.004; 대조 R=0.77 → hM3Dq R=0.03). ⚠️ 본 리뷰의 "Tac1·Galanin·Opcml·Ebf1 공발현 subset" 한 묶음 서술은 1차 자료에서 **서로 다른 두 Lepr⁺ 클러스터**(cluster 3 = Gal⁺/**Ebf1**⁺ / cluster 4 = **Tac1**⁺·Htr2c⁺/**Opcml**⁺)로 갈리고, 불안과 음의 상관이 실측된 것은 **Ebf1 공발현뿐**(ISH P=0.029)이다 — 분화해 병기할 것.
 - [[yamanaka-2003-hypothalamic-orexin-neurons-regulate]] — arbitration 표의 "Orexin/hypocretin = arousal·vigilance·narcolepsy" drive의 foundational 근거(Neuron 2003): OX 뉴런이 에너지 결핍 신호(포도당·leptin↓·ghrelin↑)를 감지해 **단식 시 각성·탐색을 올리는** 세포임을 세포·발현·행동 세 층으로 보인다. 음의 에너지 균형 → 각성 전환의 세포 기질.

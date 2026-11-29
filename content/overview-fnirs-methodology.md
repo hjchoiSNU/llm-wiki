@@ -160,7 +160,7 @@ fNIRS 신호에는 뇌 말고도 두피 혈류와 전신 생리가 섞인다. �
 ### 10. 위키 공백
 - **음식 cue·식사·배고픔/포만 조작을 fNIRS로 잰 원 연구**: 위키 자료 없음([[concept-fnirs]]).
 - **씹기·삼키기 아티팩트를 직접 정량한 연구**: 위키 자료 없음. 가장 가까운 유사 사례는 발화 턱 움직임이다([[brigadoi-2014-motion-artifacts-in-functional]]).
-- **GLP-1 계열 약물·VNS·tES 중 fNIRS + 전신 생리를 동시 측정한 연구**: 위키 자료 없음.
+- **[[concept-glp-1|GLP-1]] 계열 약물·VNS·tES 중 fNIRS + 전신 생리를 동시 측정한 연구**: 위키 자료 없음.
 - **비만·섭식장애 집단, 소아 비만을 대상으로 한 fNIRS 연구**: 위키 자료 없음.
 - **fNIRS neurofeedback DTx 임상시험**: 위키 자료 없음.
 - **영아 short channel 최적 거리의 원 연구(Brigadoi & Cooper 2015)**, Sinfield 2025(연결성 신뢰도 부풀림 경고), ManyBabies 3 NIRS 결과: 모두 위키 자료 없음(다른 페이지에서 인용만 됨).

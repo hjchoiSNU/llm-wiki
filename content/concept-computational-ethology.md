@@ -55,13 +55,13 @@ aliases: [computational ethology, 행동 정량화, markerless tracking, pose es
 ## 사용자 연구 맥락에서의 활용선
 - **섭식 미세구조 분해**: 접근–물기–저작–삼킴–이탈을 라벨 없이 클래스화 → [[liu-2026-granular-motivational-interaction-and|granular motivational state]] 및 [[concept-appetitive-consummatory-phases|appetitive/consummatory 이분법]]의 실증적 세분화.
 - **foraging 세그먼트 자동화**: [[gruzdeva-2026-hunger-neurons-track-available-food]]의 toward/away run 같은 궤적 분해를 수작업 규칙 대신 데이터에서.
-- **약물·모델 표현형 스크리닝**: 파킨슨 모델에서 rearing·immobility 변화를 잡아냈듯, GLP-1 작용제·DIO 모델의 행동 표현형을 **총 섭취량 이외의 다차원 지표**로.
+- **약물·모델 표현형 스크리닝**: 파킨슨 모델에서 rearing·immobility 변화를 잡아냈듯, [[concept-glp-1|GLP-1]] 작용제·DIO 모델의 행동 표현형을 **총 섭취량 이외의 다차원 지표**로.
 - **주의점**: 어떤 도구든 preprint 단계·단일개체 검증·사람 라벨과의 일치도(F1)만 보고된 경우가 많다. 자기 데이터에 옮길 때는 **신경신호 또는 독립적 행동 결과와의 정렬**을 스스로 확인하는 단계가 필요.
 
 ## 관련 페이지
 - [[liu-2025-castle-a-training-free-foundation-model]] — training-free VFM 파이프라인(SAM+DeAOT+DINOv2), 라벨 없는 행동 클래스 발견.
 - [[mueller-2025-privi-towards-general-purpose-video]] — primate 영상 video foundation model(V-JEPA), frozen encoder + 경량 classifier.
-- [[weinreb-2026-spontaneous-behavior-is-a]] — shMoSeq, 행동의 3층 시간 위계와 dmPFC 상태 부호화.
+- [[weinreb-2026-spontaneous-behavior-is-a]] — shMoSeq, 행동의 3층 시간 위계와 [[concept-prefrontal-cortex-feeding|dmPFC]] 상태 부호화.
 - [[godschall-2026-a-brain-reward-circuit-inhibited]] — SLEAP+Keypoint-MoSeq로 비만약 효과를 nausea/satiety 행동축에 투사한 사례.
 - [[ha-2024-hypothalamic-neuronal-activation-non-human]] · [[leow-2026-a-cortical-hypothalamic-neural]] · [[fallon-2026-striatal-pathways-dissociably-control-action]] — DeepLabCut 실사용례.
 - [[liu-2026-granular-motivational-interaction-and]] — 섭식 행동을 granular state로 분해하자는 개념적 요구; 본 도구군이 그 계측 수단.

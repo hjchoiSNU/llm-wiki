@@ -33,7 +33,7 @@ fMRI와 새로 개발한 연속 [11C]raclopride PET(rDA 기법)를 결합해, �
 
 ### 2. 즉시 orosensory DA 회로 (Table 1)
 - 미각 경로: **NTS**(+120% rDA), ventral anterior thalamus(VAL), frontal operculum/**anterior insula**(1차 gustatory cortex).
-- 보상·동기·억제: **SN/VTA**, NAc, putamen, vmPFC, OFC(polar·lateral), hippocampus, **habenula**.
+- 보상·동기·억제: **SN/VTA**, NAc, putamen, [[concept-prefrontal-cortex-feeding|vmPFC]], OFC(polar·lateral), hippocampus, **habenula**.
 - **hypothalamus**(우측, +98% rDA) — 저자들은 **lateral hypothalamus**로 추정. 식이 "감각" 단계에서 활성 → 생쥐에서 음식 감각 탐지만으로 AgRP/POMC가 섭취 전 반응한다는 Chen 2015와 일치.
 
 ### 3. 지연 post-ingestive DA 회로 (Table 2)
@@ -55,7 +55,7 @@ fMRI와 새로 개발한 연속 [11C]raclopride PET(rDA 기법)를 결합해, �
 - wanting→과식 억제 가설은 상관관계 기반, 인과·행동 결과 미검증.
 
 ## 관련 페이지
-- [[concept-dopamine-reward-system]] — 본 논문이 인체에서 식이 DA의 시공간 분해를 제공; wanting/liking·incentive salience(Berridge) 맥락.
+- [[concept-dopamine-reward-system]] — 본 논문이 인체에서 식이 DA의 시공간 분해를 제공; wanting/liking·[[concept-liking-wanting|incentive salience]](Berridge) 맥락.
 - [[concept-lateral-hypothalamus]] — 즉시(감각) 단계 hypothalamus(LH 추정) DA; reward·feeding 통합 hub(Stuber & Wise 2016).
 - [[kim-2024-glp-1-increases-preingestive-satiation]] — 사용자 lab; 음식 감각 cue가 섭취 전 hypothalamus 회로를 조절(pre-ingestive cognitive satiation) — 본 즉시 orosensory 단계와 호응.
 - [[concept-need-motivation-pleasure-utility]] — wanting(motivation) vs 영양가치(utility)의 분리; 본 논문의 wanting-DA 상관이 인체 증거.

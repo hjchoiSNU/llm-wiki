@@ -43,14 +43,14 @@ journal: "Journal of Obesity & Metabolic Syndrome 2017;26:155-160; doi:10.7570/j
 - → balanced triagonist가 dual agonist보다 우월. 오늘날 retatrutide·[[liskiewicz-2026-glp-1r-gipr-ppar|5중작용제]] 개념의 2017 선행.
 
 ### 4. GLP-1 + PYY
-- PYY는 L cell에서 GLP-1과 함께 분비, GLP-1R·NPY Y2-receptor에 각각 결합. 둘 다 ARC·dorsal vagal complex·NTS·area postrema·nodose ganglion 발현.
+- PYY는 L cell에서 GLP-1과 함께 분비, GLP-1R·NPY Y2-receptor에 각각 결합. 둘 다 ARC·dorsal vagal complex·NTS·[[concept-area-postrema|area postrema]]·nodose ganglion 발현.
 - 인간 정맥 병용 시 energy intake↓ + 포만 관련 뇌영역 활성↑ (De Silva 2011); pre-meal insulin 분비 유도(Steinert 2010).
 - 마우스: PYY+Exendin-4 전신 병용이 **GLP-1R signaling 비의존적으로** 식욕·식이를 시너지로↓ (Talsania 2005) — 별도 경로.
 
 ### 5. GLP-1 + 기타 (leptin·CCK·amylin·naltrexone·gastrin)
 - **CCK**: GLP-1+CCK-33 인간 주입 시 식전 공복감 시너지↓ (Gutzwiller 2004).
 - **Leptin**: GLP-1+leptin IP 병용이 hindbrain→hypothalamus 상행 신경경로로 식이↓ (Akieda-Asai 2014); Ex-4+leptin 가산 효과 (Bojanowska 2007).
-- **Naltrexone**(opioid antagonist, reward계): Ex-4+naltrexone 용량의존 시너지 식이↓ + conditioned taste aversion 빠른 획득 (Liang 2013).
+- **Naltrexone**(opioid antagonist, reward계): Ex-4+naltrexone 용량의존 시너지 식이↓ + [[concept-conditioned-taste-aversion|conditioned taste aversion]] 빠른 획득 (Liang 2013).
 - **Amylin analog(salmon calcitonin)**: Ex-4+calcitonin 시너지 식이↓·체중↓ (영장류, Bello 2010).
 - **Gastrin**: Ex-4+gastrin이 db/db·NOD mouse에서 β cell 증식·분화 촉진·정상혈당 회복 (Tamaki 2010, Suarez-Pinzon 2008) — 항당뇨/β cell 보존 축.
 

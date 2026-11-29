@@ -24,7 +24,7 @@ updated: 2026-11-29
 ## 두 주요 신경 경로 ([[knight-liberles-2025-interoception|Knight & Liberles 2025]])
 
 ### 1. Cranial afferents (vagal)
-- Nodose / jugular ganglia → caudal brainstem (NTS, area postrema).
+- Nodose / jugular ganglia → caudal brainstem (NTS, [[concept-area-postrema|area postrema]]).
 - 주요 표적: **gut, airways, vasculature**.
 - 사용자 연구 직격 — [[concept-vagal-afferent-neurons]].
 

@@ -25,7 +25,7 @@ affiliation: "Pennington Biomedical Research Center (LSU, Brain Glycemic and Met
 - 사람의 임신기 food craving은 흔하며, 고열량·고지방·고당 식이로 기울면 과도한 체중증가·임신성 당뇨·고혈압 위험과 산후 비만·대사증후군, 자손의 대사 위험 증가로 이어질 수 있다(도입부 서술).
 - 뇌 5-HT는 주로 midbrain DRN에서 합성되어 광범위 투사하며, 5-HT2C·5-HT1B 수용체를 통해 섭취를 줄인다. 5-HT가 도파민 방출을 억제해 고열량 음식의 보상가를 낮추고, 반대로 5-HT가 낮으면 탄수화물 추구가 늘어 tryptophan↑→5-HT↑로 되먹임된다는 고전 루프를 배경으로 든다.
 - SK 채널은 세포내 Ca²⁺ 상승에 열려 K⁺ 유출로 과분극을 만들어 발화 확률을 낮춘다. **SK3는 DRN 5-HT 뉴런에 주로 존재**한다고 보고돼 있었으나, 임신기 5-HT 발화를 SK3가 통제하는지는 미지였다.
-- 선행 연구 Haddad-Tóvolli 2022(Nat Metab)는 **nucleus accumbens D2 수용체 뉴런의 도파민 신호**가 임신기 craving episode를 매개한다고 보고했고, 저자들은 본 연구를 그 위에 얹는 **별개의 5-HT·SK3 축 + DRN→VTA 회로**로 자리매김한다.
+- 선행 연구 Haddad-Tóvolli 2022(Nat Metab)는 **[[concept-nucleus-accumbens|nucleus accumbens]] D2 수용체 뉴런의 도파민 신호**가 임신기 craving episode를 매개한다고 보고했고, 저자들은 본 연구를 그 위에 얹는 **별개의 5-HT·SK3 축 + DRN→VTA 회로**로 자리매김한다.
 
 ### Method — "food-craving-like behavior"의 조작적 정의 (중요)
 - 저자 정의: *"기호성·보상성 음식을 획득·소비하려는 증가된 동기적 행동 drive"*. 사람의 craving에 대한 **유비(analogy)이며, 주관적 갈망을 측정한 것이 아니다**.

@@ -2,7 +2,7 @@
 title: Melanocortin system
 type: concept
 created: 2026-05-25
-updated: 2026-10-03
+updated: 2026-11-29
 aliases: [melanocortin pathway, POMC-MC4R system]
 ---
 
@@ -24,6 +24,8 @@ aliases: [melanocortin pathway, POMC-MC4R system]
 - ARC POMC → α-MSH → PVN·DMN·LHA MC4R → 식이 ↓ + EE ↑.
 - ARC AgRP → MC4R 차단 + GABA·NPY → 식이 ↑.
 - 두 집단 상호 길항 + 인근 BNC2 (Tan HL 2024) 보조.
+- **위협 맥락의 POMC 출력**: 굶긴 쥐가 학습된 위협을 만나 먹기를 끊는 수 분 단위 결정을 ARC POMC가 매개하며, 하류는 α-MSH → PVN CRH → HPA축이다 — 조건화군에서 Crh⁺ 뉴런의 **90%가 c-fos 공발현**(비조건화 30%), PVN CRH c-fos가 ARC POMC c-fos와 상관(r²=0.44, p=0.02), 혈중 CORT↑. ARC POMC를 hM4Di로 억제하면 섭식 지연과 freezing이 **함께** 줄고(n=5/군), POMC-vGlut2-KO는 표현형이 없어 전달물질은 glutamate가 아니라 α-MSH로 보인다 ([[miralpeix-2026-hypothalamic-pomc-neurons-gate|Miralpeix 2026]]). ⚠️ POMC→CRH 직접 연결·α-MSH 방출·MC4R 관여는 모두 미검증(저자 명시).
+- ⚠️ **AgRP의 보상축 출력은 멜라노코르틴 길항이 아니다**: PVH 국소 주입에서 **NPY만** 음식-dopamine·섭취를 증폭하고 MC4R 길항제 **SHU9119는 무효**(GABA_B baclofen도 무효), PVH **Y1R 뉴런 억제**가 AgRP 활성 효과를 재현했다 ([[bacharach-2026-a-hypothalamic-circuit-links-hunger|Bacharach 2026]], preprint). 위 "ARC AgRP → MC4R 차단 + GABA·NPY"(전형 서술)는 **섭식 항상성 축에 한정**해 읽어야 하며, hunger→mesolimbic dopamine 게이팅은 NPY–Y1R 쪽이다.
 
 ## 인간 단일유전자 비만 (★)
 - **MC4R** 변이 가장 흔 (~5% 중증 조기 비만, Farooqi 2003 NEJM).
@@ -52,7 +54,7 @@ aliases: [melanocortin pathway, POMC-MC4R system]
 
 ## 사용자 lab 함의
 - 사용자 임상 환자 melanocortin pathway 변이 screening 가치.
-- **MC4R agonist + GLP-1 agonist 병용** 미래 path (Park 2025 + setmelanotide).
+- **MC4R agonist + [[concept-glp-1|GLP-1]] agonist 병용** 미래 path (Park 2025 + setmelanotide).
 - Ghost POMC 가설 = 사용자 lab의 회로 가소성 모델 후보.
 
 ## 관련 페이지
@@ -71,7 +73,7 @@ aliases: [melanocortin pathway, POMC-MC4R system]
 - [[overview-next-gen-incretin-obesity-drugs-2026]] — 차세대 비만약 hub.
 - [[concept-hippocampus-feeding]] — MCH(LH orexigenic neuropeptide)는 melanocortin 계열과 명칭만 유사할 뿐 별개 시스템(대비; Halpern 2023 인간 dlHPC).
 - [[overview-appetite-energy-homeostasis]] — 큰 그림.
-- [[azevedo-2020-a-limbic-circuit-selectively-links]] — lateral septum LS^Nts의 20%가 `Mc3r`⁺ — 멜라노코르틴 수용체의 limbic system 좌표(인과 미검증) (eLife 2020).
+- [[azevedo-2020-a-limbic-circuit-selectively-links]] — [[concept-lateral-septum|lateral septum]] LS^Nts의 20%가 `Mc3r`⁺ — 멜라노코르틴 수용체의 limbic system 좌표(인과 미검증) (eLife 2020).
 - [[wang-2015-whole-brain-mapping-of-the-direct]] — ★ 멜라노코르틴 **세 갈래 투사 뉴런(ARC POMC·NTS POMC·ARC AgRP)을 하나의 배선 지도**로 정렬한 해부 backbone. **12개 핵(BST·DM·LH·Rch·TC·PVN·ARC·PAG·EW·LPB·RMg·ROb)이 셋 모두에 직접 투사** = 계 전체를 동시에 조율할 수 있는 공통 상류. 세 집단 모두 주요 입력원으로 **역방향 투사**를 되보냄 (Front Neuroanat 2015).
 - [[bonnefond-2026-the-genetics-of-obesity]] · [[concept-obesity-genetics]] — 단일유전자 비만 >85형 중 절반 이상이 leptin–melanocortin 경로; setmelanotide 3상(POMC/PCSK1 80%·LEPR 53%가 ≥10% 감량), FDA ≥2세 POMC·PCSK1·LEPR·BBS 승인, 이형접합 MC4R·PWS에선 미미 (Nat Metab 2026).
 - [[horvath-2026-hypothalamus-driven-brain-health-through]] — melanocortin 계를 **몸–뇌 소통의 관문**으로 재서술한 Neuron 리뷰. AgRP/POMC가 보상·학습·실행기능·사회행동까지 조형하고 말초에 대사 상태를 부과한다. ⚠️ MC4R **작용**이 AD 유사 모형 인지를 개선하는데 일부 기분·불안 패러다임에서는 **길항**이 유리 — 저자들은 회로 특이성으로 설명하되 집단을 특정하지 않는다.
