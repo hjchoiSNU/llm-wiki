@@ -104,3 +104,5 @@ journal: "NeuroImage 61:70–81 (online 2012-03-09). DOI: 10.1016/j.neuroimage.2
 - [[wu-2022-rapid-learning-of-a]] — 신생아 fNIRS 학습 연구. 본 논문은 결과가 건강한 성인에 한정되며 영아는 별도 확인이 필요하다고 명시.
 - [[concept-digital-therapeutics]] — 인지·정서 과제 기반 DTx 효과를 prefrontal fNIRS로 잴 때, 개입이 바꾸는 자율신경 각성 자체가 HbO "활성"으로 섞일 수 있다.
 - [[concept-transcranial-electrical-stimulation]] — 이마에 전극을 두는 비침습 자극의 효과를 fNIRS로 읽을 때, 자극이 유발할 수 있는 피부·자율신경 반응을 뇌 반응과 분리해야 한다는 점에서 같은 문제.
+- [[tachtsidis-2016-false-positives-and-false]] — 위양성·위음성 정의와 대응 4가지. O₂Hb·HHb가 같은 방향이면 전신 혼입 의심.
+- [[ward-2026-full-model-optimisation-of-the]] — 파이프라인 자동 최적화(PSO). ⭐ HbO 단독 block 평균 판정기라 가설 확인 쪽으로 최적화될 위험.

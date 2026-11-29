@@ -94,3 +94,5 @@ fNIRS 커뮤니티가 공통 파일 포맷 SNIRF(2022 승인)는 갖췄지만 �
 - [[yucel-2025-fnirs-reproducibility-varies-with]] — 같은 데이터를 여러 팀이 분석한 many-analyst 재현성 연구(FRESH). 공유 가능한 표준 데이터 구조가 이런 연구의 전제가 된다.
 - [[scholkmann-2022-systemic-physiology-augmented-functional]] — 전신 생리를 함께 재는 SPA-fNIRS. 내장 센서는 SNIRF `aux`에, 별도 장비 생리 신호는 BIDS physio 규격으로 저장하는 규칙이 바로 적용된다.
 - [[von-luehmann-2020-using-the-general-linear]] — short-separation 회귀를 쓰는 GLM. `short_channel` 열 표기가 이런 분석 파이프라인의 입력이 된다.
+- [[ward-2026-full-model-optimisation-of-the]] — FRESH 데이터를 .snirf로 읽어 파이프라인을 최적화한 논문. 표준 포맷이 자동 분석 도구의 입력이 되는 사례.
+- [[kawaguchi-2025-phantom-for-standardization-in-functional]] — 장비 표준 phantom 논문. 장비마다 파장·흡수 스펙트럼에 따라 신호 크기가 달라지므로 공유 데이터에 파장 정보가 필요하다.

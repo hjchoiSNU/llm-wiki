@@ -72,7 +72,7 @@ ingested_by: claude-opus5.5
 
 ## 관련 페이지
 - [[wu-2022-rapid-learning-of-a]] — 같은 질문(신생아의 말소리 학습)을 14년 뒤 **52채널·5시간 훈련·수면 후 재검사**로 확장. 본 논문의 "세션 내 첫 vs 마지막 블록" 비교를 "훈련 전후 + active control" 설계로 발전시킨 계보.
-- [[gervain-2023-using-functional-near-infrared-spectroscopy]] — 같은 제1저자의 2023년 리뷰. 본 연구 같은 신생아 언어 fNIRS가 분야의 출발점이었음을 회고하고 향후 과제를 정리.
+- [[gervain-2023-using-functional-near-infrared-spectroscopy]] — 같은 제1저자의 2023년 리뷰. 본 연구 같은 신생아 언어 fNIRS가 분야의 출발점이었음을 회고하고, **본 논문을 35개 lab·11개국이 복제하는 ManyBabies 3 NIRS 프로젝트**(registered report)를 소개.
 - [[gemignani-2023-reproducibility-of-infant-fnirs]] — 같은 lab의 영아 fNIRS 메타분석. 본 논문의 반복 구조(ABB) 효과를 포함한 언어 패러다임들의 **재현성과 효과크기**를 점검.
 - [[rene-2025-prenatal-linguistic-exposure-shapes]] — 신생아 언어 반응이 **태내 노출**에 따라 달라짐을 보인 후속(Gervain 공저). 본 논문의 "타고난 지각 편향" 해석과 짝을 이룸.
 - [[concept-fnirs]] — fNIRS hub. 본 논문은 short-separation·GLM 이전 세대의 블록 평균 분석이라 두피·전신 생리 혼입 제거가 없다는 점을 염두에 둘 것.

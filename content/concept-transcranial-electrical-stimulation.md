@@ -46,3 +46,4 @@ aliases: [tES, tDCS, tACS, tRNS, 경두개 전기자극, transcranial electrical
 - [[yucel-2025-fnirs-reproducibility-varies-with]] — 개인 수준 fNIRS 판정은 팀 간 일치도가 낮고 SNR에 좌우된다. 자극 반응자 판정 시 주의.
 - [[scholkmann-2022-systemic-physiology-augmented-functional]] — 자극 효과를 fNIRS로 읽을 때 자율신경·호흡·혈압을 함께 재야 하는 이유(SPA-fNIRS).
 - [[yucel-2021-best-practices-for-fnirs]] — 비침습 뇌자극 중 fNIRS 모니터링의 보고 기준(시간 동기화, 센서 두께, 정합).
+- [[li-2026-fnirs-guided-neuronavigated-rtms-augments]] — 개인 fNIRS 활성 정점 채널을 rTMS 표적으로 쓴 실어증 이중맹검 RCT.

@@ -39,9 +39,46 @@ aliases: [fNIRS, NIRS, functional near-infrared spectroscopy, 근적외선 분�
 - 개인 단위 반응자 판정(예: 자극·DTx 반응자)은 팀 간 일치가 가장 낮은 영역 → 사전 등록한 ROI·파이프라인, 정답을 아는 합성 데이터로 검증([[yucel-2025-fnirs-reproducibility-varies-with]]).
 - 분류 정확도가 높게 나와도 전신 생리에서 왔을 수 있다([[von-luehmann-2020-using-the-general-linear]], [[concept-joint-brain-behaviour-modelling]]).
 
+### 2026-11-29 특집 확장 — 30편 추가
+특집 읽는 순서: [[overview-fnirs-methodology]](방법론 지도) → [[overview-fnirs-hrf-analysis]](HRF 모델링, HbO 중심 분석) → [[overview-fnirs-event-related-analysis]](event 이후 반응 분석 단계별) → [[concept-diffuse-optical-tomography]](고밀도 DOT).
+
+**위양성·위음성의 정의**
+- [[tachtsidis-2016-false-positives-and-false]]: 위양성·위음성을 "신경혈관 결합이 아닌 전신 생리·두피 혈류가 만든 신호 변화"로 정의한다. 대응은 설계, short channel(성인 8.4 mm), GLM/ICA/PCA, 다중모달 측정 네 가지다. **O₂Hb·HHb가 같은 방향으로 움직이면 전신 혼입을 의심**하고, O₂Hb가 HHb보다 더 오염된다고 본다.
+
+**HbO 중심 분석의 위험 (⭐)**
+- [[ward-2026-full-model-optimisation-of-the]]는 파이프라인 최적화의 활성 판정을 **block 평균 HbO 하나**로 했다. 근거는 FRESH 다수 관행이다. 판정은 자극 전 vs 기대 정점, 기대 정점 vs 2× 시점의 두 t 검정(0.5 s 창, t = 50)이다. 그런데 과제 유발 두피 아티팩트는 HbO에 몰린다([[kirilina-2012-the-physiological-origin-of]]). 따라서 HbO만 보는 분석에는 HbR 방향 확인과 SS 회귀가 필수다. 상세는 [[overview-fnirs-hrf-analysis]].
+- 초기 BCI 관행도 HbO 평균·기울기 특징과 LDA가 주류였다([[naseer-2015-fnirs-based-brain-computer-interfaces]]).
+
+**신호 품질·움직임 보정**
+- 사후 보정법 비교: spline이 MSE, wavelet이 CNR에서 최고였고, 시행 배제는 이득이 없었다([[cooper-2012-a-systematic-comparison-of]]). 발화 과제의 턱 움직임처럼 HRF와 시간 동기된 아티팩트에는 wavelet이 최선이었다([[brigadoi-2014-motion-artifacts-in-functional]]). → 씹기·삼키기 과제에 직접 관련된다(위키 해석).
+- 반대 입장도 있다. 움직임 보정 없이 AR-IRLS robust 통계로 위양성을 통제하자는 것이다([[santosa-2018-the-nirs-brain-analyzir]]). 앞의 두 연구는 HRF 복원 정확도를, 이 입장은 위양성 통제를 최적화한다.
+- bad channel 자동 탐지와 보고 카드([[gerloff-2024-nireject-toward-automated-bad]]): 최다 인용 100편 중 68%가 채널 배제를 보고하지 않았다. 심박 대역 scalogram을 CNN에 넣는 품질 판정도 있다([[guglielmini-2026-dl-qc-fnirs-a-deep-learning]]).
+
+**표준·데이터·도구**
+- 용어 322개 합의([[stute-2025-the-fnirs-glossary-project-a]]), NIRS-BIDS/SNIRF([[luke-2025-nirs-bids-brain-imaging-data]]), IEC 표준 phantom([[kawaguchi-2025-phantom-for-standardization-in-functional]]), Python 프레임워크 Cedalion([[middell-2026-cedalion-tutorial-a-python-based]]), MATLAB AnalyzIR([[santosa-2018-the-nirs-brain-analyzir]]).
+- 파이프라인 자동 최적화([[ward-2026-full-model-optimisation-of-the]]): 찾은 순서는 OD → TDDR → HP 0.001 Hz → MBLL → LP 0.27 Hz → SSR이다. 비용함수가 가설 일치라 순환성 위험이 있다.
+
+**재현성·신뢰도**
+- 개인 활성의 재검사 ICC는 0.13–0.18로 낮다. 집단 ROI 패턴(r = .87)과 연결성(r ≈ .7/.97)은 안정적이다([[kelly-2026-evaluating-the-reliability-of-functional]]). 영아 23개 연구 메타분석에서는 lab 효과가 없었지만, 거의 한 lab 계보의 자료다([[gemignani-2023-reproducibility-of-infant-fnirs]]). 다세션 dense sampling으로 개인 신뢰도가 0.25에서 0.92로 올랐다([[rahimpour-jounghani-2025-wearable-fnirs-platform-for]]).
+
+**장비 — 착용형·고밀도**
+- [[vidal-rosas-2023-wearable-high-density-fnirs-and]], [[obrien-2024-ninjanirs-an-open-hardware]], [[fogarty-2025-functional-brain-mapping-using]], [[markow-2025-ultra-high-density-imaging]], [[sherafati-2025-a-high-density-diffuse-optical]] → hub [[concept-diffuse-optical-tomography]].
+
+**영아·발달**
+- [[gervain-2008-the-neonate-brain-detects]], [[gervain-2023-using-functional-near-infrared-spectroscopy]](미성숙 신경혈관 결합, 영아 HRF는 정형이 아님), [[collins-jones-2024-whole-head-high-density-diffuse-optical]], [[rene-2025-prenatal-linguistic-exposure-shapes]], [[greenhalgh-2026-cross-paradigm-fnirs-brain-activity]]. 이들 중 다수는 short-separation 회귀가 없다.
+
+**응용**
+- 인지신경과학 전망([[pinti-2020-the-present-and-future-use]]), 인공와우 결과 예측([[esmaelpoor-2025-dynamic-functional-connectivity-following-cochlear]]), 연속 이야기 속 event 단위 GLM([[yu-2025-neural-processing-of-childrens-theory]]), fNIRS 표적 rTMS RCT([[li-2026-fnirs-guided-neuronavigated-rtms-augments]]), hyperscanning 주파수 대역([[zhou-2026-addressing-arbitrary-choices-of-frequency]]).
+
+**문헌 간 충돌 (확인 필요)**
+- short-separation 거리: 성인 <10 mm([[cooper-2012-a-systematic-comparison-of]]) vs <15 mm([[yucel-2021-best-practices-for-fnirs]]). 영아 2.15 mm([[tachtsidis-2016-false-positives-and-false]]) vs 4–5 mm([[yucel-2021-best-practices-for-fnirs]]).
+- 채널 정의: 파장 하나([[luke-2025-nirs-bids-brain-imaging-data]]) vs 광원–검출기 쌍([[yucel-2021-best-practices-for-fnirs]], [[stute-2025-the-fnirs-glossary-project-a]]).
+- FRESH 참여 팀 수: 38팀([[yucel-2025-fnirs-reproducibility-varies-with]]) vs 35팀(Cedalion 논문 서술, [[middell-2026-cedalion-tutorial-a-python-based]]).
+
 ### 위키 공백
-- 위양성·위음성 종합 리뷰(Tachtsidis & Scholkmann 2016)와 움직임 보정 비교(Brigadoi 2014)는 우선순위로 골랐지만 PDF 미확보로 미수록.
+- (해소) Tachtsidis & Scholkmann 2016, Brigadoi 2014 — 2026-11-29 수록.
 - 섭식·음식 cue를 fNIRS로 잰 원 연구는 아직 위키에 없다.
+- TMS·hyperscanning 개념 페이지가 없다.
 
 ## 관련 페이지
 - [[von-luehmann-2020-using-the-general-linear]] — GLM with short-separation, 단일시행 분석 기준.
@@ -54,3 +91,6 @@ aliases: [fNIRS, NIRS, functional near-infrared spectroscopy, 근적외선 분�
 - [[concept-digital-therapeutics]] — 휴대형 측정이 필요한 분야.
 - [[concept-transcranial-electrical-stimulation]] — 비침습 자극 효과를 읽는 도구로서의 fNIRS.
 - [[concept-interoception]] — SPA-fNIRS가 다루는 뇌–몸 상호작용.
+- [[overview-fnirs-methodology]] · [[overview-fnirs-hrf-analysis]] · [[overview-fnirs-event-related-analysis]] — fNIRS 특집 종합 3편.
+- [[concept-diffuse-optical-tomography]] — 고밀도 DOT hub.
+- 2026-11-29 추가 논문 30편은 위 `### 2026-11-29 특집 확장` 절에 주제별로 연결돼 있다.

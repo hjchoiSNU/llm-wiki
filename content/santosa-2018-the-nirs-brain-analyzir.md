@@ -81,3 +81,11 @@ fNIRS 자료의 **고유한 잡음 구조**(시간상관된 생리 잡음, 움�
 - forward model 구현을 "NIRFAST toolbox [19,20]"로 인용하지만 [19]·[20]은 본문 다른 곳에서 HOMER-2·NIRS-SPM 참고문헌이다.
 - "보정 없이 robust 통계" 권고는 [[cooper-2012-a-systematic-comparison-of]]·[[brigadoi-2014-motion-artifacts-in-functional]]의 "움직임 보정을 일상적으로 적용" 권고와 충돌한다. 앞의 두 논문은 HRF 복원 정확도(MSE·CNR)를, 이 논문은 위양성 통제를 목표로 한 결론이다.
 - 원본 PDF는 author manuscript라 출판본과 세부가 다를 수 있다.
+
+## 관련 페이지
+- [[concept-fnirs]] — fNIRS hub. 분석 소프트웨어·통계 모형 선택 항목.
+- [[von-luehmann-2020-using-the-general-linear]] — GLM에 short-separation regressor를 넣는 방법. AnalyzIR의 `StimulusVector` nuisance regressor 기능과 대응.
+- [[yucel-2021-best-practices-for-fnirs]] — prewhitening·colored noise·다중비교 보고 권고. AR-IRLS·FDR이 구체 구현 예.
+- [[yucel-2025-fnirs-reproducibility-varies-with]] — 채널 vs ROI, 다중비교, GLM 선택이 결과를 바꾼다는 근거. AnalyzIR의 ROI·mixed-effects 설계 선택과 직접 관련.
+- [[cooper-2012-a-systematic-comparison-of]] · [[brigadoi-2014-motion-artifacts-in-functional]] — "움직임 보정을 하라"는 반대 권고(HRF 복원 정확도 관점).
+- [[gerloff-2024-nireject-toward-automated-bad]] — AnalyzIR 기본 probe로 합성 자료를 만들었고 AnalyzIR의 SNR·SCI·peak power·Phoebe 구현을 비교 대상으로 씀.

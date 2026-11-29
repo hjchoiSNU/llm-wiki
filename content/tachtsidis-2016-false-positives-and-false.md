@@ -86,3 +86,6 @@ fNIRS에서 측정한 혈역학 반응이 신경혈관 결합이 아니라 **과
 - [[yucel-2025-fnirs-reproducibility-varies-with]] — 처리 선택에 따라 결과가 달라진다는 재현성 연구. 위양성/위음성 문제가 파이프라인 수준에서도 나타남을 보여 준다.
 - [[concept-cue-reactivity]] — 음식 cue 반응은 자율신경 반응을 동반하므로 이 논문이 말한 "강한 전신 활성 과제"에 해당할 수 있다.
 - [[concept-interoception]] — 심박·혈압·호흡 같은 전신 신호가 여기서는 혼입원이지만, 내수용 연구에서는 측정 대상이기도 하다.
+- [[stute-2025-the-fnirs-glossary-project-a]] — 같은 저자(Tachtsidis, Scholkmann)가 참여한 용어집. 이 논문의 cross-talk 정의가 용어집 항목에 거의 그대로 들어갔다. 다만 용어집의 Channel 항목은 깊이를 "source–detector 거리의 약 절반"으로 표시해, 이 논문의 "D < 0.5 SDS"와 표현이 다르다.
+- [[kawaguchi-2025-phantom-for-standardization-in-functional]] — 이 논문이 언급한 파장 선택·crosstalk 문제가 장비 간 신호 크기 차이로 나타남을 phantom으로 보여 준 표준화 논문.
+- [[ward-2026-full-model-optimisation-of-the]] — HbO 단독 사용 논쟁의 근거로 이 논문을 인용했다(인용 번호를 030401로 잘못 적음). 가설에 맞춰 파이프라인을 최적화하는 방식은 이 논문이 경고한 위양성 위험과 긴장 관계에 있다.

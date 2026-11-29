@@ -96,5 +96,6 @@ fNIRS 분야의 학제 간 용어 혼란을 줄이려고, 76명의 연구자가 
 - [[luke-2025-nirs-bids-brain-imaging-data]] — 같은 해의 데이터 구조 표준. NIRS-BIDS가 메타데이터 온톨로지 링크로 이 용어집을 권한다. 채널 정의는 다르다.
 - [[yucel-2025-fnirs-reproducibility-varies-with]] — 동기 절에서 인용한 FRESH 재현성 프로젝트.
 - [[tachtsidis-2016-false-positives-and-false]] — cross-talk 정의가 그 논문의 문장과 거의 같다. 위양성·위음성 문제를 이해하는 데 필요한 용어(physiological noise, short-separation channel)의 정의를 여기서 찾을 수 있다.
-- [[kubota-2025-phantom-for-standardization-in]]
+- [[kawaguchi-2025-phantom-for-standardization-in-functional]] — 용어집 초기 목록 18개의 출처인 IEC 80601-2-71의 표준 phantom 구현. mBLL·molar absorption coefficient 정의가 그 논문의 장비 시험 계산에 그대로 쓰인다.
 - [[von-luehmann-2020-using-the-general-linear]] — short-separation channel·HRF·GLM 용어를 실제 분석에 쓴 사례.
+- [[ward-2026-full-model-optimisation-of-the]] — 공동저자(Orihuela-Espina)가 겹치는 파이프라인 자동 최적화 논문. 그 도구상자의 함수(OD, mBLL, motion correction, short-channel regression)를 이 용어집 정의로 읽을 수 있다.

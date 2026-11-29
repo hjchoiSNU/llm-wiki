@@ -8,6 +8,21 @@
 한 줄 요약. 변경된 페이지는 [[wikilink]]로.
 ```
 
+## 2026-11-29 — ingest (fNIRS 특집: raw 미정리 fNIRS/DOT 30편 + overview 3편 + DOT hub, Opus 5.5 병렬)
+`llm-wiki-raw`를 위키 `source:`·제목과 대조해 **미정리 논문 31편**을 찾았다(나머지 PDF는 다른 파일명으로 이미 수록, docx·pptx·digest·메타데이터만 있는 txt 2건 제외). 웹 미사용. raw는 읽기 전용(Korean 경로 때문에 scratchpad에 복사해 pdftotext 추출 후 삭제).
+- **신호 품질·움직임 보정 (5)**: [[cooper-2012-a-systematic-comparison-of]] · [[brigadoi-2014-motion-artifacts-in-functional]] · [[santosa-2018-the-nirs-brain-analyzir]] · [[gerloff-2024-nireject-toward-automated-bad]] · [[guglielmini-2026-dl-qc-fnirs-a-deep-learning]]
+- **표준·용어·파이프라인 (5)**: [[tachtsidis-2016-false-positives-and-false]] · [[stute-2025-the-fnirs-glossary-project-a]] · [[luke-2025-nirs-bids-brain-imaging-data]] · [[kawaguchi-2025-phantom-for-standardization-in-functional]] · [[ward-2026-full-model-optimisation-of-the]]
+- **착용형·고밀도 fNIRS/DOT (7)**: [[vidal-rosas-2023-wearable-high-density-fnirs-and]] · [[obrien-2024-ninjanirs-an-open-hardware]] · [[fogarty-2025-functional-brain-mapping-using]] · [[markow-2025-ultra-high-density-imaging]] · [[sherafati-2025-a-high-density-diffuse-optical]] · [[rahimpour-jounghani-2025-wearable-fnirs-platform-for]] · [[middell-2026-cedalion-tutorial-a-python-based]]
+- **영아·발달 (6)**: [[gervain-2008-the-neonate-brain-detects]] · [[gervain-2023-using-functional-near-infrared-spectroscopy]] · [[gemignani-2023-reproducibility-of-infant-fnirs]] · [[collins-jones-2024-whole-head-high-density-diffuse-optical]] · [[rene-2025-prenatal-linguistic-exposure-shapes]] · [[greenhalgh-2026-cross-paradigm-fnirs-brain-activity]]
+- **리뷰·응용 (7)**: [[naseer-2015-fnirs-based-brain-computer-interfaces]] · [[pinti-2020-the-present-and-future-use]] · [[esmaelpoor-2025-dynamic-functional-connectivity-following-cochlear]] · [[yu-2025-neural-processing-of-childrens-theory]] · [[kelly-2026-evaluating-the-reliability-of-functional]] · [[li-2026-fnirs-guided-neuronavigated-rtms-augments]] · [[zhou-2026-addressing-arbitrary-choices-of-frequency]]
+- **특집 종합 (신규 4)**: [[overview-fnirs-methodology]](입구·충돌표·섭식 설계 권고) → [[overview-fnirs-hrf-analysis]](HRF 모델링, ⭐ HbO 단독 vs HbO+HbR) → [[overview-fnirs-event-related-analysis]](event 이후 반응 분석 단계별·섭식 체크리스트) → [[concept-diffuse-optical-tomography]](DOT hub).
+- **Ward 2026 보강(사용자 요청)**: `### ⭐ HbO 중심 활성 판정 — 단계별 상세` 절 신설(원문 §5.4·§5.7·§6.3 재확인: block 평균 HbO, 자극 전 vs 기대 정점·정점 vs 2×정점 t 검정, 0.5 s 창, t ≥ 50, ROI 5채널 중 1개 규칙, 정점 시각 숫자는 원문에 없음) + 위키 해석 6개 + 섭식 과제 최소 처방 5개. takeaway에도 강조 줄. 그래프·도식 설명은 별도 비공개 artifact로 제작(위키 밖).
+- **hub·index**: [[concept-fnirs]]에 `### 2026-11-29 특집 확장` 절과 문헌 간 충돌 목록 추가, 위키 공백 갱신(Tachtsidis·Brigadoi 해소). [[index]] 🧪 방법론 아래 `### 인간 광학 신경영상 — fNIRS / DOT` 하위 섹션 신설(9개 소주제, 기존 fNIRS 6편+hub 이동). 총 페이지 수 갱신.
+- **역링크 44개**: yucel-2021(9)·yucel-2025(7)·von-luehmann-2020 GLM(5)·scholkmann-2022(5)·wu-2022(3)·kirilina-2012(2)·concept-early-life-adversity·concept-cue-reactivity·concept-digital-therapeutics(각 2)·von-luehmann-2020 tCCA·concept-maternal-programming-hypothalamus·concept-food-insecurity·concept-prefrontal-cortex-feeding·concept-vagus-nerve-stimulation·antal-2022·concept-transcranial-electrical-stimulation(각 1).
+- **주요 문헌 간 충돌**: SS 거리(성인 <10 vs <15 mm, 영아 2.15 vs 4–5 mm) · 채널 정의(BIDS 파장 하나 vs 광원–검출기 쌍) · FRESH 38 vs 35팀(35는 데이터셋별 제출로 추정) · 움직임 보정 필요성(Cooper·Brigadoi vs Santosa) · HRF 정점(4–6 s) · 침투 깊이(1.5–2 vs 3–4 cm) · HbO 단독 분석 논문 다수(Ward·Cooper·Guglielmini·Zhou·Yu) vs Kirilina의 HbO 전용 두피 아티팩트.
+- **보류**: PLOS Biol 2026 "Two parallel lateral hypothalamic GABAergic projections… pain and anxiety" — 이 세션 응답이 안전 분류기로 끊겨 §1 모델 운용 규칙대로 재시도하지 않음. **Opus 5 세션에서 ingest 필요**. 페이지 미생성.
+- **검증**: 새·수정 페이지 43개의 `[[wikilink]]` 전부 실제 파일 확인(깨진 링크 0). in-progress 페이지 없음.
+
 ## 2026-11-29 — ingest (안전 분류기로 끊겼던 2건 마무리, Opus 5 이어 씀)
 
 CLAUDE.md §1 "모델 운용" 3–4항에 따라, 같은 날 Opus 5.5 병렬 ingest에서 생물학 안전 분류기로 중단됐던 **두 곳을 새 Opus 5 세션에서 이어 썼다**. 웹 미사용. raw PDF 미접촉(읽기 전용, pdftotext로 텍스트만 추출).

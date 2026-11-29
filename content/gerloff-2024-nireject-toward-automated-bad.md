@@ -46,3 +46,56 @@ ingested_by: claude-opus5.5
 - 계층화 60/40 train-test 분할, 시드를 바꿔 10회 반복. 실제 자료의 정답은 전문가 평가, 합성 자료는 알려진 정답.
 - 주 지표는 **precision**(위양성은 재검토 부담이 되므로 "bad라고 한 것이 맞는가"를 중시) + ROC-AUC(불균형에서 편향될 수 있음 주의). 평가량 실험은 AUC-PR(average precision).
 - 비교: Bayesian signed-rank test, ROPE ±0.01, 신뢰수준 90%의 critical difference 도표.
+
+### 결과
+**bad channel 탐지의 영향(S14 시뮬레이션)**
+- 개인 평균 파형: 탐지 없이 분석하면 HRF와의 MSE가 **80.04 × 10⁻¹²**, 완벽한 탐지 후에는 **1.05 × 10⁻¹²**.
+- 100명 집단 GLM(HbO, 선형혼합모형): 완벽한 탐지 시 좌측 전두에 유의한 효과가 있었지만 탐지 없이 분석하면 장거리 16채널 중 **4채널은 유의성 소실, 2채널은 유의성 감소, 1채널은 p값 증가**.
+
+**현재 관행(2022년 최다 인용 fNIRS 논문 100편, PRISMA 준수 검색)**
+- **68%가 bad channel 탐지를 보고하지 않음**(= 보고 32%). 가장 많이 쓴 방법: 육안 검사 12%, SNR 11%, CoV 8%. ML은 0편(추가 검색으로 지도학습 2편 확인).
+- 탐지 변수 보고 20%, 제외 신호 수 보고 **7%**, 제외 참가자 수 보고 **3%**, 제외 채널 상세(위치 등) 1편. 가장 많이 쓴 도구는 Homer2(SNR·signal level).
+
+**Q1 실제 자료 성능**
+- ROC-AUC는 **SCI와 반지도 FEAWAD가 공동 1위**(rank 1.5). 그러나 SCI는 bad를 많이 잡는 대신 위양성이 많아 **precision이 낮다**(precision rank 9.5). Phoebe는 거의 모든 채널을 bad로, peak power는 거의 아무것도 bad로 잡지 않았다. signal level은 R22에서 낮은 성능.
+- precision: **반지도 NiReject rank 1.0 > XGBOD 2.0 > FEAWAD 3.0 > 비지도 NiReject 4.0**. 단 NiReject–XGBOD 차이와 FEAWAD–비지도 NiReject 차이는 실질적 의미가 없었다. 비지도 NiReject는 모든 비지도·임계값 방법보다 precision이 높았다. HBOS는 precision rank 5.5지만 ROC-AUC는 SCI보다 낮음. CoV가 Phoebe보다 전문가 평가와 더 비슷.
+- 자료 간 precision 변동: 비지도 NiReject σ = 0.030, 반지도 NiReject σ = 0.024, **SCI σ = 0.117**.
+- 실행 시간: 반지도 NiReject 학습 14.39 s(N21)·44.40 s(R22) vs XGBOD 109.32 s·946.85 s. 비지도 NiReject 학습 0.27 s·1.15 s. HBOS가 가장 빠름.
+
+**Q2 현상별 성능(S1–S13)**
+- 임계값 방법은 특정 현상에만 강하다: CoV는 shift에 좋고 비정상 생리 결합에는 실패. SCI·CoV는 5개 현상 중 3개에 민감. **비지도 NiReject만 5개 현상 모두에 민감**. 그러나 모든 현상에서 1등인 방법은 없었고, 특화 지표(예: SCI)가 자기 영역에서는 일반 탐지기보다 나았다.
+- SCI는 spike가 두 파장에 동시에 나타나 높은 SCI를 만들므로 다중 spike와 단방향 shift를 못 잡고, 양방향 shift는 잡았다. signal level은 단방향 shift에만 민감. Phoebe·peak power는 신뢰할 만한 탐지가 없었다(기본 임계값 탓일 수 있음).
+
+**Q3 자료 특성 변화(R22)**
+- 오염률 1–50%: SCI는 ROC-AUC 일정·precision은 오염률과 함께 상승(대부분의 bad와 상당수 정상 신호가 임계값을 넘기 때문). **반지도 NiReject만 오염률이 늘수록 성능이 함께 좋아졌다**. XGBOD는 c > 5%부터 ROC-AUC 급락, precision은 c ≈ 10%까지 오른 뒤 요동(구성 비지도 탐지기들이 오염률·중복 자료에 취약).
+- 평가량: 반지도 NiReject와 XGBOD는 bad 채널의 약 **30%**가 평가되면 AUC-PR이 점근에 도달. FEAWAD는 3–6%면 충분했지만 최고치가 더 낮았다.
+- 평가 오류: 모든 반지도 탐지기가 bad 라벨 오류 **15%까지는** 견뎠고, 그 이상에서 급락.
+
+**Q4 Hybrid NiReject(S14)**
+- 평가자 1: 신호 **533개(21.32%)** 평가, 그중 90개를 bad로(진양성 86). 평가자 2: **370개(14.8%)** 평가, 90개를 bad로(진양성 70). 두 경우 모두 hybrid가 비지도 NiReject보다 precision·ROC-AUC가 높았다. 지도학습 선행연구의 75% 평가와 대비.
+- 다만 **전문가 육안 평가 자체의 precision이 두 모델보다 높았다** — 육안 검사는 정밀하지만 재현성이 낮다는 것이 저자 결론.
+
+### 고찰·권고
+- 반지도 NiReject는 성능·실행 시간·고오염 상황의 견고성에서 두드러졌고, 완전 자동이 필요하면 비지도 NiReject가 가장 정밀했다. 임계값 방법 중에서는 SCI가 가장 믿을 만한 후보(위양성 주의).
+- 평가자 교육(시뮬레이션·공개 자료), 평가자 간 일치도 측정, 예·반례가 있는 명확한 지시를 권장.
+- **Bad channel reporting card**(Fig. 9): 도구, 탐지 방법, 변수, 오염률, 제외 신호·참가자 수, 채널·참가자별 탐지 점수. [[yucel-2021-best-practices-for-fnirs]] 지침과 함께 쓰도록 제안.
+- 한계·향후: 임계값 방법은 기본값만 평가(다른 임계값이면 결과가 달라질 수 있음). 연령 효과는 체계적으로 보지 못함(FOOOF로 일부 대응). **나쁜 short-distance 채널은 SS 회귀를 통해 장거리 신호를 오히려 망칠 수 있으므로** SS 채널을 여러 개 두고 나쁜 것을 제외할 것(반지도 NiReject는 위치 정보로 둘을 구분 가능). 영상·가속도계를 넣은 다중모달 탐지, neurofeedback·BCI용 온라인 탐지(HBOS·NiReject는 속도상 가능).
+
+### 내부 불일치·주의점
+- Hybrid 실험(§3.5)은 S14의 "참 오염률 c = 30%"라고 쓰지만, 방법(§2.2.2, Table 1)에서는 S14를 포함한 모든 합성 자료의 오염률이 **10%**다.
+- R22 신호 수가 Table 1·§2.2.1에서는 5984, 고찰(§4.1.1)에서는 N = 5922로 다르다.
+- §2.3.5 spike 절 제목이 "dataset S1–S13, S14"라고 쓰지만 Table 1에서 spike 자료는 S1–S3뿐이다. Table 1의 S8 빈도 표기("24 n n")도 오기.
+- §3.4.1은 오염률 결과를 "Figure 5(a)"로 인용하지만 해당 그림은 Fig. 6(a)–(b)다.
+- 연구 질문은 Q1–Q4인데 고찰 소절은 Q1–Q6으로 번호가 늘어난다. "XGBOT", "XBOD" 같은 오타.
+- SCI를 특징으로 넣을 때 "창 단위 OD의 **autocorrelation**"이라고 쓰는데, 정의(§2.4.1)는 두 파장 간 **교차상관**이다.
+- R22 아동(평균 14.26세)을 고찰에서는 "adolescents"라고 부른다.
+- 실제 자료의 "정답"이 전문가 평가이므로 성능은 "평가자와의 일치도"이며, 영향 분석·hybrid 평가는 합성 자료(S14)에만 근거한다.
+
+## 관련 페이지
+- [[concept-fnirs]] — fNIRS hub. 채널 품질 관리(bad channel pruning) 항목.
+- [[guglielmini-2026-dl-qc-fnirs-a-deep-learning]] — 지도학습 DL(scalogram + CNN) 대안. 이 논문의 "보고 32%" 결과를 인용.
+- [[yucel-2021-best-practices-for-fnirs]] — 채널별 SNR·cardiac power 배제 기준과 남은 참가자 수 보고 권고. reporting card는 이를 보완.
+- [[yucel-2025-fnirs-reproducibility-varies-with]] — 저품질 자료 처리 방식이 팀 간 결과 차이의 주요 원인. 공저자 Yücel.
+- [[santosa-2018-the-nirs-brain-analyzir]] — 합성 자료 생성 함수와 기본 probe의 출처, 비교한 임계값 방법의 구현 도구.
+- [[von-luehmann-2020-improved-physiological-noise-regression]] — short-separation 회귀 기반 방법. 이 논문은 나쁜 SS 채널이 회귀를 통해 장거리 신호를 오염시킬 수 있다고 경고.
+- [[cooper-2012-a-systematic-comparison-of]] · [[brigadoi-2014-motion-artifacts-in-functional]] — 채널을 버리지 않고 보정으로 살리는 단계(움직임 보정).

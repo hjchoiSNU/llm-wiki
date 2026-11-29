@@ -36,3 +36,5 @@ updated: 2026-11-29
 - [[hutelin-2026-metabolic-and-neural-responses-to]] — 식후 대사(carbohydrate oxidation·RER) 개인차가 UPF vs non-UPF 음식 사진의 striatal·STG 반응과 연관; value 부호화는 fusiform·lingual·striatum에서 가공도별로 반대 (Nat Metab 2026).
 - [[coddington-2023-mesolimbic-dopamine-adapts-the-rate]] — 보상 감각에 대한 초기 DA 반응이 큰 개체는 준비적 정책을 덜 배우고, 초생리 DA는 cue에 가치 같은 반응을 가르친다 → cue 과반응 개체차의 학습 모델 후보(저자는 약물 cue 과민성과 연결).
 - [[yucel-2021-best-practices-for-fnirs]] — 음식 cue 반응을 fNIRS로 잴 때의 설계·보고 기준(조건 순서·ISI 무작위화, 자율신경 혼입 제거).
+- [[fogarty-2025-functional-brain-mapping-using]] — 전두피 VHD-DOT(9.75 mm)가 같은 피험자 fMRI와 일치, 영화 장면 디코딩. 음식 영상 cue 설계 참조.
+- [[yu-2025-neural-processing-of-childrens-theory]] — 연속 이야기 청취 중 단어 단위 event GLM(아동 ToM). 연속 자연 자극 + 사건 GLM 설계 틀.

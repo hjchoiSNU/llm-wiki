@@ -87,3 +87,6 @@ journal: "Nature Human Behaviour 6, 1169–1179 (2022). DOI: 10.1038/s41562-022-
 - [[von-luehmann-2020-improved-physiological-noise-regression]] — short-separation에 더해 가속도계 등 보조 신호로 전신·움직임 간섭을 빼는 GLM 확장.
 - [[scholkmann-2022-systemic-physiology-augmented-functional]] — 전신 생리를 함께 재는 SPA-fNIRS 틀.
 - [[concept-fnirs]] — fNIRS hub: 신호 혼입, 혼입 제거 방법의 발전 순서, 재현성, 섭식 연구 적용.
+- [[gervain-2008-the-neonate-brain-detects]] — 신생아가 인접 반복 구조(ABB)를 구별한 고전적 영아 언어 fNIRS.
+- [[rene-2025-prenatal-linguistic-exposure-shapes]] — 태내 언어 노출이 출생 시 피질 반응을 바꾼다는 신생아 fNIRS. 태내 감각 경험 설계의 틀.
+- [[yu-2025-neural-processing-of-childrens-theory]] — 연속 이야기 청취 중 단어 단위 event GLM(아동 ToM). 연속 자연 자극 + 사건 GLM 설계 틀.

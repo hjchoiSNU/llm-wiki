@@ -80,3 +80,10 @@ ingested_by: claude-opus5.5
 - 지표들은 이 자료(자극 직후 0–2 s 아티팩트, 2–4 s HRF 정점 가정)에 특화돼 있고 참 HRF를 모르는 상태의 대리 지표다. "SD가 작을수록 좋다"는 가정은 생리적 시행 간 변동을 무시한다. 다른 과제로 일반화할 때 주의.
 - 저자 스스로 아티팩트가 다 탐지되지 않았다고 인정하므로, 탐지 의존 방법(spline·Kalman·시행 배제)의 성적은 탐지기 성능과 분리되지 않는다.
 - 원본 PDF가 편집 전 author manuscript라 최종 출판본과 표현이 다를 수 있다.
+
+## 관련 페이지
+- [[concept-fnirs]] — fNIRS hub. 과제 연동 움직임 아티팩트는 섭식(씹기·삼키기) 과제 설계에서 특히 중요.
+- [[cooper-2012-a-systematic-comparison-of]] — 선행 시뮬레이션 비교(spline·wavelet 최고). 이 논문은 그 결론을 실제 과제 자료로 재검증해 wavelet만 남김.
+- [[santosa-2018-the-nirs-brain-analyzir]] — 보정 대신 robust 통계로 움직임 이상치를 하향 가중하는 대안 철학.
+- [[yucel-2025-fnirs-reproducibility-varies-with]] — 저품질 자료·움직임 처리 선택이 팀 간 결과 차이의 주요 원인이라는 many-analyst 결과.
+- [[kirilina-2012-the-physiological-origin-of]] — 과제 연동 아티팩트의 또 다른 출처(두피 정맥의 교감신경 반응). 움직임과 생리 혼입 모두 HRF와 시간상 겹칠 수 있다.

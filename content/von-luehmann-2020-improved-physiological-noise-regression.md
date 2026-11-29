@@ -144,3 +144,4 @@ SS 회귀 GLM이 다루지 못하는 **비순간적·비일정 결합(시간지�
 - [[concept-digital-therapeutics]] — 실생활·휴대형 측정에서는 움직임 유발 전신 간섭이 커진다. 저자들이 강조한 **가속도계 regressor**의 가치가 가장 크게 걸리는 응용.
 - [[concept-transcranial-electrical-stimulation]] — 비침습 자극 중·후 혈역학을 fNIRS로 잴 때, 자극이 바꾸는 전신 생리를 보조 신호로 빼는 데 같은 방법을 쓸 수 있는 읽기 쪽 짝.
 - [[wu-2022-rapid-learning-of-a]] — 위키의 다른 fNIRS 응용 연구(신생아). 단일시행·저CNR 조건일수록 이런 nuisance regression의 이득이 크다는 본 논문 결과와 대비해 읽을 사례.
+- [[middell-2026-cedalion-tutorial-a-python-based]] — Python fNIRS/DOT 분석 프레임워크 Cedalion(GLM·SS·tCCA·DOT 재구성·ML).

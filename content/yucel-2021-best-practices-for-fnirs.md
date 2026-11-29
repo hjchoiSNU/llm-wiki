@@ -164,3 +164,12 @@ fNIRS 연구가 늘고 방법이 다양해지면서 보고 방식이 제각각�
 - [[concept-cue-reactivity]] — 음식 cue 반응을 fNIRS로 잴 때 §3.2(순서·ISI pseudo-randomize, 지시·동기 조건 보고)와 §3.4.4(자율신경 혼입)가 바로 걸린다.
 - [[concept-transcranial-electrical-stimulation]] — §3.6.11이 다중모달 동기의 하나로 "비침습 뇌자극 중 실시간 모니터링"을 들고, 자극 장비와 함께 쓸 때 센서 두께·동기화 보고를 요구한다.
 - [[concept-digital-therapeutics]] — 실생활·휴대형 측정에서 생리 혼입과 움직임 아티팩트 보고 기준이 그대로 적용된다.
+- [[cooper-2012-a-systematic-comparison-of]] — 움직임 아티팩트 사후 보정법 비교(합성 HRF): spline이 MSE, wavelet이 CNR 최고, 시행 배제는 이득 없음.
+- [[gerloff-2024-nireject-toward-automated-bad]] — bad channel 자동 탐지(NiReject)와 보고 카드. 최다 인용 100편 중 68%가 채널 배제를 보고하지 않음.
+- [[gemignani-2023-reproducibility-of-infant-fnirs]] — 영아 fNIRS 23개 연구 메타분석: 전처리를 통일하면 lab 간 효과가 재현.
+- [[collins-jones-2024-whole-head-high-density-diffuse-optical]] — 영아 머리 전체 wearable HD-DOT. SS 회귀·GLM 없이 분석한 사례.
+- [[stute-2025-the-fnirs-glossary-project-a]] — fNIRS 용어 322개 합의 정의(glossary).
+- [[luke-2025-nirs-bids-brain-imaging-data]] — NIRS-BIDS 데이터 저장·공유 표준(BIDS v1.8.0, SNIRF). 채널 = 파장 하나 정의는 다른 문헌과 다름.
+- [[kawaguchi-2025-phantom-for-standardization-in-functional]] — IEC 80601-2-71 표준 phantom 구현. 장비 간 HbO/HbR 절대값은 직접 비교 불가.
+- [[markow-2025-ultra-high-density-imaging]] — UHD-DOT(6.5 mm): 배열 밀도가 해상도·디코딩을 바꾼다는 정량 근거.
+- [[pinti-2020-the-present-and-future-use]] — 인지신경과학용 fNIRS 입문·전망 리뷰: 자연 상황 PFC 측정과 hyperscanning.

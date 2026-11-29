@@ -43,3 +43,4 @@ vagus nerve를 전기로 조절하는 신경조절. **침습 경부 VNS**(이식
 - [[concept-ghrelin]] · [[concept-cck]] — 미주 구심성 satiety/식욕 호르몬.
 - [[overview-appetite-energy-homeostasis]] — 큰 그림(신경조절 축).
 - [[scholkmann-2022-systemic-physiology-augmented-functional]] — 자극 효과를 fNIRS로 읽을 때 자율신경·호흡·혈압 변화를 함께 재야 하는 이유(SPA-fNIRS).
+- [[esmaelpoor-2025-dynamic-functional-connectivity-following-cochlear]] — 인공와우 1개월 fNIRS 동적 연결성이 12개월 결과를 예측. 신경조절 반응자 조기 예측 설계 사례.

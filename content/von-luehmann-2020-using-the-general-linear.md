@@ -73,3 +73,8 @@ GLM의 설계행렬 **G**는 세 묶음으로 구성된다.
 - [[yucel-2021-best-practices-for-fnirs]] — 같은 그룹의 fNIRS 보고 지침. 'GLM까지 교차검증 안에' 권고가 이 논문의 처방을 채택.
 - [[yucel-2025-fnirs-reproducibility-varies-with]] — 38개 팀 many-analyst 연구. 결과가 잘 맞은 팀일수록 GLM(92.3% vs 78.3%)과 short-separation 회귀(77.0% vs 69.5%)를 더 많이 썼다.
 - [[concept-fnirs]] — fNIRS hub: 신호 혼입, 혼입 제거 방법의 발전 순서, 재현성, 섭식 연구 적용.
+- [[santosa-2018-the-nirs-brain-analyzir]] — AnalyzIR 툴박스: AR-IRLS GLM·mixed-effects·ROC 파이프라인 비교, "움직임 보정보다 robust 통계" 입장.
+- [[ward-2026-full-model-optimisation-of-the]] — 파이프라인 자동 최적화(PSO). ⭐ HbO 단독 block 평균 판정기라 가설 확인 쪽으로 최적화될 위험.
+- [[obrien-2024-ninjanirs-an-open-hardware]] — 오픈 하드웨어 착용형 전두피 HD-fNIRS(ninjaNIRS), GLM + Gaussian 기저 + SS 회귀 시연.
+- [[middell-2026-cedalion-tutorial-a-python-based]] — Python fNIRS/DOT 분석 프레임워크 Cedalion(GLM·SS·tCCA·DOT 재구성·ML).
+- [[naseer-2015-fnirs-based-brain-computer-interfaces]] — 2004–2014 fNIRS-BCI 리뷰: band-pass + HbO 평균·기울기 + LDA가 주류였던 관행.

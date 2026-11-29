@@ -149,3 +149,10 @@ Sørensen 유사도가 높은 팀 vs 나머지:
 - [[concept-digital-therapeutics]] — DTx 효과를 fNIRS로 재려면 효과가 작고 선행 근거가 약한 경우가 많아, 본 연구 기준으로 파이프라인 사전 등록·ROI 사전 정의·다중비교 보정이 특히 중요하다.
 - [[concept-transcranial-electrical-stimulation]] — 자극 반응을 개인 수준으로 판정하려 할 때, 개인 수준 일치도가 낮고 SNR에 좌우된다는 본 결과가 직접 적용된다.
 - [[concept-joint-brain-behaviour-modelling]] — 분석 결과가 일관돼 보여도 정확도를 보장하지 않는다는 경고(일치 ≠ 정확도)와 같은 논지.
+- [[brigadoi-2014-motion-artifacts-in-functional]] — 실제 발화 과제의 턱 움직임(HRF 연동) 아티팩트: wavelet 보정 최선, PCA_97은 HRF까지 제거. 씹기·삼키기 과제에 참고.
+- [[gerloff-2024-nireject-toward-automated-bad]] — bad channel 자동 탐지(NiReject)와 보고 카드. 최다 인용 100편 중 68%가 채널 배제를 보고하지 않음.
+- [[gemignani-2023-reproducibility-of-infant-fnirs]] — 영아 fNIRS 23개 연구 메타분석: 전처리를 통일하면 lab 간 효과가 재현.
+- [[ward-2026-full-model-optimisation-of-the]] — 파이프라인 자동 최적화(PSO). ⭐ HbO 단독 block 평균 판정기라 가설 확인 쪽으로 최적화될 위험.
+- [[sherafati-2025-a-high-density-diffuse-optical]] — 공개 HD-DOT 자연 시청 데이터셋(58명). 데이터 품질(pulse SNR)에 따라 ISC 결과가 달라짐.
+- [[rahimpour-jounghani-2025-wearable-fnirs-platform-for]] — 가정 자가 착용 fNIRS + 클라우드 dense sampling: 다세션으로 개인 신뢰도 0.25 → 0.92.
+- [[kelly-2026-evaluating-the-reliability-of-functional]] — fNIRS 재검사 신뢰도: 개인 활성 ICC 0.13–0.18로 낮고 연결성은 안정. 차이 점수 바이오마커 경고.

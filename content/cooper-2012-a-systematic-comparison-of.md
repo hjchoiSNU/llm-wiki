@@ -69,3 +69,11 @@ ingested_by: claude-opus5.5
 - Fig. 5(CNR 산점도)를 설명하는 본문이 패널을 "Figure 4A–D"로 잘못 가리킨다.
 - short-separation 기준이 이 논문에서는 성인 <10 mm로, [[yucel-2021-best-practices-for-fnirs]]의 <15 mm(최적 8 mm)와 다르다.
 - 모든 지표가 **HbO만** 계산됐고, 자료가 resting-state 위 합성 HRF라 과제 관련(task-correlated) 움직임은 검증되지 않았다 — 이 공백을 [[brigadoi-2014-motion-artifacts-in-functional]]이 실제 과제 자료로 다룬다.
+
+## 관련 페이지
+- [[concept-fnirs]] — fNIRS hub. 움직임 아티팩트 보정은 생리 혼입 제거와 별개의 전처리 축.
+- [[brigadoi-2014-motion-artifacts-in-functional]] — 같은 그룹의 후속. 실제 발화 과제 자료에서 wavelet이 최고, 이 논문에서 좋았던 spline은 탐지 실패로 거의 효과 없음.
+- [[santosa-2018-the-nirs-brain-analyzir]] — 반대 입장: 보정 없이 robust 통계(AR-IRLS)로 위양성 통제를 권고.
+- [[yucel-2021-best-practices-for-fnirs]] — 움직임 탐지 임계값·보정 변수·남은 시행 수 보고를 요구하는 보고 지침.
+- [[von-luehmann-2020-using-the-general-linear]] — 이 논문이 전망한 short-separation 기반 보정을 GLM 안에 넣은 후속 방법(같은 Boas lab).
+- [[gerloff-2024-nireject-toward-automated-bad]] — 보정이 불가능할 만큼 나쁜 채널을 미리 거르는 단계(bad channel 탐지).

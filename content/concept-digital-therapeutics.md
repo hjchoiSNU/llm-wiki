@@ -76,3 +76,5 @@ aliases: [DTx, digital therapeutics, 디지털 치료제]
 - [[von-luehmann-2020-improved-physiological-noise-regression]] — 실생활 fNIRS에서 움직임 유발 전신 간섭을 빼는 방법(머리 가속도계 regressor).
 - [[scholkmann-2022-systemic-physiology-augmented-functional]] — 웨어러블 전신 생리 센서와 fNIRS를 결합한 SPA-fNIRS.
 - [[yucel-2021-best-practices-for-fnirs]] — 휴대형·실생활 fNIRS 측정의 보고 기준.
+- [[rahimpour-jounghani-2025-wearable-fnirs-platform-for]] — 가정 자가 착용 fNIRS + 클라우드 dense sampling: 다세션으로 개인 신뢰도 0.25 → 0.92.
+- [[kelly-2026-evaluating-the-reliability-of-functional]] — fNIRS 재검사 신뢰도: 개인 활성 ICC 0.13–0.18로 낮고 연결성은 안정. 차이 점수 바이오마커 경고.

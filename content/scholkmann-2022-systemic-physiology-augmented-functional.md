@@ -128,3 +128,8 @@ fNIRS 신호에는 신경혈관 결합(NVC) 외에 전신 생리·혈관·근육
 - [[concept-interoception]] — 원문이 든 heartbeat-evoked response, 위–뇌 phase-amplitude coupling, neurovisceral integration은 interoception 연구와 직접 겹친다. SPA-fNIRS 데이터는 뇌–몸 결합 측정으로 쓰일 수 있다(시사점).
 - [[concept-digital-therapeutics]] — 웨어러블 전신 생리 센서와 휴대형 fNIRS의 결합은 실생활 DTx 효과 측정과 맞닿는다(시사점).
 - [[concept-vagus-nerve-stimulation]] · [[concept-transcranial-electrical-stimulation]] — 자율신경·심폐계를 함께 움직일 수 있는 비침습 자극의 뇌 효과를 fNIRS로 읽을 때 SPA-fNIRS 측정이 필요해지는 경우(시사점; 원문은 tDCS–fNIRS 결합 사례만 언급).
+- [[guglielmini-2026-dl-qc-fnirs-a-deep-learning]] — 심박 대역 scalogram + CNN 신호 품질 판정(DL-QC). resting 자료로만 검증.
+- [[tachtsidis-2016-false-positives-and-false]] — 위양성·위음성 정의와 대응 4가지. O₂Hb·HHb가 같은 방향이면 전신 혼입 의심.
+- [[luke-2025-nirs-bids-brain-imaging-data]] — NIRS-BIDS 데이터 저장·공유 표준(BIDS v1.8.0, SNIRF). 채널 = 파장 하나 정의는 다른 문헌과 다름.
+- [[vidal-rosas-2023-wearable-high-density-fnirs-and]] — 착용형·고밀도 fNIRS/DOT perspective. HD 정의, 머리카락·모낭에 의한 오산.
+- [[zhou-2026-addressing-arbitrary-choices-of-frequency]] — hyperscanning 주파수 대역 선택 문제. 찾은 대역이 심박·RSA·Mayer wave와 겹침.
