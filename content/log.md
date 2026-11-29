@@ -37,7 +37,7 @@ CLAUDE.md §1 "모델 운용" 3–4항에 따라, 같은 날 Opus 5.5 병렬 ing
 **검증**: 두 페이지에서 새로 넣은 `[[wikilink]]`가 전부 실제 파일을 가리킴을 확인(깨진 링크 0건). 새 페이지·카테고리 변경 없음.
 
 ## 2026-11-29 — query (fNIRS 방법론 논문 발굴)
-위키 내 fNIRS 논문은 2편뿐: 방법론 [[von-luehmann-2020-using-the-general-linear]], 응용 [[wu-2022-rapid-learning-of-a]]. 추가 방법론 논문은 위키·raw에 없음 → 사용자 요청으로 PubMed 검색, 후보 24편(방법론 20 + 섭식 응용 4) 제시. 위키 반영 없음(PDF가 raw에 들어오면 ingest).
+위키 내 fNIRS 논문은 2편뿐: 방법론 [[von-luehmann-2020-using-the-general-linear]], 응용 [[wu-2022-rapid-learning-of-a]]. 추가 방법론 논문은 위키·raw에 없음 → 사용자 요청으로 PubMed 검색, 후보 24편(방법론 20 + 섭식 응용 4) 제시. 위키 반영 없음(PDF가 raw에 들어오면 ingest). 이어서 우선순위 7편 중 PMC 공개본 5편을 raw에 추가(Yücel 2021·Yücel 2025·Kirilina 2012·von Lühmann 2020 tCCA·Scholkmann 2022, md5 확인). Tachtsidis 2016·Brigadoi 2014는 PMC PDF 자동 다운로드 불가 → 사용자 수동. 아직 ingest 전.
 
 ## 2026-11-29 — ingest (미참조 raw 17편 전수 점검 → 신규 13편 + 기존 1편 보강, Opus 5.5 병렬 + Opus 5 마무리)
 
