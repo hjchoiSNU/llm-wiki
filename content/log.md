@@ -9,7 +9,7 @@
 ```
 
 ## 2026-11-29 — other (fNIRS 그림: HbO 계산 vs HRF 계산 SVG 4장 추가, Opus 5.5)
-상호작용 아티팩트(비공개, https://claude.ai/artifact/Dvb4ygy4DSbvx3nao3mxj1)와 같은 코드로 정적 SVG 4장을 만들어 위키 루트에 넣었다(하위 폴더 없음, 위키 첫 이미지 파일): `fig-fnirs-hbo-vs-hrf-1-pipeline.svg` · `-2-mbll.svg` · `-3-hrf-estimation.svg` · `-4-hbo-only.svg`. [[overview-fnirs-hrf-analysis]] `## 핵심 내용` 맨 앞에 "### 0. 그림으로 보기" 절을 새로 두고 `![[...]]`로 삽입, 그림마다 해설·수치·근거 링크를 달았다. 모든 곡선은 위키 식·모수로 만든 설명용 시뮬레이션이며 MBLL 흡수계수는 가상값이라고 페이지에 명시(웹 미사용).
+상호작용 아티팩트(비공개, https://claude.ai/artifact/Dvb4ygy4DSbvx3nao3mxj1)와 같은 코드로 정적 SVG 4장을 만들어 위키 루트에 넣었다(하위 폴더 없음, 위키 첫 이미지 파일): `fig-fnirs-hbo-vs-hrf-1-pipeline.svg` · `-2-mbll.svg` · `-3-hrf-estimation.svg` · `-4-hbo-only.svg`. [[overview-fnirs-hrf-analysis]] `## 핵심 내용` 맨 앞에 "### 0. 그림으로 보기" 절을 새로 두고 `![[...]]`로 삽입, 그림마다 해설·수치·근거 링크를 달았다. 모든 곡선은 위키 식·모수로 만든 설명용 시뮬레이션이며 MBLL 흡수계수는 가상값이라고 페이지에 명시(웹 미사용). **후속(사용자 승인)**: 동기화 스크립트가 `*.md`만 복사해 사이트에 그림이 빠졌으므로 `sync-wiki-to-site.ps1`이 `*.svg`도 양방향 동기화하도록 고쳤다(백업 `sync-wiki-to-site.ps1.bak-20261129`). 19:25 수동 실행으로 SVG 4장 push.
 
 ## 2026-11-29 — lint (건강검진 7항목 + 승인 4건 수정: 깨진 링크·누락 링크·신선도 47 hub·raphe 약어 통일, Opus 5.5)
 **점검(621 파일)**: 고아 0 · index 미등재 0 · callout 누락 0 · frontmatter 누락 0 · in-progress 0. 깨진 링크는 실제 6개 대상/3쪽(표 안 `[[x\|별칭]]` 312건은 Obsidian 정상 표기 → 오탐 제외). 누락 링크 후보 892건/377쪽. 신선도: hub·overview 49개에 미반영 신규 논문 85건. 사용자가 4건 수정을 모두 승인. 웹 미사용. 수정 전 전체 백업은 세션 scratchpad.
