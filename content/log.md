@@ -8,6 +8,9 @@
 한 줄 요약. 변경된 페이지는 [[wikilink]]로.
 ```
 
+## 2026-11-29 — query (fNIRS 방법론 논문 발굴)
+위키 내 fNIRS 논문은 2편뿐: 방법론 [[von-luehmann-2020-using-the-general-linear]], 응용 [[wu-2022-rapid-learning-of-a]]. 추가 방법론 논문은 위키·raw에 없음 → 외부 검색 여부는 사용자 판단 대기.
+
 ## 2026-11-29 — ingest (미참조 raw 17편 전수 점검 → 신규 13편 + 기존 1편 보강, Opus 5.5 병렬 + Opus 5 마무리)
 
 `raw/`(llm-wiki-raw) 전체를 위키의 `source:`/`source_suppl:`/`source_dup:`/`source_alt:` 값과 전수 대조해 **미참조 PDF 18건**을 찾고, 그중 논문 17편을 5개 병렬 세션으로 ingest했다(나머지 1건은 `2026 SNU 서울대 그랜드 퀘스트 .pdf`로 논문이 아니라 제외). `wiki/`·프로젝트 루트에 잘못 놓인 PDF는 **0건**. 총 페이지 **566→579**.

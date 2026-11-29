@@ -33,6 +33,11 @@ journal: "Neuron 115, 1–19 (issue 2027-02-03; online 2026), doi:10.1016/j.neur
 - 같은 뉴런에서 Ensure 섭취, i.p. LiCl(malaise), CCK·amylin(포만 호르몬), 꼬리 전기자극, 자발 달리기, pupil(각성)을 측정하고, 다음 날 **마취 상태에서 위 풍선 팽창(0.45 mL)**으로 위 신장 반응을 따로 측정.
 - 행동변수(달리기·핥기·pupil 크기·pupil 변화) **GLM**으로 뉴런별 설명력 분해. 기존 LPBN **MERFISH** 데이터셋을 같은 좌표계에 정렬([[concept-spatial-transcriptomics]]). InsCtx에 ChrimsonR 발현 후 GRIN 렌즈로 LPBN 내 InsCtx 축삭 광자극 + 동시 이미징. CGRP(*Calca*-Cre) 뉴런 fiber photometry.
 
+
+### 결과 1 — 위장관 통과 시간: 초 단위로 입 → 위, 분 단위로 위 팽창
+- **입 → 위는 약 2.7초.** 핥기 시작 후 Ensure는 목 뒤 vallecular space에 평균 **1.52 ± 0.32 s** 동안 모였다가 첫 연하(swallow)가 일어나고(한 시행당 평균 ~4회 연하), 식도 통과에 **1.15 ± 0.11 s**가 걸려, 핥기 시작부터 위 진입까지 총 **2.68 ± 0.30 s**였다(4마리). 이 값은 액체 음식의 점도에 의존하지 않았고 같은 쥐의 기록일 간·쥐 간에도 대체로 일정했다.
+- **위 → 십이지장은 빠르면 5초.** 조영제가 아직 위에 쌓이지 않은 초기 시행에서는 볼루스가 위에 들어간 지 **5초 만에** 십이지장으로 배출되는 장면이 보였다(매 시행마다 일어나지는 않음). 즉 **섭취 시작 후 9–11초면** 액체 음식이 영양소를 감지하는 십이지장에 도달할 수 있다. 일부 시행에서는 음식이 forestomach로 일시 저장되기도 했다.
+- **분 단위로는 위가 크게 늘어난다.** 30분 세션(Ensure+iohexol 약 1–1.5 mL 섭취) 동안 위 면적이 최대 **4.9배**까지 확장됐다. → 섭식 한 번이 *초 단위 구강 신호 → 초 단위 post-ingestive 신호 → 수십 분짜리 위 팽창*이라는 시간 사슬을 만든다.
 ## 관련 페이지
 - [[concept-parabrachial-cgrp-alarm]] — LPBN CGRP 일반경보 hub. 본 논문은 CGRP 아형을 넘어 LPBN 전체를 세포 단위로 넓게 기록.
 - [[concept-interoception]] · [[concept-metabolic-interoception]] — LPBN은 내수용감각 통합 hub.
