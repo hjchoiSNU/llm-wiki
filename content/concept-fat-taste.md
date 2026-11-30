@@ -21,6 +21,20 @@ aliases: [fat taste, oleogustus, oral fat sensing, orosensory fat, 지방맛]
 | **[[concept-free-fatty-acid-receptors\|GPR120]]** (FFAR4) | GPCR | taste bud 발현; 결손 시 지방 선호↓; 식이에 불변(안정 센서) |
 | **GPR40** (FFAR1) | GPCR | taste bud 발현 보고(Besnard lab은 미검출 — 논쟁) |
 
+### ⚠️ 사람에서는 화학 센서보다 **질감**이 판단을 끌었다 (2026-11-30 추가)
+위 표는 모두 **화학 감지**(LCFA → 수용체)다. 그런데 인간 심리물리·fMRI에서 지방 판단을 지배한 변수는 수용체가 아니라 **구강 질감의 물리량**이었다([[khorisantono-2026-the-human-hypothalamus-encodes|Khorisantono 2026]], N = 22).
+
+| 예측 변수 | fat choice에 대한 효과 | 비고 |
+|---|---|---|
+| **sliding friction(윤활)** ↓ | β = −1.003, **P = 4.0 × 10⁻²³** | 돼지 혀 tribometer로 측정한 물리량 |
+| **viscosity(점도)** ↑ | β = 0.358, P = 1.6 × 10⁻⁵ | rheometer 측정(cP) |
+| perceived thickness ↑ | 1 SD당 지방이라 답할 **odds 약 5배** | 주관 평정 중 지배적 |
+| 실제 지방량 | β = 1.087, P = 3.1 × 10⁻³¹ | 질감으로 바꿔 넣어도 설명력 유지 |
+
+- **지방이 0인데 걸쭉한 CMC**(점도 59.26 cP)를 지방으로 오판하고, 고지방 **soy**는 더 지방이라 과대 판단했다(잔여 편향 soy +1.54·CMC −1.73).
+- 즉 사람의 "지방맛"은 상당 부분 **체성감각 추론**이며, 이 페이지의 화학 센서 축과 **배타적이지 않지만 다른 축**이다. 설치류 CD36/GPR120 인과 근거를 인간 지각에 바로 옮길 수 없는 이유가 하나 더 생겼다.
+- ⚠️ 단 액체 자극·비만 제외 표본(N = 22)이고, 저자들은 점도와 마찰을 경쟁 변수가 아니라 **상보적 차원**(체적 물성 vs 표면 상호작용)으로 본다.
+
 ## 전달·중추 경로
 LCFA → CD36/GPR120 → taste bud 세포내 Ca²⁺↑(CD36는 Src-PTK 경유) → 세로토닌·NE 방출 → **설인·미주 구심성**(CD36 발현이 집중된 곳은 유곽유두이고 fungiform엔 거의 없다 — [[laugerette-2005-cd36-involvement-in-orosensory-detection|Laugerette 2005]]. chorda tympani는 facial nerve 분지로 미주와 별개이므로 이 경로 표기에서 제외) → brainstem **NST** → 상위 미각·보상 회로.
 
@@ -45,7 +59,7 @@ LCFA → CD36/GPR120 → taste bud 세포내 Ca²⁺↑(CD36는 Src-PTK 경유) 
 
 | 신호 | 부위 | 수용체 | 기능 | NMPU |
 |---|---|---|---|---|
-| **구강 지방(orosensory)** | 혀 taste bud | CD36 필수·GPR120 | 즉각 쾌락·욕망 초안, cephalic phase | Pleasure/Motivation |
+| **구강 지방(orosensory)** | 혀 taste bud(+ **구강 체성감각**) | CD36 필수·GPR120 / 사람에선 **점도·윤활** 추론([[khorisantono-2026-the-human-hypothalamus-encodes|Khorisantono 2026]]) | 즉각 쾌락·욕망 초안, cephalic phase, **지방량 추론** | Pleasure/Motivation |
 | **장 지방(post-oral)** | 장 EEC/미주 | **GPR40/GPR120 필수, CD36 불요** | 선호 학습(지속) | Utility |
 
 - 구강과 장은 **같은 지방이라도 다른 수용체 조합** 사용([[li-2022-gut-brain-circuits-for-fat-preference|Li 2022]] CRISPR로 장 CD36 불요 명시 vs 구강 CD36 필수 [[laugerette-2005-cd36-involvement-in-orosensory-detection|Laugerette 2005]]).
@@ -64,8 +78,9 @@ LCFA → CD36/GPR120 → taste bud 세포내 Ca²⁺↑(CD36는 Src-PTK 경유) 
 | 중추 VMH | [[moulle-2013-fatty-acid-transporter-cd36-mediates\|Moullé 2013]] VMN CD36 shRNA가 억제 차단 | **rat**, 경동맥 주입·5 h | rat 인과(효과 5 h 한시) |
 | 장호르몬(인간) | [[garrido-2026-lipid-sensing-and-brain-hormone\|Garrido 2026]] *CD36* rs3211938 → 식후 CCK·GIP·GLP-1 둔화 | 인간 유전 변이 | **인간 상관** |
 | 간·옥시리핀 | [[ge-2026-identification-of-or5v1-olfr110\|Ge 2026]] 혈중 12(S)-HEPE ↔ BMI 역상관 + 마우스 간특이 결손/작용제 | 인간 상관 + 마우스 인과 | 혼합 |
+| **구강 질감 → 인간 시상하부** | [[khorisantono-2026-the-human-hypothalamus-encodes|Khorisantono 2026]] 질감이 지방을 과대예측할 때 시상하부 반응↑([−2 4 −6], z = 3.87, 전뇌 FWE P = 0.005); 점도 민감도 ↔ 자유 식사 지방 섭취(P = 0.0237) | **인간 fMRI + 자유 섭취**(N = 22, 비만 제외) | 인간 상관(기전은 모델 유도량) |
 
-> 읽는 법: **구강·장의 인과 근거는 거의 전부 설치류**이고, 인간 쪽은 상관(유전형·혈중 대사물)뿐이다. 따라서 '구강 지방 감수성 조절 → 비만 예방' 같은 임상 명제는 아직 **번역 가설**이며, 인체 검증 설계가 [[proposal-oral-fat-taste-pleasure-desire|연구계획서]] Aim 3의 존재 이유다.
+> 읽는 법: **구강·장의 인과 근거는 거의 전부 설치류**이고, 인간 쪽은 여전히 **상관**이다. 다만 2026-11-30 갱신으로 인간 근거의 성격이 바뀌었다 — 유전형·혈중 대사물에 더해 [[khorisantono-2026-the-human-hypothalamus-encodes|Khorisantono 2026]]의 **뇌 영상 + 실제 섭취량** 연결이 생겼다. 그래도 인과는 아니다(조작 실험 없음, 예측오차는 모델 유도량, 섭취량 상관은 저자도 **탐색적**이라 명시). 따라서 '구강 지방 감수성 조절 → 비만 예방'은 아직 **번역 가설**이며, 인체 검증 설계가 [[proposal-oral-fat-taste-pleasure-desire|연구계획서]] Aim 3의 존재 이유다.
 
 ## 임상 함의
 - **비-칼로리 지방 대체재(fat mimetic)**: 구강 쾌락만 주고 post-oral 영양은 없애는 설계의 회로 근거.
