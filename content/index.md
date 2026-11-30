@@ -10,7 +10,7 @@ title: 뇌과학 LLM Wiki
 
 뇌과학 연구 지식 위키. 자료가 추가될 때마다 갱신됩니다.
 
-- 총 페이지: 631 (+ index.md, log.md)
+- 총 페이지: 632 (+ index.md, log.md)
 - 마지막 갱신: 2026-11-29
 - **건강검진 대기 항목**: 없음 (2026-11-29 건강검진에서 처리).
   - ✅ **raphe 약어 통일 완료(2026-11-29)** — dorsal raphe = `DRN`, median raphe = `MRN`으로 20쪽 통일(DR→DRN 85곳, MRR→MRN 12곳). `MRR`(median raphe region)과 `MRN`의 범위 동일성 유보는 [[ahmadlou-2025-a-subcortical-switchboard-for-perseverative]] ⚠️ 약어 지도 한 곳에 남김. ⚠️ [[concept-lh-gabaergic-neurons]](§5-7 등 옛 4표기 메모)는 Opus 5 전용 페이지라 미수정 — Opus 5 세션에서 정리 필요.
@@ -348,6 +348,7 @@ LH 1차 원전·아틀라스·리뷰 30편. 개념 hub는 [[concept-lateral-hypo
 
 ### 지방 감지 (Fat sensing — 구강·장·중추 3층)
 지방(LCFA)을 감지하는 CD36/GPR40/GPR120이 혀·장·hypothalamus에서 부위별 분업. 구강=쾌락 초안, 장=wanting(gut-brain), 중추=satiety. 4번째 계층: 혈중 옥시리핀→간 이소성 후각수용체. 종합: [[garrido-2026-lipid-sensing-and-brain-hormone]](gut–kidney–brain 축).
+- ★ [[khorisantono-2026-the-human-hypothalamus-encodes]] — **인간 시상하부가 지방 예측오차를 부호화**(Nat Commun 2026, N = 22): 지방 판단은 전용 수용체가 아니라 **구강 질감**(점도·마찰, tribometer 정량) 추론이고, soy·protein·CMC로 질감–지방을 분리하면 판단이 틀리며 그 오차를 시상하부가 흡수 전에 담는다([−2 4 −6], z = 3.87, FWE P = 0.005). 질감이 지방을 **과대예측**할 때 반응↑. 점도 민감도가 자유 식사 지방 섭취 예측(P = 0.0237). · 🔑 fat prediction error, sensory-nutrient inference, oral texture, viscosity, sliding friction, fat-mimetic foods, 구강 질감, 예측오차
 - [[concept-fat-taste]] — 구강 지방 감지("제6의 미각") 개념 hub. · 🔑 oleogustus, oral fat sensing, orosensory fat, 지방맛, CD36, GPR120
 - [[garrido-2026-lipid-sensing-and-brain-hormone]] — 소장·신장 지질 감지가 CCK·GLP-1·PYY·GIP·**GDF15**의 시간차 분비→미주·NTS/AP/hypothalamus 수용체로 포만·혈당 조율; NTS GABAergic GLP1R(비혐오) vs AP GLP1R/GFRAL(혐오) (Nat Rev Endocrinol 2026, Lam). 개념 [[concept-gdf15-gfral-axis]]. · 🔑 FXR, GIPR, TGR5, CCK1R, CD36
 - [[ge-2026-identification-of-or5v1-olfr110]] — 간·BAT·hypothalamus 이소성 후각수용체 **Or5v1/Olfr110**이 옥시리핀 **12(S)-HEPE**(nM) 수용체; Gs–PKA–ATF2–CPT1α로 간 지방산화↑·항비만; 합성 작용제 HOR1-C59 (Cell 2026). 개념 [[concept-ectopic-olfactory-receptors]]·[[concept-oxylipins]]. · 🔑 GPCR

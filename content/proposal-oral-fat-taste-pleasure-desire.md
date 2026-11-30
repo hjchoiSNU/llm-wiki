@@ -134,3 +134,4 @@ flowchart LR
 - [[overview-research-proposals]] — 연구계획서 비교 hub(본 과제 = #8).
 - [[dipatrizio-2011-endocannabinoid-signal-in-the-gut]] — 구강 지방 'wanting'의 gut endocannabinoid 기전 근거.
 - [[tellez-2013-flavor-independent-maintenance-extinction-and-reinstatement]] — 구강 지방 vs post-oral 지방의 강화 효력 분리에 대한 1차 근거(wet vs dry lick PR 비교).
+- ★ [[khorisantono-2026-the-human-hypothalamus-encodes]] — **설계를 그대로 가져올 인간 선행 연구**: tribometer 질감 정량, 혀 운동 사전 훈련, CS 정렬 통제 분석, 겉모습 맞춘 커리 3종 자유 섭취 + 몰래 계량. ⚠️ liking/wanting 분리는 하지 않았다(WTP만) — 본 과제의 빈자리가 유지된다.

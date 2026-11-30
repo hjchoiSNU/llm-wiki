@@ -2,7 +2,7 @@
 title: Need-Motivation-Pleasure-Utility framework
 type: concept
 created: 2026-04-30
-updated: 2026-11-29
+updated: 2026-11-30
 aliases: [NMPU, Need Motivation Pleasure Utility]
 ---
 
@@ -277,3 +277,4 @@ eating 외에 갈증·체온·사회 행동·약물 추구에도 framework 적�
 - [[concept-lh-gabaergic-neurons]] — LH^Vgat hub. 'LH^Vgat 전체 활성을 Motivation으로 읽을 때 섞여 드는 것'과 배정 규칙·2×2 검정 설계가 §6 연결 가설
 - [[machado-2026-motivation-dependent-communication-between-cortex]] — Motivation(appetitive) 단계와 소비 단계를 다영역 결합 지표(communication subspace)로 분리 측정한 사례.
 - [[douglass-2026-a-hypothalamic-pathway-for-energy]] — Need(에너지 결핍)가 Motivation(섭식)뿐 아니라 대사 소비 억제로도 분기하는 사례.
+- [[khorisantono-2026-the-human-hypothalamus-encodes]] — 구강 지방 예측오차가 WTP(가치)를 움직였으나 **liking/wanting은 분리되지 않았다** — 가치 지표 하나로 두 성분을 읽을 때의 한계 사례.

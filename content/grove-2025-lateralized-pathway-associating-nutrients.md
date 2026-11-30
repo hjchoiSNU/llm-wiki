@@ -2,7 +2,7 @@
 title: "A lateralized pathway for associating nutrients with flavors"
 type: paper
 created: 2026-05-01
-updated: 2026-11-29
+updated: 2026-11-30
 source: "raw/2025 bioRxiv (Knight) A lateralized pathway for associating nutrients with flavors.pdf"
 source_alt: "raw/2026 Nature (Knight) The neural basis of flavour–nutrient learning.pdf"
 authors: [Grove JCR, Li Q, Backes H, Kuzmanovic B, Choi J, Ubadiah V, Qiu L, Zhang J, Liu Z, Small DM, Tittgemeyer M, Knight ZA]
@@ -144,3 +144,4 @@ VTA-DA neurons → CCK+ subset → **left anterior BLA D1R 뉴런**으로 가는
 - [[proposal-oral-fat-taste-pleasure-desire]] — 본 fat post-oral 회로(GPR40/120/CD36→aBLA)를 구강(orosensory) 지방 신호와 분리·대조하는 연구계획서.
 - [[concept-parabrachial-cgrp-alarm]] — **대조**: 영양소 강화 학습 회로(VAN→hindbrain→VTA-DA-CCK→left aBLA D1R)에 PBN이 명시되지 않는다. CTA(PBN 필요)와 갈리는 지점.
 - [[essner-2026-brainstem-sensing-of-multiple-body]] — **편측성이 발견이 되는 쪽과 한계가 되는 쪽의 대비**. 본 논문이 좌우 분리를 핵심 결과로 삼는 데 비해, 같은 섭식 축의 LPBN 기록 연구는 전 실험을 **좌반구에서만** 수행하고 "InsCtx의 좌우 비대칭이 마우스·사람에서 보고돼 있어 우반구 InsCtx→LPBN 입력에서는 결과가 다를 수 있다"를 한계로 적었다(LPBN 자체의 좌우 분업 여부는 불분명) (Neuron 2026, Andermann).
+- [[khorisantono-2026-the-human-hypothalamus-encodes]] — 인간 구강 층의 짝. ⚠️ 시상하부 좌표가 좌측에 몰렸지만 **편측성을 검정하지 않아** 이 페이지의 좌우 비대칭과 직접 비교할 수 없다.

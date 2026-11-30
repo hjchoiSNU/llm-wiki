@@ -8,6 +8,17 @@
 한 줄 요약. 변경된 페이지는 [[wikilink]]로.
 ```
 
+## 2026-11-30 — ingest (Khorisantono 2026 인간 시상하부 지방 예측오차 1편, Opus 5)
+
+사용자가 직접 지목한 raw 논문 1편. 웹 미사용. raw는 읽기 전용(scratchpad 복사 후 pdftotext). 총 페이지 631→632.
+
+- **신규**: [[khorisantono-2026-the-human-hypothalamus-encodes]] (*Nat Commun* 2026, Grabenhorst·Farooqi lab, N = 22). 사람은 지방을 전용 수용체가 아니라 **구강 질감(점도·마찰) 추론**으로 판단한다 — 마찰↓이 지방 판단을 올리고(β = −1.003, P = 4.0 × 10⁻²³), 두께 지각 1 SD당 odds 약 5배. 유제품 2 × 2(지방 × 당)로 학습한 모형을 **soy·고단백·CMC**(지방 0인데 점도 59 cP)에 적용해 **fat prediction error**를 정의했고, 질감이 지방을 과대예측할 때 **시상하부** 반응이 커졌다([−2 4 −6], z = 3.87, 전뇌 FWE P = 0.005). fat choice·정확도를 공변량으로 넣어도 유지되고, **시각 단서 정렬 통제 분석에서는 어느 영역에서도 예측오차 부호화가 없었다**(구강 샘플링에 묶인 신호). 시상하부 점도 민감도가 자유 식사 지방 섭취를 예측(BMI·성별 통제 후 P = 0.0237, t(16) = 2.55).
+- **방법 중 옮겨 쓸 것**: 돼지 혀 tribometer로 점도·마찰을 **물리량으로** 측정 · 혀 운동 사전 훈련으로 구강 기계 자극 표준화 · 겉모습 맞춘 커리 3종 + 방해과제 + **몰래 전후 계량** 자유 식사. [[proposal-oral-fat-taste-pleasure-desire]] Aim 1·3에 직접 들어간다.
+- **한계(저자 명시)**: 액체 자극 · **비만 제외 표본** · 사전등록 없음 · 섭취량 상관은 **탐색적** · 예측오차는 **모델 유도량이지 신경 계산의 직접 측정이 아니다** · 요인 유제품 안에서 점도·마찰이 강상관이라 모형이 학습한 것은 **관계 하나**뿐 · 그림·표의 P값은 다중비교 미보정 · 선행 보고(보상 가치·WTP 초점)와 같은 프로토콜의 자료.
+- **⚠️ 위키 안 긴장 3건(양쪽 병기)**: ① 설치류 배고픔 뉴런은 칼로리 예고 단서에 **억제**되는데 여기선 지방이 기대보다 적을 때 BOLD가 **증가** — 세포 유형이 섞인 BOLD라 같은 축에 못 놓음 ② 시상하부 좌표가 좌측에 몰렸으나 **편측성 미검정**이라 [[grove-2025-lateralized-pathway-associating-nutrients]]와 직접 비교 불가 ③ 예측오차는 시상하부가 가장 견고한데 **지방 특이 섭취**와 연관된 DCM 연결은 피질 고리(insula→OFC→oSSC)이고 시상하부 직접 출력은 아니었다(저자는 간접 게이팅 가설로 설명).
+- **역링크 10곳**: [[concept-fat-taste]] · [[concept-cd36]] · [[concept-free-fatty-acid-receptors]] · [[concept-flavor-nutrient-conditioning]] · [[li-2022-gut-brain-circuits-for-fat-preference]] · [[proposal-oral-fat-taste-pleasure-desire]] · [[concept-lateral-hypothalamus]] · [[concept-dopamine-reward-system]] · [[grove-2025-lateralized-pathway-associating-nutrients]] · [[concept-need-motivation-pleasure-utility]]. [[index]] 🍽️ 지방 감지 절 맨 앞에 ★로 추가.
+- **미정리 검사의 구멍**: 같은 날 앞선 ingest에서 이 PDF를 "이미 수록"으로 잘못 넘겼다. 제목의 en dash(`sensory–nutrient`)를 구두점 제거 과정에서 지워 다른 페이지 문자열과 우연히 겹친 탓이다. **제목 전체 대조로 raw 전수 재점검이 아직 남아 있다**(지난번 TITLEHIT로 넘긴 4건 포함).
+
 ## 2026-11-30 — ingest (fNIRS 신규 12편 + 지질 감지 기존 논문 8편 원문 재독, Opus 5.5 병렬 6세션)
 
 웹 미사용. raw는 읽기 전용(scratchpad 복사 후 pdftotext). 총 페이지 619→631.

@@ -104,3 +104,4 @@ year: 2022
 - [[tellez-2016-separate-circuitries-encode-hedonic-nutritional]] — 당 vs 지방의 gut-brain 후-섭취 보상(동일 계열).
 - [[concept-parabrachial-cgrp-alarm]] — **대조**: 지방 선호의 영양소 identity 분해는 vagal afferent 수준(VIP generalist vs TRPA1 fat-only)에서 일어나고 PBN은 이 경로에 등장하지 않는다.
 - [[tellez-2013-flavor-independent-maintenance-extinction-and-reinstatement]] — 미각 비의존 지방 보상의 행동학적 선행 증거(2013). 본 논문이 그 상류 미주 회로를 규명.
+- [[khorisantono-2026-the-human-hypothalamus-encodes]] — **앞단(구강·흡수 전) 인간 짝**: 이 논문의 장–뇌 축보다 이른 시점에, 구강 질감이 만든 지방 예측오차가 시상하부에 나타난다. 저자들은 느린 post-ingestive 되먹임의 보완으로 위치시킨다.

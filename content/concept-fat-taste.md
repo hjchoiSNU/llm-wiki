@@ -94,3 +94,4 @@ LCFA → CD36/GPR120 → taste bud 세포내 Ca²⁺↑(CD36는 Src-PTK 경유) 
 - [[concept-ectopic-olfactory-receptors]] · [[concept-oxylipins]] — 지방 감지의 말초 대사 계층(혈중 12(S)-HEPE → 간 Or5v1/Olfr110) hub.
 - [[concept-gdf15-gfral-axis]] — 지질 감지의 **지연** 층: 신장 유래 GDF15(혈중 1–6 h 상승) → brainstem GFRAL, 4–6 h 섭식억제.
 - [[tellez-2013-flavor-independent-maintenance-extinction-and-reinstatement]] — **대조**: 같은 emulsion을 구강 전달할 때보다 위로 직접 주입할 때 PR break point가 더 높음.
+- ★ [[khorisantono-2026-the-human-hypothalamus-encodes]] — **인간 근거의 전환점**: 화학 수용체가 아니라 **구강 질감(점도·마찰) 추론**이 지방 판단을 끌고 간다(두께 1 SD당 odds 약 5배). 지방 없는 CMC를 '지방'으로, 고지방 soy를 더 지방으로 오판.
