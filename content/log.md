@@ -8,6 +8,41 @@
 한 줄 요약. 변경된 페이지는 [[wikilink]]로.
 ```
 
+## 2026-12-07 — ingest (미정리 raw 5편 + raphe 약어 통일 마무리, Opus 5 + 병렬 subagent 4)
+
+웹 미사용. raw는 읽기 전용(scratchpad 복사 후 pdftotext, 사본은 작업 후 삭제). 총 페이지 632→637.
+
+**신규 5편**
+- [[rafael-2026-a-cortical-basis-for-perception]] (*Nature* 2026, Livneh lab) — **마우스 interoceptive psychophysics의 수립**. 비침습 경피 광유전(630 nm, ChRmine, Oxtr-cre + NTS 역행 AAV)으로 vagal afferent를 0.5–15 Hz 등급 자극, Go/No-Go lick 보고로 역치 ~1–3 Hz·d′·시간창 측정 → 같은 마우스 mid-posterior InsCtx L2/3 microprism 2-광자. 핵심 해리: **자극 표상은 과제와 무관하게 안정**(32 ± 3% frequency-tuned)인데 **choice probability는 어려운 과제에서만**(15.4 ± 4% vs 6.2 ± 2.4%, P = 0.028, d = 1.5, n = 5). ⚠️ 보고 채널이 핥기 하나뿐이고 그 자극이 핥기를 반사적으로 억제한다 · mechanosensory 정체성은 "putative"(balloon 반응 **23%, 45/198**) · 췌장 afferent 기여 배제 못 함 · 인과 근거가 부분억제 bias(n = 6)와 one-tailed 약물(n = 4). ⚠️ Scott 2025의 torpor·hypometabolism과 불일치(체온 저하 없음, n = 3).
+- [[luscher-2026-optogenetic-mimicry-of-drug-action]] (*Neuron* 114:4143–4155, Lüscher lab, CC BY) — **약물을 빼고 도파민만 남긴 중독 모델**의 정리(oDASS / oGABAsi). "용량"이 burst 수로 적분 가능(half-maximal ~30 bursts) · PR breakpoint 수백 회 · 처벌 하 지속 **~50% perseverer**(코카인 15–20%) · **OFC→DS potentiation이 perseverer > renouncer**이고 **in vivo 광유전 LTD로 강박 예방** · 세로토닌이 브레이크(SSRI 50%→~20%, SERT Met172 KI ~50%). ⚠️ **금단 없이 강박이 완성**되어 [[luscher-2021-consolidating-the-circuit-model-for|2021 모델]]의 "음성강화 합산 항"과 긴장하고 전이율도 20–30% vs 15–20%로 불일치(어느 쪽이 갱신값인지 보류). ⚠️ 원문 참조 오류 의심 2건(ref 206·207이 NAc 가소성 논문, ref 212)도 페이지에 적었다.
+- [[allen-2026-integrating-hitop-and-computational-psychiatry]] (preprint, HiTOP Neurobiological Foundations Workgroup) — HiTOP × 계산정신의학 통합 제안서(새 데이터 없음). 핵심 규범은 **구성개념 타당화**(파라미터가 차원과 상관하는 것으로 부족, 왜 공변하고 왜 분리되는지 = lumping/splitting). 증거: Gillan 2016 · Brown 2021 · Kotov 2022(차원이 진단보다 ~3배 분산) · Fox 2025. 과제 측정 **낮은 신뢰도의 원인을 설계로 지목**. ⚠️ **연도 미확정** — 본문에 날짜 표식 전무, 2025 인용 13건·2026 인용 0건 → late-2025도 가능. 파일명·frontmatter는 2026으로 두고 페이지 맨 앞에 경고를 달았으니 **원 PDF에 posting date가 있으면 고칠 것**. ⚠️ **섭식병리는 본문에 0회**("eating"은 Forbush 2018/2024 참고문헌에만) — 섭식 쪽 연결은 전부 우리 쪽 추론임을 페이지에 명시. ⚠️ ICC·test-retest·measurement invariance 수치 0건, Figure 1a(위계도) 미추출, 본문 인용 오류 "Wise and Dayan 2020"(참고문헌은 Wise & Dolan).
+- [[ruffolo-2026-effects-of-orbitofrontal-cortex-tdcs]] (*Obesity* 2026) — **첫 OFC 표적 비만 RCT, 전 지표 null**. 좌 OFC anodal 단회(F9/AF8, 2 mA·20분, 60명, sham 대조): Food/Color Stroop·IGT·SSRT·FCQ-T·RED-13 전부 time×group P ≥ 0.133. 더 중요한 것은 **갈망·IGT·SSRT가 sham군에서도 개선**(FCQ-T 시간 주효과 P < 0.001, η² = 0.194) → sham 없는 설계의 craving↓ 수치는 비특이적 시간·연습 효과와 분리 불가. 저자들은 비만 = OFC **과흥분**이라는 자기 lab 동물 자료로 **cathodal**을 권고. ⚠️ 탐색적 moderation은 **고 YFAS에서 악화**(84th pct b = 0.144, P = 0.023)로 [[beaumont-2022-modulating-eating-behavior-with|Beaumont 2022]]의 층화 방향과 반대 — 단 비보정 상호작용 18개 중 하나이므로 가설 수준.
+- [[sun-2026-two-parallel-lateral-hypothalamic-gabaergic]] (*PLoS Biol* 24(11):e3004096, Xuzhou Medical Univ) — 2026-11-29부터 미뤄져 있던 항목. **출력 표적이 채널을 정의한다**: LH GABA의 **PVT행 55.4% / LPB행 36.9%(이중투사 7.5%)**, PVT행 = 정서 전용(활성은 불안·혐오만, PWT P = 0.84), LPB행 = **대측 통각 전용** 양방향. 억제 효과는 **SNI에서만**(naïve 무효) = 상태 의존. LPB 기전은 **국소 GABA 중간뉴런 억제 → Vglut2⁺ 탈억제**(표적 61.57% GAD67⁺ vs 14.51% Vglut2⁺). ⚠️ photometry로는 **두 말단이 sucrose 포함 다섯 자극 전부에 반응**(10/10 유의) → **부호화 ≠ 인과**의 교과서 사례. ⚠️ 저자들의 PVT 선행문헌 충돌을 T-type Ca²⁺ rebound burst라는 **사후 가설**로 설명 · 성별 분리 통계 없음(혼성 코호트) · 전부 편측·급성 · P = 0.049/0.062/0.068/0.069/0.086을 "효과 없음"으로 서술 · 반사 지표(PWT/PWL)로는 정서→감각 방향 분리 불가 · **섭식 지표 전무** · CGRP 정체성 미검증(비율 합도 76%).
+
+**역링크 31곳 / 29 페이지**
+- Lüscher: [[luscher-2021-consolidating-the-circuit-model-for]] · [[person-luscher-christian]] · [[pascoli-2026-conditioned-accumbal-dopamine-transients]] · [[concept-compulsion]] · [[concept-drug-evoked-synaptic-plasticity]] · [[concept-negative-reinforcement-hyperkatifeia]] · [[concept-food-addiction]] · [[concept-orbitofrontal-cortex]]
+- Rafael: [[concept-interoception]] · [[concept-insula]] · [[concept-vagal-afferent-neurons]] · [[livneh-2020-estimation-of-current-and-future]] · [[zhao-2026-direct-interoceptive-input-to-the]] · [[nord-2021-disrupted-dorsal-mid-insula]] · [[weber-2025-interoceptive-origin-reinforcement-learning]] · [[knight-liberles-2025-interoception]]
+- HiTOP: [[lee-2025-hijacked-brain-modern-obesity-cue]] · [[concept-need-motivation-pleasure-utility]] · [[concept-anhedonia]] · [[concept-compulsion]] · [[concept-interoception]] · [[kelly-2026-evaluating-the-reliability-of-functional]] · [[mehrhof-2026-computational-phenotyping-of-effort]] · [[concept-effort-based-decision-making]] · [[concept-reward-prediction-error]] · [[concept-joint-brain-behaviour-modelling]]
+- Ruffolo: [[concept-transcranial-electrical-stimulation]] · [[jeong-2024-efficacy-of-transcranial-direct]] · [[beaumont-2022-modulating-eating-behavior-with]] · [[saeki-2022-a-systematic-review-on]] · [[concept-orbitofrontal-cortex]] · [[concept-prefrontal-cortex-feeding]] · [[concept-food-addiction]]
+- Sun: [[concept-lh-gabaergic-neurons]](§3.2 출력 표에 PVT·LPB 2행 + **§2.8 통증과 그 정서 차원** 신설) · [[concept-paraventricular-thalamus]] · [[concept-parabrachial-cgrp-alarm]] · [[concept-lateral-hypothalamus]] · [[overview-lateral-hypothalamus-synthesis]] · [[stuber-2016-lateral-hypothalamic-circuits-for]]
+- [[index]]: 🍽️ 회로·세포(Rafael) · 🧩 대사–인지 계산정신의학(Allen) · ⚡ 비침습 tDCS(Ruffolo) · 🎯 종합·메타(Lüscher) · LH 클러스터에 **출력 — LH→PVT / LPB (통증·불안 축)** 절 신설(Sun). 역링크 비율은 기존 관행(약 50–65%)에 맞춰 hub·직접 관련 원전만.
+
+**✅ raphe 약어 통일 마무리** — 2026-11-29에 모델 사유로 남겨 둔 [[concept-lh-gabaergic-neurons]]를 이번 Opus 5 세션에서 처리. dorsal raphe 7곳을 `DRN`으로(`DR^GABA`→`DRN^GABA` 5곳, "DR과 MRN은 다른 핵"·"위키에 **DR**로 기록"·"dorsal raphe(DR·DRN)"·"dorsal raphe(DR)"·"raphe 투사가 DR인가"). §5-7의 **4표기 검색 함정 메모는 "옛 표기 주의"로 갱신**(과거 로그·외부 메모 대조용으로 네 표기는 남김). `MRR`(region) vs `MRN`(nucleus) 범위 유보는 그대로.
+
+**✅ 제목 전체 대조 raw 전수 재점검(2026-11-30 로그의 남은 구멍) 완료** — 이 PC에 python이 없어 perl로 정규화 스크립트를 썼다(en dash·figure dash·minus를 하이픈으로, 곡선 인용부호를 ASCII로, 한글 보존). 위키 634개 파일 / `source:` 429건 / raw PDF 449건 대조 → `source:` 완전일치 없는 PDF 52건은 모두 **이미 알려진 미정리분**이었고 숨은 미정리 논문은 없었다. 경계 2건 해소: Knight 2026 *Nature*는 [[grove-2025-lateralized-pathway-associating-nutrients]]의 `source_alt:`로 이미 추적 중, Leow 2026은 다른 source 파일명으로 등록돼 있었다. ⚠️ perl `readdir`가 한글 파일명을 UTF-8로 디코딩하지 않아 "raw 파일 없는 source 14건"이 떴지만 전부 위양성(확인 완료).
+
+**⏸ 미처리 1편 — 섭식장애 치료 임상진료지침 2026**
+추출 텍스트를 읽는 중 안전 분류기에 의해 응답이 중단됐다. 위키 §1 "모델 운용" 규칙대로 **재시도하지 않았고**, 규칙이 지정한 대책(Opus 5 세션으로 이월)은 **이번 세션이 이미 Opus 5라 소진됐다**. 즉 모델 교체로는 풀리지 않는다 — 다음 시도에서는 임상 치료 내용 전체를 한 번에 읽는 대신 **장·절 단위로 쪼개 ingest**하거나, 사용자가 필요한 절을 지정해 주는 쪽이 현실적이다. 페이지 없음.
+
+**lint 후보 2건(미수정, 사용자 판단 필요)**
+- [[stuber-2016-lateral-hypothalamic-circuits-for]]에 **`## 관련 페이지` 절이 없다** — 관련 페이지 bullet들이 `## 사용자 연구 관점의 함의` 안에 섞여 있다(이번 역링크도 그 절 끝에 붙였다). 템플릿대로 절을 분리할지 결정 필요.
+- `llm-wiki-raw`에 **Leow 2026 PDF가 두 파일명으로 중복**(`2026 Neuron. A cortical-hypothalamic…` / `2026 Neuron (Yu Fu) A cortical-hypothalamic…`). raw는 읽기 전용이라 손대지 않았다.
+
+**위키에 없는 참고문헌(ingest 후보)** — Seabrook 2023 *Nat Neurosci* · Ouellet 2015 · Moro 2023 · Forbush 2018 *Int J Eat Disord* / Forbush 2024 *Clin Psychol Sci*(섭식장애의 차원 구조 1차 출처). [[rafael-2026-a-cortical-basis-for-perception]]·[[livneh-2020-estimation-of-current-and-future]]가 쌓였으니 `person-livneh-yoav` 신설도 후보. Allen 2026이 제안한 `concept-dimensional-phenotyping` hub(범주 vs 차원 · 위계 설계 규범 · 측정 신뢰도 장부)도 후보로 남긴다.
+
+**작업 중 사고 — C: 여유 공간 고갈**
+scratchpad에 raw PDF를 복사하던 중 `No space left on device`로 복사가 실패했다(여유 0 MB). 내가 만든 scratchpad PDF 사본만 지워 28.5 MB를 회수했고 **사용자 파일은 건드리지 않았다**. 이후 여유 공간이 5.4 MB → 1,594 MB로 계속 출렁였는데 claude 임시 폴더는 1 MB뿐이라 원인은 외부(Drive 동기화/Windows)다. ⚠️ 이 위키는 C:의 Drive 미러 폴더이고 [[index]](207 KB)·log.md(511 KB)는 큰 파일이므로, 여유 공간이 바닥일 때 쓰면 **잘림 위험**이 있다. 이번 세션 쓰기는 모두 검증했다(링크 전수 확인, 깨진 링크 0).
+
 ## 2026-12-03 — query (중국 성인 비만율 "1990년 3.3% → 2023년 30.7%" 근거 확인)
 
 출처는 [[lee-2025-hijacked-brain-modern-obesity-cue]] p. 196(참고문헌 2–4). 사용자가 준 4번 Xie 2024(*Obesity* 32:2186–97) 원문을 읽었지만 이 숫자는 없음: 자료는 1993–2021년(CHNS 1993–2015 실측 + CGSS 2018–2021 자가보고), 비만 = BMI ≥ 28, 1993년 3.10% → 2021년 19.26%(6.21배, Table 1). 2·3번(Wang 2007, Peng 2024 2002–2019)은 제목·연도로 보아 1990·2023년 값을 낼 수 없음(원문 미확인). Xie 2024는 아직 raw·위키에 없음, 페이지 변경 없음.

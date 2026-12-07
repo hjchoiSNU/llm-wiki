@@ -10,10 +10,10 @@ title: 뇌과학 LLM Wiki
 
 뇌과학 연구 지식 위키. 자료가 추가될 때마다 갱신됩니다.
 
-- 총 페이지: 632 (+ index.md, log.md)
-- 마지막 갱신: 2026-11-29
+- 총 페이지: 637 (+ index.md, log.md)
+- 마지막 갱신: 2026-12-07
 - **건강검진 대기 항목**: 없음 (2026-11-29 건강검진에서 처리).
-  - ✅ **raphe 약어 통일 완료(2026-11-29)** — dorsal raphe = `DRN`, median raphe = `MRN`으로 20쪽 통일(DR→DRN 85곳, MRR→MRN 12곳). `MRR`(median raphe region)과 `MRN`의 범위 동일성 유보는 [[ahmadlou-2025-a-subcortical-switchboard-for-perseverative]] ⚠️ 약어 지도 한 곳에 남김. ⚠️ [[concept-lh-gabaergic-neurons]](§5-7 등 옛 4표기 메모)는 Opus 5 전용 페이지라 미수정 — Opus 5 세션에서 정리 필요.
+  - ✅ **raphe 약어 통일 완료(2026-11-29)** — dorsal raphe = `DRN`, median raphe = `MRN`으로 20쪽 통일(DR→DRN 85곳, MRR→MRN 12곳). `MRR`(median raphe region)과 `MRN`의 범위 동일성 유보는 [[ahmadlou-2025-a-subcortical-switchboard-for-perseverative]] ⚠️ 약어 지도 한 곳에 남김. ✅ [[concept-lh-gabaergic-neurons]]도 **2026-12-07 Opus 5 세션에서 통일 완료**(DRN 7곳 + §5-7 메모를 "옛 표기 주의"로 갱신). `MRR`(region) vs `MRN`(nucleus) 범위 유보만 남음.
 
 > 카테고리는 자료가 쌓이며 진화합니다. 한 카테고리가 30개를 넘으면 분할 검토.
 >
@@ -204,6 +204,7 @@ title: 뇌과학 LLM Wiki
 - [[mehrhof-2026-computational-phenotyping-of-effort]] — **T2D에서 [[concept-effort-based-decision-making|effort]] acceptance bias↓(에너지 절약 shift)**, 신경정신 증상과 평행하나 독립; **semaglutide로 미회복** (Neuropsychopharmacology 2026). _(GLP-1은 🍽️·💡와도)_ · 🔑 FINDRISC, DM
 - [[nord-2021-disrupted-dorsal-mid-insula]] — 정신질환 전반의 **transdiagnostic 내수용 손상 locus = 좌측 dorsal 중간insula**(ALE 메타분석, 33연구); 내수용 prediction error 후보·신규 치료 표적 (Am J Psychiatry 2021). · 🔑 dmINS
 - [[kaduk-2026-glucose-levels-are-associated]] — **혈당→기분이 배고픔/포만의 의식적 지각으로 매개**(indirect-only); interoceptive accuracy↑→기분 변동↓ (eBioMedicine 2026, Kroemer 랩). _(hunger valence는 🍽️와도)_ · 🔑 HOMA-IR, CGM, LME, EMA
+- [[allen-2026-integrating-hitop-and-computational-psychiatry]] — HiTOP(위계적 차원 분류)과 계산정신의학의 **상호 보완 제안서**(새 데이터 없음; HiTOP Neurobiological Foundations Workgroup, 저자에 Kotov·Krueger·DeYoung). 제안 5개 중 핵심은 **구성개념 타당화 규범** — 파라미터가 차원과 "상관"하는 것으로는 부족하고 **왜 공변하고 왜 옆 차원과 분리되는지**(lumping/splitting)를 설명해야 한다. 증거: Gillan 2016(compulsivity 차원 > OCD 진단), Brown 2021(anhedonia·negative affect가 진단으로는 사라지고 차원에서만 보임), Kotov 2022(차원이 진단보다 ~3배 분산 설명). 과제 기반 측정의 **낮은 신뢰도를 설계 탓으로 지목**("표본 확대는 측정 정밀도 부족의 만병통치약이 아니다"). ⚠️ **연도 미확정**(본문에 날짜 표식 전무, 2025 인용 13건·2026 인용 0건 → late-2025도 가능), peer review 전 preprint, **섭식병리는 본문에 등장하지 않음**(연결은 우리 쪽 추론) (preprint 2026). · 🔑 HiTOP, p factor, dimensional sampling, lumping/splitting, 신뢰도, somatoform
 
 _(섭식·동기 행동은 🍽️로)_
 
@@ -281,6 +282,7 @@ _(섭식·동기 행동은 🍽️로)_
 - [[liu-2026-a-learned-oral-signal-drives]] — sham drinking(위루로 흡수 차단)에서도 MnPO^Agtr1a 갈증 뉴런이 **누적 섭취량에 비례해** 억제되고 음수 후 수십 분 지속. 핥기·삼킴이 아닌 **구강 내 물의 화학감지**가 필요하고, 반복 경험으로 소거·고장성 식염수에서는 역방향 학습 → 빠른 갈증 해소는 반사가 아니라 **학습된 예측** (bioRxiv 2026, Knight). · 🔑 thirst satiation, sham drinking, Agtr1a, MnPO, 구강 화학감지, lick bout
 - [[machado-2026-motivation-dependent-communication-between-cortex]] — 방향성 핥기 과제 MOs·MY-mot 동시 Neuropixels: medulla가 **핥기 주기 위상**으로 혀 방향을 부호화(개체·반구 넘어 공유되는 코드)하고, cortex–medulla 결합이 **appetitive에서 강하고 consummatory에서 약해짐**(광유전·CURBD) (bioRxiv 2026, Deisseroth lab). · 🔑 MOs, MY-mot, communication subspace, CURBD, lick phase, Neuropixels
 - [[essner-2026-brainstem-sensing-of-multiple-body]] — LPBN 수백 뉴런 GRIN 2-광자 다일 이미징: 섭식이 만드는 구강(<0.9 s)→식도·위(≥0.9 s)→위팽창(수십 분) 신호를 **공간적으로 분리된 집단**이 나눠 받고, insular cortex 입력은 post-ingestive·malaise 집단만 구동(29.8%). 기능 집단은 *Calca*/*Pdyn* 분자 아형과 **1:1 대응하지 않고**, 꼬리자극 반응의 상당 부분은 실은 **달리기**였다 (Neuron 2026, Andermann). · 🔑 LPBN, GRIN lens, InsCtx, malaise, gastric distension, post-ingestive
+- [[rafael-2026-a-cortical-basis-for-perception]] — ★ **마우스 interoceptive psychophysics의 수립**: 비침습 경피 광유전(630 nm, 목 아래 light guide)으로 Oxtr⁺ vagal afferent를 **0.5–15 Hz 등급 자극**하고 Go/No-Go lick 보고로 **역치 ~1–3 Hz·d′·시간창**(4 s→1 s→4 pulse 열화, delay 2–8 s 열화)을 측정한 뒤, 같은 마우스의 mid-posterior InsCtx L2/3를 microprism 2-광자로 영상·교란. 핵심 해리 — **자극 표상은 과제와 무관하게 안정**(32 ± 3% frequency-tuned)인데 **지각 보고(choice probability)는 어려운 psychophysics 과제에서만** 나타난다(15.4 ± 4% vs 1-frequency 6.2 ± 2.4%, P = 0.028). ⚠️ mechanosensory 정체성은 "putative"(balloon 팽창 반응 **23%, 45/198**)이고 보고 채널이 **핥기 하나**뿐 (Nature 2026, Livneh lab). · 🔑 NG-OxtR, InsCtx, ChRmine, choice probability, microprism, Hautus
 
 ### lateral hypothalamus (LH) 문헌 클러스터 (2026-10 일괄 수집)
 
@@ -323,6 +325,8 @@ LH 1차 원전·아틀라스·리뷰 30편. 개념 hub는 [[concept-lateral-hypo
 - [[nieh-2016-inhibitory-input-from-the]] — ★ "LH GABA→VTA GABA 억제→DA disinhibition→NAc DA↑" 통념 모델의 1차 원전. GABA성 LH→VTA = 접근·ICSS·사회·물체 조사 등 behavioral activation, glutamate성 = 회피·DA↓; GABA성 과활성 = 보상 동기형 compulsive eating 가설 (Neuron 2016, MIT Tye lab). → 🎯 도파민·보상에도. · 🔑 LH-VTA, LH^glut, FSCV, GCaMP6m, VGAT, VGLUT2
 - [[linders-2022-stress-driven-potentiation-of-lateral]] — ★ 위키가 "stress-induced eating"으로 2차 인용해 온 1차 원전: 이틀 사회 패배가 **LHA^glut→VTA^DA 시냅스를 후시냅스 GluA1-AMPAR로 강화**(AMPAR/NMDAR↑·rectification↑·PPR 불변)해 **mPFC 투사 DA 뉴런에만** 국한된 가소성 → mPFC DA 출력↑ → 기호성 지방·당만 과식(chow·체중 불변); VTA 내 dexamethasone·20 Hz HFS가 모사, **1 Hz LFS depotentiation이 스트레스성 과식 차단** (Nat Commun 2022, Meye·Adan lab). 개념 [[concept-emotional-eating]] · [[concept-drug-evoked-synaptic-plasticity]]. · 🔑 PSD1, PSD2, CoChR, VTA^GABA, Pitx3-GFP, GR
 
+**출력 — LH→PVT / LPB (통증·불안 축)**
+- [[sun-2026-two-parallel-lateral-hypothalamic-gabaergic]] — ★ **채널을 정의하는 것은 출력 표적이다**: 역행표지 LH GABA 뉴런이 **PVT행 55.4% / LPB행 36.9%**(이중투사 **7.5%** 뿐)로 갈리고, PVT행은 **정서 전용**(광활성 = 불안·혐오↑, 통증 역치 불변 PWT P = 0.84), LPB행은 **대측 통각 전용** 양방향 손잡이다. 억제 효과는 **SNI에서만** 나오고 naïve에서는 전부 무효(상태 의존). LPB 기전은 직관과 반대로 **국소 GABA 중간뉴런 억제 → Vglut2⁺ 출력 탈억제**(표적 **61.57% GAD67⁺ vs 14.51% Vglut2⁺**). ⚠️ photometry로는 **두 말단이 sucrose 포함 다섯 자극 전부에 반응**(10/10 유의) → **부호화 ≠ 인과**의 교과서 사례. ⚠️ 섭식 지표 없음, 성별 분리 통계 없음, CGRP 정체성 미검증, PVT 선행문헌과의 충돌은 T-type Ca²⁺ rebound burst라는 사후 가설로 설명 (PLoS Biol 2026, Xuzhou Medical Univ). 개념 [[concept-lh-gabaergic-neurons]] · [[concept-paraventricular-thalamus]] · [[concept-parabrachial-cgrp-alarm]]. · 🔑 LH^Vgat, PVT, LPB, SNI, 탈억제, picrotoxin
 **비만·상태 의존 가소성**
 - [[rossi-2019-obesity-remodels-activity-and]] — LHA scRNA-seq(20,194세포) 결과, HFD 전사체 변화와 인간 BMI 유전 연관이 모두 **LHA^Vglut2(brake)에서 최대**. 같은 뉴런을 12주 2-photon으로 추적하면 sucrose 반응이 prefed>fasted이고 HFD에서 둔화(내재 흥분성↓) (Science 2019, Stuber lab). · 🔑 DEG, GSE130597, UNC, LH^Glut, LH^Vglut2, GEO
 - [[figge-schlensok-2025-a-lateral-hypothalamic-neuronal]] — ★ **LH^LepR = 불안을 상쇄해 적응 행동을 허가하는 세포**: anxiogenic 자극에 흥분(EPM open arm-excited 34% vs closed 8%), 활성 → 불안↓·**anxiogenic 맥락에서만** 섭식 개시↑(익숙·어두운 맥락 무효)·ABA 과잉 running 차단(불안–운동 결합 소실); LH에서 LepR 제거 → 불안↑; **PFC→LH 입력이 고불안 개체에서만 LepR를 억제**; Lepr⁺가 Gal/Ebf1 vs Tac1/Opcml(AN 위험 유전자) 두 클러스터 (Nat Neurosci 2025, Korotkova lab). · 🔑 RW(running wheel), NSFT, OF, LepR-flox, amLH, Htr2c
@@ -513,6 +517,7 @@ cortex 흥분성·진동을 두피 약전류로 조절. 사용자 접점=DLPFC t
 - [[jeong-2024-efficacy-of-transcranial-direct]] — 과체중 양측 DLPFC tDCS 10세션: 음식갈망·YFAS↓·체중 불변 (Psychiatry Investig 2024, 가톨릭). · 🔑 qEEG
 - [[saeki-2022-a-systematic-review-on]] — 비만 tDCS 체계적 고찰 (2022). · 🔑 DLPFC
 - [[beaumont-2022-modulating-eating-behavior-with]] — eating-behavior trait별 tDCS 효과 메타(frequent craver·binge에서만) (Obes Rev 2022). · 🔑 DLPFC, PWS
+- [[ruffolo-2026-effects-of-orbitofrontal-cortex-tdcs]] — ⚠️ **첫 OFC 표적 비만 RCT이자 전 지표 null**: 좌 OFC anodal 단회(2 mA·20분, 60명, sham 대조)에서 Food Stroop·Color Stroop·IGT·SSRT·FCQ-T·RED-13이 모두 sham과 무차(time×group P ≥ 0.133)이고, **갈망·IGT·SSRT는 sham군에서도 똑같이 개선**됐다(FCQ-T 시간 주효과 P < 0.001, η² = 0.194) → sham 없는 설계에서 나온 craving↓ 수치는 비특이적 시간·연습 효과와 분리되지 않는다. 저자들은 비만 = OFC **과흥분**이라는 자기 lab 동물 자료를 들어 **cathodal** 탐색을 권고. ⚠️ 탐색적 moderation은 **고 YFAS에서 오히려 악화**(84th pct b = 0.144, P = 0.023)로 [[beaumont-2022-modulating-eating-behavior-with|Beaumont 2022]]와 방향이 반대 (Obesity 2026). · 🔑 OFC, F9-AF8, YFAS, Food Stroop, sham, e-field
 - [[perri-2021-transcranial-direct-current-stimulation]] — DLPFC tDCS 흡연갈망↓; food craving 전이 시사 (2021).
 - [[kang-2024-effects-and-safety-of]] — tDCS 다중 건강결과 우산 리뷰(>9000명; 식이/비만 미포함) (Mol Psychiatry 2024, 연동건). · 🔑 GRADE, OCD
 - [[kurtin-2021-investigating-the-interaction-between]] — tDCS 효과의 brain-state·백질 FA 의존 (Brain Stimul 2021). · 🔑 TBI
@@ -778,6 +783,7 @@ VTA·NAc·도파민 회로, RPE 논쟁, 동기 행동의 신경기질.
 - [[onimus-2026-dopamine-ensembles-regulating-appetite]] — DA ensemble = reward+homeostasis 통합 (mesolimbic+hypothalamus+말초). 도파민↔섭식 클러스터 bridge (TEM 2026, Gangarossa). · 🔑 D1R-SPN, D2R, A12, D1R, D1R^Serpinb2, PeVN
 - [[vendruscolo-2026-neurobiology-of-negative-reinforcement]] — 중독=쾌락(양성강화) 아닌 **hyperkatifeia 제거(음성강화)**; extended amygdala(CeA/BNST)·CRF·dynorphin·glucocorticoid; ghrelin·GLP-1 gut-brain 조절 (Neuron 2026, Koob). 개념 hub [[concept-negative-reinforcement-hyperkatifeia]]. 정서적 폭식·food addiction 이식. · 🔑 RMTg
 - [[luscher-2021-consolidating-the-circuit-model-for]] — ★ **중독 3대 프레임의 접합부**: 유인-감작(Berridge)과 음성강화(Koob)를 경쟁 이론이 아닌 **합산 항**으로 두고 **양성강화(D1-MSN) + 음성강화(D2-MSN) → dorsalization → [[concept-compulsion|compulsion]]** 서열로 통합. 중독은 신경퇴행이 아닌 **gain-of-function** → 표적은 시냅스 **depotentiation**. 음성강화 회로 좌표(LHb→RMTg→VTA·BLA CCK⁺/PVT→D2-MSN·D2-MSN→VP=anhedonia) 명시. 유전 동질 개체의 **양봉분포**로 "왜 소수만 망가지는가"를 이론 중심에 놓음 (Annu Rev Neurosci 2021, Lüscher & Janak). 개념 [[concept-drug-evoked-synaptic-plasticity]] · [[concept-lateral-habenula]] · 인물 [[person-luscher-christian]]. · 🔑 DST, OFC, D2R-MSN, oDASS, D1R-MSN, DBS
+- [[luscher-2026-optogenetic-mimicry-of-drug-action]] — ★ **약물을 빼고 도파민만 남긴 중독 모델**의 정리: oDASS(VTA DA 뉴런 직접 광 자기자극)와 oGABAsi(중뇌 GABA 억제 → disinhibition)를 정신자극제·오피오이드 모델과 항목별 대조. "용량"이 **burst 수로 적분 가능**해지고(half-maximal ~30 bursts = ED₅₀ 등가물), 처벌 하 지속이 **~50% perseverer**(코카인 15–20%)로 갈리며, **OFC→DS potentiation이 perseverer > renouncer**이고 **in vivo 광유전 LTD로 강박이 예방**된다. 세로토닌이 브레이크(SSRI 병용 50%→~20%). ⚠️ **금단 없이 강박이 완성**되므로 [[luscher-2021-consolidating-the-circuit-model-for|2021 모델]]의 "음성강화 합산 항"과 긴장하고, 전이율 수치도 20–30% vs 15–20%로 불일치 (Neuron 2026, Lüscher lab). 개념 [[concept-compulsion]] · [[concept-drug-evoked-synaptic-plasticity]]. · 🔑 oDASS, oGABAsi, OFC→DS, perseverer, 5-HT1B, SERT Met172
 - [[kang-2011-dopamine-system-and-antipsychotic-drugs]] — 국문 종설: 도파민 = 쾌감(hedonia)이 아니라 **salience + 노력해서 추구하려는 의지**. volume transmission·tonic/phasic·D2H 모델, 노력 선택 실험 도식(그림 4), 작업기억 뒤집힌 U, Panksepp 탐색 시스템·포만·중독 자극, 정신증 = 도파민계 민감화, 항정신병 약물 = 병적 salience 감소 (JKNA 2011, 강웅구). · 🔑 salience, VT(volume transmission), D2H, Koff, SGA, seeking system
 
 #### 보상·food-addiction·정서적 섭식 (2014–2023 배치)
