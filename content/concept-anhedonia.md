@@ -33,3 +33,4 @@ updated: 2026-11-23
 - [[kang-2011-dopamine-system-and-antipsychotic-drugs]] — 조현병 음성 증상 = '동기화된 행동의 감소': 예기적 무쾌감증은 있고 완료적 무쾌감증은 없다(liking 정상·wanting 감소).
 - [[concept-will-volition-motivation]] — Kang 각주 d: 같은 '의욕 결손'이 조현병에선 aboulia(실행기능 장애), 우울증에선 anhedonia(정서 증상)로 불린다는 서술과 의지·동기 구분.
 - [[ahmadlou-2025-a-subcortical-switchboard-for-perseverative|Ahmadlou 2025]] — **LHb→MRN(median raphe nucleus) 만성 활성 → sucrose preference 감소(anhedonia)**, 동시에 각성·참여 저하. 기전은 MRN^SERT 억제이며 **VTA를 거치지 않는다**(Neuropixels 통제). anhedonia의 회로 목록에 도파민 비의존 raphe 경로를 추가.
+- [[allen-2026-integrating-hitop-and-computational-psychiatry]] — anhedonia를 RL 파라미터로 분해하는 예시(학습률 α↓ vs reward scaling ρ↓ vs inverse temperature β↓)와, HiTOP에서 **detachment에 cross-load**한다는 배치. Brown 2021에서 anhedonia↔보상학습 결손, negative affect↔sgACC 약한 prediction error가 **진단 범주로는 사라지고 차원 점수에서만** 보였고 CBT가 그 파라미터를 정상화했다.

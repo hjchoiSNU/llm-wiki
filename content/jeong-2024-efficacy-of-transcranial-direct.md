@@ -32,5 +32,6 @@ year: 2024
 - [[concept-loss-of-control-eating]] · [[concept-food-addiction]] — 표적 행동(갈망·YFAS).
 - [[concept-digital-therapeutics]] · [[lee-2025-hijacked-brain-modern-obesity-cue]] — 비침습 electroceutical 비만 라인(사용자 lab).
 - [[saeki-2022-a-systematic-review-on]] · [[beaumont-2022-modulating-eating-behavior-with]] — tDCS 비만·eating trait 종합(맥락).
+- ⚠️ [[ruffolo-2026-effects-of-orbitofrontal-cortex-tdcs]] — **이 연구에 없는 대조군을 보여 주는 RCT**. 본 연구는 sham 없는 단일군 pre-post인데, Ruffolo의 sham 대조군에서도 **FCQ-T가 유의하게 감소**했다(시간 주효과 P < 0.001, η² = 0.194; time×group P = 0.562). 따라서 여기 보고된 G-FCQ-T·YFAS 감소를 **대조군 없이 자극 효과로 귀속할 수 없다**. 표적이 DLPFC vs OFC로 달라 직접 반증은 아니지만, 비특이적 시간효과의 크기를 가늠하게 해 준다.
 - [[concept-orbitofrontal-cortex]] — prefrontal 갈망 통제 회로.
 - [[concept-dopamine-reward-system]] — DLPFC가 조절하는 보상.

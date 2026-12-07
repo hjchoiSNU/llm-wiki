@@ -239,3 +239,4 @@ graph LR
 - [[horvath-2026-hypothalamus-driven-brain-health-through]] — hypothalamus → cortex의 두 경로를 제시한다: 발달기 AgRP 교란이 medial prefrontal cortex의 **뉴런 수·진동 활동·sensorimotor gating**을 바꾸고 도파민 조절로 되돌려지며, AgRP가 **순환 lysophospholipid**를 통해 cortical 흥분성을 바꾸는 **비뉴런 경로**도 있다.
 - [[machado-2026-motivation-dependent-communication-between-cortex]] — cortex 하향 제어의 세기가 동기 맥락에 따라 순간순간 달라진다는 근거(운동피질 MOs).
 - [[pinti-2020-the-present-and-future-use]] — 인지신경과학용 [[concept-fnirs|fNIRS]] 입문·전망 리뷰: 자연 상황 PFC 측정과 hyperscanning.
+- [[ruffolo-2026-effects-of-orbitofrontal-cortex-tdcs]] — 이 hub의 **"PFC 과활성군에는 하향 조절이 맞을 수 있다"** 가설과 같은 결론에 임상 쪽에서 도달한 null RCT: 좌 OFC anodal tDCS 단회가 전 지표에서 sham과 무차였고, 저자들은 비만에서 OFC가 오히려 **과흥분**이라는 자기 lab 동물 자료를 근거로 **cathodal**을 권고한다. "anodal로 executive 통제를 복원한다"는 단일 서술이 **OFC에는 전이되지 않는다**는 1차 증거. ⚠️ 단 OFC 활성을 측정하지도, 개인 e-field를 모델링하지도 않았으므로 "과흥분 가설이 맞다"의 증거는 아니고 "anodal이 틀렸을 수 있다"까지만 지지한다.

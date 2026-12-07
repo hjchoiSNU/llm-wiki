@@ -59,3 +59,4 @@ year: 2026
 - [[gong-2026-reward-magnitude-determines-reinforcement-learning]] — ⚠️ 총 보상량을 맞추면 NAc DA cue 반응은 빨리 학습되는데 행동 학습은 같았다(fig. S6). cue DA를 행동 학습의 판독치로 쓸 때 주의.
 - [[coddington-2023-mesolimbic-dopamine-adapts-the-rate]] — ⚠️ cue 시점 VTA DA를 키워도 그 시행의 예기 핥기는 변하지 않았다(ED4; "cue DA = 학습 반영, 즉시 구동 아님"). 초생리 자극만 cue 가치 학습을 일으켜 중독 모델로 제안된다. cue DA를 가치·취약성 표지로 쓸 때 맞대어 볼 결과.
 - [[burke-2026-duration-between-rewards-controls-the]] — 점근 cue DA가 보상 간격에 따라 3배 달랐다(60 s 0.31 → 3,600 s 0.98). 시행 간격이 다른 조건끼리 cue DA를 주관적 가치로 비교할 때 주의.
+- [[luscher-2026-optogenetic-mimicry-of-drug-action]] — **같은 lab의 짝 리뷰**. 이 연구의 short/long-oDASS(2 vs 30 bursts)를 리뷰가 "oDASS 진폭 = 약물 용량 proxy"로 일반화하고, burst 수 10/20/30/40 적정에서 **half-maximal ~30 bursts**라는 ED₅₀ 등가물을 제시한다. CS 후 oDASS를 생략하면 도파민 dip이 보인다는 이 연구 결과도 리뷰가 RPE 부호화 근거로 흡수. 일치.

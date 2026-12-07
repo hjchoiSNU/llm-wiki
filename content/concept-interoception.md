@@ -130,3 +130,5 @@ Knight ([[knight-liberles-2025-interoception]] 본인 소개):
 - [[essner-2026-brainstem-sensing-of-multiple-body]] — **"깨어 있는 동물의 내수용 기록에는 행동 기록이 필수"**라는 방법론적 경고. LPBN에서 꼬리 전기자극에 반응한 뉴런이 자발 **달리기** 반응 뉴런과 강하게 겹쳐, 달리기를 기록하지 않았다면 통증·놀람 부호화로 오독했을 것이라고 저자들이 명시한다(GLM에서 전체 뉴런의 60%가 달리기로 가장 잘 설명, Ensure 억제 뉴런의 67%도 달리기). 동시에 LPBN이 구강→위→위팽창 신호를 **초 단위 개시 시점**으로 나눠 받는 지도를 제시한다 (Neuron 2026, Andermann).
 - [[scholkmann-2022-systemic-physiology-augmented-functional]] — fNIRS와 전신 생리를 동시에 재는 SPA-fNIRS. heartbeat-evoked response, 위–뇌 결합, neurovisceral integration을 근거로 인간 뇌–몸 결합을 비침습으로 재는 방법론.
 - [[concept-fnirs]] — fNIRS hub: 신호 혼입, 혼입 제거 방법의 발전 순서, 재현성, 섭식 연구 적용.
+- [[rafael-2026-a-cortical-basis-for-perception]] — interoception을 **외부감각과 같은 psychophysics 문법**으로 다룬 첫 마우스 패러다임. 비침습 경피 광유전으로 vagal afferent를 등급 자극하고 Go/No-Go lick 보고로 **역치 ~1–3 Hz, d′, 시간창**(4 s→1 s→4 pulse 열화, 2–8 s delay 열화)까지 뽑았다. 개념적 핵심은 **자극 표상(과제와 무관하게 안정) vs 지각 보고(어려운 과제에서만)** 의 분리.
+- [[allen-2026-integrating-hitop-and-computational-psychiatry]] — HiTOP 6 spectra 중 **somatoform만 "잠정적"** 이라는 사실은 내부감각·신체 기반 표현형이 현 차원분류에서 가장 미정비 영역이라는 뜻이다(기회 지점). ⚠️ 이 독해는 우리 쪽 추론이고, 논문이 그렇게 주장하지는 않는다.

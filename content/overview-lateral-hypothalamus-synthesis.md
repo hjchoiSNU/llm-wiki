@@ -896,3 +896,4 @@ LH의 계산을 네 단계로 제안한다.
 ### 상위 종합
 - [[overview-appetite-energy-homeostasis]] · [[overview-cea-glp1r-food-safety-alarm]]
 - [[ahmadlou-2025-a-subcortical-switchboard-for-perseverative|Ahmadlou 2025]] — 입출력 회로 렌즈에 **LHA^VGAT→MRN(median raphe nucleus)** 행을 추가해야 한다: 양성 valence를 실어 고집을 유지하는 축. ⚠️ 본 종합에 **MRN 자체가 없던 것은 아니다** — 세포타입 표 MCH 행의 표적 목록에 MRN이 있고(단 MCH는 **LepR 미발현**), 투사 표에는 **LH→DRN^GABA**(개시 vs 접촉 유지, [[liu-2023-an-iterative-neural-processing]]) 행이 있다. 빠져 있던 것은 **Vgat→MRN 행**이며, 그 투사는 [[liu-2026-granular-motivational-interaction-and|Liu 2026]]에 2차 인용으로 이미 들어와 있었다 (Nature 2025, Hofer lab).
+- [[sun-2026-two-parallel-lateral-hypothalamic-gabaergic]] — LH GABA 출력의 **통증·불안 축**을 투사 표적 기준으로 분해한 2026 PLoS Biol 연구(PVT = 정서 전용, LPB = 대측 통각 전용, 이중투사 7.5%). 이 overview의 "하나의 LH, 여러 채널" 틀에 **정서/감각 분리**라는 축을 추가한다. ⚠️ 섭식 측정이 없어 에너지대사 축과는 직접 연결되지 않는다.

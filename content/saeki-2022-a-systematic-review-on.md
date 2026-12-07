@@ -33,3 +33,4 @@ year: 2022
 - [[concept-loss-of-control-eating]] · [[concept-food-addiction]] — 표적 행동.
 - [[concept-digital-therapeutics]] — 개인맞춤 비침습 치료.
 - [[concept-orbitofrontal-cortex]] — prefrontal 통제 회로.
+- [[ruffolo-2026-effects-of-orbitofrontal-cortex-tdcs]] — 본 고찰이 지적한 **"포함 RCT 표적이 전부 DLPFC"** 공백을 처음 메운 **OFC 표적 비만 RCT**. 결과는 전 지표 null이어서 "precision neuromodulation이 필요하다"는 결론을 강화하지만, 개인차의 **방향이 예상과 반대**일 수 있음(고 YFAS에서 악화)을 덧붙인다.

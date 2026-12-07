@@ -45,3 +45,4 @@ insular cortex가 지속 활동으로 현재 생리상태를, 학습된 단서�
 - [[schiff-2018-an-insula-central-amygdala-circuit]] — 같은 insula에서 출발하는 예측적 혐오 회피(IC→CeL) 학습 축.
 - [[zhao-2026-direct-interoceptive-input-to-the]] — insula 심부층 LepR⁺ 뉴런이 섭식 직전↑·섭취 시↓로 상태를 추적(본 논문의 현재·미래 상태 부호화와 상보).
 - [[essner-2026-brainstem-sensing-of-multiple-body]] — 같은 lab이 InsCtx의 하류를 본 편. **InsCtx→LPBN 축삭 광자극이 LPBN 뉴런의 29.8%만 구동하는데, 그 선택이 post-ingestive(Late Ensure)·LiCl·위 신장 뉴런 쪽으로 치우친다**(InsCtx 구동+Ensure 활성군의 65.2%가 Late vs Ensure 전용군 15.1%). 저자들은 본 논문의 "현재·예상 생리상태 부호화"를 받아 **InsCtx가 예상되는 내장 변화를 LPBN에서 미리 모사한다**는 가설을 제시한다. 또 LPBN에서도 수십 분 규모의 느린 활성 변화가 각성 변화 없이 나타나, 본 논문의 InsCtx 지속 활성의 **뇌간 쪽 대응물** 후보가 된다 (Neuron 2026).
+- [[rafael-2026-a-cortical-basis-for-perception]] — **같은 lab의 직접 후속**. 2020이 insula의 현재·미래 생리상태 부호화를 집단 수준에서 보였다면, 2026은 같은 microprism·manifold 파이프라인으로 **단일 trial의 "지각 보고"** 까지 내려간다. 연속선이면서 해상도 전환.

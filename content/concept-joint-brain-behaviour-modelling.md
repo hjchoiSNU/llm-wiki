@@ -92,3 +92,4 @@ CEBRA류에서 positive pair를 **행동 변수 기준**으로 만들면, "이 �
 - [[yucel-2025-fnirs-reproducibility-varies-with]] — '결과가 일치한다고 정확한 것은 아니다(consistency ≠ accuracy)'는 같은 논지의 fNIRS 사례.
 - [[concept-fnirs]] — fNIRS hub: 신호 혼입, 혼입 제거 방법의 발전 순서, 재현성, 섭식 연구 적용.
 - [[hakim-2023-quantification-of-inter-brain-coupling]] — hyperscanning에서 IBC 증가만으로는 상호작용 내용을 알 수 없으니 시선·동작 같은 행동 자료를 cross-brain GLM 등 다변량 모형에 넣으라는 리뷰.
+- [[allen-2026-integrating-hitop-and-computational-psychiatry]] — 이 페이지의 "**디코딩 정확도 ≠ 기전 통찰**" 경고와 동일 논점을 data-driven ML 비판으로 전개한다(데이터 생성과정을 추론하지 않으므로 설명력이 제한). 반대로 unsupervised 요인분석은 HiTOP과의 수렴점으로 제시된다.

@@ -278,3 +278,4 @@ eating 외에 갈증·체온·사회 행동·약물 추구에도 framework 적�
 - [[machado-2026-motivation-dependent-communication-between-cortex]] — Motivation(appetitive) 단계와 소비 단계를 다영역 결합 지표(communication subspace)로 분리 측정한 사례.
 - [[douglass-2026-a-hypothalamic-pathway-for-energy]] — Need(에너지 결핍)가 Motivation(섭식)뿐 아니라 대사 소비 억제로도 분기하는 사례.
 - [[khorisantono-2026-the-human-hypothalamus-encodes]] — 구강 지방 예측오차가 WTP(가치)를 움직였으나 **liking/wanting은 분리되지 않았다** — 가치 지표 하나로 두 성분을 읽을 때의 한계 사례.
+- [[allen-2026-integrating-hitop-and-computational-psychiatry]] — NMPU 4축에 **구성개념 타당화 부담**을 지운다: 계산 파라미터가 차원과 "상관"하는 것으로는 부족하고 **각 축이 왜 내부적으로 공변하고 왜 옆 축과 분리되는지**(lumping/splitting)를 설명해야 한다는 요구. ⚠️ 논문에 섭식·NMPU 언급은 없다.

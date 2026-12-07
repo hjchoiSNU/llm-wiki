@@ -56,3 +56,4 @@ aliases: [PVT, aPVT, pPVT, paraventricular thalamus, midline thalamus]
 - [[concept-anhedonia]] — 그 축의 임상 표현형.
 - [[lee-2026-distinct-lateral-hypothalamic-gabaergic-ensembles]] — LH GABA ensemble의 **양가(보상·혐오 모두) salience 입력 후보**로 PVT를 지목(DRN·LC와 함께, 회로 관계는 미검증).
 - [[wang-2015-whole-brain-mapping-of-the-direct]] — PVT가 ARC POMC·AgRP **양쪽의 주요 상호 연결 상대**임을 whole-brain 지도로 확인(총 입력 1%를 넘는 영역은 모두 역방향 투사를 되받음). [[betley-2013-parallel-redundant-circuit-organization-for|Betley 2013]]의 AgRP→PVT 출력(~2.1%)에 **PVT→ARC 입력 방향**을 채워 넣는다 (Front Neuroanat 2015).
+- [[sun-2026-two-parallel-lateral-hypothalamic-gabaergic]] — LH GABA 입력의 정량: 역행표지 LH GABA 뉴런의 **과반(55.4%)** 이 PVT행이고 PVT/LPB **이중투사는 7.5%** 뿐이다. 기능은 **정서 전용** — 광활성은 불안·혐오만 올리고 통증 역치는 불변(PWT F(1,14) = 0.044, P = 0.84; OFT t = 3.03, P = 0.008; CPP 혐오 t = 4.92, P = 0.0012), **SNI에서 억제**하면 진통 + 항불안이 함께 나오지만 **naïve에서는 전부 무효**(상태 의존). ⚠️ 저자들 자신의 PVT 선행문헌과 충돌하는데, 설명은 T-type Ca²⁺ rebound burst라는 **사후 가설**이다.

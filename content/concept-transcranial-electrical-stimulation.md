@@ -24,7 +24,8 @@ aliases: [tES, tDCS, tACS, tRNS, 경두개 전기자극, transcranial electrical
 ### 식욕·보상 접점 (사용자 핵심)
 - **DLPFC tDCS → food craving↓**: [[jeong-2024-efficacy-of-transcranial-direct]](과체중 15명, 10세션 양측 DLPFC, G-FCQ·YFAS↓·기분↑·**체중 불변**; qEEG frontal theta↑/beta↓). 비만 체계적 고찰([[saeki-2022-a-systematic-review-on]])·eating trait 메타([[beaumont-2022-modulating-eating-behavior-with]])는 효과가 **trait-의존**(frequent craver·binge·PWS·COMT에서만 small-moderate; 건강인엔 trivial).
 - **갈망 전이**: 흡연 갈망 tDCS([[perri-2021-transcranial-direct-current-stimulation]]) — DLPFC가 VTA-NAc 보상에 top-down 억제; 저자가 food craving 전이 명시.
-- **기전 해석**: 비만=DLPFC 저활성 + hedonic(cortico-limbic) > homeostatic(hypothalamus) 우세 → anodal DLPFC가 executive 억제를 복원.
+- **기전 해석**: 비만=DLPFC 저활성 + hedonic(cortico-limbic) > homeostatic(hypothalamus) 우세 → anodal DLPFC가 executive 억제를 복원. ⚠️ **이 서술은 dlPFC에 한정해 읽어야 한다** — 아래 OFC 음성 RCT 참조.
+- ⚠️ **첫 음성 sham 대조: OFC 표적·단회는 듣지 않았다** — [[ruffolo-2026-effects-of-orbitofrontal-cortex-tdcs]](비만 60명, 좌 OFC F9 anode/AF8 cathode, 2 mA·20분 **단회**, sham 대조)는 Food Stroop(1차)·Color Stroop·IGT·SSRT·FCQ-T·RED-13 **전부에서 sham과 무차**(time×group 모두 P ≥ 0.133). 더 중요한 것은 **갈망·IGT·SSRT가 sham군에서도 똑같이 개선됐다**는 점(FCQ-T 시간 주효과 P < 0.001, η² = 0.194) → 위 craving↓ 근거 중 **sham 없는 설계에서 나온 수치는 비특이적 시간·연습 효과와 분리되지 않는다**. 저자들은 비만에서 OFC가 오히려 **과흥분**이라는 자기 lab 동물 자료를 들어 **anodal 극성 자체를 의심하고 cathodal 탐색을 권고**한다.
 
 ### 증거 수준·안전 (적응증 일반)
 - 우산 리뷰([[kang-2024-effects-and-safety-of]], 15 메타·>9000명): 뇌졸중 재활·OCD·조현병 작업기억·편두통에 high-certainty; **식이/비만 결과는 미포함**. 부작용: MDD에서 경조증 유발 위험(중등 certainty).

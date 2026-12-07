@@ -35,3 +35,4 @@ year: 2022
 - [[concept-loss-of-control-eating]] · [[concept-food-addiction]] — trait(binge·craving).
 - [[concept-need-motivation-pleasure-utility]] — reward 과민 stratification.
 - [[concept-digital-therapeutics]] — 개인맞춤 비침습 치료.
+- ⚠️ [[ruffolo-2026-effects-of-orbitofrontal-cortex-tdcs]] — **층화 방향이 반대로 나온 사례**. 본 메타의 결론은 "eating-behavior trait이 있는 집단에서만 효과"이지만, OFC 표적 RCT의 탐색적 moderation은 **고 YFAS에서 수행 악화**(84th pct b = 0.144, P = 0.023)이고 **저충동·저정서섭식·고인지제한 프로파일에서만 개선**이었다. 표적(dlPFC vs OFC)과 결과변수(갈망·섭취 vs Stroop)가 달라 직접 비교는 안 되지만, **"trait 부하가 큰 사람을 고르면 더 듣는다"를 OFC로 전이하면 안 된다**. 양쪽 다 확정 증거는 아니다(한쪽은 메타 하위군, 한쪽은 비보정 탐색 18개 중 하나).

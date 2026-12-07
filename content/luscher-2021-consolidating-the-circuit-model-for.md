@@ -128,3 +128,4 @@ doi: 10.1146/annurev-neuro-092920-123905
 - [[mingote-2019-dopamine-glutamate-neuron-projections-to]] — 본 페이지의 **NAc ChI D2R–GIRK 억제**가 DA-GLU 유발 ChI **pause** 상의 기전으로 재배치된다(burst=AMPA/SK3). ChI 억제 경향 → 처벌 저항성·행동 전환 실패를 잇는 고리. 개념 [[concept-striatal-cholinergic-interneuron]].
 - [[concept-habit]] — 습관 개념 hub — dorsalization을 습관적 과식 경로 C로 정리하고 학습 시간척도 단서(Gordon 2026)를 병기.
 - [[schultz-2016-dopamine-reward-prediction-error-signalling]] — 약물 도파민의 '비정상 교사 신호'를 성분 수준(초기 성분 연장)으로 쓴 대안 서술; 혐오성 DA 활성의 원인을 물리적 충격으로 봄.
+- ⚠️ [[luscher-2026-optogenetic-mimicry-of-drug-action]] — 같은 저자의 2026 Neuron 리뷰가 이 페이지 모델에 **구조적 긴장**을 만든다. 여기서는 양성강화(D1-MSN)와 음성강화(D2-MSN)가 합산되어 dorsalization → 강박으로 간다고 꿰었는데, **금단이 전혀 없는 oDASS에서도 OFC→DS potentiation과 처벌 저항이 완성**된다 → 음성강화는 강박의 **필요조건이 아니다**. 숫자도 다르다: 강박 전이율을 이 페이지는 약물 20–30%, 2026 리뷰는 코카인 15–20%·oDASS ~50%로 적는다. ⚠️ 어느 쪽이 갱신값인지는 원문 대조 전까지 보류.

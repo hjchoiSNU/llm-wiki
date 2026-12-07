@@ -40,3 +40,4 @@ year: 2021
 - [[concept-metabolic-interoception]] — 대사 modality를 포함한 내수용 위계(본 논문 probe에 hunger 포함).
 - [[livneh-2020-estimation-of-current-and-future]] · [[gehrlach-2019-aversive-state-processing-in-the]] — insula 내수용 예측·혐오상태 부호화(회로 수준 상보 증거).
 - [[guerrero-hreins-2026-bed-nucleus-of-the-stria]] — 7T DCM에서 **우측** dmINS가 BNST와 양방향으로 결합하고, 급성 스트레스가 dmINS→BNST 방향을 하향조절한다. 본 논문의 **좌측** dmINS 소견과 반구가 다르다는 점이 열린 쟁점 (Nat Commun 2026).
+- [[rafael-2026-a-cortical-basis-for-perception]] — 이 페이지가 지목한 좌측 dorsal mid-insula의 **마우스 대응 후보**를 세포 해상도로 영상·조작한 연구. "내수용 prediction error 중계" 가설과는 **부분 지지·부분 긴장** 관계다 — 자극 표상은 과제 맥락과 무관하게 안정적이었고(순수 PE라면 맥락 의존이 기대됨), 맥락 의존성은 **보고 성분**에서만 나타났다.

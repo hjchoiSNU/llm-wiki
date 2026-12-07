@@ -47,3 +47,4 @@ updated: 2026-11-23
 - [[concept-will-volition-motivation]] — acceptance bias를 '의지' 첫째 뜻(대상 없는 기본 준비성, Kang의 will)의 정량 표지로 놓은 개념 hub.
 - [[overview-grand-quest-will-to-live]] — 이 페이지의 **switch/abandon 조건 추가** 제안을 그랜드 퀘스트(삶의 의지) 탐색전략의 핵심 항목으로 올린 종합 페이지(측정량: 재개 확률·이탈 잠복기·이탈 직전 momentum·다른 축으로의 전환).
 - [[ahmadlou-2025-a-subcortical-switchboard-for-perseverative|Ahmadlou 2025]] — **abandon/switch 조건 설계의 회로 근거**: 고집(MRN^VGAT 억제)·탐색(MRN^VGluT2 활성)·포기(MRN^SERT 억제)가 median raphe nucleus의 서로 다른 세포타입에 할당되고 **필요·충분 구조도 다르다**. acceptance bias 저하(동기 결손)와 이탈 실패·과잉 이탈이 다른 기질이라면 과제에서도 분리돼야 한다는 예측.
+- [[allen-2026-integrating-hitop-and-computational-psychiatry]] — 노력 파라미터를 임상 표현형으로 쓸 때의 **심리측정학적 전제**(신뢰도·구성개념 타당화)를 정리한 framework. ⚠️ 논문 자체에는 ICC·test-retest 수치가 없고 measurement invariance 언급도 없다 — 신뢰도 논증은 전부 인용 기반·질적이다.

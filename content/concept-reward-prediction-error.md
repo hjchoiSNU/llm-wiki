@@ -134,3 +134,4 @@ aliases: [보상 예측 오류, 보상 예측 오차, utility prediction error, 
 - [[concept-dopamine-learning-rate]] · [[grima-2026-a-global-dopaminergic-learning-rate]] · [[gong-2026-reward-magnitude-determines-reinforcement-learning]] — 네 번째 해석 축: 도파민 = δ가 아니라 α(학습률). 판별 조건은 학습 초기·다선택지·보상 크기(§3-1).
 - [[touponse-2026-cholinergic-modulation-of-dopamine-release]] — 노력 축의 국소 기전과 발화–방출 해리(§4·§6).
 - [[burke-2026-duration-between-rewards-controls-the]] — §5 판별표 두 행(IRI와 학습 속도, 누락 dip 출현 순서)과 trial 단위 가정 비판(§9).
+- [[allen-2026-integrating-hitop-and-computational-psychiatry]] — Brown 2021에서 **subgenual ACC의 약한 prediction error가 우울 진단이 아니라 negative affect 차원**과 연관된 사례. RPE를 임상 표현형에 연결할 때 진단 범주가 효과를 상쇄한다는 논증의 핵심 증거.

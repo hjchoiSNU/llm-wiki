@@ -47,3 +47,4 @@ lateral sulcus 깊숙이 자리한 cortex. **미각 1차/고차 cortex, 내수�
 - [[gehrlach-2019-aversive-state-processing-in-the]] — posterior insula의 혐오상태 처리·CeA/BNST 하향제어.
 - [[nord-2021-disrupted-dorsal-mid-insula]] — **좌측 dorsal 중간insula(dysgranular)이 정신질환 전반의 transdiagnostic 내수용 손상 locus**(ALE 메타분석); 내수용 prediction error 후보·신규 치료 표적.
 - [[zhao-2026-direct-interoceptive-input-to-the]] — **insula 심부층 LepR⁺(Car3⁺ glutamatergic) 뉴런이 렙틴을 직접 감지**해 학습된 섭식·동기·체중 조절(항상성 섭식엔 불필요); 렙틴=cortex 직접 내수용 입력 (Stern lab, bioRxiv 2026).
+- [[rafael-2026-a-cortical-basis-for-perception]] — mid-posterior InsCtx L2/3를 **microprism 2-photon 단일세포**로 보면서 vagal 자극 빈도를 변주한 결과: **32 ± 3% 뉴런이 frequency-tuned**이고 이 자극 표상은 과제 맥락과 무관하게 안정적인데, **choice probability는 어려운 psychophysics 과제에서만** 나타난다(15.4 ± 4% vs 1-frequency 6.2 ± 2.4%, P = 0.028, d = 1.5, n = 5). 부분 억제는 보고를 'stimulus present' 쪽으로 편향시키고(n = 6), 광범위 약물 억제는 두 과제 모두의 보고를 망가뜨린다.

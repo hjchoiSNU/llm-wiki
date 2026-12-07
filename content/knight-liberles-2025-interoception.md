@@ -91,3 +91,4 @@ Knight × Liberles editorial — 인터셉션 분야 21개 review의 frontier �
 - [[dong-2026-nose-to-brain-axis-spoiled-food]] — 구토/retching 방어의 후각-구동 회로 사례.
 - [[palmiter-2018-parabrachial-nucleus-cgrp-neurons-function]] — vagal→NTS→PBN 위협 내수용 축.
 - [[liu-2026-a-learned-oral-signal-drives]] — 같은 lab의 후속 실험. pre-absorptive 포만 신호가 학습된 예측임을 sham drinking + photometry로 입증.
+- [[rafael-2026-a-cortical-basis-for-perception]] — 이 리뷰가 비워 둔 칸 하나를 채운다: 내부 신호가 **행동으로 보고 가능한 percept**가 되는 과정의 정량화(역치·d′·시간창)와 그 피질 좌표(InsCtx). 말초 감각 분류에서 **지각 수준**으로 올라간 지점.

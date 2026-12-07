@@ -125,3 +125,4 @@ journal: "Trends Cogn Sci 29(9):840–854"
 - [[redish-2016-the-computational-complexity-of-valuation]] — value/prediction 단일환원 거부의 계산 관점(가치 다중성·다중 의사결정계) — 같은 가족.
 - [[yang-2026-a-sync-state-in-the]] — VTA DA "sync state"가 state-driven interoceptive nutrient learning의 세포 기질 후보 (Neuron 2026).
 - [[pun-2026-target-identification-and-assessment-in]] — 🤖 AI×Neuroscience 자매(AI 신약 타깃 발굴·평가).
+- [[rafael-2026-a-cortical-basis-for-perception]] — "진짜 reinforcer는 post-oral interoceptive 신호"라는 RL 재구성에 **피질 기질**을 보탠다: 내수용 신호와 보상이 같은 InsCtx 집단 안에서, co-responsive 뉴런에서는 **반대 부호로**(r = −0.22) 공존한다. ⚠️ 단 그 논문의 "보상" 범주는 **보상 + 핥기**가 합쳐진 것이어서 Weber의 primary reward와 1:1 대응시키면 안 된다.

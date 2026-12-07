@@ -123,3 +123,4 @@ ingested_by: claude-opus5.5
 - [[wagner-2025-reproducibility-of-fnirs-within]] — 4명 × 10–11 세션의 개인 내 검출 재현성(PVA 약 85%). 지표(검출 반복 vs 진폭 ICC)와 과제 강도가 달라 이 연구의 낮은 ICC와 직접 충돌하지 않음. 같은 TDDR + AR-IRLS 파이프라인(SS 없음).
 - [[barker-2013-autoregressive-model-based-algorithm]] — 이 연구가 쓴 AR-IRLS의 원 논문.
 - [[yucel-2025-quantifying-the-impact-of-hair]] — 이 연구의 경계 수준(p = .082·.084) 피부·머리색 효과를 115명·melanometer·trichoscopy로 p < 0.001 수준에서 확인. 메타데이터 표준 제안.
+- [[allen-2026-integrating-hitop-and-computational-psychiatry]] — 이 페이지의 낮은 ICC(0.13–0.18)에 **설계적 원인**을 붙인다: 과제 기반·계산 측정은 집단 효과를 극대화하려고 개인차 분산을 일부러 줄인 설계에서 나왔다(Hedge 2018·Karvelis 2023·Elliott 2020). 처방은 표본 확대가 아니라 **과제 설계·분석 개선**이다("표본 확대는 측정 정밀도 부족의 만병통치약이 아니다", Gell 2024).

@@ -56,3 +56,4 @@ insula-claustrum 심부층의 **렙틴수용체 양성 뉴런(INS^LepR, glutamat
 - [[tellez-2016-separate-circuitries-encode-hedonic-nutritional]] — 미각·영양 부호화(insula·striatum) 인접 맥락.
 - [[livneh-2020-estimation-of-current-and-future]] — 같은 insula의 **현재·미래 생리상태 이중 부호화**; 본 논문 INS^LepR Cluster 4의 섭식 직전↑·섭취 시↓ 동역학과 상보.
 - [[gehrlach-2019-aversive-state-processing-in-the]] — posterior insula의 **혐오상태 부호화·CeA/BNST 하향제어**; 본 논문의 RTPP 지연 회피(혐오 성분)와 맞닿는 축.
+- [[rafael-2026-a-cortical-basis-for-perception]] — insula 내수용 입력의 **다른 시간축**. 둘을 겹치면 insula가 **빠른 mechanosensory(초 단위)** 와 **느린 adiposity/leptin(시간·일 단위)** 를 함께 받는 다중 시간축 내수용 피질이라는 그림이 된다. 행동 읽기도 보완적이다 — Zhao는 학습된 operant 섭식, Rafael은 지각 보고.
