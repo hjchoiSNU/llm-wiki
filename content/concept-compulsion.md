@@ -2,7 +2,7 @@
 title: 강박 (Compulsion) — 처벌 저항과 양봉분포
 type: concept
 created: 2026-09-02
-updated: 2026-11-23
+updated: 2026-12-14
 aliases: [compulsion, compulsive, 강박, 처벌 저항, resistance to punishment, punishment-resistant, perseverer, renouncer, oDASS]
 ---
 
@@ -81,3 +81,4 @@ aliases: [compulsion, compulsive, 강박, 처벌 저항, resistance to punishmen
 - ★ [[ahmadlou-2025-a-subcortical-switchboard-for-perseverative|Ahmadlou 2025]] — **"처벌에도 지속"을 회로 조작으로 재현한 사례**: median raphe nucleus의 MRN^VGAT 억제(또는 LHA^VGAT→MRN 활성)가 여우 오줌 성분 TMT를 바른 물체에 대한 접근을 늘리고 도피를 막으며, **정상 개체에서 결코 관찰되지 않는 deep interaction까지** 유발한다. 저자 해석은 "현재 선택지에 강한 양성 valence를 덧씌워 다른 동기를 압도" — [[concept-goal-commitment]]의 강박 3분해 중 **목표 비계형 내재 보상**에 가까운 기전. 저자들은 OCD 병인과의 관련을 전망으로 적는다.
 - [[luscher-2026-optogenetic-mimicry-of-drug-action]] — 처벌 저항의 **양봉분포를 시냅스 표지로 읽는 길**. perseverer/renouncer 비율이 oDASS ~50%(코카인 15–20%)이고 seek-take chain판에서도 재현되며, **OFC→DS AMPA/NMDA 비가 perseverer > renouncer**다. 결정적 인과: **in vivo 광유전 LTD로 그 시냅스를 되돌리면 강박적 oDASS가 예방**된다. 세로토닌이 브레이크로 작동(SSRI 병용 50%→~20%, SERT Met172 KI는 ~50%로 증가; 기전 가설은 5-HT1B의 OFC→DS presynaptic LTP 역치 설정).
 - [[allen-2026-integrating-hitop-and-computational-psychiatry]] — 같은 "강박" 단어의 **다른 조작화**. 설문에서 유도한 transdiagnostic compulsivity 차원이 OCD 진단보다 goal-directed control 결손(βMB)을 더 강하게 예측하고(Gillan 2016), HiTOP 위계에서는 internalizing의 **fear subfactor**에 적재된다. 이 페이지의 동물 처벌저항 정의와는 측정 수준이 달라 섞어 쓰면 안 된다.
+- [[kim-2026-eating-disorder-treatment-clinical-guideline]] — 폭식·강박적 섭식을 치료 표적으로 삼지 못하는 현행 임상 지침의 경계

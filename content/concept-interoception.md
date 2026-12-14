@@ -2,7 +2,7 @@
 title: Interoception (인터셉션)
 type: concept
 created: 2026-05-01
-updated: 2026-11-29
+updated: 2026-12-14
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
@@ -132,3 +132,4 @@ Knight ([[knight-liberles-2025-interoception]] 본인 소개):
 - [[concept-fnirs]] — fNIRS hub: 신호 혼입, 혼입 제거 방법의 발전 순서, 재현성, 섭식 연구 적용.
 - [[rafael-2026-a-cortical-basis-for-perception]] — interoception을 **외부감각과 같은 psychophysics 문법**으로 다룬 첫 마우스 패러다임. 비침습 경피 광유전으로 vagal afferent를 등급 자극하고 Go/No-Go lick 보고로 **역치 ~1–3 Hz, d′, 시간창**(4 s→1 s→4 pulse 열화, 2–8 s delay 열화)까지 뽑았다. 개념적 핵심은 **자극 표상(과제와 무관하게 안정) vs 지각 보고(어려운 과제에서만)** 의 분리.
 - [[allen-2026-integrating-hitop-and-computational-psychiatry]] — HiTOP 6 spectra 중 **somatoform만 "잠정적"** 이라는 사실은 내부감각·신체 기반 표현형이 현 차원분류에서 가장 미정비 영역이라는 뜻이다(기회 지점). ⚠️ 이 독해는 우리 쪽 추론이고, 논문이 그렇게 주장하지는 않는다.
+- [[kim-2026-eating-disorder-treatment-clinical-guideline]] — 섭식장애 임상 지침이 채택한 결과변수 집합(EDE-Q·EDI-2 등)

@@ -2,7 +2,7 @@
 title: 음식 중독 (Food Addiction)
 type: concept
 created: 2026-06-01
-updated: 2026-11-29
+updated: 2026-12-14
 aliases: [food addiction, 음식중독, YFAS, ultra-processed food addiction]
 ---
 
@@ -51,3 +51,4 @@ aliases: [food addiction, 음식중독, YFAS, ultra-processed food addiction]
 - ⚠️ [[ruffolo-2026-effects-of-orbitofrontal-cortex-tdcs]] — YFAS가 **신경자극 반응의 방향을 뒤집는 조절변수**로 등장한 첫 사례: 기저 YFAS 증상이 많을수록 좌 OFC anodal tDCS에서 고열량 Food Stroop 간섭이 오히려 **더 커졌다**(b = 0.060, P = 0.028; 84th pct b = 0.144, P = 0.023). [[beaumont-2022-modulating-eating-behavior-with|Beaumont 2022]]의 "trait 부하가 큰 사람에게 더 듣는다"와 **방향이 반대**다. ⚠️ 다중비교 보정 없는 탐색적 상호작용 18개 중 하나이므로 **가설 수준**.
 - [[tellez-2013-flavor-independent-maintenance-extinction-and-reinstatement]] — 맛을 뺀 intragastric 지방 자가투여만으로 중독 유사 지표(extinction 반응 증가, cue 유도 재발, DA 하락·회복)가 성립.
 - [[luscher-2026-optogenetic-mimicry-of-drug-action]] — 과식 연구에 쓸 **"적분 가능한 인공보상"**. 음식은 용량을 자유롭게 바꿀 수 없고 Need·post-ingestive 신호가 섞이지만 oDASS는 burst 수로 선형 적정되므로, 지방·sucrose와의 상호배타 choice에서 **"음식이 지는 지점"을 정량화**할 수 있다. ⚠️ 단 oDASS는 음식 보상의 모델이 **아니다** — 저자들은 "음식 도파민은 예측되면 감쇠하지만 약물/oDASS 도파민은 지속된다"를 모델의 전제로 쓴다. 즉 음식과 **경쟁하는 비정상 교사신호**의 모델이다.
+- [[kim-2026-eating-disorder-treatment-clinical-guideline]] — 국내 섭식장애 지침은 음식 중독 틀을 채택하지 않는다(DSM 범주 + EDE-Q/EDI-2 기반)

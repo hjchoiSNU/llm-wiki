@@ -2,7 +2,7 @@
 title: "Integrating HiTOP and Computational Psychiatry for a New Era of Clinical Science"
 type: paper
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-14
 source: "raw/HiTOP_CP_Manuscript_preprintv2.pdf"
 authors: [Timothy A. Allen, Alison M. Schreiber, Scott D. Blain, Christina Carlisi, Colin G. DeYoung, Alex Fornito, Claire M. Gillan, Vina M. Goghari, Nathan T. Hall, Philipp Homan, Antonia N. Kaczkurkin, Roman Kotov, Robert F. Krueger, Robert D. Latzman, Aysenur Okan, Jennifer L. Tackett, Michael N. Hallquist, "HiTOP Neurobiological Foundations Workgroup"]
 year: 2026
@@ -205,3 +205,4 @@ HiTOP은 **무이론적(atheoretical) 기술 분류체계**이고(단 이론적 
 - [[concept-computational-ethology]] — 동물 쪽 대응 문제. 이 논문은 동물모델이 **진단이 아니라 개별 증상·특징을 대표**하므로 차원적 접근이 번역적 가교라고 주장하는데, 그 가교가 성립하려면 행동 측정 해상도가 필요하다.
 - [[concept-inhibitory-control-demand]] — HiTOP의 disinhibited externalizing과 EEA(evidence accumulation efficiency) 논의가 교차하는 지점.
 - [[fleming-2026-metabolism-and-the-mind]] — 대사 상태가 RL 파라미터를 바꾼다는 결과는, 이 논문이 전제하는 "계산 파라미터 = 안정적 개인 표현형"에 대한 **대사적 교란 변수**를 제기한다.
+- [[kim-2026-eating-disorder-treatment-clinical-guideline]] — 범주 진단의 한계가 국내 지침에서도 드러난다(비정형 섭식장애가 임상 인구의 30–60%)

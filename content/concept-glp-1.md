@@ -283,3 +283,4 @@ DMH-LepR-GLP-1R 공발현 cluster는 **GLP-1/leptin dual agonist** 표적.
 - [[jensterle-2026-semaglutide-and-taste-in-women]] — 반대 방향: semaglutide RCT에서 미각 인지 향상 + 혀 전사체·fMRI
 - [[chong-2026-changes-in-eating-behaviour-during]] — 환자 1인칭으로 본 dynamic/stable phase 섭식행동 변화
 - [[concept-glp1ra-taste-chemosensation]] — 미각·후각 관련 자료와 그 충돌을 모아 둔 hub
+- [[kim-2026-eating-disorder-treatment-clinical-guideline]] — 국내 섭식장애 지침(2026)에는 GLP-1RA의 폭식장애 적용이 권고안에 없다(공백)

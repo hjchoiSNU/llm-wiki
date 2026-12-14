@@ -2,7 +2,7 @@
 title: Kim Meelim (김미림)
 type: person
 created: 2026-05-31
-updated: 2026-05-31
+updated: 2026-12-14
 aliases: [김미림, Meelim Kim, M Kim]
 ---
 
@@ -41,3 +41,4 @@ aliases: [김미림, Meelim Kim, M Kim]
 - [[kim-2020-multidimensional-cognitive-behavioral-therapy]] · [[kim-2021-digital-therapeutics-for-obesity]] · [[kim-2021-mental-health-of-people]] · [[lee-2019-food-craving-seeking-and]]
 - [[lee-2025-hijacked-brain-modern-obesity-cue]] — 본인 RCT를 인용한 표현형 framework.
 - [[overview-appetite-energy-homeostasis]] — 큰 그림.
+- [[kim-2026-eating-disorder-treatment-clinical-guideline]] — 지침하 자조치료·stepped-care가 디지털 개입에 열어 둔 자리

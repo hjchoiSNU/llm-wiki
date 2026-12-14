@@ -2,7 +2,7 @@
 title: Digital therapeutics (DTx)
 type: concept
 created: 2026-05-31
-updated: 2026-11-29
+updated: 2026-12-14
 aliases: [DTx, digital therapeutics, 디지털 치료제]
 ---
 
@@ -78,3 +78,4 @@ aliases: [DTx, digital therapeutics, 디지털 치료제]
 - [[yucel-2021-best-practices-for-fnirs]] — 휴대형·실생활 fNIRS 측정의 보고 기준.
 - [[rahimpour-jounghani-2025-wearable-fnirs-platform-for]] — 가정 자가 착용 fNIRS + 클라우드 dense sampling: 다세션으로 개인 신뢰도 0.25 → 0.92.
 - [[kelly-2026-evaluating-the-reliability-of-functional]] — fNIRS 재검사 신뢰도: 개인 활성 ICC 0.13–0.18로 낮고 연결성은 안정. 차이 점수 바이오마커 경고.
+- [[kim-2026-eating-disorder-treatment-clinical-guideline]] — **지침하 자조치료가 BN·BED의 1차 권고**이고 stepped-care 1단계로 명시돼 DTx가 들어갈 자리를 지침이 직접 열어 둔다

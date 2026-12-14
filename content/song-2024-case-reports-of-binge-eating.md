@@ -2,7 +2,7 @@
 title: "신경성 식욕부진증 회복기의 폭식 — 음식 중독이 있는 환자와 없는 환자 (Song 2024)"
 type: paper
 created: 2026-10-11
-updated: 2026-10-11
+updated: 2026-12-14
 source: "raw/2024 JKACAP Case Reports of Binge Eating Patterns in the Recovery Phase of Anorexia Nervosa Patients With and Without Food Addiction.pdf"
 authors: [Song Y, Park M-J, Choi HJ]
 year: 2024
@@ -99,3 +99,4 @@ year: 2024
 - [[concept-dopamine-reward-system]] — 서론의 'HP 음식이 도파민 방출을 일으킨다' 서술의 회로 hub.
 - [[kang-2011-dopamine-system-and-antipsychotic-drugs]] — 갈망 = 작업기억을 점령한 wanting(p.256), 항정신병 약물의 흔한 부작용 = 식욕 증가(p.268; 증례 1은 olanzapine 2.5 mg 유지).
 - [[volkow-2026-glp-1-receptor-agonists-in]] — 섭식장애 위험군에서 '감량 자체가 강화물이 되어 오남용'될 수 있고 식욕 억제가 해로울 수 있다는 경고.
+- [[kim-2026-eating-disorder-treatment-clinical-guideline]] — 이 증례가 서 있는 임상 기준선(국내 섭식장애 진료지침 2026): AN·BN·BED 권고안과 권고등급

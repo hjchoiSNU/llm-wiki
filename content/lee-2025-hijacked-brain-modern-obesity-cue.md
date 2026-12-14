@@ -2,7 +2,7 @@
 title: "Hijacked Brain in Modern Obesity: Cue, Habit, Addiction, Emotion, and Restraint as Targets for Personalized Digital Therapy and Electroceuticals"
 type: paper
 created: 2026-04-30
-updated: 2026-11-22
+updated: 2026-12-14
 source: "raw/2025 JOMES Hijacked Brain in Modern Obesity Cue, Habit, Addiction, Emotion, and Restraint as Targets for Personalized Digital Therapy and Electroceuticals.pdf"
 authors: [Lee T, Park S, Lee S, Hwangbo A, Bae H, Lee Y, Choi HJ]
 year: 2025
@@ -136,3 +136,4 @@ journal: "J Obes Metab Syndr 34:196–212"
 - [[song-2024-case-reports-of-binge-eating]] — 같은 lab의 임상 증례: restraint형(증례 1)과 addiction·emotion형(증례 2)의 실제 예시 후보.
 - [[overview-grand-quest-feeding-as-learning]] — 5 표현형을 "회로 5개"가 아니라 **학습 파라미터 5세트**(잘못된 cue credit·결과→가치 쓰기 차단·학습률 미감소·목표계 충돌)로 재해석하는 연결 가설. restrained eating에 동물 모델이 없다는 점을 "이 학문이 문화를 대상으로 삼게 된다"는 논지로 사용(2026-11-22).
 - [[allen-2026-integrating-hitop-and-computational-psychiatry]] — 이 페이지의 **5 표현형(cue·habit·addiction·emotion·restraint)** 은 이론적으로 구획한 축이고 증상 공분산에서 실증 유도된 것이 아니다. HiTOP의 측정모델 규범(증상 수준 지표로 요인구조 유도 → dimensional sampling → lumping/splitting 검정 → 구성개념 타당화)을 적용하면 5 표현형이 **검정 가능한 가설**로 재정식화된다. ⚠️ 논문은 섭식병리를 HiTOP 위계에 배치하지 않으므로 적용은 우리 쪽 추론.
+- [[kim-2026-eating-disorder-treatment-clinical-guideline]] — 개입을 끼워 넣을 임상 기준선(국내 섭식장애 지침 2026)

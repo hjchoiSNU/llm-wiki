@@ -8,6 +8,34 @@
 한 줄 요약. 변경된 페이지는 [[wikilink]]로.
 ```
 
+## 2026-12-14 — ingest (섭식장애 치료 임상진료지침 2026, 2회차 세션 · Opus 5)
+
+웹 미사용. 총 페이지 646→647.
+
+**raw 전수 재점검 (먼저 수행)** — `source:`/`source_alt:` 448건 vs raw PDF 454건 대조 → 미등록 39건. 그중 **36건은 중복 사본**(`… 1.pdf`/`… 2.pdf`/`(1).pdf`)이거나 **보충자료**(science.aeb0813_sm, Halpern suppl 2건, 정희정 suppl)·**사용자 본인 자료**(그랜드퀘스트 PDF 2건)였고, 파일명이 달라 미등록으로 보인 것들도 전부 기존 페이지로 확인됐다: `s41586-026-10443-5.pdf` → [[hjort-2026-prefrontal-to-ventral-tegmental-area]], `2026 Science. Obesity pharmacotherapies and cognition.pdf` → [[borchers-2026-obesity-pharmacotherapies-and-cognition]], `2021 DBS for obesity or binge-eating` → [[roh-2021-deep-brain-stimulation-for]], `2025 PNAS orexin reward prediction` → [[dong-2026-reward-prediction-is-encoded-by]], `2026 Cell sync state` → [[yang-2026-a-sync-state-in-the]], `2026 Neuron anticipating future changes` → [[walker-2026-a-hypothalamic-circuit-for]], `Dopamine-mediated memory module (1)` → [[jung-2024-dopamine-mediated-formation-of-a]]. **wiki/·프로젝트 루트에 길 잃은 PDF 0건.** 즉 실제 미정리는 아래 1편뿐이었다.
+
+**✅ 신규 1편 — 2026-11-29부터 두 번 밀렸던 항목 처리**
+- [[kim-2026-eating-disorder-treatment-clinical-guideline]] (374쪽, 대한신경정신의학회 위임, 연구책임자 **김율리**(인제의대), 방법론 전문가 김수영, 2025 환자중심의료기술최적화연구사업 **RS-2025-02217749**) — **이 위키에 들어온 첫 임상 표준 문서**. 수용개작(NICE 2017·APA 2023·AWMF 2019·RANZCP 2014·AED 2020) + 신규 체계적 문헌고찰, GRADE 근거수준·권고등급 4단계(권고함/선택적 사용/제한적 사용/사용 제한).
+  - **강한 권고(권고함·보통)는 전부 정신심리치료**: AN 성인 = 섭식장애 초점 개인치료(**CBT-ED·MANTRA·SSCM 중 하나, 셋 사이 우월성 없음**) 또는 **보호자 중재**; AN 소아청소년 = **가족기반치료(FBT)**; BN = **지침하 자조치료 또는 CBT-ED**(소아청소년은 **가족치료 우선**); BED = **지침하 자조치료 또는 개인/집단 CBT-ED**.
+  - **약물은 네 질환 전부 "선택적 사용·근거수준 낮음"이고 단독 일차치료 금지**: AN = 정신심리접근 + **저용량 올란자핀** 병합(저체중에서 다약제 지양, SSRI는 공존질환용이고 **체중 증가에 직접 효과 없음**); BN = **플루옥세틴**(식약처·FDA 승인, **최소 4주 유지 후 반응 평가**), **부프로피온은 사용 금지**; BED = **토피라메이트·리스덱스암페타민**(**국내 승인 약물 0**, 리스덱스암페타민 **국내 미도입**, 토피라메이트는 자살 위험·호르몬 피임 실패 가능성으로 **2차 제한**).
+  - **영양치료**(전부 선택적 사용·낮음): 경구급식 실패·심각한 저체중·중증 영양실조 시 **경구재급식 + 비위관영양 병합**, 불가 시 **TPN + 집중 감시**. 조작적 정의가 수치로 — **심각한 저체중** 18세 이상 BMI <13, 18세 미만 %mBMI <70; **중증 영양실조** 맥박 <40/분·체온 <35°C·저칼륨/저인산혈증. **TPN 한계**: 재급식에 2,000 kcal/일 이상 필요하나 TPN은 1,500 kcal/일 이상 공급이 어렵다.
+  - **stepped-care 규칙이 명문화**: 지침하 자조치료는 "자원 요구가 낮고 비용 대비 효율이 높아 초기치료로 적합", **4주 후 무반응이면 CBT-ED로 상향**. → **DTx가 들어갈 자리를 지침이 직접 열어 둔다**([[concept-digital-therapeutics]]).
+  - 역학(국외 자료 인용): 호발 16–27세, 여:남 3:1. AN 여성 0.3–4.0%, BN 여성 ~1.5%, BED 여성 ~3.5%/남성 ~2.0%. **비정형(EDNOS/OSFED)이 임상 인구의 30–60%로 사실상 다수**(여성 평생 유병률 3.82%+).
+  - 환자 **56명**·보호자 **29명** 가치·선호도 조사와 학회 회원 수용성 조사를 권고 근거에 포함. 결과변수 집합(EDE-Q·EDI-2·폭식 빈도·FAD/PARQ·GAF·SF-36·탈락률)은 **국내 섭식장애 임상연구 설계에 그대로 쓸 수 있는 표준**.
+  - ⚠️ 범위 밖: **ARFID·이식증·반추장애**, **10세 미만** 영양치료. ⚠️ **GLP-1RA의 폭식장애 적용은 권고안에 없다**(공백). ⚠️ 본 페이지는 요약이며 **핵심질문별 임상근거 본문·GRADE 근거요약표(부록 D)·비뚤림위험(부록 E)·숲그림(부록 F)·선호도 원자료(부록 G)는 미반영** — 효과크기·신뢰구간이 필요하면 원문 부록을 볼 것.
+
+**역링크 11 페이지**
+[[song-2024-case-reports-of-binge-eating]] · [[concept-loss-of-control-eating]] · [[concept-food-addiction]] · [[concept-digital-therapeutics]] · [[lee-2025-hijacked-brain-modern-obesity-cue]] · [[concept-compulsion]] · [[allen-2026-integrating-hitop-and-computational-psychiatry]] · [[concept-glp-1]] · [[bidopia-2023-food-insecurity-and-disordered]] · [[concept-interoception]] · [[person-kim-meelim]]
+[[index]]: 🍽️ 임상·DTx의 [[song-2024-case-reports-of-binge-eating]] 바로 뒤에 ★ 항목으로 추가.
+
+**이번 세션 기록**
+- **안전 분류기 중단 없음.** 12-07 로그의 권고(장·절 단위 분할)를 따라 목차 → 권고안 요약장(8장) → 역학·합병증(1장) → 방법론(2장) 순으로 **필요한 절만 나눠 읽었고**, 374쪽 전문을 한 번에 읽지 않았다. 세션 모델은 Opus 5.
+- 한글 파일명 때문에 `/mingw64/bin/pdftotext`가 파일을 열지 못했다(`I/O Error`). **WinGet poppler 25.07 빌드의 `pdftotext`는 정상 동작** — 한글 파일명 raw를 다룰 때는 그쪽을 쓴다.
+- 동기화: 12-14 16:46 `committed: 28 desktop change(s)` → `deployed: pushed 1 commit(s) to v4`. 오전 세션에서 보고한 fetch 실패는 **해소됐다**.
+
+**남은 ingest 후보 (변동 없음)**
+Martin et al.(GLP-1R KO 미각) · Kadouh · Flint · liraglutide 역치 연구 · Miyakawa 2023 · Desloovere 2019 · Christine 2019. 인물 페이지 후보: person-doty-richard · person-feng-guoping · person-le-roux-carel · **person-kim-youlri**(김율리 — 이번 지침 연구책임자, 국내 섭식장애 임상 라인).
+
 ## 2026-12-14 — ingest (12-07 이후 신규 raw 5편: GLP-1RA 미각 3편 + 화학유전학/유전자치료 2편, Opus 5)
 
 웹 미사용. raw는 읽기 전용(scratchpad로 `pdftotext -layout` 추출만, 원본 무수정). 총 페이지 639→646.
@@ -34,7 +62,7 @@ Khan & Doty 2025(미각 **저하**, η²=0.37) vs Jensterle 2026(미각 **향상
 **위키에 없는 참고문헌 (ingest 후보)**
 - GLP-1RA 미각: **Martin et al.**(GLP-1R KO 마우스 단맛 선호↓·**MSG 선호↑**) · **Kadouh**(liraglutide VAS) · **Flint**(GLP-1 주입 palatability) · liraglutide 3개월 역치 연구(ref 17, n=18 대조군 없음) — 모두 충돌 해석의 1차 출처.
 - 화학유전학: **Miyakawa 2023** *Nat Commun*(NHP 피질 발작 화학유전 억제) · **Desloovere 2019** *Epilepsia*(마우스 측두엽간질 장기 억제) · **Christine 2019** *Ann Neurol*(파킨슨병 피각 AADC — CED 프로토콜의 원형).
-- 인물 페이지 후보: **person-doty-richard**(Penn Smell & Taste Center), **person-feng-guoping**(MIT, SHANK3 NHP 모델). [[person-le-roux-carel]]도 Chong 2026·[[le-roux-2026-survodutide-once-weekly-for]]로 자료가 쌓였다(현재 없음).
+- 인물 페이지 후보: **person-doty-richard**(Penn Smell & Taste Center), **person-feng-guoping**(MIT, SHANK3 NHP 모델). `person-le-roux-carel`도 Chong 2026·[[le-roux-2026-survodutide-once-weekly-for]]로 자료가 쌓였다(현재 없음).
 
 **⚠️ 이번 세션 중 안전 분류기 중단 1회**
 5편 PDF 텍스트 추출 직후 응답 1건이 안전 분류기로 중단됐다(어느 논문이 원인인지는 알 수 없다 — 그 시점에 위키에 쓴 내용은 없다). §1 "모델 운용" 규칙대로 **같은 내용을 재시도하지 않았고**, 이후 논문을 한 편씩 나눠 읽는 방식으로 5편 모두 완료했다. 세션은 처음부터 Opus 5였다.
