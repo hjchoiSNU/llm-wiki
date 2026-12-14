@@ -2,7 +2,7 @@
 title: "Optogenetic mimicry of drug action: Tools and models to dissect the dopamine-dependent core of addiction"
 type: paper
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-14
 source: "raw/2026 Neuron. Optogenetic mimicry of drug action-.Tools and models to dissect the dopamine-dependent core of addiction.pdf"
 authors: [Christian Lüscher, Laurena Python, Yu Liu, Fabrice Chaudun, Vincent Pascoli]
 year: 2026
@@ -157,3 +157,5 @@ NAc 도파민 상승은 지금까지 검증된 모든 중독성 약물의 공통
 - [[concept-cue-reactivity]] · [[concept-habit]] — incubation of craving(1개월)과 "중독 = 목표지향 행동의 장애"(motor/prefrontal→DS 입력에는 가소성 없음)로 각각 연결.
 - [[concept-need-motivation-pleasure-utility]] — oDASS는 Motivation·Utility를 Need·Pleasure 약리와 **분리 조작**하는 장치이자, Need 축에는 **원리적으로 접근할 수 없는** 모델.
 - [[concept-basolateral-amygdala]] · [[concept-paraventricular-thalamus]] — NAc MSN의 glutamate 입력원으로 열거되며, 도파민이 이들 시냅스의 가소성 규칙을 설정한다는 틀의 구성요소.
+- [[concept-chemogenetics-dreadd]] — 광유전(ms·사건 수준) vs 화학유전(분–시간·상태 수준)의 분업
+- [[dai-2026-chemogenetic-neuromodulation-for-refractory]] — 같은 계보의 조작이 인간 치료로 간 사례

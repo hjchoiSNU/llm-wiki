@@ -2,7 +2,7 @@
 title: 반응성 신경자극 / 폐루프 DBS (Responsive / Closed-loop DBS)
 type: concept
 created: 2026-06-01
-updated: 2026-09-19
+updated: 2026-12-14
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
@@ -61,3 +61,4 @@ updated: 2026-09-19
 - [[wu-2022-local-accumbens-in-vivo]] — cDBS 대비 rDBS 우월성의 마우스 mechanism.
 - [[barbosa-2022-aberrant-impulse-control-circuitry]] — 개인맞춤 NAc-shell rDBS(vmPFC 회로 표적).
 - [[mahajan-2022-can-responsive-deep-brain]] — rDBS의 비용효과 임계값.
+- [[dai-2026-chemogenetic-neuromodulation-for-refractory]] — 같은 난치성 간질 적응증에서 출발한 다른 계열(경구 리간드로 조절되는 화학유전학)

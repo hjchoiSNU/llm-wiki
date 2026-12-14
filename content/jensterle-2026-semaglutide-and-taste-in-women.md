@@ -85,7 +85,7 @@ PCOS(Rotterdam phenotype A) 동반 비만 여성 30명(평균 33.7세, BMI 36.4)
 - [[khan-2025-glp-1-receptor-agonists-significantly]] — 정반대 방향(미각 저하) 사례-대조
 - [[chong-2026-changes-in-eating-behaviour-during]] — 환자 1인칭: 오심 유무로 기호성 방향이 갈린다
 - [[molina-2026-semaglutide-quiets-food-noise-in]] — wanting 선택적 하락(설치류 대응물)
-- [[concept-glp-1]] · [[concept-glp1ra-cns-penetrance]] — 약리 hub
+- [[concept-glp-1]] · [[concept-glp1ra-cns-access]] — 약리 hub
 - [[concept-taste-valence-coding]] · [[concept-fat-taste]] · [[concept-cd36]] — 미각 부호화·수용체
 - [[concept-liking-wanting]] · [[concept-need-motivation-pleasure-utility]] — 해리 해석 틀
 - [[concept-metabolic-interoception]] — 식후에만 나타난 효과

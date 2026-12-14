@@ -2,7 +2,7 @@
 title: "‘좋아함(liking)’과 ‘갈망(wanting)’ — 보상의 이중 해리"
 type: concept
 created: 2026-06-20
-updated: 2026-11-29
+updated: 2026-12-14
 aliases: [liking, wanting, liking wanting, 좋아함 갈망, hedonic impact, incentive salience, 유인 현저성, 쾌락적 충격]
 ---
 
@@ -85,3 +85,5 @@ aliases: [liking, wanting, liking wanting, 좋아함 갈망, hedonic impact, inc
 - [[song-2024-case-reports-of-binge-eating]] — 증례 2의 "달지 않은데 더 원함"(원문 코딩: Tolerance)은 좋아함 저하·원함 증폭 해리의 임상 후보(위키 해석).
 - [[concept-will-volition-motivation]] — 대상 지향 의욕(volition, Kang)과 wanting의 대응을 다루는 의지·동기 개념 hub.
 - [[molina-2026-semaglutide-quiets-food-noise-in]] — GLP-1RA(semaglutide)가 **wanting만 깎고 liking는 남긴다**는 생쥐 행동 근거: 자리가 바뀐 glucose를 쫓는 active hit는 무너지고(교차 0.92→0.60) 제자리로 온 glucose의 passive 소비·lick 리듬·CTA bout 길이는 보존. 단 liking 지표는 taste reactivity가 아닌 lick microstructure (bioRxiv preprint 2026, Gutierrez lab).
+- [[jensterle-2026-semaglutide-and-taste-in-women]] — 단서 반응↓ / 맛 자극 피질 반응↑ 해리(인간)
+- [[concept-glp1ra-taste-chemosensation]] — 감각(인지·민감도) 축과 가치(liking/wanting) 축의 구분

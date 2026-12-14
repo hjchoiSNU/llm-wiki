@@ -101,7 +101,7 @@ ingested_by: claude-opus5
 - [[concept-glp1ra-taste-chemosensation]] — 이 충돌을 관리하는 hub
 - [[jensterle-2026-semaglutide-and-taste-in-women]] — 반대 방향 RCT
 - [[chong-2026-changes-in-eating-behaviour-during]] — 환자 1인칭 기호성 변화(오심 의존)
-- [[concept-glp-1]] · [[concept-glp1ra-cns-penetrance]] — 작용 부위
+- [[concept-glp-1]] · [[concept-glp1ra-cns-access]] — 작용 부위
 - [[concept-vagal-afferent-neurons]] · [[concept-dorsal-vagal-complex]] — 저자가 제시한 기전 후보
 - [[concept-taste-valence-coding]] · [[concept-fat-taste]] — 미각 부호화 hub
 - [[concept-ectopic-olfactory-receptors]] · [[howe-2026-control-of-innate-olfactory-valence]] — 후각 축 비교

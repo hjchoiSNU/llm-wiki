@@ -2,7 +2,7 @@
 title: "Hypothalamic obesity (HO)"
 type: concept
 created: 2026-06-01
-updated: 2026-11-29
+updated: 2026-12-14
 aliases: [hypothalamic obesity, HO, hypothalamus 비만, acquired hypothalamic obesity]
 ---
 
@@ -46,3 +46,5 @@ hypothalamus의 에너지항상성 핵(ARC·VMH·PVN·LHA 등)이 손상돼 발�
 - [[concept-need-motivation-pleasure-utility]] — Need vs Pleasure 분업의 임상 증거.
 - [[overview-appetite-energy-homeostasis]] — 큰 그림.
 - [[bonnefond-2026-the-genetics-of-obesity]] — Prader–Willi(15q11–q13)의 유전·치료: **diazoxide choline**(K_ATP 개방제) 2025년 3월 FDA 승인(≥4세 과식; 3상+OLE n=125, HQ-CT −9.9), setmelanotide PWS 2상(n=40) 실망적, PWS bariatric 합병증↑ (Nat Metab 2026).
+- [[dai-2026-chemogenetic-neuromodulation-for-refractory]] — 침습 치료가 정당화되는 중증 표현형에 세포형 특이 유전자치료가 들어온 선례
+- [[concept-chemogenetics-dreadd]] — 시상하부 표적에 전이할 때의 조건과 병목

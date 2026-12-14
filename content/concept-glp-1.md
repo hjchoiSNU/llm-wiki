@@ -2,7 +2,7 @@
 title: Glucagon-like peptide-1 (GLP-1)
 type: concept
 created: 2026-04-29
-updated: 2026-11-29
+updated: 2026-12-14
 aliases: [GLP-1, glucagon-like peptide-1, GLP1]
 ---
 
@@ -279,3 +279,7 @@ DMH-LepR-GLP-1R 공발현 cluster는 **GLP-1/leptin dual agonist** 표적.
 - [[sumithran-2011-long-term-persistence-of-hormonal-adaptations]] — ★ **반례로 중요**: 내인성 활성 GLP-1은 10주째 유의 변화 **없음**, 62주째에만 기저보다 약간 낮음(P=0.005). 요요 방향 호르몬 적응 목록에 GLP-1은 들어가지 않는다.
 - [[zhu-2025-hedonic-eating-is-controlled-by]] — 세마글루타이드가 **VTA DA 소비 반응까지** 억제하지만 투여 수일 만에 그 억제가 풀린다 — GLP-1R 포만과 쾌락 도파민의 길항.
 - [[nusinovich-2026-going-beyond-glp-1]] · [[bluher-2026-obesity-management-medications-the]] · [[borchers-2026-obesity-pharmacotherapies-and-cognition]] · [[volkow-2026-glp-1-receptor-agonists-in]] · [[hicks-2026-glp-1-therapies-and-cancer]] · [[shadlen-2026-expanding-global-access-to]] — Science 394(6824) 특집 'GLP-1 and beyond'(2026-11-05) 수록 6편: 서문·임상 리뷰·인지·중독·암·세계 접근성.
+- [[khan-2025-glp-1-receptor-agonists-significantly]] — GLP-1RA 사용자의 미각 기능 저하(5가지 맛 전부, η²=0.37)
+- [[jensterle-2026-semaglutide-and-taste-in-women]] — 반대 방향: semaglutide RCT에서 미각 인지 향상 + 혀 전사체·fMRI
+- [[chong-2026-changes-in-eating-behaviour-during]] — 환자 1인칭으로 본 dynamic/stable phase 섭식행동 변화
+- [[concept-glp1ra-taste-chemosensation]] — 미각·후각 관련 자료와 그 충돌을 모아 둔 hub

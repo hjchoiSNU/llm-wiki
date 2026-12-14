@@ -8,6 +8,40 @@
 한 줄 요약. 변경된 페이지는 [[wikilink]]로.
 ```
 
+## 2026-12-14 — ingest (12-07 이후 신규 raw 5편: GLP-1RA 미각 3편 + 화학유전학/유전자치료 2편, Opus 5)
+
+웹 미사용. raw는 읽기 전용(scratchpad로 `pdftotext -layout` 추출만, 원본 무수정). 총 페이지 639→646.
+
+**신규 논문 5편**
+- [[khan-2025-glp-1-receptor-agonists-significantly]] (*Physiol Behav* 291:114793, Penn Smell & Taste Center, Doty) — **GLP-1RA가 미각이라는 감각계 전체를 끌어내린다는 첫 정신물리 보고**. WETT 53항목: 총점 **28.61 vs 40.63**(F(1,88)=45.89, p<0.0001, **η²=0.37**), **다섯 기본맛 전부 저하**, **85%(39/46)가 개별 매칭 짝보다 낮음**. 후각(UPSIT)은 **비유의**(p=0.076) → 미각 선택적. 용량·투약기간·체중감소량·약물종류와 **전부 무상관**. ⚠️ **역설 — 부작용 보고자가 점수가 더 높다**(설사·변비 WETT 31.50 vs 22.00, p=0.002; UPSIT 38.34 vs 31.57, p<0.001): 저자 가설은 "화학감각 예민 = 미주 자율반응 예민". ⚠️ 횡단·기저 없음·**Reddit/Facebook 자기선택 모집**·대조군은 별개 연구 코호트(BMI 매칭 없음)·평균연령 7년 차이·**대다수 절대점수는 정상범위 안**이고 자기보고 저하 인지율 <25%. 원 PDF **Table 1 열 정렬 붕괴**로 맛별 수치 귀속은 재구성본 — 인용 전 원문 확인.
+- [[jensterle-2026-semaglutide-and-taste-in-women]] (*JCEM* 111(1):e270–e280, Ljubljana) — **정반대 방향의 RCT**. PCOS 동반 비만 여성 30명·16주·위약대조: 미각 인지 **11.9→14.4, ETD +2.5(95% CI 1.7–3.3)**, 저농도 단맛·짠맛 식별 개선. **혀 생검 RNA-seq**(SALMON∩STAR 이중 파이프라인)에서 **EYA1·PRMT8·CRLF1·CYP1B1 하향**, 위약군은 FDR 보정 후 **유의 유전자 0**. fMRI: 식후 음식 시각단서 **배외측 putamen↓**, 식후 단맛 용액 **angular gyrus↑**(둘 다 P<0.001), **AG 효과는 포만 상태에서만**. ⚠️ **단일맹검**(오심 93% vs 20% → 배정 추정 가능)·n=15/군·**인지 점수는 연습효과에 취약하고 기저 11.9/16으로 천장 근접**·fMRI 다중비교 보정 미명시·**저자가 "약물 효과인지 체중감소(−7.8 kg) 효과인지 모른다"고 명시**. Table 1도 열 정렬 붕괴.
+- [[chong-2026-changes-in-eating-behaviour-during]] (*Clinical Obesity* 16:e70065, UCD, le Roux lab, OA) — 환자 31명 반구조화 면담 **질적 연구**. 5주제(hunger·fullness·thoughts of food[food noise·cravings]·portion size·palatability) 중 **dynamic phase(n=16, 평균 5.5개월)는 전원 수렴**, **stable phase(n=15, 평균 17.1개월)는 분기**(배고픔 복귀 5명, 포만 약화, food noise의 "creeping return"). **portion control만 양 phase를 관통하는 수렴 주제.** 기호성은 **오심 유무로 방향이 뒤집힘**("토스트가 판지 맛" vs "천천히 먹어 더 맛있다"). 휴약 경험자는 거의 전원 신속한 복귀 보고. 저자 결론은 **이분법이 아니라 연속선**. ⚠️ 질적·**횡단**(stable군이 dynamic기를 회상)·단일 클리닉·여성 편중·거의 전원 Caucasian·**면담자=전사자=1차 코더 동일인**·phase 배정이 단일 임상의 판단·약물 혼재. 수치·유의성 없음.
+- [[dai-2026-chemogenetic-neuromodulation-for-refractory]] (*NEJM* 395:1867–9, **Correspondence**, Xuanwu Hospital + GenAns Biotechnology) — **DREADD의 첫 인간 치료 적용**. 난치성 MTLE-HS 성인 3명에 **CaMKII-hM4D(Gi) AAV(GA002, 2×10¹² vg/mL)** 를 **수술 중 MRI 유도 convection-enhanced delivery**(가돌리늄 1:500 공동주입으로 분포 실시간 가시화, 해마 머리·몸통·꼬리 3궤적)로 주입 → **피복률 95.04/108.10/97.88%, 역류 없음, 평균 119분**. 2주 뒤 **경구 clozapine 12.5 mg q8h**(평균 최고 혈중 61.55 ng/mL). 12주: **발작빈도 평균 −92.6%**, LSSS 13→2 / 9→0 / **13→9**, 발작간 극파 27→5 / 124→69 / 348→128, FDG PET 대사 비대칭 15.27→2.14 / 28.62→13.37 / 22.32→6.26%. **이상반응 전부 grade 1–2**, 무과립구증·벡터 배출 없음. **환자 3의 임의 중단→돌발발작 2회→재개→즉시 관해**가 리간드 의존성의 가장 강한 개별 근거. ⚠️ **n=3·대조군 없음·1차 종결점은 안전성**·전원 남성·기존 항발작약 유지·**clozapine 자체 효과 분리 불가**·추적 8–12개월·**저자 소속에 벡터 개발사 포함**·**방법과 안전성 대부분이 Supplementary(Fig. S1–S12, Table S1–S12)에 있고 위키에 없음**.
+- [[menegas-2026-gene-therapy-improves-phenotypes-in]] (*Nature*, MIT McGovern/Broad, Feng·Desimone, OA) — **miniSHANK3 AAV 전신 1회 투여**를 **마우스와 마모셋에서 평행 검증**. 마우스: 이동량·rearing·불안·사회적 상호작용 회복, 시냅스후 단백질 동원↑, 피질–선조체 전달 개선, **rotarod는 미회복(부분 구제)**. 마모셋(WT 13 / SH 6 / GT 7): 새 자극·사회·인지 일부 개선, **휴지기 fMRI에서 피질–피질은 무변화(H=2.27, P=0.32)인데 피질–선조체만 손상·회복**(H=11.08, P=0.004; SH vs GT P=0.028), 정규화 피질–선조체 연결성이 WT는 6영역 모두 0과 다르고 **SH는 전부 P=1.0, GT는 다시 유의**. 분류기 과적합 대조로 **WT vs 치료군은 구분되지 않음**을 제시. 벡터는 후뇌·시각피질·시상·소뇌에서 높고 **전두피질·선조체에서 낮다**(효과 영역과 비대칭, 논문이 해소 안 함). 4년 뒤 snRNA-seq에서 SHANK3 **약 2배** 증가. ⚠️ **저자가 exploratory라고 명시**·군당 6–8·개체 변이 큼·**region-to-region 그래프는 "정량 주장을 지지하지 않는 탐색적 시각화"**(원문)·WT 코호트 전체 스캔 불가·**인간 1/2상 NCT06662188이 이미 진행 중**.
+
+**신규 개념 hub 2**
+- [[concept-glp1ra-taste-chemosensation]] — **위키 안에서 방향이 정면으로 충돌하는 두 논문을 결론 없이 관리**하는 장부. 설계 차이 11항목 대조표, **선호/인지/민감도/쾌락 4축 분류**(기존 GLP-1RA 문헌은 거의 전부 '선호'를 쟀다), 충돌 설명 후보 5개(측정량·오심 중재·선택편향·표본 특이성·시간축), 설계 가능한 열린 질문 6개. **현재 입장 = 미결(open)**, 단정형 인용 금지를 명시.
+- [[concept-chemogenetics-dreadd]] — 위키 섭식·보상 논문 수십 편이 쓰는 방법의 **첫 전용 hub**. 구성요소(수용체/표적화/리간드/전달) 표, **광유전학과의 분업표**(ms·사건 vs 분–시간·상태), **결과를 읽을 때의 6항목 체크리스트**(리간드 대조·발현 검증·hM4D은 침묵이 아니라 탈억제 가능·시간규모 오독·보상반응·부호화≠인과), 인간 적용 현황.
+
+**역링크 21 페이지 / 신규 45줄**
+- 미각·GLP-1 축: [[concept-glp-1]] · [[concept-taste-valence-coding]] · [[concept-fat-taste]] · [[molina-2026-semaglutide-quiets-food-noise-in]] · [[concept-glp1ra-response-variability]] · [[concept-weight-regain-defended-adiposity]] · [[proposal-oral-fat-taste-pleasure-desire]] · [[concept-liking-wanting]] · [[concept-vagal-afferent-neurons]] · [[le-roux-2026-survodutide-once-weekly-for]] · [[kim-2024-glp-1-increases-preingestive-satiation]] · [[concept-glp1ra-cns-access]]
+- 신경조절·전달 축: [[concept-deep-brain-stimulation]] · [[concept-lh-camkii-neurons]] · [[luscher-2026-optogenetic-mimicry-of-drug-action]] · [[sun-2026-two-parallel-lateral-hypothalamic-gabaergic]] · [[concept-hypothalamic-obesity]] · [[concept-blood-brain-barrier-shuttle]] · [[concept-responsive-neurostimulation]] · [[ha-2024-hypothalamic-neuronal-activation-non-human]] · [[concept-medium-spiny-neuron]]
+- [[index]]: 🍽️ 임상·DTx에 **`#### 미각·화학감각 — GLP-1RA`** 절 신설(4항목), ⚡ 신경조절에 **`### 화학유전학 — 세포형 특이 신경조절`** 절 신설(2항목), 🩺 신경 질환에 Menegas 1줄.
+
+**🔗 위키에 생긴 미결 충돌 1건 — 사용자 결정: 미결 유지 (2026-12-14)**
+Khan & Doty 2025(미각 **저하**, η²=0.37) vs Jensterle 2026(미각 **향상**, ETD +2.5)은 **같은 약물 클래스에 대한 반대 결론**이다. 설계 위계로는 RCT가 우위지만 표본이 PCOS 여성 30명으로 매우 특수하고 측정 과제가 다르다. 위키는 **어느 쪽도 단정하지 않고** [[concept-glp1ra-taste-chemosensation]]에 장부로 남겼다. **사용자가 "미결 유지"로 결정했다(2026-12-14).** 따라서 이 충돌은 어느 쪽도 기본값으로 삼지 않고 장부 상태로 둔다. 이후 어느 한쪽을 채택하려면 그 hub의 "현재 위키 입장" 블록만 고치면 된다.
+
+**위키에 없는 참고문헌 (ingest 후보)**
+- GLP-1RA 미각: **Martin et al.**(GLP-1R KO 마우스 단맛 선호↓·**MSG 선호↑**) · **Kadouh**(liraglutide VAS) · **Flint**(GLP-1 주입 palatability) · liraglutide 3개월 역치 연구(ref 17, n=18 대조군 없음) — 모두 충돌 해석의 1차 출처.
+- 화학유전학: **Miyakawa 2023** *Nat Commun*(NHP 피질 발작 화학유전 억제) · **Desloovere 2019** *Epilepsia*(마우스 측두엽간질 장기 억제) · **Christine 2019** *Ann Neurol*(파킨슨병 피각 AADC — CED 프로토콜의 원형).
+- 인물 페이지 후보: **person-doty-richard**(Penn Smell & Taste Center), **person-feng-guoping**(MIT, SHANK3 NHP 모델). [[person-le-roux-carel]]도 Chong 2026·[[le-roux-2026-survodutide-once-weekly-for]]로 자료가 쌓였다(현재 없음).
+
+**⚠️ 이번 세션 중 안전 분류기 중단 1회**
+5편 PDF 텍스트 추출 직후 응답 1건이 안전 분류기로 중단됐다(어느 논문이 원인인지는 알 수 없다 — 그 시점에 위키에 쓴 내용은 없다). §1 "모델 운용" 규칙대로 **같은 내용을 재시도하지 않았고**, 이후 논문을 한 편씩 나눠 읽는 방식으로 5편 모두 완료했다. 세션은 처음부터 Opus 5였다.
+
+**⏸ 2026-12-07에서 넘어온 미처리 1편 — 섭식장애 치료 임상진료지침 2026**
+이번 세션에서도 손대지 않았다(신규 raw 5편 우선). 12-07 로그의 권고대로 **장·절 단위 분할 ingest** 또는 사용자가 필요한 절을 지정하는 방식이 필요하다. 페이지 없음.
+
 ## 2026-12-07 — ingest (미정리 raw 5편 + raphe 약어 통일 마무리, Opus 5 + 병렬 subagent 4)
 
 웹 미사용. raw는 읽기 전용(scratchpad 복사 후 pdftotext, 사본은 작업 후 삭제). 총 페이지 632→637.

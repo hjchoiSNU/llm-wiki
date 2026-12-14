@@ -2,7 +2,7 @@
 title: "[연구계획서] 입에서 느끼는 지방 맛이 음식 쾌락(liking)과 욕망(wanting)을 구동하는가 — orosensory 대 post-ingestive 신호의 분리"
 type: proposal
 created: 2026-06-08
-updated: 2026-11-30
+updated: 2026-12-14
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
@@ -139,3 +139,6 @@ flowchart LR
 - [[dipatrizio-2011-endocannabinoid-signal-in-the-gut]] — 구강 지방 'wanting'의 gut endocannabinoid 기전 근거.
 - [[tellez-2013-flavor-independent-maintenance-extinction-and-reinstatement]] — 구강 지방 vs post-oral 지방의 강화 효력 분리에 대한 1차 근거(wet vs dry lick PR 비교).
 - ★ [[khorisantono-2026-the-human-hypothalamus-encodes]] — **설계를 그대로 가져올 인간 선행 연구**: tribometer 질감 정량, 혀 운동 사전 훈련, CS 정렬 통제 분석, 겉모습 맞춘 커리 3종 자유 섭취 + 몰래 계량. ⚠️ liking/wanting 분리는 하지 않았다(WTP만) — 본 과제의 빈자리가 유지된다.
+- [[jensterle-2026-semaglutide-and-taste-in-women]] — 이식할 설계 템플릿(혀 생검 전사체 + 직접 화학자극 + fMRI 3층)
+- [[khan-2025-glp-1-receptor-agonists-significantly]] — 감각 민감도를 쾌락/욕구와 별도 축으로 재야 하는 근거
+- [[concept-glp1ra-taste-chemosensation]] — 이 제안서가 메울 공백의 정리

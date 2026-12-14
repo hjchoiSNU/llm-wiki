@@ -389,6 +389,12 @@ LH 1차 원전·아틀라스·리뷰 30편. 개념 hub는 [[concept-lateral-hypo
 - [[overview-next-gen-incretin-obesity-drugs-2026]] — ★ 2026 차세대 비만·대사 약물 임상 5건(GLP-1/glucagon dual·경구 소분자 GLP-1RA·amylin+GLP-1 복합) 기전별 hub. · 🔑 CALCR, POMC
 - [[song-2024-case-reports-of-binge-eating]] — 제한형 신경성 식욕부진증 청소년 2명의 회복기 폭식: 음식 중독 없음(체중 공포·통제 행동, 약 2개월 뒤 감소) vs 음식 중독 동반(단맛 갈망·내성·금단 유사, 단 음식 절제 개입·naltrexone) → 섭식장애 치료에 음식 중독 평가(YFAS·FCQ) 제안 (JKACAP 2024, 사용자 lab 교신). · 🔑 CBT-E, YFAS, anorexia nervosa, BMI, HP food, naltrexone
 
+#### 미각·화학감각 — GLP-1RA (2026-12-14 ingest · 위키 내 충돌 미결)
+- ★ [[concept-glp1ra-taste-chemosensation]] — **충돌 관리 hub**: 같은 약물 클래스에 대해 미각 '저하'와 '향상'이 함께 보고된 상태를 설계 차이로 분해. 선호/인지/민감도/쾌락 **4축 분류**, 오심을 중재 변수로 보는 가설, 체중감소 효과와의 미분리 문제, 지방 축의 부재. · 🔑 WETT, UPSIT, chemosensation, 미각, 후각
+- [[khan-2025-glp-1-receptor-agonists-significantly]] — GLP-1RA 사용자 46명 vs 매칭 대조 46명: 총 미각점수 28.61 vs 40.63(η²=0.37), **다섯 기본맛 전부 저하**, 85%가 짝보다 낮음; 후각은 비유의(p=0.076). 용량·기간·체중감소와 무상관. **역설 — 부작용 보고자가 점수가 더 높다**. 단 횡단·SNS 모집·기저 없음 (Physiol Behav 2025, Doty). · 🔑 WETT, UPSIT, NTS, MSG, vagal
+- [[jensterle-2026-semaglutide-and-taste-in-women]] — PCOS 동반 비만 여성 30명 16주 **무작위 위약대조**: 미각 인지 11.9→14.4(ETD +2.5) **향상**, 혀 생검 RNA-seq에서 EYA1·PRMT8·CRLF1·CYP1B1 하향, fMRI에서 **음식 단서 putamen↓ / 식후 단맛 자극 angular gyrus↑**. 단 n=30·단일맹검·체중감소 미분리 (JCEM 2026). · 🔑 PCOS, 혀 생검, RNA-seq, AG, putamen
+- [[chong-2026-changes-in-eating-behaviour-during]] — 비만 약물치료 환자 31명 반구조화 면담(질적): hunger·fullness·**food noise**·portion size·palatability 5주제. **dynamic phase는 전원 수렴, stable phase는 분기**(배고픔·갈망·food noise 복귀) 하되 **portion control만 양 phase를 관통**. 기호성은 **오심 유무로 방향이 갈림** (Clinical Obesity 2026, le Roux lab). · 🔑 dynamic phase, stable phase, food noise, 질적 연구, 체중 유지기
+
 #### GLP-1/GIP incretin — 기전·약물 배치 (2021–2025)
 개념 hub: [[concept-glp-1]] · [[concept-gip]] · [[concept-incretin-effect]]. 종합: [[overview-next-gen-incretin-obesity-drugs-2026]].
 - ★ **반응 이질성·정밀 항비만** — 개념 hub [[concept-glp1ra-response-variability]]. · [[su-2026-genetic-predictors-of-glp1-receptor]]: 23andMe GWAS(n=27,885)로 **`GLP1R` p.Pro7Leu**(사본당 추가 −0.76 kg)·**`GIPR` p.Glu354Gln**(tirzepatide 한정 구토 OR 1.83, 효능 무영향) 동정; **효능 신호와 오심 신호가 co-localize**(H4 96.6%). 단 전체 예측 R²=25%로 **대부분이 비유전 요인**(성별·약물·용량·T2D) (Nature 2026). · 행동 축은 [[koide-2025-association-between-eating-behavior]](external eating). · 🔑 GLP-1RA 반응 이질성, pharmacogenomics, precision obesity medicine, responder stratification, CTS, AP
@@ -466,6 +472,10 @@ Halpern 그룹의 살아있는 인간 NAc/OFC/insula/hippocampus 침습 전기�
 - [[concept-responsive-neurostimulation]] — biomarker 검출 시에만 자극하는 폐루프 DBS. · 🔑 rDBS, RNS, LOC, cDBS, NAc-VeP
 - [[concept-vagus-nerve-stimulation]] — vagus nerve 자극(VNS/taVNS): gut-brain·자율신경 팔. NTS→LC-NE/도파민 + cholinergic anti-inflammatory pathway. · 🔑 tVNS, CAP
 - [[concept-hypothalamic-obesity]] — DBS가 시도되는 난치 비만(craniopharyngioma·PWS) 표현형. · 🔑 HO, hypothalamus 비만, acquired hypothalamic obesity, LHA
+
+### 화학유전학 — 세포형 특이 신경조절 (2026-12-14 ingest)
+- ★ [[concept-chemogenetics-dreadd]] — **방법론 hub**: hM4D(Gi)/hM3D(Gq) 원리, **특이성은 수용체가 아니라 프로모터·Cre·주입부위가 준다**, 분–시간 시간해상도(광유전학과의 분업), **CNO→clozapine 역대사**라는 리간드 함정, 결과를 읽을 때의 6항목 체크리스트, 인간 적용 현황. 위키 섭식·보상 논문 수십 편의 공통 방법. · 🔑 DREADD, CNO, DCZ, hM4D, CaMKII, AAV
+- [[dai-2026-chemogenetic-neuromodulation-for-refractory]] — **최초의 인간 화학유전학 치료**: 난치성 MTLE-HS 3명에 CaMKII-hM4D(Gi) AAV를 **수술 중 MRI 유도 CED**로 해마 주입(피복률 95–108%) + 저용량 경구 clozapine. 12주 발작빈도 **−92.6%**, 이상반응 전부 grade 1–2; 환자 3의 **임의 중단→돌발발작→재개→관해**가 리간드 의존성 근거. 단 n=3·대조군 없음·1차 종결점은 안전성 (NEJM 2026 Correspondence). · 🔑 DREADD, hM4D, clozapine, CED, MTLE-HS, AAV, 유전자치료
 
 ### 침습 DBS — hypothalamus 표적 (LHA/VMH)
 - [[whiting-2013-lateral-hypothalamic-area-deep]] — LHA DBS first-in-human pilot(n=3); 자극이 RMR 28%↑ (J Neurosurg 2013).
@@ -583,6 +593,8 @@ cortex 흥분성·진동을 두피 약전류로 조절. 사용자 접점=DLPFC t
 신경퇴행, 신경발달, 정신질환.
 
 - [[schulz-2026-blunted-anticipation-but-not]] — 우울증(MDD)의 음식 보상 anhedonia: anticipatory wanting↓·consummatory liking 보존; 대사(ghrelin·인슐린저항) 연동 (Cell Rep Med 2026). 개념 [[concept-anhedonia]]. _(보상·동기 🎯에도)_ · 🔑 SHAPS, HCP
+
+- [[menegas-2026-gene-therapy-improves-phenotypes-in]] — **SHANK3 마모셋 자폐 모델 유전자치료**: AAV 단일 캡시드용 **miniSHANK3**를 1회 전신 투여해 마우스(행동·시냅스후 단백질·피질–선조체 전달)와 **마모셋**(새 자극 반응·사회·인지 일부 + 휴지기 fMRI **피질–선조체 연결성**)에서 부분 개선. **피질–피질은 무변화, 피질–선조체만 선택적 손상·회복**. 저자 규정 **exploratory**(군당 6–8, 개체 변이 큼), 인간 1/2상 NCT06662188 진행 중 (Nature 2026, Feng·Desimone). _(전임상 검증 틀·개체 수준 분류기는 🧪 방법론 관점에서도)_ · 🔑 SHANK3, Phelan–McDermid, AAV, 마모셋, NHP, corticostriatal, miniSHANK3
 
 ## 🤖 AI × Neuroscience
 

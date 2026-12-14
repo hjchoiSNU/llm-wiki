@@ -2,7 +2,7 @@
 title: GLP-1RA 반응 이질성 (Response variability & precision anti-obesity)
 type: concept
 created: 2026-08-19
-updated: 2026-11-29
+updated: 2026-12-14
 aliases: [GLP-1RA 반응 이질성, response variability, 정밀 항비만, pharmacogenomics, precision obesity medicine, responder stratification]
 ---
 
@@ -100,3 +100,5 @@ GLP-1 수용체 작용제의 체중 감량 효능과 부작용은 개인차가 �
 - [[bonnefond-2026-the-genetics-of-obesity]] — 유전 층 추가: CTS 유전점수(Cifuentes 2025; ML AUC 0.82, 저 CTS→liraglutide 반응↑·고 CTS→phentermine–topiramate 반응↑), 고 PRS는 생활습관 중재 첫해 감량↑·재증가↑ (Nat Metab 2026).
 - [[bluher-2026-obesity-management-medications-the]] — 반응 이질성을 미충족 과제로 명시하고 비반응자용 비인크레틴 기전을 요구한 Science 리뷰(집단별 평균 감량, 효능–부작용 교환).
 - [[nauck-2026-glp-1-receptor-agonists-and-next-generation]] — 감량의 개인차가 크고, 일부는 tirzepatide 최고 용량에서도 체중이 늘었다(SURMOUNT-1 인용).
+- [[chong-2026-changes-in-eating-behaviour-during]] — stable phase에서 배고픔·갈망·food noise가 개인별로 갈라진다
+- [[menegas-2026-gene-therapy-improves-phenotypes-in]] — 개체 수준 치료반응을 분류기로 판정하는 통계 틀(NHP)

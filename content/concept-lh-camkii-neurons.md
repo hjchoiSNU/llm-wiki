@@ -2,7 +2,7 @@
 title: "LH CaMKIIα 뉴런 (LH^CaMKIIα) — 세포 유형인가 프로모터 표지인가"
 type: concept
 created: 2026-10-03
-updated: 2026-10-03
+updated: 2026-12-14
 aliases: [LH CaMKII, LH CaMKIIa, LH^CaMKIIα, Camk2a LH]
 ---
 
@@ -209,3 +209,5 @@ Heiss 2024는 CaMKIIα 라벨의 **20–33%가 GABAergic**이라고 세고 그 �
 - [[lee-2023-lateral-hypothalamic-leptin-receptor]] · [[siemian-2021-lateral-hypothalamic-lepr-neurons]] — LH^LepR 부호 충돌. 같은 뿌리(라벨 ≠ 세포 유형)인지 검증 대상.
 - [[kim-2024-normative-framework-dissociates-need]] · [[kim-2024-unified-theoretical-framework-underlying-regulation]] · [[concept-need-motivation-pleasure-utility]] — Motivation을 activational/directional로 쪼개는 연결 가설.
 - [[concept-lh-gabaergic-neurons]] — LH^Vgat hub. CaMKIIα 라벨이 세포 유형이 아니라는 판정을 §1.2·§4.2에서 인용
+- [[dai-2026-chemogenetic-neuromodulation-for-refractory]] — 같은 **CaMKII 프로모터**로 흥분성 뉴런만 겨냥해 인간 치료에 적용한 사례
+- [[concept-chemogenetics-dreadd]] — 프로모터 기반 세포형 특이성의 원리와 함정

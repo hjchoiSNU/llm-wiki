@@ -2,7 +2,7 @@
 title: "미각 valence-identity 부호화 (taste valence/identity coding)"
 type: concept
 created: 2026-07-05
-updated: 2026-10-11
+updated: 2026-12-14
 aliases: [taste valence, taste identity, bitter taste, sweet taste, labeled-line taste, gustatory cortex amygdala]
 ---
 
@@ -32,3 +32,6 @@ aliases: [taste valence, taste identity, bitter taste, sweet taste, labeled-line
 - [[concept-liking-wanting]] — valence=liking 축.
 - [[person-zuker-charles]] — labeled-line 미각 coding 표준 수립.
 - [[chen-2021-neuromodulation-a-model-for-dopamine]] — quinine(음성)·sucrose(양성)의 양 모두에서 NAc core 도파민 증가 → valence가 아닌 강도 부호화 사례(dispatch 요약).
+- [[concept-glp1ra-taste-chemosensation]] — GLP-1RA가 미각 기능 자체를 바꾸는가(충돌 장부)
+- [[khan-2025-glp-1-receptor-agonists-significantly]] — WETT 정신물리 검사로 잰 5가지 맛 저하
+- [[jensterle-2026-semaglutide-and-taste-in-women]] — 혀 생검 전사체 + 단맛 자극 fMRI

@@ -2,7 +2,7 @@
 title: "GLP-1RA의 중추 접근 경로 (CNS access / BBB penetration)"
 type: concept
 created: 2026-10-03
-updated: 2026-10-04
+updated: 2026-12-14
 aliases: [GLP-1RA BBB, GLP-1RA CNS penetration, GLP-1RA 중추 접근, GLP-1RA CNS penetrance, GLP-1RA BBB 투과, 뇌 침투, CNS penetrant GLP-1, 뇌 도달]
 ---
 
@@ -325,3 +325,5 @@ Glp1r⁺ [[concept-vagal-afferent-neurons|미주 구심성 뉴런]]이 말초에
 - [[person-choi-hyung-jin]] — 본 주제가 직접 겨누는 연구 라인(중추 GLP-1 기전).
 - [[volkow-2026-glp-1-receptor-agonists-in]] — 중추–말초 GLP-1 소통 경로(vagal afferent·내분비·염증 매개체·circumventricular organs·BBB 직접 투과)를 이 페이지의 4층 모델과 같은 목록으로 제시.
 - [[borchers-2026-obesity-pharmacotherapies-and-cognition]] — 같은 방향이되, 약리적으로 의미 있는 뇌 노출·표적 결합의 근거가 아직 드물다고 평가.
+- [[concept-glp1ra-taste-chemosensation]] — 말초(혀·미주) vs 중추 작용점 분해가 필요한 사례
+- [[jensterle-2026-semaglutide-and-taste-in-women]] — 두정피질(angular gyrus) 반응 변화 보고

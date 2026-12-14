@@ -2,7 +2,7 @@
 title: "Semaglutide는 glucose의 '갈망(wanting)'만 깎고 '좋아함(liking)'은 남긴다 — 생쥐의 'food noise' (Molina 2026)"
 type: paper
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-14
 source: 'raw/2026 bioRxiv. (Ranier) Semaglutide quiets  food noise  in mice by impairing the wanting, but not the liking, of glucose.pdf'  # 실제 파일명: Windows가 따옴표를 공백으로 바꿈
 authors: [Omar Molina, Leopoldo Ruiz-Huerta, Alberto Caballero-Ruiz, Ranier Gutierrez]
 year: 2026
@@ -121,3 +121,6 @@ year: 2026
 - [[concept-flavor-nutrient-conditioning]] · [[tellez-2016-separate-circuitries-encode-hedonic-nutritional]] — glucose의 post-oral 칼로리 가치가 saccharin의 단맛을 이긴다는 two-bottle 결과와 "선행 18% 강화 + alternation 과제로 3.1% glucose 감지"라는 내수용 학습의 배경 문헌.
 - [[volkow-2026-glp-1-receptor-agonists-in]] — 저자들이 wanting 선택 억제를 **중독 갈망 감소**와 잇는 근거로 인용한 Science Perspective.
 - [[concept-glp-1]] · [[concept-weight-regain-defended-adiposity]] — GLP-1RA 약리 hub와 체중 재증가 hub. 단회 투여 뒤 반동은 **chow로 향하고 당·지방 비율은 낮게 유지**된다는 행동 자료(임상 중단 후 재증가와는 시간척도가 다름).
+- [[chong-2026-changes-in-eating-behaviour-during]] — 인간 환자가 말하는 'food noise' 감소와 그 복귀(질적 자료)
+- [[jensterle-2026-semaglutide-and-taste-in-women]] — 인간 fMRI: 단서 반응(putamen)↓ · 실제 맛 자극 반응(AG)↑ = 같은 방향의 해리
+- [[concept-glp1ra-taste-chemosensation]] — 선호/인지/민감도/쾌락 4축 분류

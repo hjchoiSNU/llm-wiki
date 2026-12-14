@@ -2,7 +2,7 @@
 title: 뇌심부자극술 (Deep Brain Stimulation, DBS)
 type: concept
 created: 2026-06-01
-updated: 2026-11-29
+updated: 2026-12-14
 aliases: [DBS, deep brain stimulation, 뇌심부자극, 침습 신경자극]
 ---
 
@@ -65,3 +65,5 @@ hypothalamus는 섭식 핵이자 limbic system hub여서 자극이 강한 정동
 - [[choi-2025-brain-activity-associated-with-breakthrough]] — 이식 전극으로 약물(tirzepatide) 반응을 읽은 n=1 biomarker 사례.
 - [[de-vrind-2019-effects-of-gaba-and]] — LHA DBS 에너지 소비 축의 세포 후보. 마우스 [[concept-lh-gabaergic-neurons|LH GABA]](Vgat)·LepR 활성 → 체온↑·체중↓, Vgat는 운동↓에도 체온↑ (Obesity 2019, Adan lab).
 - [[jo-2026-non-invasive-high-precision-and]] — omTIS가 정밀도 벤치마크로 삼는 침습 DBS의 비침습 대안 시도.
+- [[dai-2026-chemogenetic-neuromodulation-for-refractory]] — 전기자극이 못 하는 **세포형 특이적** 신경조절의 첫 인간 적용(난치성 간질 3명)
+- [[concept-chemogenetics-dreadd]] — 화학유전학 방법론 hub(DBS와의 분업·한계 비교)

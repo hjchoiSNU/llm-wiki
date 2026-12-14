@@ -63,7 +63,7 @@ GLP-1RA 화학감각 문헌을 읽을 때 **무엇을 쟀는지** 먼저 고정�
 1. **기저 포함 종단**: 같은 사람을 투약 전 → dynamic phase → stable phase로 따라가며 4축을 모두 재면, 충돌의 상당 부분은 **시기와 측정량의 문제**로 환원될 수 있다.
 2. **체중감소 대조군**: 식이 제한으로 동등한 체중을 감량한 군과 비교해야 약물 효과가 분리된다. 위키 어디에도 이 설계가 없다.
 3. **오심 층화**: 사전에 오심 유무로 층화하고 1차 분석에 상호작용항을 넣는다. [[concept-conditioned-taste-aversion|CTA]]·[[concept-area-postrema|AP]]·[[concept-parabrachial-cgrp-alarm|PBN^CGRP]] 경로가 쾌락가를 따로 끌어내리는지 검증.
-4. **말초 vs 중추 분해**: Jensterle의 혀 생검 전사체 + Khan이 제시한 NTS 가설을 한 설계 안에 넣으려면, 말초 지표(설유두 밀도·미뢰 전사체)와 중추 지표(fMRI·[[concept-glp1ra-cns-penetrance|CNS 침투]])를 동시에 측정해야 한다.
+4. **말초 vs 중추 분해**: Jensterle의 혀 생검 전사체 + Khan이 제시한 NTS 가설을 한 설계 안에 넣으려면, 말초 지표(설유두 밀도·미뢰 전사체)와 중추 지표(fMRI·[[concept-glp1ra-cns-access|CNS 접근]])를 동시에 측정해야 한다.
 5. **지방 축의 부재**: 네 연구 모두 **지방(fat taste)을 측정하지 않았다**. [[concept-fat-taste]]·[[concept-cd36]] 라인이 비어 있고, 이것이 사용자 제안서의 직접적 진입점이다.
 6. **후각**: Khan에서 p=0.076(η²=0.03)으로 **아슬아슬하게 비유의**. 더 큰 표본에서 재검증 가치가 있고, [[concept-ectopic-olfactory-receptors]]·[[howe-2026-control-of-innate-olfactory-valence]]와 접속한다.
 
@@ -72,7 +72,7 @@ GLP-1RA 화학감각 문헌을 읽을 때 **무엇을 쟀는지** 먼저 고정�
 - [[jensterle-2026-semaglutide-and-taste-in-women]] — 미각 향상(RCT, 3층 측정)
 - [[chong-2026-changes-in-eating-behaviour-during]] — 환자 1인칭, 오심으로 갈리는 기호성
 - [[molina-2026-semaglutide-quiets-food-noise-in]] — liking 보존 · wanting 하락(설치류)
-- [[concept-glp-1]] · [[concept-glp1ra-cns-penetrance]] · [[concept-glp1ra-response-variability]] — 약리 hub
+- [[concept-glp-1]] · [[concept-glp1ra-cns-access]] · [[concept-glp1ra-response-variability]] — 약리 hub
 - [[concept-taste-valence-coding]] · [[concept-fat-taste]] · [[concept-cd36]] · [[concept-free-fatty-acid-receptors]] — 미각 부호화·수용체
 - [[concept-vagal-afferent-neurons]] · [[concept-dorsal-vagal-complex]] · [[concept-area-postrema]] — 말초–뇌간 축
 - [[concept-conditioned-taste-aversion]] · [[concept-parabrachial-cgrp-alarm]] — 오심 경로

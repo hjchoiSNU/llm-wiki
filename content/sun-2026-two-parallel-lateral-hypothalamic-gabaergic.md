@@ -2,7 +2,7 @@
 title: "Two parallel lateral hypothalamic GABAergic projections differentially modulate pain and anxiety in mice"
 type: paper
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-14
 source: "raw/2026 PLOS BIOLOGY. Two parallel lateral hypothalamic GABAergic projections differentially modulate pain and anxiety in mice.pdf"
 authors: [Yi-Ling Sun, Yi-Ting Peng, Xue Zhang, Cui Yin, Cheng Xiao, Junping Chen, Chunyi Zhou]
 year: 2026
@@ -148,3 +148,4 @@ GCaMP6s terminal photometry에서 **PVT 터미널과 LPB 터미널이 다섯 자
 - [[supiot-2026-a-prefrontal-cortex-lateral-hypothalamus]] — 피질→LH 하향 입력. 본 논문은 LH의 **하향 출력** 쪽 대응.
 - [[concept-need-motivation-pleasure-utility]] — "부호화 ≠ 인과" 교훈: terminal bulk 신호를 Motivation 지표로 쓰면 통증·혐오·보상이 한 채널에 섞인다.
 - [[concept-emotional-eating]] — 통증·불안이 섭식을 바꾸는 경로를 LH 출력으로 설명할 후보 회로(단 본 논문에 섭식 지표 없음).
+- [[concept-chemogenetics-dreadd]] — 이 논문의 탈억제(GABA 중간뉴런 억제 → Vglut2⁺ 탈억제)와 '부호화 ≠ 인과'가 화학유전 결과 해석의 교과서 사례로 인용됨
