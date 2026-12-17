@@ -126,3 +126,4 @@ aliases: [appetitive phase, consummatory phase, eating phases]
 - [[concept-lh-gabaergic-neurons]] — LH^Vgat hub. 이 페이지의 LH^Vgat 행(subset A/B)을 1차 근거·조작 양식·반대 증거와 함께 §2.2에서 다시 다룬다
 - [[machado-2026-motivation-dependent-communication-between-cortex]] — 두 phase 구분이 cortex(MOs)–brainstem(MY-mot) 결합 강도의 전환으로 나타남. 포만 시 appetitive 핥기가 먼저 사라지고 consummatory는 유지.
 - [[liu-2026-a-learned-oral-signal-drives]] — lick-linked 뉴런 억제가 bout 종료 신호라는 인과 증거(closed-loop 자극 시 bout 길이 10→57초).
+- [[schmit-2026-transient-and-persistent-ensemble-encoding]] — appetitive(접근)/consummatory(소비) 구분이 **같은 유전 표지 세포집단 안의 별도 앙상블**로 구현된 사례. 접근 시점만 잠근 closed-loop 억제가 bout당 섭취량을 줄이고, 섭식 시작 후 억제는 효과 없음.

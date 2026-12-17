@@ -168,3 +168,4 @@ updated: 2026-10-28
 - ★ [[miralpeix-2026-hypothalamic-pomc-neurons-gate]] — **"위험이 보상을 이긴다"의 hypothalamus 층위**: 본 페이지의 경보 논리가 [[jin-2021-top-down-control-of-sweet|Jin 2021]]처럼 **감각 관문**(gustatory cortex→CeA→rNST)에서 구현된다면, 그쪽은 **학습된 위협 × 에너지 결핍**이라는 상위 동기 저울을 **ARC POMC→PVN CRH→HPA**가 구현한다(POMC hM4Di → 섭식 지연·freezing 동시 감소). 두 층위를 한 그림에 넣을 때 **감각 관문 / 동기 저울**로 구분할 것. 경보의 "출력 분리" 질문도 여기서 반복된다 — 그쪽에서는 섭식 억제와 방어 반응이 **분리되지 않았다** (Adv Sci 2026).
 - [[volkow-2026-glp-1-receptor-agonists-in]] — 특집 관점 글이 amygdala를 GLP-1 식욕 감쇠의 통합 지점으로 인용(ref 14).
 - [[person-cota-daniela]] — 이 축의 ARC 판본([[miralpeix-2026-hypothalamic-pomc-neurons-gate]])을 낸 lab.
+- [[schmit-2026-transient-and-persistent-ensemble-encoding]] — CeA PKC-δ의 **지속 활성**은 이 경보 모델과 정합하나, 접근 국면의 **일시적 활성은 섭식을 지지**해 'CeA = 억제 일변도'라는 축에 단서가 붙는다.

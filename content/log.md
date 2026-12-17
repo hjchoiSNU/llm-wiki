@@ -8,6 +8,27 @@
 한 줄 요약. 변경된 페이지는 [[wikilink]]로.
 ```
 
+## 2026-12-17 — ingest (Schmit 2026 Nat Commun, CeA PKC-δ 일시/지속 앙상블 · Opus 5.5 중단 → Opus 5 이어 씀)
+
+웹 미사용. 총 페이지 648.
+
+**raw 미등록 점검** — `source:`/`source_alias:` 기준 대조 결과, 2026-12-14 ingest 이후 새로 들어온 PDF는 **1편**(2026-12-17 추가). 나머지 raw는 모두 등록 상태.
+
+**✅ 신규 1편 — [[schmit-2026-transient-and-persistent-ensemble-encoding]]** (Nat Commun 2026, Article in Press, doi 10.1038/s41467-026-80279-0; Schmit & Cai, Univ. Arizona; 암컷 마우스)
+  - CeA^PKC-δ를 **microendoscope calcium imaging**으로 단일세포 기록 → **두 동역학**: 음식 **접근** 시 수 초의 **일시적 활성**(40%가 Approach^on, 접근의 66%에 반응, 활성 지속시간만 접근 길이와 상관 ρ=0.66), CCK·재급식 시 수 분의 **지속적 활성**(34%가 CCK^on).
+  - **예상 밖 결과**: 접근 시점만 잠근 **closed-loop eNpHR 억제** → 접근 횟수↑·총 섭취량 불변이지만 **섭식 bout당 섭취량 유의 감소**. 섭식 시작 후 억제는 무효. → 일시 활성은 **정상적인 한 끼 성립에 필요**(기존 "억제 일변도" 상과 반대).
+  - **두 앙상블 분리**: 둘 다인 세포 10% = 우연 기대 10.4%(χ²=0.008, p=0.92), CCK 반응↔접근 반응 상관 없음(ρ=0.028). 단, CCK 후 전체 세포 활동이 전반적으로 오르는 경향도 병기.
+  - **감각만으로는 안 남**: 시각(유리병)·후각(구멍 용기)·시각+후각(연필꽂이) 모두 일시 활성 유발 실패 → "접근 후 실제로 먹을 수 있는" 상황에 결부된 행동 지향 신호.
+  - **질환 모델에서 반대 방향**: **ABA** = 지속↑(FRW 11%→ABA 20%, 더 오래 지속)·일시↓, running wheel 없으면 지속 활성 안 남. **Magel2-null(PWS/SYS)** = CCK 섭식억제 약화, 지속↓(CCK^on 34%→12%)·일시↑(Approach^on 30%→69%).
+  - ⚠️ 한계: 암컷만, 일시 활성의 상류 기전 미해결, 정상 동물에서 공복/포만 간 일시 활성 차이 없음(민감도 한계 가능), bulk optogenetic 활성화도 섭취를 줄여 해석 복잡, scRNA-seq 하위분류와의 대응 미확인.
+
+**역링크 8 페이지**
+[[cai-2014-central-amygdala-pkc-delta-neurons]] · [[douglass-2017-central-amygdala-circuits-modulate-food]] · [[concept-central-amygdala-glp1r]] · [[concept-appetitive-consummatory-phases]] · [[concept-cck]] · [[proposal-habitual-overeating-dls-miniscope]] · [[overview-cea-glp1r-food-safety-alarm]] · [[duran-2026-the-central-amygdala-gates]]
+
+[[index]]: 🍽️ → 음식 위험·혐오 감지 → **수렴 노드(CeA valence 밸브)** 줄에 ★ 항목으로 추가.
+
+**모델 운용 기록** — Opus 5.5 세션에서 「한 줄 요약」까지 저장한 직후 안전 분류기로 중단. CLAUDE.md §1 규칙대로 `status: in-progress` + 작성 중 경고를 넣었고, 같은 세션의 모델이 Opus 5로 전환된 뒤 남은 절·교차참조·index·log를 마저 작성하고 미완성 표시를 제거함(`ingested_by: claude-opus5`).
+
 ## 2026-12-14 — ingest (섭식장애 치료 임상진료지침 2026, 2회차 세션 · Opus 5)
 
 웹 미사용. 총 페이지 646→647.

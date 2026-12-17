@@ -42,3 +42,4 @@ CeA의 Htr2a⁺ GABAergic 뉴런이 PBN-투사 PKC-δ 혐오 뉴런을 억제해
 - [[concept-lateral-hypothalamus]] — 병렬적 hedonic feeding drive 상류.
 - [[overview-cea-glp1r-food-safety-alarm]] — CeA를 접근↔회피 세포경쟁 밸브로 보는 종합.
 - [[rossi-2018-overlapping-brain-circuits-for]] — CeA Htr2a(식욕 촉진·접근극)를 PKCδ 억제극의 반대 사례로 인용한 Stuber lab 리뷰 (Cell Metab 2018).
+- [[schmit-2026-transient-and-persistent-ensemble-encoding]] — **PKC-δ 집단 내부에도 섭식을 지지하는 성분**(접근 시 일시적 활성, bout당 섭취량에 필요)이 있음을 보여 Htr2a↔PKC-δ '두 극' 구도를 복잡하게 만드는 결과.

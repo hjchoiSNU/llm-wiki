@@ -84,3 +84,4 @@ central amygdala(CeA) — 특히 medial CeM — 에 위치한 **GLP-1 수용체(
 - [[blid-skoldheden-2026-semaglutide-engages-distinct-brainstem]] — ⚠️ 병기: CeA^Glp1r이 hedonic/palatable 섭취 억제를 전담한다는 구도에 대해, **NTS Adcyap1⁺→ARC·→DMH** 경로도 초콜릿 폭식을 **CTA 없이** 억제한다는 반례급 자료. 같은 NTS 출발점(단 Gcg가 아닌 Adcyap1 집단)에서 갈라지는 **비-CeA 병렬 축** (bioRxiv preprint 2026).
 - [[concept-glp1ra-cns-access]] — CeA를 **접근 요구가 높은 심부 노드**로 배치: 펩타이드는 NTS^Gcg 중계, 소분자는 직접이라는 구도의 근거와 한계를 병기. ⚠️ **'penetrant' 정의 충돌** — danuglipron(555.6 Da)의 CeA 직접 활성 근거는 **대조측 수용체 음성(humanized `Glp1r^S33W`)이고 농도 측정이 아니며**, orforglipron의 rat brain/plasma·CSF/plasma는 **0.0078로 펩타이드와 같은 수준**이다(*Int J Mol Sci* 2026;27:1409).
 - [[volkow-2026-glp-1-receptor-agonists-in]] — ref 14로 amygdala가 말초 생리 신호와 환경 cue를 통합해 '생리적 필요에 따른 섭식'을 유도한다는 논점을 든다.
+- [[schmit-2026-transient-and-persistent-ensemble-encoding]] — 같은 CeA 노드의 PKC-δ 집단이 **시간척도별 두 앙상블**(접근 시 일시 / 포만 시 지속)로 나뉨. 세포형 라벨 하나로 기능을 묶는 해석에 대한 경고.

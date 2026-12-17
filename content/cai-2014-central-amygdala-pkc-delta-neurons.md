@@ -44,3 +44,4 @@ CeA의 PKC-δ⁺ GABAergic 뉴런이 포만·구역·병증·불쾌한 맛 등 �
 - [[concept-insula]] — PKC-δ⁺로의 cortex 입력원(내수용).
 - [[overview-cea-glp1r-food-safety-alarm]] — "먹으면 안 되는 신호"의 CeA 통합 허브로서의 종합.
 - [[rossi-2018-overlapping-brain-circuits-for]] — CeA PKCδ(식욕 억제극)를 intermediate 노드 CeA의 섭식 제어 예로 인용한 Stuber lab 리뷰 (Cell Metab 2018).
+- [[schmit-2026-transient-and-persistent-ensemble-encoding]] — **본 논문의 단일세포 후속(Cai lab)**: 같은 PKC-δ 집단을 miniscope로 기록해 접근 시 일시적 활성과 CCK/포만 시 지속적 활성이 **겹치지 않는 두 앙상블**임을 보임. 여기서 보인 'c-Fos 상 ~20%만 CCK 반응'의 실체이자, bulk 조작 해석의 한계를 지적.

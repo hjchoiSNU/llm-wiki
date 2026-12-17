@@ -251,3 +251,4 @@ Miniscope의 calcium event는 직접 측정한 spike가 아닙니다. 정확한 
 - [[gazit-shimoni-2025-changes-in-neurotensin-signalling-drive]] — 만성 고지방식 뒤 고칼로리 음식 섭취 감소. 식이 이력이 다른 군에서 절하 효능을 따로 확인하는 근거.
 - [[lee-2025-hijacked-brain-modern-obesity-cue]] — 섭식 습관의 가치 절하 문헌을 2차 인용(원문 인용 56·57).
 - [[overview-habitual-overeating-dls]] — 습관적 과식과 DLS의 원문 대조 분석: 위키 1차 자료가 지지하는 DLS의 역할, bout 구조 가설, miniscope 중심 연구 제안 8개.
+- [[schmit-2026-transient-and-persistent-ensemble-encoding]] — **설계 템플릿**: 동역학(일시 vs 지속)으로 앙상블을 가르고, 행동 시점에 잠근 closed-loop optogenetics로 각 성분의 필요성을 따로 검증한 miniscope 연구.

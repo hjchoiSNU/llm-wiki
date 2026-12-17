@@ -101,3 +101,4 @@ aliases: [CCK, cholecystokinin]
 - [[campos-2016-parabrachial-cgrp-neurons-control-meal]] — CCK 포만이 CGRP^PBel 활성화를 요구.
 - [[garrido-2026-lipid-sensing-and-brain-hormone]] — 지질 감지 → CCK(가장 먼저, ~5–10분) → GLP-1·PYY·GIP → 지연 GDF15의 **시간 계층**과 CCK1R·PKCδ 혈당 축 종합 (Nat Rev Endocrinol 2026).
 - [[sumithran-2011-long-term-persistence-of-hormonal-adaptations]] — 감량 후 CCK 감소가 62주까지 지속(10주 P<0.001, 62주 P=0.04; 두 시점 간 차이 없음).
+- [[schmit-2026-transient-and-persistent-ensemble-encoding]] — CCK 5 μg/kg IP가 CeA PKC-δ 뉴런의 **수 분간 지속되는 활성**을 즉시 유발(34%가 CCK^on). Magel2-null(PWS 모델)에서는 이 반응과 CCK의 섭식억제가 함께 약화.
