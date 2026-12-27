@@ -1,0 +1,61 @@
+<svg viewBox="0 0 680 280" role="img" xmlns="http://www.w3.org/2000/svg" width="680" height="280">
+<style>
+.t{font:14px sans-serif;fill:#1f1f1d}
+.ts{font:12px sans-serif;fill:#5e5e5e}
+.th{font:500 14px sans-serif;fill:#1f1f1d}
+.arr{stroke:#5e5e5e;stroke-width:1.5;fill:none}
+.leader{stroke:#9a9a9a;stroke-width:.8;fill:none}
+.c-purple rect{fill:#EEEDFE;stroke:#534AB7}
+.c-purple .th{fill:#3C3489}.c-purple .ts{fill:#534AB7}
+.c-teal rect{fill:#E1F5EE;stroke:#0F6E56}
+.c-teal .th{fill:#085041}.c-teal .ts{fill:#0F6E56}
+.c-coral rect{fill:#FAECE7;stroke:#993C1D}
+.c-coral .th{fill:#712B13}.c-coral .ts{fill:#993C1D}
+.c-gray rect{fill:#EFEFEF;stroke:#5E5E5E}
+.c-gray .th{fill:#444444}.c-gray .ts{fill:#5E5E5E}
+.c-amber rect{fill:#FAEEDA;stroke:#854F0B}
+.c-amber .th{fill:#633806}.c-amber .ts{fill:#854F0B}
+</style>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M1 1 L9 5 L1 9" fill="none" stroke="#5e5e5e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="arrowteal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M1 1 L9 5 L1 9" fill="none" stroke="#1D9E75" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<title>Why intervention beats observation under a common cause</title><desc>On the left a common cause feeds both the candidate variable and the outcome, producing correlation without a causal link. On the right the incoming arrow to the candidate is cut by setting its value.</desc>
+<text class="th" x="40" y="44">Observation</text>
+<text class="th" x="350" y="44">Intervention</text>
+<g class="c-amber">
+<rect x="115" y="60" width="130" height="44" rx="8" stroke-width="0.5"/>
+<text class="th" x="180" y="82" text-anchor="middle" dominant-baseline="central">Common cause</text>
+</g>
+<g class="c-purple">
+<rect x="40" y="170" width="120" height="44" rx="8" stroke-width="0.5"/>
+<text class="th" x="100" y="192" text-anchor="middle" dominant-baseline="central">Variable X</text>
+</g>
+<g class="c-coral">
+<rect x="200" y="170" width="120" height="44" rx="8" stroke-width="0.5"/>
+<text class="th" x="260" y="192" text-anchor="middle" dominant-baseline="central">Outcome Y</text>
+</g>
+<line x1="150" y1="106" x2="112" y2="164" class="arr" marker-end="url(#arrow)"/>
+<line x1="210" y1="106" x2="248" y2="164" class="arr" marker-end="url(#arrow)"/>
+<line x1="162" y1="192" x2="198" y2="192" class="leader" stroke-dasharray="4 4"/>
+<text class="ts" x="180" y="244" text-anchor="middle">Correlation with no link</text>
+<g class="c-amber">
+<rect x="425" y="60" width="130" height="44" rx="8" stroke-width="0.5"/>
+<text class="th" x="490" y="82" text-anchor="middle" dominant-baseline="central">Common cause</text>
+</g>
+<g class="c-purple">
+<rect x="350" y="170" width="120" height="44" rx="8" stroke-width="0.5"/>
+<text class="th" x="410" y="192" text-anchor="middle" dominant-baseline="central">X set by you</text>
+</g>
+<g class="c-coral">
+<rect x="510" y="170" width="120" height="44" rx="8" stroke-width="0.5"/>
+<text class="th" x="570" y="192" text-anchor="middle" dominant-baseline="central">Outcome Y</text>
+</g>
+<line x1="460" y1="106" x2="422" y2="164" class="leader" stroke-dasharray="4 4"/>
+<text class="t" x="441" y="135" text-anchor="middle" dominant-baseline="central">✕</text>
+<line x1="520" y1="106" x2="558" y2="164" class="arr" marker-end="url(#arrow)"/>
+<line x1="472" y1="192" x2="508" y2="192" class="arr" marker-end="url(#arrow)"/>
+<text class="ts" x="490" y="244" text-anchor="middle">Only a causal path survives</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg viewBox="0 0 680 350" role="img" xmlns="http://www.w3.org/2000/svg" width="680" height="350">
+<style>
+.t{font:14px sans-serif;fill:#1f1f1d}
+.ts{font:12px sans-serif;fill:#5e5e5e}
+.th{font:500 14px sans-serif;fill:#1f1f1d}
+.arr{stroke:#5e5e5e;stroke-width:1.5;fill:none}
+.leader{stroke:#9a9a9a;stroke-width:.8;fill:none}
+.c-purple rect{fill:#EEEDFE;stroke:#534AB7}
+.c-purple .th{fill:#3C3489}.c-purple .ts{fill:#534AB7}
+.c-teal rect{fill:#E1F5EE;stroke:#0F6E56}
+.c-teal .th{fill:#085041}.c-teal .ts{fill:#0F6E56}
+.c-coral rect{fill:#FAECE7;stroke:#993C1D}
+.c-coral .th{fill:#712B13}.c-coral .ts{fill:#993C1D}
+.c-gray rect{fill:#EFEFEF;stroke:#5E5E5E}
+.c-gray .th{fill:#444444}.c-gray .ts{fill:#5E5E5E}
+.c-amber rect{fill:#FAEEDA;stroke:#854F0B}
+.c-amber .th{fill:#633806}.c-amber .ts{fill:#854F0B}
+</style>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M1 1 L9 5 L1 9" fill="none" stroke="#5e5e5e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="arrowteal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M1 1 L9 5 L1 9" fill="none" stroke="#1D9E75" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<title>The lean-mouse test</title><desc>An observation in obese mice is equally explained by the diet having built the circuit or by the circuit having always been there; the two hypotheses predict different results in lean mice.</desc>
+<g class="c-gray">
+<rect x="200" y="40" width="280" height="56" rx="8" stroke-width="0.5"/>
+<text class="th" x="340" y="60" text-anchor="middle" dominant-baseline="central">Circuit X in obese mice</text>
+<text class="ts" x="340" y="78" text-anchor="middle" dominant-baseline="central">Manipulating it changes eating</text>
+</g>
+<line x1="330" y1="96" x2="180" y2="136" class="arr" marker-end="url(#arrow)"/>
+<line x1="350" y1="96" x2="500" y2="136" class="arr" marker-end="url(#arrow)"/>
+<g class="c-teal">
+<rect x="40" y="140" width="260" height="56" rx="8" stroke-width="0.5"/>
+<text class="th" x="170" y="160" text-anchor="middle" dominant-baseline="central">The diet built this</text>
+<text class="ts" x="170" y="178" text-anchor="middle" dominant-baseline="central">A new state it created</text>
+</g>
+<g class="c-amber">
+<rect x="380" y="140" width="260" height="56" rx="8" stroke-width="0.5"/>
+<text class="th" x="510" y="160" text-anchor="middle" dominant-baseline="central">It was always there</text>
+<text class="ts" x="510" y="178" text-anchor="middle" dominant-baseline="central">Pre-existing machinery</text>
+</g>
+<line x1="170" y1="196" x2="170" y2="246" class="arr" marker-end="url(#arrow)"/>
+<line x1="510" y1="196" x2="510" y2="246" class="arr" marker-end="url(#arrow)"/>
+<text class="ts" x="340" y="225" text-anchor="middle">Each predicts a different result in lean mice</text>
+<g class="c-gray">
+<rect x="40" y="250" width="260" height="56" rx="8" stroke-width="0.5"/>
+<text class="th" x="170" y="270" text-anchor="middle" dominant-baseline="central">Inert in lean mice</text>
+<text class="ts" x="170" y="288" text-anchor="middle" dominant-baseline="central">Then the diet made it</text>
+</g>
+<g class="c-coral">
+<rect x="380" y="250" width="260" height="56" rx="8" stroke-width="0.5"/>
+<text class="th" x="510" y="270" text-anchor="middle" dominant-baseline="central">Works in lean mice</text>
+<text class="ts" x="510" y="288" text-anchor="middle" dominant-baseline="central">Then the diet only used it</text>
+</g>
+</svg>

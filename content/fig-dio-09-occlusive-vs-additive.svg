@@ -1,0 +1,45 @@
+<svg viewBox="0 0 680 330" role="img" xmlns="http://www.w3.org/2000/svg" width="680" height="330">
+<style>
+.t{font:14px sans-serif;fill:#1f1f1d}
+.ts{font:12px sans-serif;fill:#5e5e5e}
+.th{font:500 14px sans-serif;fill:#1f1f1d}
+.arr{stroke:#5e5e5e;stroke-width:1.5;fill:none}
+.leader{stroke:#9a9a9a;stroke-width:.8;fill:none}
+.c-purple rect{fill:#EEEDFE;stroke:#534AB7}
+.c-purple .th{fill:#3C3489}.c-purple .ts{fill:#534AB7}
+.c-teal rect{fill:#E1F5EE;stroke:#0F6E56}
+.c-teal .th{fill:#085041}.c-teal .ts{fill:#0F6E56}
+.c-coral rect{fill:#FAECE7;stroke:#993C1D}
+.c-coral .th{fill:#712B13}.c-coral .ts{fill:#993C1D}
+.c-gray rect{fill:#EFEFEF;stroke:#5E5E5E}
+.c-gray .th{fill:#444444}.c-gray .ts{fill:#5E5E5E}
+.c-amber rect{fill:#FAEEDA;stroke:#854F0B}
+.c-amber .th{fill:#633806}.c-amber .ts{fill:#854F0B}
+</style>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M1 1 L9 5 L1 9" fill="none" stroke="#5e5e5e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="arrowteal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M1 1 L9 5 L1 9" fill="none" stroke="#1D9E75" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<title>Occlusive versus additive two-by-two patterns</title><desc>A mediator predicts that clamping it flattens the diet effect; a modulator predicts two parallel lines.</desc>
+<text class="th" x="60" y="84">If it is a mediator</text>
+<text class="th" x="380" y="84">If it is a modulator</text>
+<rect x="60" y="100" width="260" height="130" rx="6" fill="none" stroke="#d9d9d6" stroke-width="0.8"/>
+<line x1="130" y1="205" x2="250" y2="125" stroke="#878787" stroke-width="2"/>
+<circle cx="130" cy="205" r="4" fill="#878787"/><circle cx="250" cy="125" r="4" fill="#878787"/>
+<line x1="130" y1="212" x2="250" y2="206" stroke="#1D9E75" stroke-width="2"/>
+<circle cx="130" cy="212" r="4" fill="#1D9E75"/><circle cx="250" cy="206" r="4" fill="#1D9E75"/>
+<text class="ts" x="130" y="250" text-anchor="middle">Chow</text>
+<text class="ts" x="250" y="250" text-anchor="middle">High-fat diet</text>
+<text class="t" x="60" y="278">Diet effect abolished</text>
+<rect x="380" y="100" width="260" height="130" rx="6" fill="none" stroke="#d9d9d6" stroke-width="0.8"/>
+<line x1="450" y1="195" x2="570" y2="118" stroke="#878787" stroke-width="2"/>
+<circle cx="450" cy="195" r="4" fill="#878787"/><circle cx="570" cy="118" r="4" fill="#878787"/>
+<line x1="450" y1="222" x2="570" y2="150" stroke="#1D9E75" stroke-width="2"/>
+<circle cx="450" cy="222" r="4" fill="#1D9E75"/><circle cx="570" cy="150" r="4" fill="#1D9E75"/>
+<text class="ts" x="450" y="250" text-anchor="middle">Chow</text>
+<text class="ts" x="570" y="250" text-anchor="middle">High-fat diet</text>
+<text class="t" x="380" y="278">Both main effects stay</text>
+<text class="ts" x="60" y="304">Gray, control · teal, circuit manipulated · vertical axis, body weight</text>
+</svg>

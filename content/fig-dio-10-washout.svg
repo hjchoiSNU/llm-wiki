@@ -1,0 +1,43 @@
+<svg viewBox="0 0 680 330" role="img" xmlns="http://www.w3.org/2000/svg" width="680" height="330">
+<style>
+.t{font:14px sans-serif;fill:#1f1f1d}
+.ts{font:12px sans-serif;fill:#5e5e5e}
+.th{font:500 14px sans-serif;fill:#1f1f1d}
+.arr{stroke:#5e5e5e;stroke-width:1.5;fill:none}
+.leader{stroke:#9a9a9a;stroke-width:.8;fill:none}
+.c-purple rect{fill:#EEEDFE;stroke:#534AB7}
+.c-purple .th{fill:#3C3489}.c-purple .ts{fill:#534AB7}
+.c-teal rect{fill:#E1F5EE;stroke:#0F6E56}
+.c-teal .th{fill:#085041}.c-teal .ts{fill:#0F6E56}
+.c-coral rect{fill:#FAECE7;stroke:#993C1D}
+.c-coral .th{fill:#712B13}.c-coral .ts{fill:#993C1D}
+.c-gray rect{fill:#EFEFEF;stroke:#5E5E5E}
+.c-gray .th{fill:#444444}.c-gray .ts{fill:#5E5E5E}
+.c-amber rect{fill:#FAEEDA;stroke:#854F0B}
+.c-amber .th{fill:#633806}.c-amber .ts{fill:#854F0B}
+</style>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M1 1 L9 5 L1 9" fill="none" stroke="#5e5e5e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="arrowteal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M1 1 L9 5 L1 9" fill="none" stroke="#1D9E75" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<title>Diet withdrawal separates a mediator from a bystander</title><desc>In the left panel body weight returns to lean while the neural change persists; in the right panel both recover together.</desc>
+<text class="th" x="60" y="76">Neural change persists</text>
+<text class="th" x="380" y="76">Neural change reverses</text>
+<rect x="60" y="90" width="130" height="150" fill="#f2f2f0"/>
+<rect x="60" y="90" width="260" height="150" rx="6" fill="none" stroke="#d9d9d6" stroke-width="0.8"/>
+<text class="ts" x="68" y="108">Diet on</text>
+<text class="ts" x="198" y="108">Diet off</text>
+<path fill="none" stroke="#D85A30" stroke-width="2" d="M60 228 C100 215 150 130 190 118 C230 140 280 205 318 224"/>
+<path fill="none" stroke="#878787" stroke-width="2" stroke-dasharray="6 4" d="M60 228 C100 218 150 146 190 136 C240 134 280 132 318 130"/>
+<rect x="380" y="90" width="130" height="150" fill="#f2f2f0"/>
+<rect x="380" y="90" width="260" height="150" rx="6" fill="none" stroke="#d9d9d6" stroke-width="0.8"/>
+<text class="ts" x="388" y="108">Diet on</text>
+<text class="ts" x="518" y="108">Diet off</text>
+<path fill="none" stroke="#D85A30" stroke-width="2" d="M380 228 C420 215 470 130 510 118 C550 140 600 205 638 224"/>
+<path fill="none" stroke="#1D9E75" stroke-width="2" stroke-dasharray="6 4" d="M380 228 C420 220 470 150 510 140 C550 162 600 214 638 232"/>
+<text class="t" x="60" y="268">Cannot be on the causal path</text>
+<text class="t" x="380" y="268">Mediation remains possible</text>
+<text class="ts" x="60" y="296">Solid line, body weight · dashed line, the neural change · shading, diet on</text>
+</svg>

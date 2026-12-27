@@ -76,7 +76,7 @@ title: 뇌과학 LLM Wiki
 
 전기생리, 이미징, 광유전학, 단일세포 시퀀싱, 행동 패러다임, 계산 분석.
 
-- [[concept-lean-mouse-test]] — ★ **DIO 인과추론 체크리스트 hub**: "이 조작을 마른 쥐에 하면 같은 일이 일어나는가"를 1번 대조군으로. cause/consequence/mediator/**bystander** 구분, occlusion(상호작용 항)·washout·reversal·pair-feeding 네 동반 검정, hedonic·binge 회로가 lean에서 이미 완비되어 있다는 논증, 설계 함정 5가지. · 🔑 lean control, mediator vs modulator, bystander consequence, occlusion test, pair-feeding, DIO
+- [[concept-lean-mouse-test|High-fat diet 비만 실험에서 “원인 신경”을 찾는다는 것]] — ★ **DIO 인과추론 체크리스트 hub (그림 10장)**: "이 조작을 마른 쥐에 하면 같은 일이 일어나는가"를 1번 대조군으로. cause/consequence/mediator/**bystander** 구분, occlusion(상호작용 항)·washout·reversal·pair-feeding 네 동반 검정, hedonic·binge 회로가 lean에서 이미 완비되어 있다는 논증, 설계 함정 5가지. · 🔑 lean control, mediator vs modulator, bystander consequence, occlusion test, pair-feeding, DIO
 - [[concept-hypomap]] — Mouse + 인간 hypothalamus single-cell atlas (Steuernagel 2022, Tadross 2025). · 🔑 human hypothalamus atlas, Glp1r, POMC, LepR, DMH, ARC
 - [[takacs-2026-transcriptome-profiling-of-human-hypothalamic]] — **IHC/LCM-Seq**: RNA 보존 면역염색(PVSA 2%)+레이저 캡처+bulk RNA-seq을 **침수고정 사람 사후 뇌**에 적용. 단백질 기준 세포 정의 + 공간 맥락 보존 + snRNA-seq의 7–8배 깊이(희귀 수용체·lncRNA 포착); 대가는 세포 이질성 분해 불가 (Nat Commun 2026). _(내용은 🍽️에도)_ · 🔑 POMC, CALCR, KP, IL6ST, VL, DM
 - [[concept-joint-brain-behaviour-modelling]] — **신경-행동 결합 모델링 hub**: discriminative/generative/contrastive 3계열, identifiability(왜 CEBRA류가 세션·개체 간 비교를 보장하는가), 그리고 디코딩 정확도만으로 모델을 고르지 말라는 **trustworthiness scorecard**. · 🔑 joint modelling, LFADS, contrastive learning, latent dynamics, VAE

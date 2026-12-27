@@ -1,0 +1,54 @@
+<svg viewBox="0 0 680 330" role="img" xmlns="http://www.w3.org/2000/svg" width="680" height="330">
+<style>
+.t{font:14px sans-serif;fill:#1f1f1d}
+.ts{font:12px sans-serif;fill:#5e5e5e}
+.th{font:500 14px sans-serif;fill:#1f1f1d}
+.arr{stroke:#5e5e5e;stroke-width:1.5;fill:none}
+.leader{stroke:#9a9a9a;stroke-width:.8;fill:none}
+.c-purple rect{fill:#EEEDFE;stroke:#534AB7}
+.c-purple .th{fill:#3C3489}.c-purple .ts{fill:#534AB7}
+.c-teal rect{fill:#E1F5EE;stroke:#0F6E56}
+.c-teal .th{fill:#085041}.c-teal .ts{fill:#0F6E56}
+.c-coral rect{fill:#FAECE7;stroke:#993C1D}
+.c-coral .th{fill:#712B13}.c-coral .ts{fill:#993C1D}
+.c-gray rect{fill:#EFEFEF;stroke:#5E5E5E}
+.c-gray .th{fill:#444444}.c-gray .ts{fill:#5E5E5E}
+.c-amber rect{fill:#FAEEDA;stroke:#854F0B}
+.c-amber .th{fill:#633806}.c-amber .ts{fill:#854F0B}
+</style>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M1 1 L9 5 L1 9" fill="none" stroke="#5e5e5e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="arrowteal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M1 1 L9 5 L1 9" fill="none" stroke="#1D9E75" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<title>The cause lies outside the animal</title><desc>Only the experimenter's action is a cause; every change inside the animal, brain included, is already downstream of it.</desc>
+<g class="c-purple">
+<rect x="40" y="140" width="170" height="56" rx="8" stroke-width="0.5"/>
+<text class="th" x="125" y="160" text-anchor="middle" dominant-baseline="central">The only cause</text>
+<text class="ts" x="125" y="178" text-anchor="middle" dominant-baseline="central">Serving a high-fat diet</text>
+</g>
+<line x1="210" y1="168" x2="246" y2="168" class="arr" marker-end="url(#arrow)"/>
+<rect x="250" y="60" width="390" height="230" rx="16" fill="none" stroke="#d9d9d6" stroke-width="0.8" stroke-dasharray="5 4"/>
+<text class="th" x="266" y="86">Inside the animal</text>
+<text class="ts" x="266" y="106">Every change here is already a consequence</text>
+<g class="c-gray">
+<rect x="266" y="124" width="110" height="40" rx="6" stroke-width="0.5"/>
+<text class="ts" x="321" y="144" text-anchor="middle" dominant-baseline="central">Septum</text>
+<rect x="390" y="124" width="110" height="40" rx="6" stroke-width="0.5"/>
+<text class="ts" x="445" y="144" text-anchor="middle" dominant-baseline="central">Accumbens</text>
+<rect x="514" y="124" width="110" height="40" rx="6" stroke-width="0.5"/>
+<text class="ts" x="569" y="144" text-anchor="middle" dominant-baseline="central">Hypothalamus</text>
+<rect x="266" y="172" width="110" height="40" rx="6" stroke-width="0.5"/>
+<text class="ts" x="321" y="192" text-anchor="middle" dominant-baseline="central">Midbrain</text>
+<rect x="390" y="172" width="110" height="40" rx="6" stroke-width="0.5"/>
+<text class="ts" x="445" y="192" text-anchor="middle" dominant-baseline="central">Liver, fat</text>
+<rect x="514" y="172" width="110" height="40" rx="6" stroke-width="0.5"/>
+<text class="ts" x="569" y="192" text-anchor="middle" dominant-baseline="central">Gut, hormones</text>
+</g>
+<g class="c-coral">
+<rect x="390" y="224" width="234" height="52" rx="8" stroke-width="0.5"/>
+<text class="th" x="507" y="242" text-anchor="middle" dominant-baseline="central">Obesity</text>
+<text class="ts" x="507" y="260" text-anchor="middle" dominant-baseline="central">Which boxes feed it?</text>
+</g>
+</svg>

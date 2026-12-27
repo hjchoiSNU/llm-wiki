@@ -1,0 +1,47 @@
+<svg viewBox="0 0 680 290" role="img" xmlns="http://www.w3.org/2000/svg" width="680" height="290">
+<style>
+.t{font:14px sans-serif;fill:#1f1f1d}
+.ts{font:12px sans-serif;fill:#5e5e5e}
+.th{font:500 14px sans-serif;fill:#1f1f1d}
+.arr{stroke:#5e5e5e;stroke-width:1.5;fill:none}
+.leader{stroke:#9a9a9a;stroke-width:.8;fill:none}
+.c-purple rect{fill:#EEEDFE;stroke:#534AB7}
+.c-purple .th{fill:#3C3489}.c-purple .ts{fill:#534AB7}
+.c-teal rect{fill:#E1F5EE;stroke:#0F6E56}
+.c-teal .th{fill:#085041}.c-teal .ts{fill:#0F6E56}
+.c-coral rect{fill:#FAECE7;stroke:#993C1D}
+.c-coral .th{fill:#712B13}.c-coral .ts{fill:#993C1D}
+.c-gray rect{fill:#EFEFEF;stroke:#5E5E5E}
+.c-gray .th{fill:#444444}.c-gray .ts{fill:#5E5E5E}
+.c-amber rect{fill:#FAEEDA;stroke:#854F0B}
+.c-amber .th{fill:#633806}.c-amber .ts{fill:#854F0B}
+</style>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M1 1 L9 5 L1 9" fill="none" stroke="#5e5e5e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="arrowteal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M1 1 L9 5 L1 9" fill="none" stroke="#1D9E75" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<title>Binge eating follows the access schedule, not the body weight</title><desc>Continuous high-fat diet reduces binge-like intake, while intermittent access or restriction followed by refeeding produces it even in lean mice.</desc>
+<g class="c-purple">
+<rect x="40" y="60" width="250" height="44" rx="8" stroke-width="0.5"/>
+<text class="th" x="165" y="82" text-anchor="middle" dominant-baseline="central">Continuous high-fat diet</text>
+<rect x="40" y="130" width="250" height="44" rx="8" stroke-width="0.5"/>
+<text class="th" x="165" y="152" text-anchor="middle" dominant-baseline="central">Intermittent access, lean</text>
+<rect x="40" y="200" width="250" height="44" rx="8" stroke-width="0.5"/>
+<text class="th" x="165" y="222" text-anchor="middle" dominant-baseline="central">Restriction then refeeding</text>
+</g>
+<line x1="290" y1="82" x2="376" y2="82" class="arr" marker-end="url(#arrow)"/>
+<line x1="290" y1="152" x2="376" y2="152" class="arr" marker-end="url(#arrow)"/>
+<line x1="290" y1="222" x2="376" y2="222" class="arr" marker-end="url(#arrow)"/>
+<g class="c-teal">
+<rect x="380" y="60" width="250" height="44" rx="8" stroke-width="0.5"/>
+<text class="th" x="505" y="82" text-anchor="middle" dominant-baseline="central">Binge eating decreases</text>
+</g>
+<g class="c-coral">
+<rect x="380" y="130" width="250" height="44" rx="8" stroke-width="0.5"/>
+<text class="th" x="505" y="152" text-anchor="middle" dominant-baseline="central">Binge eating appears</text>
+<rect x="380" y="200" width="250" height="44" rx="8" stroke-width="0.5"/>
+<text class="th" x="505" y="222" text-anchor="middle" dominant-baseline="central">Binge eating appears</text>
+</g>
+</svg>

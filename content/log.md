@@ -8,6 +8,14 @@
 한 줄 요약. 변경된 페이지는 [[wikilink]]로.
 ```
 
+## 2026-12-27 — other (인과추론 페이지 제목 변경 + 그림 10장 추가, 사이트 발행)
+
+[[concept-lean-mouse-test]]의 frontmatter title을 "Lean mouse test (마른 쥐 대조 검정)" → **"High-fat diet 비만 실험에서 “원인 신경”을 찾는다는 것"**으로 변경(사용자 요청). **파일명과 `[[wikilink]]`는 그대로** 두어 기존 링크 유지, `aliases`에 lean mouse test·마른 쥐 대조 검정 보존.
+
+세션에서 만든 설명 그림 10장을 독립 SVG로 추출해 위키에 추가하고 본문 해당 절에 `![[…svg]]`로 삽입: `fig-dio-01-cause-outside-animal` · `02-cause-mediator-bystander` · `03-candidate-explosion` · `04-observation-vs-intervention` · `05-lean-mouse-test` · `06-same-circuit-both-states` · `07-binge-follows-protocol` · `08-three-outcomes` · `09-occlusive-vs-additive` · `10-washout`. 각 SVG는 `<style>`·arrow marker를 자체 포함해 단독 렌더된다. 본문에 "관찰과 개입은 다른 질문이다" 절 신설. `index.md` 갱신.
+
+⚠️ `publish-wiki-to-web.ps1` 수정: 소스가 **동결 보관본**(`llm-wiki\llm-wiki\wiki`, 487쪽)으로 박혀 있고 `robocopy /MIR`라 실행 시 사이트에서 라이브 페이지 ~160쪽이 삭제·푸시될 상태였다. Drive 폴더 확인·`index.md`/`log.md` 존재 확인·Codex 락 확인을 거쳐 `sync-wiki-to-site.ps1`에 위임하는 가드 래퍼로 교체. 구버전은 `publish-wiki-to-web.ps1.bak-20261227`. (ASCII 전용 유지 — 이 .ps1들은 BOM이 없어 PS 5.1이 비ASCII를 ANSI로 읽는다.)
+
 ## 2026-12-27 — ingest (Jiang 2025 Nat Commun, HFD × lateral septum Hcn1/Gad2)
 
 `raw/jiang-2025-high-fat-diet-disrupts-a-septal.pdf` 추가(원본은 사용자 카카오톡 수신 폴더에서 복사). 새 페이지 1: [[jiang-2025-high-fat-diet-disrupts-a-septal]].
