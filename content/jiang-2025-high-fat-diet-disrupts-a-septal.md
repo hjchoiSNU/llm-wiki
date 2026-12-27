@@ -10,7 +10,7 @@ journal: "Nat Commun (2026) 17:1248; doi:10.1038/s41467-025-68010-x (online 2025
 ---
 
 > [!takeaway] 연구 방향 관점의 핵심
-> [[concept-lateral-septum|LS]] hub에 **"HFD가 이 구조를 어떻게 바꾸는가"**라는 축이 처음으로 들어온다. snRNA-seq + slice ephys + miniscope를 한 논문에 쌓아, 4주 HFD가 LS^GABA에서 `Hcn1`·`Gad2`를 내리고 흥분성과 LS→LH/TN 억제 출력을 함께 약화시킴을 보였다. [[rossi-2019-obesity-remodels-activity-and|Rossi 2019]]의 "비만은 엔진이 아니라 **브레이크**를 망가뜨린다"를 LHA^Vglut2에서 **LS^GABA로 한 층 상류로 옮긴 판**으로 읽으면 가장 쓸모가 있다.
+> [[concept-lateral-septum|LS]] hub에 **“HFD가 이 구조를 어떻게 바꾸는가”** 라는 축이 처음으로 들어온다. snRNA-seq + slice ephys + miniscope를 한 논문에 쌓아, 4주 HFD가 LS^GABA에서 `Hcn1`·`Gad2`를 내리고 흥분성과 LS→LH/TN 억제 출력을 함께 약화시킴을 보였다. [[rossi-2019-obesity-remodels-activity-and|Rossi 2019]]의 "비만은 엔진이 아니라 **브레이크**를 망가뜨린다"를 LHA^Vglut2에서 **LS^GABA로 한 층 상류로 옮긴 판**으로 읽으면 가장 쓸모가 있다.
 > ⚠️ 다만 **제목 수준의 인과 주장("promote obesity")은 논문 내부 데이터가 지지하지 않는다.** Hcn1을 HFD 수준보다 더 낮춰도 chow에서는 비만이 생기지 않고(sufficiency 실패), Hcn1을 높게 고정해도 식이 주효과가 그대로 남는다(occlusion 실패). 이 논문은 [[concept-lean-mouse-test]]의 **교과서적 사례**로 읽는 것이 정확하다 — 발견된 것은 **기호성 섭취를 조절하는 실제 손잡이**이고, 그 손잡이를 HFD가 돌렸다는 증거는 아니다.
 > 사용자 lab에 직접 쓸 수 있는 지점 셋: ① LS^Gad2→LH 억제 축이 [[lu-2024-dorsolateral-septum-glp-1r-neurons|Lu 2024]]·[[azevedo-2020-a-limbic-circuit-selectively-links|Azevedo 2020]]과 **chow 조건에서 정면 충돌**한다(아래 §6), ② Rossi 2019이 미해결로 남긴 "식단을 되돌리면 브레이크가 회복되는가"를 이 논문도 **또 비워 뒀다** — washout 설계의 빈칸이 두 논문에 걸쳐 남아 있다, ③ 공개 데이터(GSA CRA020474)로 LS^Gad2 아형별 HFD DEG 재분석이 가능하다.
 
@@ -96,7 +96,7 @@ RMP·Rin이 그대로인데 발화만 떨어진다 → 이온 통로 수준의 �
 | **Outcome 특이성** | 효과가 전부 기호성(HFD·sucrose·Ensure)에 한정, 표준 사료는 불변. pair-feeding 없음 | ⚠️ hedonic/fat gain 미분리 |
 | **성별** | 수컷 전용. 저자도 암컷 저항성을 한계로 명시 | ⚠️ 일반화 불가 |
 
-**저자들 자신이 Discussion에서 hedonic 한정을 인정한다** — 조작 효과가 "palatable foods, such as the HFD, sucrose and Ensure, but not the standard chow"에 선택적이며, chow 섭취는 [[concept-arcuate-nucleus|ARC]] 같은 시상하부 회로가 지배하기 때문이라고 적는다. 즉 데이터가 지지하는 결론은 **"LS^GABA의 Hcn1·Gad2는 기호성 섭취를 조절하는 손잡이다"**이고, 제목의 "promote obesity"는 그 손잡이를 통과한 칼로리의 downstream 귀결이다.
+**저자들 자신이 Discussion에서 hedonic 한정을 인정한다** — 조작 효과가 "palatable foods, such as the HFD, sucrose and Ensure, but not the standard chow"에 선택적이며, chow 섭취는 [[concept-arcuate-nucleus|ARC]] 같은 시상하부 회로가 지배하기 때문이라고 적는다. 즉 데이터가 지지하는 결론은 **“LS^GABA의 Hcn1·Gad2는 기호성 섭취를 조절하는 손잡이다”** 이고, 제목의 "promote obesity"는 그 손잡이를 통과한 칼로리의 downstream 귀결이다.
 
 > [!warning] 한 줄로 쓰면
 > 사슬 **위의 고리**가 아니라 사슬 **옆에서 이득을 조절하는 병렬 브레이크**의 서명이다. Chow에서 효과가 없다는 것은 특이성이 아니라 **바닥 효과**와 구분되지 않는다 — chow는 애초에 과식을 유발하지 않으므로 브레이크를 풀어도 변할 것이 없다.
