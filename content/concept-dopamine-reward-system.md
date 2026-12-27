@@ -222,3 +222,4 @@ aliases: [VTA, NAc, nucleus accumbens, ventral tegmental area, mesolimbic dopami
 - [[touponse-2026-cholinergic-modulation-of-dopamine-release]] — 체세포 발화와 말단 방출의 해리를 **노력 맥락**에서 보인 사례: VTA 세포체 칼슘은 낮은 FR에서 포화하지만 NAc 방출은 계속 오르고, 그 추가분은 국소 ACh–nAChR가 만든다(Nature 2026).
 - [[ahmadlou-2025-a-subcortical-switchboard-for-perseverative|Ahmadlou 2025]] — **explore–exploit의 비도파민 subcortical 축**: median raphe nucleus의 세 세포타입이 고집·탐색·포기를 조절하며, LHb·LHA 축삭 조작이 **MRN 발화는 바꾸되 VTA는 바꾸지 않음**을 Neuropixels로 통제했다. 도파민 중심 explore–exploit 서술에 병기할 대안 축 (Nature 2025).
 - [[khorisantono-2026-the-human-hypothalamus-encodes]] — prediction error 개념이 **항상성 핵(시상하부)**에서 **영양소 특이** 형태로 관측된 인간 사례.
+- [[concept-lean-mouse-test]] — DIO 연구에서 이 회로의 변화가 **mediator인지 bystander인지** 가르는 체크리스트. 보상 회로는 마른 쥐에서 이미 완비되어 있으므로 비만 모델에서의 발견은 비만 기전 발견이 아니다.

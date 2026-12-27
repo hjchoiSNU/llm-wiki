@@ -11,7 +11,7 @@ title: 뇌과학 LLM Wiki
 뇌과학 연구 지식 위키. 자료가 추가될 때마다 갱신됩니다.
 
 - 총 페이지: 637 (+ index.md, log.md)
-- 마지막 갱신: 2026-12-07
+- 마지막 갱신: 2026-12-27
 - **건강검진 대기 항목**: 없음 (2026-11-29 건강검진에서 처리).
   - ✅ **raphe 약어 통일 완료(2026-11-29)** — dorsal raphe = `DRN`, median raphe = `MRN`으로 20쪽 통일(DR→DRN 85곳, MRR→MRN 12곳). `MRR`(median raphe region)과 `MRN`의 범위 동일성 유보는 [[ahmadlou-2025-a-subcortical-switchboard-for-perseverative]] ⚠️ 약어 지도 한 곳에 남김. ✅ [[concept-lh-gabaergic-neurons]]도 **2026-12-07 Opus 5 세션에서 통일 완료**(DRN 7곳 + §5-7 메모를 "옛 표기 주의"로 갱신). `MRR`(region) vs `MRN`(nucleus) 범위 유보만 남음.
 
@@ -76,6 +76,7 @@ title: 뇌과학 LLM Wiki
 
 전기생리, 이미징, 광유전학, 단일세포 시퀀싱, 행동 패러다임, 계산 분석.
 
+- [[concept-lean-mouse-test]] — ★ **DIO 인과추론 체크리스트 hub**: "이 조작을 마른 쥐에 하면 같은 일이 일어나는가"를 1번 대조군으로. cause/consequence/mediator/**bystander** 구분, occlusion(상호작용 항)·washout·reversal·pair-feeding 네 동반 검정, hedonic·binge 회로가 lean에서 이미 완비되어 있다는 논증, 설계 함정 5가지. · 🔑 lean control, mediator vs modulator, bystander consequence, occlusion test, pair-feeding, DIO
 - [[concept-hypomap]] — Mouse + 인간 hypothalamus single-cell atlas (Steuernagel 2022, Tadross 2025). · 🔑 human hypothalamus atlas, Glp1r, POMC, LepR, DMH, ARC
 - [[takacs-2026-transcriptome-profiling-of-human-hypothalamic]] — **IHC/LCM-Seq**: RNA 보존 면역염색(PVSA 2%)+레이저 캡처+bulk RNA-seq을 **침수고정 사람 사후 뇌**에 적용. 단백질 기준 세포 정의 + 공간 맥락 보존 + snRNA-seq의 7–8배 깊이(희귀 수용체·lncRNA 포착); 대가는 세포 이질성 분해 불가 (Nat Commun 2026). _(내용은 🍽️에도)_ · 🔑 POMC, CALCR, KP, IL6ST, VL, DM
 - [[concept-joint-brain-behaviour-modelling]] — **신경-행동 결합 모델링 hub**: discriminative/generative/contrastive 3계열, identifiability(왜 CEBRA류가 세션·개체 간 비교를 보장하는가), 그리고 디코딩 정확도만으로 모델을 고르지 말라는 **trustworthiness scorecard**. · 🔑 joint modelling, LFADS, contrastive learning, latent dynamics, VAE
@@ -320,6 +321,7 @@ LH 1차 원전·아틀라스·리뷰 30편. 개념 hub는 [[concept-lateral-hypo
 - [[oconnor-2015-accumbal-d1r-neurons-projecting]] — ★ 위키 전반의 **"NAc D1R-MSN→LHA GABA feeding authorization" 게이트 1차 원전**. LH 투사 accumbens shell 뉴런의 **93.6%가 D1R-MSN**(BNST는 15–23%로 반전), 표적은 orexin·MCH가 아닌 **LH^Vgat(78% 연결, rabies 입력 97%가 D1R)**; D1R 광억제 → 포만 상태에서도 섭취↑, LH 말단 광자극 → **24 h 금식에도 한 lick 단위 중단** (Neuron 2015, Lüscher lab). · 🔑 NAcSh, CTB, SPN, Drd1a-tdTomato, VP, LH^GABA
 - [[thoeni-2020-depression-of-accumbal-to]] — ★ [[oconnor-2015-accumbal-d1r-neurons-projecting|O'Connor 2015]] "섭식 허가 게이트"의 **가소성 후속**: 급성 식이제한·3일 고지방식이 **NAcSh D1-MSN→LH 억제성 시냅스를 eCB–CB1R 의존적으로 depress**시켜 과식을 허가(체중 회복 후 1주면 소실); CB1R 길항(전신·LH 국소)이 과식·HFD 체중 증가 차단, 역으로 **in vivo HFS potentiation은 24 h 금식 섭취를 억제**. LH^Vgat·LH^VGluT2 양쪽이 표적 (Neuron 2020, Lüscher lab). → 🎯 시냅스 가소성 참조. · 🔑 AFR, LTP, VP, SR141716A, pLH, LTD
 - [[lu-2024-dorsolateral-septum-glp-1r-neurons]] — **dLS^GLP-1R → LHA GABA성 단시냅스 억제 = 섭식 브레이크**. 끄면 섭취↑(암기·명기·금식 후 전부), 투사 특이로 켜면 **금식 후에만** 섭취↓, LHA 종말 광자극은 즉각 억제. **exendin-4가 이 억제 시냅스의 GABA 방출을 시냅스 전 기전으로 강화**(oIPSC↑·PPR↓) = GLP-1RA limbic system 작용의 **시냅스 좌표**. ⚠️ 세포체 활성화는 무효(dLS collateral 억제) + `Glp1r` 결손 실험 없음 (bioRxiv preprint 2024 → Mol Metab 85:101960, Pang·Rossi lab). 개념 [[concept-lateral-septum]]·[[concept-glp-1]]. _(GLP-1RA 축은 💡에도)_ · 🔑 dLS-GLP-1R to LHA, septo-hypothalamic feeding, LHA^Vgat, LS^Nts, Ai14, Ex-4
+- [[jiang-2025-high-fat-diet-disrupts-a-septal]] — ★ **HFD가 LS를 어떻게 바꾸는가**: 4주 HFD → LS^GABA에서 `Hcn1`↓(voltage sag >10% 세포 10/12→3/12)·고유 흥분성↓·sEPSC↓/PPR↑, `Gad2`↓ → **LC-MS로 LS 조직 GABA 실제 감소** → LS^Gad2→**LH·TN** light-evoked IPSC↓·PPR↑. 두 유전자 과발현이 HFD 비만 예방. [[rossi-2019-obesity-remodels-activity-and|Rossi 2019]]의 "브레이크 리모델링"을 한 층 상류로 옮긴 판. ⚠️ **chow 충돌**: TeNT 완전 차단도 표준 식이에서 무효 → [[azevedo-2020-a-limbic-circuit-selectively-links|Azevedo 2020]]·[[lu-2024-dorsolateral-septum-glp-1r-neurons|Lu 2024]]와 어긋남. ⚠️ **인과 주장 유보**: sufficiency·occlusion 모두 내부 데이터에서 실패, naive 쥐에서도 효과 → modulator 서명 ([[concept-lean-mouse-test]] §10). snRNA-seq n=2/군·수컷 전용·washout 미시행 (Nat Commun 2025, Zhu·Chen lab). 개념 [[concept-lateral-septum]]. _(방법론 축은 🧪에도)_ · 🔑 LS^GABA, Hcn1, Gad2, voltage sag, ZD7288, TeNT, tuberal nucleus, GSA CRA020474
 
 **출력 — LH→VTA 도파민 interface**
 - [[nieh-2016-inhibitory-input-from-the]] — ★ "LH GABA→VTA GABA 억제→DA disinhibition→NAc DA↑" 통념 모델의 1차 원전. GABA성 LH→VTA = 접근·ICSS·사회·물체 조사 등 behavioral activation, glutamate성 = 회피·DA↓; GABA성 과활성 = 보상 동기형 compulsive eating 가설 (Neuron 2016, MIT Tye lab). → 🎯 도파민·보상에도. · 🔑 LH-VTA, LH^glut, FSCV, GCaMP6m, VGAT, VGLUT2

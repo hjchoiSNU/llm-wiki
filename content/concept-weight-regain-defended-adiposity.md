@@ -101,3 +101,4 @@ aliases: [weight regain, rebound, 요요, 체중 재증가, defended adiposity, 
 - [[horvath-2026-hypothalamus-driven-brain-health-through]] — ⚠️ **설정점 틀과 긴장하는 관점**: 생물학적 목표는 방어되는 값(constancy)이 아니라 **지속 적응**이라고 본다([[concept-metabolic-flexibility]] §4). 치료 함의는 직접적이다 — 칼로리 제한(배고픔 적응 프로그램)과 약리적 포만(semaglutide)이 같은 감량을 내도 **같은 hypothalamus·면역·생체에너지 상태가 아닐 수 있다**.
 - [[overview-grand-quest-feeding-as-learning]] — 재증가 문제를 **"설정점을 어떻게 낮추나"에서 "무엇이 래치된 상태를 reset하나"로** 바꿔 읽는 상위 서사(2026-11-22). "약이 예측을 덮었을 뿐 다시 쓰지는 않았다"는 검증 가능한 주장으로 정식화.
 - [[chong-2026-changes-in-eating-behaviour-during]] — 체중 유지기(stable phase)의 환자 경험: 약효 소실이 아니라 축별 해리
+- [[jiang-2025-high-fat-diet-disrupts-a-septal]] — **washout 빈칸**: HFD 중단 후 체중이 lean으로 돌아갈 때 LS^GABA의 `Hcn1`·`Gad2`·흥분성 변화가 함께 회복하는지를 묻지 않았다([[rossi-2019-obesity-remodels-activity-and|Rossi 2019]]도 동일). 회복 시간상수가 어긋나면 그 변화는 재증가를 **래치하는 상태**의 후보가 되고, 함께 회복하면 아니다 → 판정 틀은 [[concept-lean-mouse-test]].

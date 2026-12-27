@@ -8,6 +8,26 @@
 한 줄 요약. 변경된 페이지는 [[wikilink]]로.
 ```
 
+## 2026-12-27 — ingest (Jiang 2025 Nat Commun, HFD × lateral septum Hcn1/Gad2)
+
+`raw/jiang-2025-high-fat-diet-disrupts-a-septal.pdf` 추가(원본은 사용자 카카오톡 수신 폴더에서 복사). 새 페이지 1: [[jiang-2025-high-fat-diet-disrupts-a-septal]].
+
+4주 HFD → LS^GABA `Hcn1`↓(voltage sag 10/12→3/12, ZD7288 확인)·흥분성↓·sEPSC↓/PPR↑, `Gad2`↓ → LC-MS GABA 실제 감소 → LS^Gad2→LH·TN IPSC↓/PPR↑. 두 유전자 과발현이 HFD 비만 예방.
+
+⚠️ **인과 주장 유보를 페이지 §6에 명시**: sufficiency 실패(`Hcn1`을 HFD 수준보다 더 낮춰도 chow에서 비만 없음), occlusion 실패(clamp 후에도 체중의 diet 주효과 F₁,₁₆=48.9 유지 — 가산형), naive 쥐에서도 기호성 섭취 감소(modulator 서명), 시간 역전(과식 1주차 vs 측정 4주차 단면), washout·reversal 미시행, snRNA-seq n=2/군, 수컷 전용. 판정 틀은 [[concept-lean-mouse-test]](§10에 사례로 추가).
+
+⚠️ **새 충돌 1건 등록**: chow 조건에서 LS 조작 효과가 3편 사이에 어긋남 — [[azevedo-2020-a-limbic-circuit-selectively-links]](LS^Nts 활성화→섭식↓) · [[lu-2024-dorsolateral-septum-glp-1r-neurons]](dLS^GLP-1R 억제→섭취↑) vs Jiang(LS^Gad2 TeNT 완전 차단→무효). 가장 넓은 조작이 가장 작은 효과. 직접 비교 데이터 없음.
+
+역방향 링크 추가 6: [[concept-lateral-septum]](네 번째 좌표계 `Gad2`) · [[rossi-2019-obesity-remodels-activity-and]](브레이크 리모델링 짝 + washout 빈칸 공유) · [[lu-2024-dorsolateral-septum-glp-1r-neurons]] · [[azevedo-2020-a-limbic-circuit-selectively-links]] · [[concept-lh-gabaergic-neurons]] · [[concept-weight-regain-defended-adiposity]]. `index.md` 🍽️ 카테고리 갱신. 웹 미사용.
+
+## 2026-12-27 — other (DIO 인과추론 방법론 개념 페이지 신설)
+
+세션 토론에서 정리된 통찰을 보관. 새 페이지 1: [[concept-lean-mouse-test]] — 식이유발비만 회로 연구에서 cause/consequence/**bystander**/mediator를 가르는 논리와 "마른 쥐 대조"를 1번 검정으로 놓는 체크리스트. occlusion(상호작용 항)·washout·reversal·pair-feeding 동반 검정, hedonic·binge 회로가 lean에서 이미 완비되어 있다는 논증, binge가 프로토콜(간헐 급여·제한)의 속성이라는 정리, 설계 함정 5가지 포함.
+
+역방향 링크 추가: [[concept-hedonic-devaluation]], [[concept-dopamine-reward-system]]. `index.md` 🧪 방법론 카테고리 갱신.
+
+⚠️ 외부 논문 ingest 아님 — 위키 내부 종합/방법론 페이지입니다. 계기가 된 Jiang et al. 2025 Nat Commun (LS Hcn1/Gad2, HFD) PDF는 아직 `raw/`에 없어 논문 페이지를 만들지 않았습니다.
+
 ## 2026-12-17 — ingest (Schmit 2026 Nat Commun, CeA PKC-δ 일시/지속 앙상블 · Opus 5.5 중단 → Opus 5 이어 씀)
 
 웹 미사용. 총 페이지 648.

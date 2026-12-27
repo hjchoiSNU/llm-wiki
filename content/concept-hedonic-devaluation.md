@@ -80,3 +80,4 @@ aliases: [hedonic devaluation, 쾌락 가치 저하, 기호성 저하, reward de
 - [[concept-habit]] — "좋아지지 않는데 왜 계속 먹나"의 1번 설명(습관)을 회로·측정 수준으로 확장한 hub; 같은 동물에서 두 축을 함께 재는 제안.
 - [[zhu-2025-hedonic-eating-is-controlled-by]] — 대조 축 — 만성 HFD는 쾌락 가치를 낮추고, 본 논문은 급성 기호성 scaling을 다룬다(시간척도 구분).
 - [[song-2024-case-reports-of-binge-eating]] — 사람 증례: 단 음식이 "달지 않다"는 내성 호소와 섭취 증가의 공존(쾌락 가치 저하로 읽을 수 있는지는 미검증).
+- [[concept-lean-mouse-test]] — 방법론 대조축: hedonic 회로 조작 효과가 **마른 쥐에서도** 재현되면 그것은 HFD가 만든 변화가 아니라 원래 있던 손잡이다. 이 페이지의 outcome 지정(hedonic vs fat gain)을 인과 검정 틀에 연결.

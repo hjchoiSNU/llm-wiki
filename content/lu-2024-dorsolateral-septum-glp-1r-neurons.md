@@ -121,3 +121,4 @@ dLS의 **GLP-1R 발현 뉴런**은 **LHA로 GABA성 단시냅스 억제**를 보
 - [[concept-glp1ra-response-variability]] — limbic system 시냅스 가소성을 반응 변이 후보 변수로.
 - [[rossi-2019-obesity-remodels-activity-and]] · [[rossi-2021-transcriptional-and-functional-divergence]] — 교신저자 Rossi의 LHA 단일세포 계열. 상류 LS로의 확장.
 - [[liu-2023-an-iterative-neural-processing]] — LH^GABA = 섭식 조각 개시. 본 논문의 dLS^GLP-1R→LHA GABA 억제가 그 개시를 누르는 상류 후보이고(Liu가 든 "septum GABA→LH^GABA 개시 억제"의 분자 채널), GLP-1RA가 preparation phase를 깎는다는 예측과 맞물린다(Neuron 2023).
+- [[jiang-2025-high-fat-diet-disrupts-a-septal]] — ⚠️ **chow 조건 충돌**: 본 논문은 dLS^GLP-1R **투사 억제**가 암기·명기·금식 재급식 **전부에서** 섭취를 늘린다고 보고하는데, Jiang 2025은 더 넓은 집단(LS^Gad2 범 GABA)을 **TeNT로 완전 차단**해도 표준 식이에서 무효라고 보고한다. 가장 넓은 조작이 가장 작은 효과를 낸다는 역설 — 본 논문이 제시한 dLS 내 **collateral 억제**에 의한 상쇄가 한 가지 후보 설명이다(직접 비교 데이터는 양쪽 모두 없음).
