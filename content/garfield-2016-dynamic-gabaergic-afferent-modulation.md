@@ -65,3 +65,4 @@ ARC^AgRP 뉴런에 **고도로 선택적인 GABAergic 억제 입력**을 주는 
 - [[grzelka-2023-a-synaptic-amplifier-of-hunger]] — 같은 AgRP 뉴런의 **흥분성 입력 쪽 가소성**을 입력별로 분해(PVH^TRH=전시냅스 / DMH^Vglut2=후시냅스). 본 논문이 다룬 vDMH^LepR **억제성** 입력에도 대응하는 가소성이 있는지는 아직 미탐색 (Cell Metab 2023, Fenselau·Lowell).
 - [[yang-2011-hunger-states-switch-a-flip-flop]] — AgRP 흥분성 입력이 단식에 강화된다는 시냅스 배경(본 논문의 억제 입력과 함께 읽으면 단식 상태의 흥분/억제 균형 전체가 보인다) (Cell 2011).
 - [[concept-agrp-synaptic-plasticity]] — AgRP 입력 가소성 개념 hub.
+- [[shi-2026-shared-and-cell-type-biased-brain-wide-monosynaptic]] — 전달물질 계층 전뇌 아틀라스. DMH 입력의 GABA 편향(0.63)은 본 논문의 vDMH^LepR→AgRP 선택성과 방향이 정합하나, **세포 수준 분해가 없어** 본 논문이 보여준 AgRP 100% vs POMC 9%에 해당하는 해상도는 제공하지 못한다.

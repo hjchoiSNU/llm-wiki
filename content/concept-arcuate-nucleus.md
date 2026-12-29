@@ -120,3 +120,4 @@ aliases: [ARC, arcuate, arcuate nucleus]
 - [[liu-2023-an-iterative-neural-processing]] — 넓은 arena 자유행동에서 ARC^AgRP가 섭식 조각 사이 탐색마다 **재상승**(preparation 단계; Fig S2B). "식사 내내 평탄히 꺼짐"이 아니라 조각 단위 진동(Neuron 2023).
 - [[horvath-2026-hypothalamus-driven-brain-health-through]] — ARC를 개체 수준 **대사 유연성의 협응 허브**로 본다. median eminence 인접·BBB 밖 노출, tanycyte 수송, AgRP↔POMC 길항 상태 진동이 유연성을 지탱하고 그 붕괴가 비만·노화·신경퇴행으로 간다. 공간 omics·lipizone 측정의 1차 표적으로도 꼽힌다.
 - [[douglass-2026-a-hypothalamic-pathway-for-energy]] — ARC가 섭식뿐 아니라 열생성·대사 적응의 상류 노드임을 보임(torpor-active ARC^NPY의 ~85%가 Fos⁺).
+- [[shi-2026-shared-and-cell-type-biased-brain-wide-monosynaptic]] — ARC 내부 기저선(`Slc17a6`⁺ 28% / `Slc32a1`⁺ 72%)과 **ARC 국소 미세회로 자체가 양쪽 집단의 최대급 입력원**(입력 비중 11.09% / 6.52%)이라는 좌표. 단 국소 입력 세포의 표현형은 미규명이라 두 집단 간 직접 연결 여부는 판정 불가.

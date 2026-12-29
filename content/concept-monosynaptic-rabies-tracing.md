@@ -115,3 +115,4 @@ aliases: [rabies tracing, monosynaptic rabies, 광견병 추적, SAD-ΔG, EnvA-T
 - [[concept-arcuate-nucleus]] · [[concept-npy-agrp-neurons]] · [[concept-pomc-neurons]] — 이 방법이 가장 많이 적용된 표적.
 - [[concept-enteroendocrine-cells]] — 말초(neuropod) 역행 수송 입증에도 사용; 비특이 발현 통제 경고.
 - [[jung-2022-a-forebrain-neural-substrate-for]] — 적용 사례: LH^Vgat의 단시냅스 입력 지도에서 LPB lateral 하위핵이 온도 입력원으로 확인 (Neuron 2022)
+- [[shi-2026-shared-and-cell-type-biased-brain-wide-monosynaptic]] — 이 방법으로 **두 Cre 계통을 비교할 때의 구조적 약점** 사례: 저자들이 Vglut2-Cre와 Vgat-Cre 사이의 Cre 재조합 효율·바이러스 향성 차이를 **starter 정규화로 제거할 수 없다고 명시**했는데, 논문의 집단 간 정량 비교 전체가 그 가정 위에 있다. 또한 input proportion이 compositional data(합 100%)여서 한 구획의 ↑가 다른 구획의 ↓를 구조적으로 함의한다.

@@ -183,3 +183,4 @@ rabies 정량([[krashes-2014-an-excitatory-paraventricular-nucleus-to\|Krashes 2
 - [[douglass-2026-a-hypothalamic-pathway-for-energy]] — AgRP 출력에 **에너지 지출 억제·저체온(torpor)**을 추가. MnPO로의 NPY+GABA 공동 방출이 필요(둘 다 막으면 48h 절식에도 torpor 없음).
 - [[tan-2026-single-cell-multi-omics-identify-otp]] — 성체 AgRP 뉴런의 leptin 반응성을 가능케 하는 전사인자 OTP(성체 결손 시 leptin의 섭식 억제 소실).
 - [[yang-2024-holistic-inside-and-outside-the]] — AgRP가 GABA·NPY·AgRP를 공방출한다는 점에서, **시간 응답 패턴(bout당 일시 dip vs 지속 억제)에 따라 다른 전달물질을 방출할 가능성**을 제안한 Preview 논평(가설, 미검증).
+- [[shi-2026-shared-and-cell-type-biased-brain-wide-monosynaptic]] — "ARC^GABA"가 AgRP의 대리가 **될 수 없는** 이유: AgRP/NPY는 GABA성이지만 같은 계층에 Kiss1·tuberoinfundibular 도파민 세포가 함께 묶인다.

@@ -73,3 +73,4 @@ hypothalamus 3V 양옆 dorsal. ARC와 DMH의 ventral, magnocellular + parvocellu
 - ★ [[miralpeix-2026-hypothalamic-pomc-neurons-gate]] — **PVN^CRH가 ARC의 길항 짝에게서 반대 부호로 모집된다**: 학습된 위협에서 **Crh⁺ 뉴런의 90%가 c-fos 공발현**(비조건화 30%)이고 그 활성이 ARC **POMC** c-fos와 상관(r²=0.44, p=0.02), 혈중 CORT↑가 공포 반응과 상관 → **섭식 억제** 방향. 바로 위 [[wang-2026-a-hypothalamic-circuit-links|Wang 2026]]의 Arc**AgRP**→PVN^CRH는 **과식** 방향이다. 전달물질은 glutamate가 아니라 **α-MSH**로 제안되고 CRH 뉴런의 **MC4R**이 수용체 후보. ⚠️ POMC→CRH **직접 연결·α-MSH 방출·MC4R 관여·CRH의 인과적 기여는 모두 미검증**(저자 명시) (Adv Sci 2026).
 - [[douglass-2026-a-hypothalamic-pathway-for-energy]] — AgRP→PVH^CRH의 탈억제 기전을 모델 근거로 삼아 같은 논리를 MnPO에 적용.
 - [[tan-2026-single-cell-multi-omics-identify-otp]] — LepR 없는 PVH가 ARC보다 큰 상태 변화를 보이며, PVH SIM1의 NOVA1이 섭식·체중을 양방향 조절.
+- [[shi-2026-shared-and-cell-type-biased-brain-wide-monosynaptic]] — PVN이 ARC^GABA의 C3(광역 항상성 통합, 32영역) 공변 클러스터 구성원.

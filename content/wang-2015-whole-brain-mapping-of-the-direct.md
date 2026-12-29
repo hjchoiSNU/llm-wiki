@@ -130,3 +130,4 @@ journal: Frontiers in Neuroanatomy
 - [[concept-area-postrema]] — NTS POMC 입력이 밀집한 medulla 계열의 인접 CVO.
 - [[concept-activity-molecular-registration]] — 저자가 남긴 "POMC 부분집합마다 다른 subcircuit인가"를 풀 방법론.
 - [[overview-appetite-energy-homeostasis]] — 큰 그림.
+- ★ [[shi-2026-shared-and-cell-type-biased-brain-wide-monosynaptic]] — 같은 질문의 **전달물질 계층 버전**(Vglut2 vs Vgat, *Cells* 2026): ARC^Glut 79핵 / ARC^GABA 69핵, 54핵 공유, 공유 핵 **안에서의 강도 편향**을 정량(ZI 9.24 Glut 편향 ↔ Amyg 0.18·BNST 0.40 GABA 편향; LH 1.00). ⚠️ 두 아틀라스의 군은 서로 대응하지 않는다 — AgRP는 GABA성, POMC는 GABA+Glut 혼합.

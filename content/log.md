@@ -8,6 +8,16 @@
 한 줄 요약. 변경된 페이지는 [[wikilink]]로.
 ```
 
+## 2026-12-30 — ingest (Shi 2026 Cells, ARC^Glut vs ARC^GABA 전뇌 입력 아틀라스)
+
+`raw/2026 Cells. Shared and Cell-Type-Biased Brain-Wide Monosynaptic Inputs...pdf` ingest. 새 페이지 1: [[shi-2026-shared-and-cell-type-biased-brain-wide-monosynaptic]].
+
+Cre 의존 단시냅스 광견병 추적(Vglut2-Cre·Vgat-Cre 수컷, n=5, starter 정규화)으로 ARC 두 전달물질 집단의 전뇌 입력 비교. ARC^Glut 79핵 / ARC^GABA 69핵(합 94), **54핵 공유** = 코어 골격(ARC local·LH·VMH·DMH·BNST·Amyg·LS·MPOA·PAG). 공유 핵 **안에서의 선호비**: ZI 9.24·PH 3.08·PAG 1.94·LS 1.21(Glut) ↔ Amyg 0.18·BNST 0.40·MPOA 0.46·PBN 0.48·DMH 0.63(GABA), **LH 1.00·VMH 0.82로 균등**. 배타적 입력 Glut 25핵(STr·OB·DMTg — 운동·각성) / GABA 15핵(CA1·preBötC·RVRG — 인지·호흡). Z-score 4분류 + 탐색적 4-클러스터 공변 조직.
+
+⚠️ **유보 8항을 페이지 §5에 정리.** 핵심 셋: ① **전달물질 계층은 기능적 이분법이 아니다** — AgRP는 GABA성, POMC는 GABA+Glut 혼합이라 두 군을 "공복 vs 포만"으로 읽으면 안 됨(저자 명시). ② **두 Cre 계통 간 표지 효율 차이를 starter 정규화로 제거 못 한다고 저자가 적시** — 집단 간 정량 비교 전체가 그 가정 위. ③ **위키 추가 지적**: input proportion은 compositional data(합 100%)라 Figure 4B의 cell-type 주효과 F=3.49×10⁻¹⁸·η²≈0은 통계 결과가 아니라 그 제약의 산물이고, strength와 proportion이 어긋나는 실례가 있다(BNST 7 vs 41 = 6배지만 비중은 3.78% vs 9.47% = 2.5배). 그 밖에 기능 실험 전무·수컷 전용·n=5 검정력·군집은 확정 분류 아님·출력 미측정·ARC 국소 입력 표현형 미규명(두 집단 간 직접 연결 판정 불가).
+
+역방향 링크 14: [[wang-2015-whole-brain-mapping-of-the-direct]](직계 선행) · [[concept-monosynaptic-rabies-tracing]](Cre 계통 비교의 구조적 약점 사례로 등록) · [[garfield-2016-dynamic-gabaergic-afferent-modulation]](세포 수준 분해의 짝) · [[concept-arcuate-nucleus]] · [[concept-npy-agrp-neurons]] · [[concept-pomc-neurons]] · [[concept-lateral-hypothalamus]] · [[concept-dorsomedial-hypothalamus]] · [[concept-bed-nucleus-stria-terminalis]] · [[concept-lateral-septum]] · [[concept-zona-incerta]] · [[concept-paraventricular-thalamus]] · [[concept-parabrachial-cgrp-alarm]] · [[concept-paraventricular-nucleus]]. `index.md` 갱신. 웹 미사용.
+
 ## 2026-12-30 — ingest (Yang·Gong 2024 Neuron Preview, Aitken 2024 논평)
 
 `raw/2024 Neuron (Rong Gong) Holistic inside and outside- ...pdf` ingest. 새 페이지 1: [[yang-2024-holistic-inside-and-outside-the]].
