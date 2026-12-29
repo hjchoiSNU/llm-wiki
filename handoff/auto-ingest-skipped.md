@@ -4,3 +4,4 @@ CLAUDE.md §5가 관리합니다. 여기 있는 `llm-wiki-raw` 파일은 예약 
 
 | 파일명 | 날짜 | 사유 |
 |---|---|---|
+| 2027 Cell Reposrts. Cell-type-resolved spatial mapping of opioid system transcripts across reward- and aversion-related mouse brain regions.pdf | 2026-12-30 | 전문 미확보 — 75MB, Drive 커넥터 `read_file_content`가 빈 문자열 반환(텍스트 추출 실패). 공간전사체 아틀라스라 그림 해석도 필수. 데스크톱 세션에서 직접 읽을 것. |

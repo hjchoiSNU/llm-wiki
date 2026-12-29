@@ -10,7 +10,7 @@ title: 뇌과학 LLM Wiki
 
 뇌과학 연구 지식 위키. 자료가 추가될 때마다 갱신됩니다.
 
-- 총 페이지: 637 (+ index.md, log.md)
+- 총 페이지: 651 (+ index.md, log.md)
 - 마지막 갱신: 2026-12-27
 - **건강검진 대기 항목**: 없음 (2026-11-29 건강검진에서 처리).
   - ✅ **raphe 약어 통일 완료(2026-11-29)** — dorsal raphe = `DRN`, median raphe = `MRN`으로 20쪽 통일(DR→DRN 85곳, MRR→MRN 12곳). `MRR`(median raphe region)과 `MRN`의 범위 동일성 유보는 [[ahmadlou-2025-a-subcortical-switchboard-for-perseverative]] ⚠️ 약어 지도 한 곳에 남김. ✅ [[concept-lh-gabaergic-neurons]]도 **2026-12-07 Opus 5 세션에서 통일 완료**(DRN 7곳 + §5-7 메모를 "옛 표기 주의"로 갱신). `MRR`(region) vs `MRN`(nucleus) 범위 유보만 남음.
