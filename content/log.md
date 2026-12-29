@@ -8,6 +8,20 @@
 한 줄 요약. 변경된 페이지는 [[wikilink]]로.
 ```
 
+## 2026-12-30 — ingest (Li 2027 PNP, LH^OX → pPVT 스트레스 취약성)
+
+`raw/2027 Orexinergic modulation of stress vulnerability...pdf` ingest. 새 페이지 1: [[li-2027-orexinergic-modulation-of-stress-vulnerability]].
+
+CSDS 수컷(19마리 중 10마리 susceptible). LH^OX가 취약 개체에서 과활성(OX 세포 수는 불변, c-Fos 공존율만 ↑) → LH^OX 또는 **LH^OX→pPVT** 화학유전 활성화가 resilient를 취약 표현형으로 전환 → **PVp OX1R만 상승(OX2R·PVa 전부 무효)**, knockdown이 사회적 회피 구제·과발현이 취약성 유도(양방향). 순행(AAV-hOrexin-CRE)·역행(CTB-555) 추적으로 LH^OX→PVp 연결 확인.
+
+★ 위키에 보탠 좌표: **PVT 전후축 — "스트레스 취약성 = pPVT"**(c-Fos PVa P=0.851 vs PVp P<0.01), **OX 수용체 아형 특이성 OX1R**.
+
+⚠️ **유보를 페이지 §6에 7항 정리.** 저자 인정 3: 비-OX 뉴런 배제 불가(특이성 70.9–75.1%), 수컷 전용, **분자 측정과 행동 측정 시점 불일치**. 위키 추가 4: ① **설계 교란** — susceptible엔 Gi만·resilient엔 Gq만·대조군은 **CSDS 미노출**이라 "군"이 표현형×조작방향×스트레스경험을 한꺼번에 담음, susceptible+Gq·resilient+Gi 칸이 비었고 CNO 단독 대조 없음. ② **EPM이 §3·§4·§5 전부 무효**, OFT는 §4에서 방향 어긋남, TST는 §5에서 조작을 안 따라감 — **일관된 지표는 SI ratio 하나인데 그것이 취약성 분류에 쓴 바로 그 지표**(순환). ③ §2의 "선택적 과활성"이 susceptible vs resilient P=0.136으로 미달. ④ pPVT 쪽 세포형·하행 출력 미규명.
+
+⚠️ **분야 부호 충돌을 §7에 병기**(논문 스스로 인정): 같은 방향 Grafe 2018(orexin 기능 저하 = resilience) ↔ 반대 방향 Wang 2021a(LH^OX 광활성화가 CSDS 불안 완화)·Kim(learned helplessness에서 LH^OX가 resilient에서 더 활성). 스트레스 자체도 반복 구속 OX↓(Grafe 2017) vs 만성 경도 OX↑(Nollet 2011). 모델·종·조작·시점이 달라 **직접 비교 데이터 없음**. [[concept-orexin-neurons]] hub에 등록.
+
+역방향 링크 6: [[concept-paraventricular-thalamus]] · [[concept-orexin-neurons]] · [[linders-2022-stress-driven-potentiation-of-lateral]](스트레스×LH 출력의 다른 가지 — LH→VTA 기호성 섭취 vs LH^OX→pPVT 사회적 회피) · [[concept-lateral-hypothalamus]] · [[yamanaka-2003-hypothalamic-orexin-neurons-regulate]] · [[concept-neurotensin]]. `index.md` 갱신. 웹 미사용.
+
 ## 2026-12-30 — ingest (Shi 2026 Cells, ARC^Glut vs ARC^GABA 전뇌 입력 아틀라스)
 
 `raw/2026 Cells. Shared and Cell-Type-Biased Brain-Wide Monosynaptic Inputs...pdf` ingest. 새 페이지 1: [[shi-2026-shared-and-cell-type-biased-brain-wide-monosynaptic]].

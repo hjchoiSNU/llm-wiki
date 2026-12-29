@@ -413,3 +413,4 @@ cue onset 500 ms 전 ~ offset 500 ms 후만 광억제하고 **보상 전달 구�
 - [[khorisantono-2026-the-human-hypothalamus-encodes]] — **인간 시상하부 fMRI**: 구강 질감이 지방을 과대예측할 때 반응이 커지고(음의 예측오차), 점도 민감도가 자유 식사 지방 섭취를 예측(P = 0.0237). ⚠️ BOLD라 세포 유형·부호가 섞여 설치류 LH 결과와 같은 축에 놓을 수 없다.
 - [[sun-2026-two-parallel-lateral-hypothalamic-gabaergic]] — **"채널을 정의하는 것은 출력 표적이다"** 의 깔끔한 사례. 같은 LH GABA 집단이 PVT행과 LPB행으로 갈려 각각 **정서(불안·혐오) 전용 / 감각(통각) 전용** 이중해리를 보인다. ⚠️ 동시에 부호화 ≠ 인과의 교과서 반례이기도 하다 — photometry에서는 **두 말단이 sucrose를 포함한 다섯 자극 전부에 반응**(10/10 비교 유의)했지만 인과 효과는 완전히 갈렸다. ⚠️ 본 논문에 **섭식 지표는 전혀 없다**.
 - [[shi-2026-shared-and-cell-type-biased-brain-wide-monosynaptic]] — 전뇌 입력 아틀라스에서 **LH가 ARC^Glut·ARC^GABA 양쪽에 거의 동일하게** 투사(선호비 1.00±0.03, Z 2.76/2.71)하는 공유 코어 최상위 노드.
+- [[li-2027-orexinergic-modulation-of-stress-vulnerability]] — LH^OX의 **pPVT 투사**를 경로 특이 화학유전(AAV-retro-Hypocretin-Cre)으로 조작해 스트레스 취약성을 양방향 전환. LH 출력 목록에 pPVT 가지 추가.
