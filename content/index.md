@@ -239,6 +239,7 @@ _(섭식·동기 행동은 🍽️로)_
 - [[cheon-2025-lateral-hypothalamus-and-eating-cell]] — LH 종합 (EMM 2025, 사용자 lab). · 🔑 GABAergic, amLH, Vglut2, alLH, pmLH, MCH
 - [[chen-2025-the-integrated-function-of-the]] — LHA 세포타입(>30 subtype)·에너지 항상성 종합 리뷰: Vgat("engine")/Vglut2("brake")/orexin·MCH·LHA^Lepr(social)·LHA^Nts(thirst) 프레임 (Cells 2025, Peking U. 레퍼런스). · 🔑 LHA^Vgat, LHA^Vglut2, HFD, Pax6, Slc17a6, BAT
 - [[aitken-2024-negative-feedback-control-of-hypothalamic]] — 음식 **맛(taste)이 bout마다 AgRP를 일시 억제**(post-ingestive와 독립)→satiation 앞당김; 상류 **DMH^LepR이 sweet/fat 맛에 동조**(AgRP 거울상)·맛+영양 통합; Garfield 2016의 taste·meal-termination 버전 (Neuron 2024, Knight lab).
+- [[yang-2024-holistic-inside-and-outside-the]] — Aitken 2024에 붙은 Neuron **Preview 논평**: "inside(내수용)/outside(외수용) 통합" 틀 + 미해결 질문 — 맛 dip은 hedonic value만, 상류 DMH^LepR은 맛+영양분 통합(**정보처리 분기**); satiation(<1분 dip) vs satiety(분 단위) 시간척도; AgRP **공방출 전달물질이 시간 패턴에 따라 달라질 가능성**(가설) (Neuron 2024, Gong). · 🔑 Preview, 논평, co-release, bifurcation, Rong Gong, homeostatic vs non-homeostatic
 - [[park-2025-glucagon-like-peptide-1-and-hypothalamic]] — DMH GLP-1R cognitive satiation (DMJ 2025, 사용자 lab). · 🔑 GLP-1RA, AP, LS, GIP, ARC, NTS
 - [[kim-2024-glp-1-increases-preingestive-satiation]] — DMH GLP-1R Science 2024 (★ 사용자 lab + Williams lab). · 🔑 GLP-1RA, ARC, LepR, NPY, NMPU
 - [[namkoong-2017-central-administration-of-glp-1]] — ICV GLP-1+GIP 병용 시너지로 식욕·체중·음수↓ + ARC c-fos·POMC↑(비-POMC 집단 활성); incretin 병용의 중추 신경기전 first (BBRC 2017, 사용자 lab; tirzepatide·5중작용제 선행 개념). · 🔑 GIPR, GLP-1R

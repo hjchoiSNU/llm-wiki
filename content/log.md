@@ -8,6 +8,18 @@
 한 줄 요약. 변경된 페이지는 [[wikilink]]로.
 ```
 
+## 2026-12-30 — ingest (Yang·Gong 2024 Neuron Preview, Aitken 2024 논평)
+
+`raw/2024 Neuron (Rong Gong) Holistic inside and outside- ...pdf` ingest. 새 페이지 1: [[yang-2024-holistic-inside-and-outside-the]].
+
+[[aitken-2024-negative-feedback-control-of-hypothalamic|Aitken 2024]]에 붙은 3쪽 **Preview 논평**(새 데이터 없음). 담은 것: ① homeostatic/non-homeostatic 이분법 해체 프레이밍("inside/outside 통합"), ② Aitken 결과의 논평 시각 요약(bout 첫 lick 정렬 → 마지막 lick 후 plateau; 폐루프 저빈도 차단 → **bout 수**만 ↑ = satiety hallmark, 고빈도는 수+지속 둘 다 ↑ = hunger 모사; 학습 효과 없음; 집단 평균이 반대 부호 DMH subpop을 상쇄해 기존 photometry가 놓쳤을 가능성), ③ **미해결 질문 5개**.
+
+★ 사용자 lab에 바로 걸리는 질문 둘: **정보처리 분기** — 맛 dip은 칼로리 무관·hedonic value만 추종하는데 상류 DMH^LepR은 orosensory+영양분을 둘 다 통합; **공방출 가설** — AgRP가 GABA·NPY·AgRP를 공방출하므로 시간 응답 패턴(일시 dip vs 지속 억제)에 따라 다른 전달물질을 낼 수 있다(미검증 가설).
+
+⚠️ 저자 주의: 교신 Rong Gong이 공저한 것은 **Betley 2015 *Nature*** (hunger/thirst teaching signal, 위키 미등록)이며 위키의 [[betley-2013-parallel-redundant-circuit-organization-for]]와는 다른 논문. 페이지에 명시.
+
+역방향 링크 5: [[aitken-2024-negative-feedback-control-of-hypothalamic]] · [[concept-npy-agrp-neurons]] · [[concept-dorsomedial-hypothalamus]] · [[concept-appetitive-consummatory-phases]] · [[concept-flavor-nutrient-conditioning]]. `index.md` 갱신. 웹 미사용.
+
 ## 2026-12-27 — other (인과추론 페이지 제목 변경 + 그림 10장 추가, 사이트 발행)
 
 [[concept-lean-mouse-test]]의 frontmatter title을 "Lean mouse test (마른 쥐 대조 검정)" → **"High-fat diet 비만 실험에서 “원인 신경”을 찾는다는 것"**으로 변경(사용자 요청). **파일명과 `[[wikilink]]`는 그대로** 두어 기존 링크 유지, `aliases`에 lean mouse test·마른 쥐 대조 검정 보존.

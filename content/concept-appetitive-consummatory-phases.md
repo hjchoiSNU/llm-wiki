@@ -127,3 +127,4 @@ aliases: [appetitive phase, consummatory phase, eating phases]
 - [[machado-2026-motivation-dependent-communication-between-cortex]] — 두 phase 구분이 cortex(MOs)–brainstem(MY-mot) 결합 강도의 전환으로 나타남. 포만 시 appetitive 핥기가 먼저 사라지고 consummatory는 유지.
 - [[liu-2026-a-learned-oral-signal-drives]] — lick-linked 뉴런 억제가 bout 종료 신호라는 인과 증거(closed-loop 자극 시 bout 길이 10→57초).
 - [[schmit-2026-transient-and-persistent-ensemble-encoding]] — appetitive(접근)/consummatory(소비) 구분이 **같은 유전 표지 세포집단 안의 별도 앙상블**로 구현된 사례. 접근 시점만 잠근 closed-loop 억제가 bout당 섭취량을 줄이고, 섭식 시작 후 억제는 효과 없음.
+- [[yang-2024-holistic-inside-and-outside-the]] — satiation/satiety를 **시간척도**로 가른 논평: 내부 영양분 탐지 = 분 단위 지속 억제, 외부 orosensory = bout당 1분 미만 일시 dip.

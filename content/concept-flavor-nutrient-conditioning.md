@@ -162,3 +162,4 @@ Fat   → GPR40/120 + CD36 → vagus →
 - [[tellez-2013-flavor-independent-maintenance-extinction-and-reinstatement]] — flavor를 제거하고 nutrient만 남긴 극단 조건. 조건화 없이도 칼로리가 도구적 행동을 유지시킨다(위 §6에 정량 정리).
 - [[dipatrizio-2011-endocannabinoid-signal-in-the-gut]] — 방향이 반대인 cephalic 되먹임(구강 지방 → 미주 원심성 → 공장 2-AG·anandamide → 국소 CB1 → 지방 섭취 유지). sham feeding으로 후섭취 신호를 제거한 상태에서 성립하므로 FNC의 US 경로와 독립 층위(위 §7).
 - ★ [[khorisantono-2026-the-human-hypothalamus-encodes]] — **연합이 깨질 때**를 본 인간 연구. 유제품으로 학습한 질감–지방 관계를 soy·protein·CMC가 위반하면 판단 정확도가 떨어지고(F(6,147) = 5.66), 그 위반량을 시상하부가 부호화.
+- [[yang-2024-holistic-inside-and-outside-the]] — 맛(외수용)과 영양분(내수용)의 통합을 "inside/outside" 틀로 정리한 Preview 논평.

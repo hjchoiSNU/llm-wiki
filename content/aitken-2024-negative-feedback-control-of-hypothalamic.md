@@ -53,3 +53,4 @@ year: 2024
 - [[person-knight-zachary]] — 교신저자 인물 hub.
 - [[overview-appetite-energy-homeostasis]] — 큰 그림.
 - [[liu-2023-an-iterative-neural-processing]] — 넓은 arena 자유섭식에서 AgRP가 매 접근·접촉마다 떨어지고 접촉 사이 탐색에서 다시 오르는 **조각 단위 진동**을 photometry로 보였다(Neuron 2023, Wang lab). 본 논문의 bout 단위 맛 피드백 억제와 같은 시간척도의 AgRP 동역학이다. DMH^LepR이 그 하강을 나르는지는 미검증(연결 가설).
+- [[yang-2024-holistic-inside-and-outside-the]] — 본 논문에 붙은 Neuron **Preview 논평**(Yang·Yan·Gong 2024). "inside/outside 통합" 틀과 미해결 질문 목록(맛 dip은 hedonic value만, 상류 DMH^LepR은 맛+영양분 통합 → **정보처리 분기**; AgRP 공방출 전달물질이 시간 패턴에 따라 달라질 가능성).

@@ -182,3 +182,4 @@ rabies 정량([[krashes-2014-an-excitatory-paraventricular-nucleus-to\|Krashes 2
 - ★ [[bacharach-2026-a-hypothalamic-circuit-links-hunger]] — AgRP의 **보상 회로 게이팅** 출력: AgRP 활성이 VTA dopamine 억제성 입력(mIPSC 빈도 −53%)을 줄여 NAc dopamine을 **음식에만** 선택 증폭(물체·코카인은↓). 매개는 **AgRP→PVH의 NPY→Y1R 뉴런 억제**(NPY만 재현). AgRP의 음성가치 vs 섭식 양성강화 역설을 "hunger는 불쾌하나 먹기를 더 보상적으로" 로 화해 (bioRxiv 2026, Alhadeff lab).
 - [[douglass-2026-a-hypothalamic-pathway-for-energy]] — AgRP 출력에 **에너지 지출 억제·저체온(torpor)**을 추가. MnPO로의 NPY+GABA 공동 방출이 필요(둘 다 막으면 48h 절식에도 torpor 없음).
 - [[tan-2026-single-cell-multi-omics-identify-otp]] — 성체 AgRP 뉴런의 leptin 반응성을 가능케 하는 전사인자 OTP(성체 결손 시 leptin의 섭식 억제 소실).
+- [[yang-2024-holistic-inside-and-outside-the]] — AgRP가 GABA·NPY·AgRP를 공방출한다는 점에서, **시간 응답 패턴(bout당 일시 dip vs 지속 억제)에 따라 다른 전달물질을 방출할 가능성**을 제안한 Preview 논평(가설, 미검증).
